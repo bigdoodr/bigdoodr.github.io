@@ -294,39 +294,39 @@
    "seconds": 0.176
   },
   "flame": {
-   "file": "sfx/whoosh.wav",
-   "gain": 0.0366,
-   "seconds": 0.162
+   "file": "sfx/flame.wav",
+   "gain": 0.35,
+   "seconds": 0.36
   },
   "backburn": {
-   "file": "sfx/whoosh.wav",
-   "gain": 0.0366,
-   "seconds": 0.162
+   "file": "sfx/backburn.wav",
+   "gain": 0.9,
+   "seconds": 1.3
   },
   "plant_croon": {
-   "file": "sfx/drum.wav",
-   "gain": 1.6527,
-   "seconds": 0.93
+   "file": "sfx/plant_croon.wav",
+   "gain": 0.5,
+   "seconds": 2.31
   },
   "plant_gulp": {
-   "file": "sfx/pickup.wav",
-   "gain": 0.1898,
-   "seconds": 0.194
+   "file": "sfx/plant_gulp.wav",
+   "gain": 0.7,
+   "seconds": 0.7
   },
   "regrow": {
-   "file": "sfx/whoosh.wav",
-   "gain": 0.0366,
-   "seconds": 0.162
+   "file": "sfx/regrow.wav",
+   "gain": 0.55,
+   "seconds": 0.9
   },
   "vinecreak": {
-   "file": "sfx/groan.wav",
-   "gain": 0.4909,
-   "seconds": 1.205
+   "file": "sfx/vinecreak.wav",
+   "gain": 0.6,
+   "seconds": 0.8
   },
   "vinesnap": {
-   "file": "sfx/clank.wav",
-   "gain": 1.1279,
-   "seconds": 0.176
+   "file": "sfx/vinesnap.wav",
+   "gain": 0.85,
+   "seconds": 0.5
   }
  }
 }

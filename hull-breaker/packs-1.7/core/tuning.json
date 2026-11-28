@@ -877,17 +877,24 @@
   "sampleTissue": {
    "sample": "tissue",
    "msg": "SAMPLE: ROOTER TISSUE",
-   "sprite": "sample",
-   "height": 0.24,
+   "sprite": "sampleTissue",
+   "height": 0.26,
    "glow": 1,
    "mapItem": true
   },
   "samplePod": {
    "sample": "pod",
    "msg": "SAMPLE: SPORE POD CORE",
-   "sprite": "sample",
-   "height": 0.24,
+   "sprite": "samplePod",
+   "height": 0.26,
    "glow": 1,
+   "mapItem": true
+  },
+  "sampleCase": {
+   "sample": "case",
+   "sprite": "samplecase",
+   "height": 0.24,
+   "glow": 0.6,
    "mapItem": true
   }
  },

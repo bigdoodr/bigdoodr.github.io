@@ -80,7 +80,7 @@ DECK = {
             '3': {'enemy': 'sleeper', 'min': 3}, '2': {'enemy': 'rooter', 'min': 3},
             '+': {'item': 'med'}, '*': {'item': 'medbig'}, 'u': {'item': 'medmax'}, 'a': {'item': 'cells'}, 'e': {'item': 'shells'},
             'i': {'item': 'rivets'}, 'o': {'item': 'bombs'}, 'f': {'item': 'fuel'}, '&': {'item': 'armor'},
-            'T': {'item': 'torch'}, 'q': {'item': 'sampleTissue'}, 'Q': {'item': 'samplePod'},
+            'T': {'item': 'torch'}, 'q': {'item': 'sampleTissue'}, 'Q': {'item': 'samplePod'}, 'j': {'item': 'sampleCase'},
             'l': {'item': 'log'}, '$': {'item': 'asset'},
             'O': {'barrel': True},
             'K': {'decor': 'crate', 'solid': True, 'r': .38}, 't': {'decor': 'table', 'solid': True, 'r': .42},
@@ -102,7 +102,7 @@ DECK = {
     'keys': {},
 
     'state': {'flags': {'torch': False, 'relay': False, 'vented': False, 'rootDown': False, 'rootSeen': False, 'floorplan': False,
-                        'sampleTissue': False, 'samplePod': False, 'sampleHeartwood': False, 'firstSample': False, 'sawSign': False},
+                        'sampleTissue': False, 'samplePod': False, 'sampleHeartwood': False, 'firstSample': False, 'sawSign': False, 'case': False},
               'counters': {'scrubbers': 0, 'samples': 0}},
     # engine 1.7: these flags go into the campaign's story flags on a clear (Buck carries the samples to Deck 04).
     'carry': ['sampleTissue', 'samplePod', 'sampleHeartwood'],
@@ -136,7 +136,7 @@ DECK = {
         # Okafor's relay: a looping message she recorded for whoever restarted the tram. It gives Buck the sample case.
         {'on': {'event': 'use', 'target': 'relay'}, 'do': [
             {'setTile': 'after'}, {'set': 'relay', 'value': True}, {'say': 'okafor_relay', 'sub': 34},
-            {'after': 34.5, 'do': [{'msg': 'SAMPLE CASE ACQUIRED (0/3)'}, {'sfx': 'key'}, {'say': 'doc_alive', 'sub': 2.6}]},
+            {'after': 34.5, 'do': [{'if': {'not': {'flag': 'case'}}, 'then': [{'msg': 'THE SAMPLE CASE IS UNDER THE TERMINAL.'}]}, {'say': 'doc_alive', 'sub': 2.6}]},
             {'after': 37.5, 'do': [{'say': 'moss_okafor', 'sub': 3.6}]},
             {'if': {'flag': 'torch'}, 'then': [
                 {'objective': 'Burn through the spore growth into the wings off the Seed Bank. Restore each scrubber valve.'}],
@@ -192,7 +192,11 @@ DECK = {
         {'on': {'event': 'enterZone', 'zone': 'waterrec'}, 'if': {'flag': 'rootDown'}, 'once': True, 'do': [{'ambush': 'return_waterrec', 'delay': 2.5}]},
         {'on': {'event': 'doorDenied', 'lock': 'rootDown'}, 'once': True, 'do': [{'say': 'moss_tracks', 'sub': 3.4}]},
 
-        # Okafor's samples (the case comes with the relay; picking one up without it still counts).
+        # Okafor's sample case, on the floor under the relay (Casey, Nov 28: it should be something you can see). Picking up a
+        # sample without it still counts.
+        {'on': {'event': 'pickup', 'item': 'sampleCase'}, 'do': [
+            {'set': 'case', 'value': True}, {'msg': 'SAMPLE CASE: ROOTER TISSUE, SPORE POD CORE, HEARTWOOD ({samples}/3)'}, {'sfx': 'key'}]},
+        # Okafor's samples.
         {'on': {'event': 'pickup', 'item': 'sampleTissue'}, 'do': [
             {'set': 'sampleTissue', 'value': True}, {'add': 'samples', 'value': 1}, {'msg': 'SAMPLE: ROOTER TISSUE ({samples}/3)'}, {'sfx': 'key'},
             {'if': {'not': {'flag': 'firstSample'}}, 'then': [{'set': 'firstSample', 'value': True}, {'say': 'specimen', 'sub': 2.4}]}]},

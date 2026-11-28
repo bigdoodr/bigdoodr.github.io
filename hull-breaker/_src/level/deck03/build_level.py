@@ -14,7 +14,7 @@
 #            h/H/6 husk  c/C/7 crawler  s/S/8 spitter  x/X/9 bloater  z/Z/5 brute  d/D dormant husk
 #            r/R/4 lurker  y/Y/3 sleeper  g/G/2 rooter  W Mother Root (boss)
 #   items    + med  * trauma kit  u revival kit  a cells  e shells  i rivets  o charge bombs  f fuel  & armor
-#            T Purge Torch  q sample: rooter tissue  Q sample: mother pod core  l audio log  $ asset tag
+#            T Purge Torch  j Okafor's sample case (under the relay)  q sample: rooter tissue  Q sample: mother pod core  l audio log  $ asset tag
 #   decor    K crate  O barrel  t table  k corpse  p remains  P planter  N the singing plant
 import json, sys
 W, H = 96, 84
@@ -129,7 +129,7 @@ for (x, y, c) in [(33, 25, 's'), (61, 24, 'b'), (31, 34, 's'), (3, 52, 'b'), (57
 
 # ---------- objects ----------
 put('@48,7 h42,5 c54,6 k40,8 K58,5 K58,6 $59,9 +37,9 a44,5 l38,4')                                         # platform
-put('T70,11 l64,4 f76,11 f77,11 g74,4 G66,11 k72,8 P65,5 P76,5 $78,3 +63,11')                              # greenhouse lab
+put('T70,11 l64,4 f76,11 f77,11 g74,4 G66,11 k72,8 P65,5 P76,5 $78,3 +63,11 j78,10')                              # greenhouse lab
 put('N83,5 $86,3 f80,8')                                                                                   # propagation closet
 put('h36,12 H58,12 c40,16 C54,17 r42,13 R53,13 y38,22 Y56,22 h45,26 652,26 s58,27 k36,27 p51,16 '
     'l48,23 l40,17 $34,11 $60,28 $43,12 e35,20 +59,16 a49,27 O35,26 i59,20')                                 # seed bank

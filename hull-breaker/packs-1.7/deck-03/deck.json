@@ -334,6 +334,9 @@
    "Q": {
     "item": "samplePod"
    },
+   "j": {
+    "item": "sampleCase"
+   },
    "l": {
     "item": "log"
    },
@@ -426,7 +429,8 @@
    "samplePod": false,
    "sampleHeartwood": false,
    "firstSample": false,
-   "sawSign": false
+   "sawSign": false,
+   "case": false
   },
   "counters": {
    "scrubbers": 0,
@@ -589,10 +593,16 @@
      "after": 34.5,
      "do": [
       {
-       "msg": "SAMPLE CASE ACQUIRED (0/3)"
-      },
-      {
-       "sfx": "key"
+       "if": {
+        "not": {
+         "flag": "case"
+        }
+       },
+       "then": [
+        {
+         "msg": "THE SAMPLE CASE IS UNDER THE TERMINAL."
+        }
+       ]
       },
       {
        "say": "doc_alive",
@@ -995,6 +1005,24 @@
     {
      "say": "moss_tracks",
      "sub": 3.4
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "sampleCase"
+   },
+   "do": [
+    {
+     "set": "case",
+     "value": true
+    },
+    {
+     "msg": "SAMPLE CASE: ROOTER TISSUE, SPORE POD CORE, HEARTWOOD ({samples}/3)"
+    },
+    {
+     "sfx": "key"
     }
    ]
   },

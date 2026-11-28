@@ -389,87 +389,80 @@
    "file": "textures/startupcard.png",
    "emissive": "textures/startupcard.em.png"
   },
-  "glasshouse": {
-   "file": "textures/win.png",
-   "emissive": "textures/win.em.png"
-  },
-  "domeglass": {
-   "file": "textures/win.png",
-   "emissive": "textures/win.em.png"
-  },
-  "seedrack": {
-   "file": "textures/locker.png"
-  },
-  "trunk": {
-   "file": "textures/hull2.png"
-  },
-  "oldtree": {
-   "file": "textures/hull2.png"
-  },
-  "caverock": {
-   "file": "textures/hull2.png"
-  },
-  "terrace": {
-   "file": "textures/hull.png"
-  },
-  "rootwall": {
-   "file": "textures/blood.png"
-  },
-  "relay": {
-   "file": "textures/term.png",
-   "emissive": "textures/term.em.png"
-  },
-  "relayon": {
-   "file": "textures/term.png",
-   "emissive": "textures/term.em.png"
-  },
-  "scrubvalve": {
-   "file": "textures/brk.png",
-   "emissive": "textures/brk.em.png"
-  },
-  "scrubvalveon": {
-   "file": "textures/brkon.png",
-   "emissive": "textures/brkon.em.png"
-  },
-  "ventconsole": {
-   "file": "textures/ovrcon.png",
-   "emissive": "textures/ovrcon.em.png"
-  },
-  "ventconsoleon": {
-   "file": "textures/brkon.png",
-   "emissive": "textures/brkon.em.png"
-  },
-  "nofeedsign": {
-   "file": "textures/console.png",
-   "emissive": "textures/console.em.png"
-  },
-  "rootdoor": {
-   "file": "textures/lock.png",
-   "emissive": "textures/lock.em.png"
-  },
-  "crack_glass": {
-   "file": "textures/crack_hull.png",
-   "emissive": "textures/crack_hull.em.png",
-   "crackOf": "hull"
-  },
-  "crack_rack": {
-   "file": "textures/crack_hull.png",
-   "emissive": "textures/crack_hull.em.png",
-   "crackOf": "hull"
-  },
-  "crack_cave": {
-   "file": "textures/crack_hull.png",
-   "emissive": "textures/crack_hull.em.png",
-   "crackOf": "hull"
-  },
-  "crack_terrace": {
-   "file": "textures/crack_hull.png",
-   "emissive": "textures/crack_hull.em.png",
-   "crackOf": "hull"
-  },
   "sporedoor": {
    "file": "textures/sporedoor.png",
    "emissive": "textures/sporedoor.em.png"
+  },
+  "glasshouse": {
+   "file": "textures/glasshouse.png"
+  },
+  "domeglass": {
+   "file": "textures/domeglass.png",
+   "emissive": "textures/domeglass.em.png"
+  },
+  "seedrack": {
+   "file": "textures/seedrack.png",
+   "emissive": "textures/seedrack.em.png"
+  },
+  "trunk": {
+   "file": "textures/trunk.png"
+  },
+  "oldtree": {
+   "file": "textures/oldtree.png"
+  },
+  "caverock": {
+   "file": "textures/caverock.png",
+   "emissive": "textures/caverock.em.png"
+  },
+  "terrace": {
+   "file": "textures/terrace.png"
+  },
+  "rootwall": {
+   "file": "textures/rootwall.png"
+  },
+  "relay": {
+   "file": "textures/relay.png",
+   "emissive": "textures/relay.em.png"
+  },
+  "relayon": {
+   "file": "textures/relayon.png",
+   "emissive": "textures/relayon.em.png"
+  },
+  "scrubvalve": {
+   "file": "textures/scrubvalve.png",
+   "emissive": "textures/scrubvalve.em.png"
+  },
+  "scrubvalveon": {
+   "file": "textures/scrubvalveon.png",
+   "emissive": "textures/scrubvalveon.em.png"
+  },
+  "ventconsole": {
+   "file": "textures/ventconsole.png",
+   "emissive": "textures/ventconsole.em.png"
+  },
+  "ventconsoleon": {
+   "file": "textures/ventconsoleon.png",
+   "emissive": "textures/ventconsoleon.em.png"
+  },
+  "nofeedsign": {
+   "file": "textures/nofeedsign.png"
+  },
+  "rootdoor": {
+   "file": "textures/rootdoor.png"
+  },
+  "crack_glass": {
+   "file": "textures/crack_glass.png"
+  },
+  "crack_rack": {
+   "file": "textures/crack_rack.png",
+   "emissive": "textures/crack_rack.em.png"
+  },
+  "crack_cave": {
+   "file": "textures/crack_cave.png",
+   "emissive": "textures/crack_cave.em.png"
+  },
+  "crack_terrace": {
+   "file": "textures/crack_terrace.png"
   }
  },
  "floors": {
@@ -745,31 +738,55 @@
    "h": 20
   },
   "torch": {
-   "file": "sprites/rivetgun.png",
+   "file": "sprites/torch.png",
    "w": 40,
    "h": 18
   },
   "fuel": {
-   "file": "sprites/cells.png",
-   "w": 24,
-   "h": 20,
-   "emissive": "sprites/cells.em.png"
+   "file": "sprites/fuel.png",
+   "w": 20,
+   "h": 22
   },
-  "sample": {
-   "file": "sprites/log.png",
+  "samplecase": {
+   "file": "sprites/samplecase.png",
+   "w": 26,
+   "h": 18,
+   "emissive": "sprites/samplecase.em.png"
+  },
+  "sampleTissue": {
+   "file": "sprites/sampleTissue.png",
    "w": 16,
    "h": 20,
-   "emissive": "sprites/log.em.png"
+   "emissive": "sprites/sampleTissue.em.png"
+  },
+  "samplePod": {
+   "file": "sprites/samplePod.png",
+   "w": 16,
+   "h": 20,
+   "emissive": "sprites/samplePod.em.png"
   },
   "planter": {
-   "file": "sprites/bunk.png",
+   "file": "sprites/planter.png",
    "w": 48,
-   "h": 40
+   "h": 40,
+   "emissive": "sprites/planter.em.png"
   },
   "singingplant": {
-   "file": "sprites/sign.png",
-   "w": 30,
-   "h": 18,
+   "file": "sprites/singingplant.png",
+   "w": 40,
+   "h": 44,
+   "emissive": "sprites/singingplant.em.png"
+  },
+  "fire1": {
+   "file": "sprites/fire1.png",
+   "w": 10,
+   "h": 12,
+   "emissive": "all"
+  },
+  "fire2": {
+   "file": "sprites/fire2.png",
+   "w": 10,
+   "h": 12,
    "emissive": "all"
   }
  },

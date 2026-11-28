@@ -3,24 +3,24 @@
  "id": "deck-03",
  "kind": "deck",
  "deck": 3,
- "version": "1.0.5",
+ "version": "1.0.6",
  "minEngine": "1.7",
  "title": "Root Cause",
  "place": "Hydroponics and Life Support",
  "requires": {
-  "core": "1.5.2"
+  "core": "1.5.3"
  },
- "bytes": 1293390,
+ "bytes": 1293815,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 27094,
-   "sha256": "71fb1617eef48a75985854d1917edf740f6494bcee1fd70ce1fe20a77194867e"
+   "bytes": 27519,
+   "sha256": "208b8807856495a40f98baae2694161e1a9c40014e38de6da938b8365eeb664e"
   },
   {
    "path": "level.json",
    "bytes": 22539,
-   "sha256": "e75de6bf9ea2cf8c79808b1b060f042699808264886e2a2b78b43c5c7e261982"
+   "sha256": "f8a27fe1667059f00c357bf51e7a04c509c2f2d9c2d9e83d43e4a541317d15e4"
   },
   {
    "path": "lines.json",
