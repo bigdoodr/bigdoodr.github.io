@@ -6,11 +6,11 @@
   {
    "id": "core",
    "kind": "core",
-   "version": "1.5.3",
+   "version": "1.5.4",
    "minEngine": "1.7",
-   "bytes": 5933080,
+   "bytes": 5932955,
    "manifest": "core/manifest.json",
-   "manifestSha256": "34475548a03f3e0e23c7877f2904af28435e9d5d1d5db735d3e493a99b13c93f"
+   "manifestSha256": "0ddafe2b747426dd21bba9f200dfaac720e683cce0326e6f903176f2f5583c98"
   },
   {
    "id": "deck-01",
@@ -39,7 +39,7 @@
    "minEngine": "1.7",
    "bytes": 1293815,
    "manifest": "deck-03/manifest.json",
-   "manifestSha256": "2716d0bb6b0e7396d425a303bbcb3fe52236369193a17e4074ce76d2db633f0f",
+   "manifestSha256": "df3f701073562076e3323332cb0895eb82612e51bcb4da8177a4ddd5fe9eebf1",
    "deck": 3
   }
  ],

@@ -111,10 +111,10 @@ def glasshouse():
 
 
 def domeglass():
-    """The Orchard Dome's glass: curved ribs against the dark, a few stars, and Ruin's glow low on the left."""
+    """The Orchard Dome's glass: curved ribs against the dark and a few stars. (Ruin's glow was drawn here once, but a
+    tile repeats round the whole dome, so it showed as a row of moon slivers: Casey, Dec 1.)"""
     rnd = random.Random(32)
     im, em, d, e = new(bg=(6, 8, 14, 255))
-    d.ellipse([-30, 34, 22, 86], fill=(46, 22, 30, 255)); d.ellipse([-26, 38, 18, 82], fill=(70, 32, 40, 255))   # Ruin, rising
     for _ in range(22):
         x, y = rnd.randint(0, 63), rnd.randint(0, 63); c = rnd.choice([(200, 200, 220), (150, 150, 180), (255, 255, 255)])
         d.point((x, y), fill=c + (255,)); e.point((x, y), fill=(255, 255, 255, 255))

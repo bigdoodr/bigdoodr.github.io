@@ -2,10 +2,10 @@
  "format": 1,
  "id": "core",
  "kind": "core",
- "version": "1.5.3",
+ "version": "1.5.4",
  "minEngine": "1.7",
  "title": "Hull Breaker shared content",
- "bytes": 5933080,
+ "bytes": 5932955,
  "files": [
   {
    "path": "achievements.json",
@@ -1154,8 +1154,8 @@
   },
   {
    "path": "textures/domeglass.png",
-   "bytes": 702,
-   "sha256": "e726bc4d0ebcdf3cd65d0cd5fe9bb3d36aceb112e095bf963909735bacf1ba76"
+   "bytes": 577,
+   "sha256": "5dceb2a59697ed3134092bf1d316a417b2a328ecb8baad4a1e3036049b1e2ba7"
   },
   {
    "path": "textures/door.png",
