@@ -100,7 +100,7 @@ For each zone: a secret zone gets one steady lamp at its center (`[1,.7,.4]`, ra
 
 ### locks
 
-Lock id → `{tex?, needs?, denied?, map?, secret?}`. A door with `needs` stays shut until the condition is true; walking up to it then opens it for good (texture `unlock`, message `strings.accessGranted`, fires `doorUnlock`). While the condition is false, walking up shows `denied` at most every 3 seconds and fires `doorDenied`. `secret: true` doors look like walls and open with Use; each one counts as a secret. `none` doors open for anyone.
+Lock id → `{tex?, needs?, denied?, map?, secret?, unlocked?}`. A door with `needs` stays shut until the condition is true; walking up to it then opens it for good (texture `unlock`, message `strings.accessGranted`, fires `doorUnlock`). While the condition is false, walking up shows `denied` at most every 3 seconds and fires `doorDenied`. `secret: true` doors look like walls and open with Use; each one counts as a secret. `none` doors open for anyone. `unlocked` (engine 1.6) names the texture the door takes once unlocked, in place of `unlock` (Deck 02's key cabinet keeps its look, lamp gone green). Engine 1.6 also draws a doorway's side walls (jambs) with `hull2`, so a poster or sign beside a door doesn't show again inside it. An enemy whose tuning has `arena: 1` never leaves the zone it started in. Other awake enemies open plain (`none`) doors.
 
 ### state
 
@@ -110,6 +110,7 @@ Lock id → `{tex?, needs?, denied?, map?, secret?}`. A door with `needs` stays 
 |---|---|
 | `power` | Lights `power` zones, turns off emergency lights. |
 | `lightsOut` | Drops all lamps except alarms to 8%. |
+| `arenaRed` | Engine 1.6: red emergency light pulses over a sealed boss arena (see core/tuning.json, boss parts). |
 | `alarm` | Turns the red alarm lights on and raises the background music. |
 
 Flags, counters, keys held and zones visited are saved with mid-deck saves.
@@ -135,6 +136,7 @@ A rule is `{"on": event, "if": condition?, "once": bool?, "do": [actions]}`. Whe
 | `{"event":"secret"}` | A secret panel opens. Fields: `found`, `total`. Engine 1.1. |
 | `{"event":"cheat"}` | A console cheat is used (engine 1.2). Field: `command`. The run is already marked audited, so only `cheat` achievements can fire. |
 | `{"event":"bossSight"}` | Buck first sees a boss in line of sight, the moment its boss bar appears (engine 1.4: an older app shows the deck as "Update required"). Field: `enemy` (type). Fires once per run; use a flag in the rule if a loaded save must not repeat it. |
+| `{"event":"bossPhase"}` | A boss with `parts` (engine 1.6) loses one and moves to the next. Fields: `enemy` (type), `phase` (the new phase, 2 for the second part and so on), `part` (the new part's `id`), `broke` (the part that just broke). Rules use it for lights, lines, hints and `autosave`. |
 | `{"event":"deckClear"}` | The deck is won, before the outro. Fields: `percent`, `time` (seconds), `par`, `underPar` (bool), `damageTaken`, `weapons` (list of `cutter`, `boomstick`, `rivet`, `charges`, `kick` used), `difficulty` (0–4), `deck`. Engine 1.1. |
 
 Conditions: `{"flag":f}`, `{"key":"R"}`, `{"visited":zone}`, `{"counter":c,"gte":n}` (also `eq`, `lte`), `{"difficulty":{"gte":n}}`, `{"not":c}`, `{"all":[...]}`, `{"any":[...]}`.
@@ -164,6 +166,28 @@ Actions (one verb each):
 
 The engine does the rest on its own: secret doors, save stations, item pickups and their messages, logs, asset tags, enemy intro lines, kill quips, revives, death, low-health warnings.
 
+### cutscenes (engine 1.5)
+
+`deck.json` may carry `"cutscenes": {id: scene}` and `"intro": {"opening": id}`; the opening plays once when the deck starts fresh (not from a mid-deck save), and the deck's `start` rules run when it ends. The scene sets the flag `opening`, so a `start` rule can skip Buck's usual first line (`{"if":{"flag":"opening"},"then":[],"else":[{"say":...}]}`). Cut scene time is not play time. Pressing Use, Fire or Kick after 0.8 s skips it: spawned enemies appear at their destinations, spoken lines and cards are dropped, and play starts at the `handoff`.
+
+```json
+{"duration": 33.0, "blackUntil": 9.6,
+ "cam":   [{"t":0,"x":11.2,"y":66.5,"ang":3.14159,"pitch":0,"cut":true}, ...],
+ "buck":  [{"t":9.6,"x":3.6,"y":66.5,"view":"front","pose":"walk","flip":false,"hide":false}, ...],
+ "steps": [{"t":0.6,"card":"TEXT","speaker":"GORGON DISPATCH"}, {"t":9.4,"cardOff":true}, {"t":11.2,"say":"line_id","sub":3},
+           {"t":22.4,"use":"floorplan"}, {"t":26.3,"door":[5,57]}, {"t":26.9,"spawn":{"type":"husk","x":5.5,"y":58.6,"toX":5.6,"toY":56.4,"speed":0.8}},
+           {"t":28.0,"sfx":"groan","shake":0.3}],
+ "handoff": {"x":4.6,"y":53.6,"ang":1.5708}}
+```
+
+- `cam`: keys in time order. The camera moves between keys with a smooth ease; a key with `"cut": true` jumps to its position at its time instead. Angles are radians (0 east, 1.5708 south, -1.5708 north); `pitch` is in frame pixels.
+- `buck`: Buck's body as a world sprite. Position moves in a straight line between keys; `view` (`front`, `back`, `side`), `pose` (`idle`, `walk`, `look`, `reach`, `react`, `stompUp`, `stomp`; the last two are side-view poses for a stomp, boot raised and boot down; engine 1.7 adds `carve`, side view with the Cutter held out, and `hold`, front view holding the sample case) and `flip` come from the key just passed; `hide` removes him (the camera takes his place). Buck is drawn by the engine (`BuckArt`), not from the pack, so changes to his body need an app update. His head is `BuckFace`, the same portrait as the HUD and the trailer.
+- `steps`: `card` shows typed text (42 characters a second) with an optional `speaker` heading, `cardOff` clears it; before `blackUntil` the screen is black. `say` plays a line (a line may carry `"speaker":"dispatch"`: clean audio, subtitled DISPATCH). `use` fires that wall's use event, so the terminal's own rule runs. `door` opens the door at a cell. `spawn` adds a real enemy (it counts toward kills) that walks in a straight line to `toX`, `toY`; it fights normally from the handoff on. `sfx`, `shake` work as in rules. `stamp` slams a red stamp with that text across the screen (it stays until the scene ends). `gib: "head"` pops the last boss's head off (Deck 02's Super: the body swaps to its headless sprite and the head bursts). Engine 1.7, Mother Root: `gib: "sparks"` throws Cutter sparks and wood chips off her trunk on Buck's side, and `gib: "carve"` does that and swaps the trunk to its carved sprite (the heartwood gone); a skipped scene still leaves her carved, and a deck with no `root_payoff` cut scene leaves her carved from the start.
+- `anchor`: `"lastBoss"` makes every `cam`, `buck` and `handoff` coordinate relative to the last boss's body instead of the map, so one scene fits wherever the fight ended. `x` runs from the body toward where Buck stood when it fell, `y` is a quarter turn to the left of that, and `ang` is added to that direction (0 looks along x, away from the body; `3.14159` looks back at it). The scene is hand-placed, so keep it small (about 4 cells around the body) and check the boss's arena for walls.
+- The `scene` rule action plays a cut scene when the deck has one with that id, else the first-person `scenes` entry of the same id. A pack may carry both: an engine older than 1.5 ignores `cutscenes` and plays the first-person version, so such a deck can keep its lower `minEngine`.
+- `shots`: `[{"t":0,"end":11,"kind":"cockpit"}, ...]` engine-drawn 2D shots that replace the 3D view while `t` is inside them (`ShotArt`, so new kinds need an app update). Kinds: `cockpit` (Buck's ship, the order coming in), `warp` (systems flying by), `arrive` (out of warp, the Maiden and the moon Ruin in the window), `dock` (the approach and the collar), `tunnel` (the connecting tube, Buck walking it). Camera and Buck keys are ignored during a shot, so the 3D scene can start at the time the last shot ends. `blackUntil` may be 0.
+- A deck whose pack has cut scenes needs `minEngine` 1.5.
+
 ### schematic (engine 1.3)
 
 What the automap knows before Buck explores. `{"hide":[[x1,y1,x2,y2],...], "add":[[x1,y1,x2,y2],...]}`, rectangles inclusive. Gorgon's copy is the real layout (every floor cell outside secret rooms and secret doors), minus `hide`, plus `add`, which may cover solid wall (a hallway on the plan that isn't there). Until the `floorplan` action runs, cells Buck hasn't seen are drawn as faint dots with a faint outline, labeled GORGON'S PLAN. After it runs, and from the start on Very Easy and Easy, the real layout is drawn dimly instead. Secret rooms never appear either way, and the `?` hints don't change. `{}` means Gorgon's copy matches; no `schematic` key means no plan at all (only what Buck has seen).
@@ -171,6 +195,10 @@ What the automap knows before Buck explores. `{"hide":[[x1,y1,x2,y2],...], "add"
 ### par and achievements (engine 1.1)
 
 `par` is the deck's target time in seconds (Rush Job). `achievements` lists the deck's own achievements, in the same shape as `core/achievements.json` below.
+
+### solutions (engine 1.6, tools only)
+
+`"solutions": [["valveFeed", 1], ["valveReturn", 2], ["valveBypass", 0]]`: a puzzle's answer as uses in order, from the deck's starting state. The game ignores it. The walkthrough bot and validate_pack.py never use a listed wall on their own; once every listed wall is in reach they use each one the given number of times, in order. List every wall of the puzzle, even one that needs 0 uses.
 
 ### ambushes
 
@@ -224,6 +252,24 @@ World sizes come from `tuning.json` (`height` of items, decor, barrels, enemies,
 A difficulty's `save` is `area` (checkpoints in every new area, plus events and stations), `events` (checkpoints after big moments, plus stations), `stations` (save stations only) or `never` (no mid-deck saves at all: stations refuse, and dying restarts the deck; engine 1.2, Nightmare). Enemies may carry `"boss": true` (engine 1.1; read by the `kill` event). The numbers the JavaScript engine has hard-coded: the difficulty table (`dmg`, `hp`, `spd`, `ammo`, `heal`, `spawn`, `cells`, `save`, `revive`, `desc`), enemy stats (`hp`, `lhp` per limb, `speed`, `dmg`, `reach`, `wind`, `r`, `height`, limbs needed to kill), weapons, ammo caps, kick, explosions, revives, items (amounts scaled by the difficulty's ammo or heal factor), decor sizes, drop chances and end-of-deck ranks. Enemy types and weapon behaviors are engine code; their numbers live here so balance changes ship as a core pack update.
 
 The kick (engine 1.3): `kick.damage` is a standing kick and a plain stomp does `damage × 3.2`. With the stomp boots (an item with `"boots": true`), `kick.stomp` applies: `dmgMul` multiplies the stomp, `sleeperKill` kills a sleeper playing dead outright, `keepsDown` means a body killed by a stomp never revives, and `reach` is how close a body on the floor must be. `kick.boots` (core 1.3.1) is the standing kick with the boots: `dmgMul` multiplies `kick.damage` and `push` multiplies the knockback. Kicks with the boots play the `clank` sound.
+
+### Boss parts (engine 1.6)
+
+An enemy may carry `parts`, an ordered list. It is then fought part by part: one life bar each, and only the current part takes real damage. Packs that use it need engine 1.6 (Deck 02 1.2.0 and core 1.4.0, in `packs-1.6/`; older engines read `packs-1.5/` and keep the one-bar fight).
+
+```json
+"parts": [{"id": "buffer", "name": "FLOOR BUFFER", "hp": 70, "window": "stun"},
+          {"id": "armL", "name": "LEFT ARM", "hp": 85, "regions": ["armL"], "sever": "armL", "window": "swing"}]
+```
+
+- `hp` is multiplied by the difficulty's `hp`. `name` shows on the boss bar as `THE SUPER · LEFT ARM 2/5`.
+- `regions` (limb names, or `torso`): hits there do full damage while the window is open; other hits do 35%. Empty = any hit. A closed window takes `armor` (default 0.12) of every hit. A blast is an on-target hit times `blastMul` (default 0.5) and never severs a limb.
+- `window`: absent = always open; `stun` = while he is stunned after a charge; `vent` = while he vents steam (`ventTime`) or is stunned; `swing` = while he swings and `swingOpen` seconds after; `overheat` = `heatTime` seconds out of every `heatEvery`.
+- `sever`: the limb that comes off when the part breaks. Breaking the last part kills him (the `kill` event, with the cause of the final hit).
+- Part behavior is engine code keyed on `id`: `buffer` charges (`chargeEvery`, `chargeWindup`, `chargeSpeed`, `chargeTime`, `chargeDmgMul`); a charge into a wall or boiler stuns him for `stunTime`, an open-floor charge for `stumbleTime`. `hoses` vents steam every `steamEvery` (`steamRange`, `steamDmg`); once cut, scalding jets (`scaldEvery`, `scaldJets`, `scaldWarn`, `scaldRadius`, `scaldDmg`) break through the floor round Buck. `tank` makes him berserk.
+- In the type's `super` object: `arena: 1` seals every non-secret door next to his zone once Buck is in that zone and has seen him (lock `sealed`); the doors open as plain doors when he dies. Minions come from the zone's vents every `summonEvery`, at most `summonMax` alive. Each minion's death may drop one of `drops` (ammo only for weapons Buck owns) with chance `dropChance`, at most `dropMax × heal` per fight, in place of the usual drop. `breakStagger` is how long he reels when a part breaks.
+- Any number in the `super` object may instead be a list with one value per part (the last repeats): `"summonEvery": [16, 13, 11, 10, 8]`.
+- Save files (engine 1.6) keep the part, its hit points and which pieces are gone.
 
 ## Tools
 
