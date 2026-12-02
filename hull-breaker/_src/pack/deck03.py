@@ -306,7 +306,7 @@ DECK = {
         ]},
     },
 
-    'par': 1080,   # placeholder (18:00, as Deck 02) until Casey's first Normal run
+    'par': 1500,   # 25:00 (Casey, Dec 2, after his Normal runs)
 
     'achievements': [
         dict(id='hb.paid_in_full.03', name='Paid in Full: Deck 03', points=10,
