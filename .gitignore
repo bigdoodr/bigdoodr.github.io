@@ -12,3 +12,7 @@ bookListMaker.py
 # Hull Breaker voice tools: Kokoro model files (download from the kokoro-onnx releases)
 hull-breaker/_src/voice/kok
 hull-breaker/_src/**/__pycache__/
+audiobook_links.py
+audiobook_cache.json
+books.md.backup*
+__pycache__/audiobook_links.cpython-310.pyc

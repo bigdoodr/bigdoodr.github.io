@@ -181,6 +181,11 @@ description: "Links worth saving"
 <div class="bookmark-label">Internet Archive</div>
 </a>
 
+<a href="https://www.thewordfinder.com/wordle-solver/" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+<div class="bookmark-label">Wordle Solver</div>
+</a>
+
 </div>
 </div>
 
@@ -380,11 +385,6 @@ description: "Links worth saving"
 <div class="bookmark-label">Murdle</div>
 </a>
 
-<a href="https://www.thewordfinder.com/wordle-solver/" class="bookmark-card">
-<div class="bookmark-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
-<div class="bookmark-label">Wordle Solver</div>
-</a>
-
 <a href="https://apps.apple.com/us/app/stitch/id1581052096" class="bookmark-card">
 <div class="bookmark-icon"><i class="fas fa-puzzle-piece"></i></div>
 <div class="bookmark-label">Stitch (Apple Arcade)</div>
@@ -418,6 +418,36 @@ description: "Links worth saving"
 <a href="https://www.thesprucecrafts.com/take-ten-solitaire-412479" class="bookmark-card">
 <div class="bookmark-icon"><i class="fas fa-plus-circle"></i></div>
 <div class="bookmark-label">Take Ten Solitaire Rules</div>
+</a>
+
+<a href="https://gerrymandle.cc/" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-map-location-dot"></i></div>
+<div class="bookmark-label">Gerrymandle</div>
+</a>
+
+<a href="https://thingdle.app/" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-lightbulb"></i></div>
+<div class="bookmark-label">Thingdle</div>
+</a>
+
+<a href="https://www.filmlink.io/" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-link"></i></div>
+<div class="bookmark-label">FilmLink</div>
+</a>
+
+<a href="https://framed.wtf/" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-clapperboard"></i></div>
+<div class="bookmark-label">Framed</div>
+</a>
+
+<a href="https://lessgames.com/" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-dice"></i></div>
+<div class="bookmark-label">Lessgames</div>
+</a>
+
+<a href="https://18words.com/" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-shuffle"></i></div>
+<div class="bookmark-label">18 Words</div>
 </a>
 
 </div>
