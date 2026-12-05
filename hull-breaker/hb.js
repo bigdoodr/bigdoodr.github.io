@@ -106,4 +106,17 @@ export class HB {
   snapshot() { return this.outBytes(this.x.hb_snapshot()); }
   restore(bytes) { return this.withBytes(bytes, (p, n) => this.x.hb_restore(p, n)) === 1; }
   achievements() { return this.outBytes(this.x.hb_achievements()); }
+  // Added for the full web version (Dec 2026). `has` tells the shell whether the module offers an export,
+  // so a newer shell still runs on an older module.
+  has(name) { return typeof this.x['hb_' + name] === 'function'; }
+  settings(obj) { if (this.has('settings')) this.withStr(JSON.stringify(obj), (p, n) => this.x.hb_settings(p, n)); }
+  deck(id) { return this.has('deck') ? JSON.parse(this.withStr(id, (p, n) => this.outStr(this.x.hb_deck(p, n)))) : null; }
+  code(deck) { return this.has('code') ? this.outStr(this.x.hb_code(deck)) : ''; }
+  decode(text) { if (!this.has('decode')) return null; const j = JSON.parse(this.withStr(text, (p, n) => this.outStr(this.x.hb_decode(p, n)))); return j.deck ? j : null; }
+  trailerOpen(reduceFlashing, shake) { return this.has('trailer_open') && this.x.hb_trailer_open(reduceFlashing ? 1 : 0, shake ? 1 : 0) === 0; }
+  trailerFrame(shot, lt, dt) {
+    const p = this.x.hb_trailer_frame(shot, lt, dt);
+    return p ? new Uint8ClampedArray(this.x.memory.buffer, p, W * H * 4) : null;
+  }
+  trailerClose() { if (this.has('trailer_close')) this.x.hb_trailer_close(); }
 }

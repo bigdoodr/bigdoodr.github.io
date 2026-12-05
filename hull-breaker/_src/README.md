@@ -1,6 +1,6 @@
 # Hull Breaker — source and tools
 
-`../index.html` is the whole game: one self-contained page (engine, level data, art, Buck's voice lines and the audio logs, all inlined). Jekyll does not publish this `_src` folder; it lives here so future development sessions can rebuild content the same way.
+`../index.html` is the game: the Swift engine compiled to WebAssembly (`../hullbreaker.wasm`) with its JavaScript shell (`shell.js`, `hb.js`, `store.js`, `trailer.js`), the fonts, icons, web manifest and service worker. It reads `../packs-1.7/`. Since Dec 2026 it is the one web version; the JavaScript game it replaced is archived in `legacy/js-game/` for the tools below. Jekyll does not publish this `_src` folder; it lives here so future development sessions can rebuild content the same way.
 
 The series bible (story, characters, lore facts, deck outlines, rules for continuity) is kept in the Claude project for Hull Breaker, not in this repo, so the public site doesn't spoil the story.
 
@@ -10,7 +10,7 @@ The series bible (story, characters, lore facts, deck outlines, rules for contin
 |---|---|
 | `level/build_level.py` | Builds Deck 01 as two ASCII layers (geometry + objects) plus zone data → `level.json`. Read its header comments for the character legend. |
 | `level/validate.py` | Checks a level: doors sit between floors, nothing inside walls, every object reachable, key progression (B → power → Y → R → override) completes. Renders `map.png`. |
-| `level/level.json` | Deck 01 as shipped. Embedded in `index.html` as `const LEVEL=…`. |
+| `level/level.json` | Deck 01 as shipped (also in the packs as `deck-01/level.json`). |
 | `voice/stems.py` | Records clean Kokoro takes and pitch marks. `python3 stems.py lab` builds the Buck Voice Lab stems; `python3 stems.py bake <voice> <lines.json> <out.json>` records game lines. `BUCKSEG` holds per-line pauses and phoneme overrides (e.g. "repossessed" = `ɹˌiːpəzˈɛst`). |
 | `voice/bake.py` | Renders recorded stems through the Buck Voice Lab DSP in headless Chromium so game audio matches the lab exactly. Edit its `F` path to point at a built lab page. |
 | `voice/logs_vo.py` | Records the audio logs: one Kokoro voice per speaker, recorder filter, `SEGS` for pauses, breaths, sighs, gasps and light emotion. `python3 logs_vo.py [log ids…]` re-records only those logs. |
@@ -19,27 +19,30 @@ The series bible (story, characters, lore facts, deck outlines, rules for contin
 | `pages/lab_template.html` | Buck Voice Lab page (fill `__STEMS__` with `lab_stems.json`). Its `BuckDSP` script is the reference voice processor. |
 | `pages/review_template.html` | Log voice review page template. |
 | `pack/FORMAT.md` | The deck pack format (version 1): what the native apps download and the web game will read. Start here for engine or pack work. |
-| `pack/dump.py` | Runs the shipped `index.html` in headless Chromium and dumps its data, art, voices, logs and rendered sounds to a raw folder. |
+| `legacy/js-game/` | The retired JavaScript web game (engine 1.3, reading `packs-1.3/` through a link), not published. `dump.py`, `build_preview.py` and the `web/` scripts run it; serve this folder for the tools that take a URL. |
+| `pack/dump.py` | Runs the archived JavaScript game (`legacy/js-game/index.html`) in headless Chromium and dumps its data, art, voices, logs and rendered sounds to a raw folder. |
 | `pack/extract.py` | Builds `../packs/` (catalog, `core`, `deck-01`) from the dump plus `pack/deck01.py`, Deck 01's rules written as data. |
 | `pack/validate_pack.py` | Checks hashes and cross-references, the map, and runs the deck's rules to prove a win and 100% on every difficulty. |
 | `pack/parity.py` | Starts the real game on every difficulty and checks it spawns exactly what the pack says. |
 | `pack/keep_unchanged.py` | After a re-extract, keeps unchanged media byte-for-byte from the last release and rewrites manifests and the catalog. |
 
-## WebAssembly beta
+## The web game
 
-`../wasm/` is the Swift engine compiled to WebAssembly with a JavaScript shell (Phase 4 of the platforms plan), served at `bigdoodr.github.io/hull-breaker/wasm/` and reading `../packs-1.7/` (engine 1.7 since Nov 22, 2026). Its source is in the Apple repo (`bigdoodr/hull-breaker-apple`, `Web/` and `Sources/HullBreakerWeb/`); rebuild with `Web/build.sh <site>/hull-breaker/wasm` there rather than editing the copies here. Its saves use `hbw-` keys, apart from this game's `hb-` keys.
+`../` serves the Swift engine compiled to WebAssembly with a JavaScript shell, at `bigdoodr.github.io/hull-breaker/`, reading `../packs-1.7/`. It has the Apple apps' screens: the trailer, title menu, Deck Select, Enter Code, Logs, Achievements, Settings, Credits, and the pause menu with Controls and the console. Its source is in the Apple repo (`bigdoodr/hull-breaker-apple`, `Web/` and `Sources/HullBreakerWeb/`); rebuild with `Web/build.sh <site>/hull-breaker` there (or take the `web` artifact from its Web workflow) rather than editing the copies here. The page's `<meta name="hb-packs">` names the pack folder; `?packs=` overrides it for a test.
+
+It keeps everything under `hbw-` keys in the browser. On its first run it brings over the JavaScript game's `hb-` progress (achievements, records, the campaign and carry-over, settings, the logs found) and converts a mid-deck save where the deck's level hasn't changed since (Deck 01); the `hb-` keys are left alone. `../wasm/` (the old beta address) redirects here. Downloaded packs are kept in the browser's Cache Storage (`hb-packs`), so the game starts offline once loaded.
 
 ## Pack folders by engine
 
 | Folder | Read by | Notes |
 |---|---|---|
 | `../packs/` | engine 1.2 TestFlight builds | being retired |
-| `../packs-1.3/` | the JavaScript web game, engine 1.3–1.4 builds | |
-| `../packs-1.5/` | engine 1.5 builds and the WebAssembly beta | cut scenes |
+| `../packs-1.3/` | engine 1.3–1.4 builds, and the archived JavaScript game | |
+| `../packs-1.5/` | engine 1.5 builds | cut scenes |
 | `../packs-1.6/` | engine 1.6 builds | the Super broken part by part, the office valve puzzle, Moss at the locked office. Built from packs-1.5 by `pack/deck02_v16.py` (re-runnable); its voices by `voice/deck02_v16_vo.py`. |
-| `../packs-1.7/` | engine 1.7 builds and the Wasm beta | Deck 03 (Root Cause), the Purge Torch, rooters, Mother Root. Built from packs-1.6 by `pack/build_deck03.py` (re-runnable) with `level/deck03/build_level.py` and `pack/deck03.py`; core 1.5.4, Deck 03 1.0.7. Logs 1–4, 6, 10 and 13 and Okafor's relay are recorded (`voice/deck03_vo.py`), and Buck's and Moss's lines (`voice/deck03_lines_vo.py`); art is drawn by `pack/art_deck03.py` and sound effects made by `pack/sfx_deck03.py`. Only the six volunteer logs are still placeholders. |
+| `../packs-1.7/` | engine 1.7 builds and the web game | Deck 03 (Root Cause), the Purge Torch, rooters, Mother Root. Built from packs-1.6 by `pack/build_deck03.py` (re-runnable) with `level/deck03/build_level.py` and `pack/deck03.py`; core 1.5.4, Deck 03 1.0.7. Logs 1–4, 6, 10 and 13 and Okafor's relay are recorded (`voice/deck03_vo.py`), and Buck's and Moss's lines (`voice/deck03_lines_vo.py`); art is drawn by `pack/art_deck03.py` and sound effects made by `pack/sfx_deck03.py`. Only the six volunteer logs are still placeholders. |
 
-Until the WebAssembly build replaces the web game, a fix to Deck 01 or Deck 02 data goes into every folder that carries that deck (re-run `deck02_v16.py` after changing packs-1.5).
+A fix to Deck 01 or Deck 02 data goes into every folder that TestFlight builds still read (re-run `deck02_v16.py` after changing packs-1.5). `packs-1.3/` no longer needs web fixes now that the JavaScript game is retired.
 
 ## Deck packs
 

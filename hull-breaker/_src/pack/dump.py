@@ -12,7 +12,7 @@ import base64, json, os, re, sys
 from playwright.sync_api import sync_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GAME = os.path.join(HERE, '..', '..', 'index.html')
+GAME = os.path.join(HERE, '..', 'legacy', 'js-game', 'index.html')   # the retired JavaScript game (Dec 2026), kept here for the tools
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'raw'))
 
 # Every procedural sound the game makes, with the argument sets it actually uses.

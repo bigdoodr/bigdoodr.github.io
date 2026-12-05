@@ -10,7 +10,7 @@ the web engine reads into window.HB_BUNDLE (JSON as objects, audio and images as
 import base64, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-GAME = os.path.abspath(os.path.join(HERE, '..', '..'))
+GAME = os.path.abspath(os.path.join(HERE, '..', 'legacy', 'js-game'))   # the retired JavaScript game (Dec 2026)
 PACKS, OUT = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2])
 FONTS = sys.argv[sys.argv.index('--fonts') + 1] if '--fonts' in sys.argv else os.path.expanduser('~/fonts/node_modules/@fontsource')
 
