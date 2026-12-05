@@ -54,7 +54,7 @@ DECK = {
             'g': {'tex': 'glasshouse'}, 'd': {'tex': 'domeglass'}, 'k': {'tex': 'seedrack'}, 'o': {'tex': 'trunk'},
             'Y': {'tex': 'oldtree', 'map': '#6a4a2a'}, 'm': {'tex': 'caverock'}, 't': {'tex': 'terrace'}, 'r': {'tex': 'rootwall'},
             'F': {'tex': 'floorplan', 'use': 'floorplan', 'light': [.35, .95, 1], 'map': '#5ff6ff'},
-            'Q': {'tex': 'save', 'role': 'save', 'light': [.2, 1, .45], 'map': '#30ff70'},
+            'Q': {'tex': 'save', 'role': 'save', 'light': [1, .3, .85], 'map': '#ff4fd8'},
             'R': {'tex': 'relay', 'use': 'relay', 'light': [1, .3, .3], 'map': '#ff5050',
                   'after': {'tex': 'relayon', 'map': '#ff9090', 'use': 'relayAgain'}},
             'V': {'tex': 'scrubvalve', 'use': 'scrubber', 'light': [1, .35, .2], 'map': '#ff4030',
@@ -327,7 +327,7 @@ DECK = {
              desc='Feed the singing plant.', earned='Fed it after lights-out. Probably fine.', rule=True, line=None),
     ],
 
-    'mapLegend': [['WATER', '#2a6a9a'], ['SAVE', '#30ff70'], ['SPORES', '#9acd32'], ['SCRUBBER', '#ff4030'],
+    'mapLegend': [['WATER', '#2a6a9a'], ['SAVE', '#ff4fd8'], ['SPORES', '#9acd32'], ['SCRUBBER', '#ff4030'],
                   ['VENT', '#ff8c1a'], ['RELAY', '#ff5050'], ['FLOOR PLAN', '#5ff6ff']],
 }
 

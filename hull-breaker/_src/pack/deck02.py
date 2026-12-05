@@ -65,7 +65,7 @@ DECK = {
             'g': {'tex': 'gym'}, 'l': {'tex': 'pooltile'},
             'G': {'tex': 'gorgonseal', 'use': 'sealedHall', 'map': '#a08a4a'},
             'F': {'tex': 'floorplan', 'use': 'floorplan', 'light': [.35, .95, 1], 'map': '#5ff6ff'},
-            'Q': {'tex': 'save', 'role': 'save', 'light': [.2, 1, .45], 'map': '#30ff70'},
+            'Q': {'tex': 'save', 'role': 'save', 'light': [1, .3, .85], 'map': '#ff4fd8'},
             'A': {'tex': 'intercom', 'use': 'intercomA', 'light': [1, .55, .15], 'map': '#ff8c1a'},
             'B': {'tex': 'intercom', 'use': 'intercomB', 'light': [1, .55, .15], 'map': '#ff8c1a'},
             'J': {'tex': 'junction', 'use': 'junction', 'light': [1, .35, .2], 'map': '#ff4030',
@@ -334,7 +334,7 @@ DECK = {
              rule=True, line=None),
     ],
 
-    'mapLegend': [['WATER', '#2a6a9a'], ['SAVE', '#30ff70'], ['INTERCOM', '#ff8c1a'], ['JUNCTION', '#ff4030'], ['VALVE', '#3cb4ff'], ['FLOOR PLAN', '#5ff6ff']],
+    'mapLegend': [['WATER', '#2a6a9a'], ['SAVE', '#ff4fd8'], ['INTERCOM', '#ff8c1a'], ['JUNCTION', '#ff4030'], ['VALVE', '#3cb4ff'], ['FLOOR PLAN', '#5ff6ff']],
 }
 
 # Lines this deck uses: id -> text (Buck unless a speaker is given).

@@ -2,10 +2,10 @@
  "format": 1,
  "id": "core",
  "kind": "core",
- "version": "1.5.4",
+ "version": "1.5.5",
  "minEngine": "1.7",
  "title": "Hull Breaker shared content",
- "bytes": 5932955,
+ "bytes": 5943798,
  "files": [
   {
    "path": "achievements.json",
@@ -69,13 +69,13 @@
   },
   {
    "path": "sfx.json",
-   "bytes": 5852,
-   "sha256": "e7ff1f30bae88339a0e6b83ce26cdef5e5967b2a8b336b2ce1159576ebeab5fe"
+   "bytes": 5869,
+   "sha256": "03abf330dcd26d6b07057ec101e9896e041916d0c75dcb244085bf306977b5d7"
   },
   {
    "path": "sfx/ambient.wav",
    "bytes": 1260044,
-   "sha256": "799b00c896bb226d500fea14655851685085fb4918ecce150c36edc7767cd24d"
+   "sha256": "8ee886fa6b49e318f6519d06c5966949d211a3b7d6cd2d5b872e7bd6ff852ca5"
   },
   {
    "path": "sfx/backburn.wav",
@@ -134,8 +134,8 @@
   },
   {
    "path": "sfx/clang.wav",
-   "bytes": 36652,
-   "sha256": "a9d5c8ee65ea29429a52a505d060bbc3cca46316d3e37c25d5bf4c0a66b2afe7"
+   "bytes": 48554,
+   "sha256": "0939c47ce5492046fdfadfe90f6a616a53dfecdda7f0eae08905f493f270b0e4"
   },
   {
    "path": "sfx/clank.wav",
@@ -1474,8 +1474,8 @@
   },
   {
    "path": "textures/save.png",
-   "bytes": 5428,
-   "sha256": "4a6dfa569d9aa99521087597221cb69f18987cb0e0a323fffc66bcf2de4a70a6"
+   "bytes": 4330,
+   "sha256": "aae9a8210d6f5251291b9544d1ab290ada4c4fa4563e6d39ea0d5060732db419"
   },
   {
    "path": "textures/scrawl.png",
@@ -1739,8 +1739,8 @@
   },
   {
    "path": "tuning.json",
-   "bytes": 14632,
-   "sha256": "33459658abd0442095261683173ebc6404cc88817a21bb36a3283d50eda50e73"
+   "bytes": 14654,
+   "sha256": "1be7eed16e583b1244066120cca4774cd3a2184ae00ae17f689d50989eaf2077"
   },
   {
    "path": "voice/ach_bad_credit.mp3",

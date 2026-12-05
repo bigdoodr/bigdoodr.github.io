@@ -3,7 +3,7 @@
  "id": "deck-02",
  "kind": "deck",
  "deck": 2,
- "version": "1.2.3",
+ "version": "1.2.4",
  "minEngine": "1.6",
  "title": "Hostile Tenancy",
  "place": "Habitation Spine",
@@ -15,7 +15,7 @@
   {
    "path": "deck.json",
    "bytes": 43365,
-   "sha256": "f99e4a6ecf982c3fb3b4a9c17bdc52a571adc746c70f2776f9dd905918fa6783"
+   "sha256": "ea2e81c74e9c83dc93f44d3f4f0f4804831cbcc9bb62d2b94efa66ac5fbd2e1e"
   },
   {
    "path": "level.json",

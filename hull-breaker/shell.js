@@ -1174,10 +1174,15 @@ function drawHUD(s, dt) {
   if (hud.logOpen) {
     const shown = hud.logText.slice(0, Math.floor(hud.logT * 42));
     hg.font = font(3.6, 't');
-    const bw = w * 0.42, pad = h * 0.025, inner = bw - pad * 2;
-    const ls = wrap(shown, inner), lh = 3.6 * h / 100 * 1.1;
+    const bw = w * (touch ? 0.4 : 0.42), pad = h * 0.025, inner = bw - pad * 2;
+    let ls = wrap(shown, inner);
+    const lh = 3.6 * h / 100 * 1.1;
+    // Touch: upper left, under the pickup messages, clear of the buttons on the right (Casey, Dec 5). A long log
+    // stops short of the move stick and scrolls, always showing the lines being read.
+    const top = h * 26 / 180 + Math.max(1, hud.messages.length) * h * 0.035 + h * 0.01;
+    if (touch) { const fit = Math.max(3, Math.floor((h * 0.62 - top - pad * 2 - h * 0.034 - lh * 0.25) / lh)); if (ls.length > fit) ls = ls.slice(ls.length - fit); }
     const bh = pad * 2 + h * 0.034 + Math.max(1, ls.length) * lh + lh * 0.25;
-    const bx = w - w * 0.05 - bw, by = cy - bh / 2;
+    const bx = touch ? w * 6 / 320 : w - w * 0.05 - bw, by = touch ? top : cy - bh / 2;
     rect(bx, by, bw, bh, 'rgba(0,0,0,.78)'); hg.strokeStyle = 'rgba(109,255,154,.4)'; hg.lineWidth = DPR; hg.strokeRect(bx, by, bw, bh);
     hg.font = font(2.2); text(hud.logHeader, bx + pad, by + pad, C.term);
     hg.font = font(3.6, 't'); ls.forEach((l, i) => text(l, bx + pad, by + pad + h * 0.034 + i * lh, C.ink));

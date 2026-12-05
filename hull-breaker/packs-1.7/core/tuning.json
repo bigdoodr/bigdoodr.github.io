@@ -375,8 +375,9 @@
      "cells",
      "bombs"
     ],
-    "dropMax": 10,
-    "dropChance": 0.45
+    "dropMax": 12,
+    "dropChance": 0.55,
+    "dropNeedy": 0.7
    },
    "parts": [
     {

@@ -42,7 +42,7 @@ DECK = {
             'T': {'tex': 'tram'}, 'k': {'tex': 'locker'}, 'r': {'tex': 'reactor'}, 'c': {'tex': 'cargo'},
             'C': {'tex': 'cargo2'}, 'g': {'tex': 'hydro'}, 'G': {'tex': 'planter'}, 'n': {'tex': 'console'},
             'q': {'tex': 'crew'}, 'u': {'tex': 'bridge'},
-            'Q': {'tex': 'save', 'role': 'save', 'light': [.2, 1, .45], 'map': '#30ff70'},
+            'Q': {'tex': 'save', 'role': 'save', 'light': [1, .3, .85], 'map': '#ff4fd8'},
             'Z': {'tex': 'brk', 'use': 'breaker', 'light': [1, .35, .2], 'map': '#ff4030',
                   'after': {'tex': 'brkon', 'map': '#40ff80'}},
             'O': {'tex': 'ovrcon', 'use': 'override', 'light': [.35, .6, 1], 'map': '#b04dff'},
@@ -208,7 +208,7 @@ DECK = {
     ],
 
     # Map legend entries shown under the automap (besides cleared / items left / secret).
-    'mapLegend': [['SAVE', '#30ff70'], ['BREAKER', '#ff4030'], ['FLOOR PLAN', '#5ff6ff']],
+    'mapLegend': [['SAVE', '#ff4fd8'], ['BREAKER', '#ff4030'], ['FLOOR PLAN', '#5ff6ff']],
 }
 
 # Buck lines that only this deck uses: id -> (text, subtitle seconds).

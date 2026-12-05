@@ -3,9 +3,10 @@
  "sounds": {
   "ambient": {
    "file": "sfx/ambient.wav",
-   "gain": 0.7167,
+   "gain": 0.5375,
    "seconds": 28.571,
-   "loop": true
+   "loop": true,
+   "softened": true
   },
   "beep": {
    "file": "sfx/beep.wav",
@@ -54,8 +55,8 @@
   },
   "clang": {
    "file": "sfx/clang.wav",
-   "gain": 0.8275,
-   "seconds": 0.83
+   "gain": 0.9,
+   "seconds": 1.1
   },
   "cutter": {
    "file": "sfx/cutter.wav",

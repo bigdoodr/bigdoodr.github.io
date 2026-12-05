@@ -98,11 +98,11 @@
     "tex": "save",
     "role": "save",
     "light": [
-     0.2,
      1,
-     0.45
+     0.3,
+     0.85
     ],
-    "map": "#30ff70"
+    "map": "#ff4fd8"
    },
    "Z": {
     "tex": "brk",
@@ -1045,7 +1045,7 @@
  "mapLegend": [
   [
    "SAVE",
-   "#30ff70"
+   "#ff4fd8"
   ],
   [
    "BREAKER",
