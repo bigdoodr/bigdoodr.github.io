@@ -1073,7 +1073,7 @@ function drawFace(g, x, y, size, hp, mood, look) {
 }
 // ---------------------------------------------------------------- HUD (matches Apps/Shared/HUDView.swift)
 const C = { void: '#04060a', steel: '#8b98a5', ink: '#e8edf1', rig: '#3fe0c5', amber: '#ffb627', blood: '#d0142f', term: '#6dff9a', cyan: '#5ff6ff' };
-const WEAPONS = ['CUTTER', 'BOOMSTICK', 'RIVET DRIVER', 'CHARGES', 'PURGE TORCH'], AMMO = ['cells', 'shells', 'rivets', 'bombs', 'fuel'];
+const WEAPONS = ['CUTTER', 'BOOMSTICK', 'RIVET DRIVER', 'CHARGES', 'PURGE TORCH', 'THE GROOVY'], AMMO = ['cells', 'shells', 'rivets', 'bombs', 'fuel', 'mix'];
 let last = null;
 const face = { mood: 0, look: 0, t: 0 };
 const faceCache = new Map();
@@ -1140,7 +1140,8 @@ function drawHUD(s, dt) {
     else px(-1, -1, 3, 3);
     if (settings.dot) { rect(cx - u, cy - u, 3 * u, 3 * u, 'rgba(0,0,0,.8)'); rect(cx, cy, u, u, '#fff'); }   // Settings: a fixed point to rest your eyes on
   }
-  for (const pop of hud.pops) { hg.font = `${8 * u}px Silkscreen`; text(pop.text, cx, cy + (-12 - (1 - pop.life) * 14) * u, pop.color, 'center'); }
+  // newest lowest, each older one a line above it (they used to overlap)
+  hud.pops.forEach((pop, k) => { const row = hud.pops.length - 1 - k; hg.font = `${8 * u}px Silkscreen`; text(pop.text, cx, cy + (-12 - row * 10 - (1 - pop.life) * 14) * u, pop.color, 'center'); });
   if (hud.hurt > 0) {
     rect(0, 0, w, h, `rgba(170,0,18,${hud.hurt * (settings.flashing ? 0.18 : 0.45)})`);
     const a = hud.hurtDir - Math.PI / 2;
@@ -1166,7 +1167,7 @@ function drawHUD(s, dt) {
   });
   if (hud.objectiveT > 0 && hud.objective && !hud.mapOn) alpha(hud.objectiveT, () => textBox({
     lines: hud.objective.toUpperCase(), prefix: { text: 'OBJECTIVE: ', color: C.amber }, fontSpec: font(2.2), color: C.ink,
-    x: bars ? cx : w - w * 0.04, y: touch && !bars ? h * 0.3 : h * 0.04, maxW: w * 0.38, padX: h * 0.015, padY: h * 0.01,
+    x: bars ? cx : w - w * 0.04, y: touch && !bars ? h * 0.36 : h * 0.04, maxW: w * 0.38, padX: h * 0.015, padY: h * 0.01,   // touch: below the keys and boots (Dec 6)
     bg: 'rgba(0,0,0,.62)', bar: C.amber, anchor: bars ? 'tc' : 'tr' }));
   if (hud.roomTagT > 0 && hud.bannerT <= 0 && hud.objectiveT <= 0) alpha(hud.roomTagT * 2, () => textBox({
     lines: hud.roomTag, fontSpec: font(2.4), color: C.ink, x: touch ? w * 6 / 320 : w - w * 0.05, y: touch ? h - h * 0.025 : h * 0.06,
@@ -1412,7 +1413,8 @@ function frame(t) {
     applySettings();
     openPress();
     requestAnimationFrame(frame);
-    if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+    // never let a missing or refused service worker stop the game (an embedded preview on iPad did)
+    try { if (location.protocol === 'https:') navigator.serviceWorker?.register?.('sw.js')?.catch?.(() => {}); } catch {}
   } catch (e) {
     console.error(e);
     $('#loadText').textContent = 'Could not start: ' + e.message;

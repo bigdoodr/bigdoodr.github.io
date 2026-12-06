@@ -1,0 +1,306 @@
+{
+ "format": 1,
+ "id": "deck-04",
+ "kind": "deck",
+ "deck": 4,
+ "version": "1.0.0",
+ "minEngine": "1.8",
+ "title": "Bedside Manner",
+ "place": "Medical and Research",
+ "requires": {
+  "core": "1.6.0"
+ },
+ "bytes": 1928387,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 31700,
+   "sha256": "745f14ed15da0d43a24173108491e45be6b5e36027d0ac772194e5cb1aa9bd4c"
+  },
+  {
+   "path": "level.json",
+   "bytes": 23415,
+   "sha256": "990f49a256a275ae953047689234ccae3f70aa4a3c3d8ab093064c3c5da87b99"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 6676,
+   "sha256": "7779c57ec3e2d2cd8aff53d63942e6f6ef334aa5c45ea295a71eb65acd508587"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 6057,
+   "sha256": "7dac5a3b3067e213189d12331c036bfa5b371ab19cff691d6b0863371430be47"
+  },
+  {
+   "path": "logs/adeyemi_triage.mp3",
+   "bytes": 112867,
+   "sha256": "4ca15978f121c2096b9953aaabaa169f1dbcb521ae2fd7de0e420d4a0bc335bf"
+  },
+  {
+   "path": "logs/adeyemi_ward1.mp3",
+   "bytes": 98656,
+   "sha256": "2de420afa173694384335b3f6b1b12ea23e68a32f80b1b1e2a59e29385e9371e"
+  },
+  {
+   "path": "logs/adeyemi_ward2.mp3",
+   "bytes": 91447,
+   "sha256": "02a21e82b8ff2230d2abf36638810ff542b92697d9bfdd329131c96ff553fb89"
+  },
+  {
+   "path": "logs/brandt_drawers.mp3",
+   "bytes": 22094,
+   "sha256": "eb10e5fd31d097147495ad44ff9f847fd199f2c51da6e53be96cf16a562b8d74"
+  },
+  {
+   "path": "logs/brandt_orderlies.mp3",
+   "bytes": 22094,
+   "sha256": "eb10e5fd31d097147495ad44ff9f847fd199f2c51da6e53be96cf16a562b8d74"
+  },
+  {
+   "path": "logs/okafor_autopsy.mp3",
+   "bytes": 72638,
+   "sha256": "f94e45f5533d044c9968a84a0977f6c75cd160be3d0e922880f332789eb4730a"
+  },
+  {
+   "path": "logs/okafor_choir.mp3",
+   "bytes": 63234,
+   "sha256": "cd8ee5bd65f088e458aa518436fbc095d499a449be6fd024c586af22715f9130"
+  },
+  {
+   "path": "logs/okafor_specs.mp3",
+   "bytes": 64488,
+   "sha256": "820f3bafcf9f4675d51e27dc2e70a2b2e09168cd74a037989989db18a68eb658"
+  },
+  {
+   "path": "logs/reyes_sewing.mp3",
+   "bytes": 22094,
+   "sha256": "eb10e5fd31d097147495ad44ff9f847fd199f2c51da6e53be96cf16a562b8d74"
+  },
+  {
+   "path": "logs/reyes_start.mp3",
+   "bytes": 22094,
+   "sha256": "eb10e5fd31d097147495ad44ff9f847fd199f2c51da6e53be96cf16a562b8d74"
+  },
+  {
+   "path": "logs/sable_reclass.mp3",
+   "bytes": 110150,
+   "sha256": "26d78e6961c28e720c6292c8ec2c4fc18df8462b40fcff8f23aadb6e3d0f04b6"
+  },
+  {
+   "path": "logs/whitcombe_last.mp3",
+   "bytes": 72638,
+   "sha256": "3bd2591db281e1f36639a8f19feaedd00ab47bbacfb26ae624caf7caf1bcc2db"
+  },
+  {
+   "path": "logs/whitcombe_reattach.mp3",
+   "bytes": 79012,
+   "sha256": "484bb1ae31dc11302b31b305a6674dc0829e906f10a7e6b30ca2dea8c2797e61"
+  },
+  {
+   "path": "voice/book1.mp3",
+   "bytes": 29133,
+   "sha256": "24900bd5a1b0711603961a590537171ad64ea2c4570ed70293fcc78e1fbbc074"
+  },
+  {
+   "path": "voice/book2.mp3",
+   "bytes": 28293,
+   "sha256": "469e575267e8fc96cbbfa02036b047913802a8c17f13aa7e780c1b6478e07435"
+  },
+  {
+   "path": "voice/boss_surgery.mp3",
+   "bytes": 12501,
+   "sha256": "e758f43441de800115ff8fa74c4f0737d84bdfd419418c87643e5f862e77b9ac"
+  },
+  {
+   "path": "voice/buck_come.mp3",
+   "bytes": 7461,
+   "sha256": "2b826039046bad3730f284faabdad2824f5853f2ec61fa5a2fab3a982e34149a"
+  },
+  {
+   "path": "voice/buck_final1.mp3",
+   "bytes": 9141,
+   "sha256": "c28b2830c1f97f29b494075c6b287fa57d46c174fb2869444b3ade6e5c70953e"
+  },
+  {
+   "path": "voice/buck_final2.mp3",
+   "bytes": 12837,
+   "sha256": "03de74b73294979851086bfeda23b9ce009d34673da9a2b2d6f326d671f4abc3"
+  },
+  {
+   "path": "voice/buck_leave.mp3",
+   "bytes": 15189,
+   "sha256": "e7b4cb57f4bb75b733e076bc084bb81d9b6ef5b5ade5c267202e6ab2a1970456"
+  },
+  {
+   "path": "voice/buck_name.mp3",
+   "bytes": 19053,
+   "sha256": "cdf53114e92758bc515daead4535d3c9da243fc1e72296b80f78a5f0fcec95da"
+  },
+  {
+   "path": "voice/card.mp3",
+   "bytes": 13509,
+   "sha256": "1039a9f8cc0533eccce1bcd31810c217d88da4ae25869df96b25288c8e93d351"
+  },
+  {
+   "path": "voice/dispatch_final.mp3",
+   "bytes": 103724,
+   "sha256": "7a05c9b8cfcbe70a4ea289ba0226e6ff697c3a1fa563c3175ce7ab236109ece9"
+  },
+  {
+   "path": "voice/floorplan.mp3",
+   "bytes": 32493,
+   "sha256": "f45a25dcb2127e1b72b7ecefe22c7711e64985247f58ca786e8157dc6da5c8c8"
+  },
+  {
+   "path": "voice/moss_arrive.mp3",
+   "bytes": 32880,
+   "sha256": "5a1d27e08d926439804bac67e9346bb850225390ff6c90ef510f6d91160c2813"
+  },
+  {
+   "path": "voice/moss_bossdown.mp3",
+   "bytes": 21386,
+   "sha256": "f95d28a904d865e4a84b2aae421ab1898f1b23a052f3e3c122a5f82055f3c0d2"
+  },
+  {
+   "path": "voice/moss_card.mp3",
+   "bytes": 20211,
+   "sha256": "0b5a384e8220a6ca9a912f3aa9b5274e5a0fc307b34623ccc6dff23577ef68c4"
+  },
+  {
+   "path": "voice/moss_code.mp3",
+   "bytes": 25174,
+   "sha256": "aaeab259ee2e5ed56a9fe74cff378e5c42a3b17251d884ff80b7ad3583df48b4"
+  },
+  {
+   "path": "voice/moss_downline.mp3",
+   "bytes": 15770,
+   "sha256": "eac0cdbf1cdae31fde5ca5ec355fc13ad8928bd44bf61fe7be12c8a5795b5d70"
+  },
+  {
+   "path": "voice/moss_final1.mp3",
+   "bytes": 21255,
+   "sha256": "58991c5857fead5c3b35f4bb3eb218fd0e472837e47eec8813e55b6d5aa6682d"
+  },
+  {
+   "path": "voice/moss_final2.mp3",
+   "bytes": 7280,
+   "sha256": "78738f43928f114011a451093e574bc2581340251fdad6127beeeb32ee596ab2"
+  },
+  {
+   "path": "voice/moss_mostly.mp3",
+   "bytes": 5321,
+   "sha256": "bc35b7cce4a6268509bb1afae9e29c96ec1f92225cf3e3a65819a01b4a7d1dbe"
+  },
+  {
+   "path": "voice/moss_notyet.mp3",
+   "bytes": 15770,
+   "sha256": "0065004072b7a5bcfbbfadccfe928f2ae7516f6290543e9785bf35e82cdde246"
+  },
+  {
+   "path": "voice/moss_okafor.mp3",
+   "bytes": 14072,
+   "sha256": "8a1a20c144849a03dbd301a0b3018974b6b8df68479633369912b80a5f4bf0b9"
+  },
+  {
+   "path": "voice/moss_research.mp3",
+   "bytes": 14464,
+   "sha256": "8b35e21bf4ff494ddbbd3dd9f0f672c0c234c95a97b1ad63f05ea52695b9b876"
+  },
+  {
+   "path": "voice/moss_shutter.mp3",
+   "bytes": 20211,
+   "sha256": "8d7445b387fb4f53cb14f9879d44045767aba5abb9c873c47b1b1da38fef5a25"
+  },
+  {
+   "path": "voice/moss_stitched.mp3",
+   "bytes": 17729,
+   "sha256": "a5d72901e77f1dbc916ea28cd9d4a670aee915dfa28222318a00dce9aec00514"
+  },
+  {
+   "path": "voice/okafor_again.mp3",
+   "bytes": 16031,
+   "sha256": "c712dfc81e280c713ac9ea3457695a0005debf5b8c091e33dbfb257b8dc2f469"
+  },
+  {
+   "path": "voice/okafor_choir.mp3",
+   "bytes": 48031,
+   "sha256": "2106cb7789b6cf76c39978e464b19ba2789b4655e96d9b9222dbafc06b8c819e"
+  },
+  {
+   "path": "voice/okafor_final.mp3",
+   "bytes": 31704,
+   "sha256": "0b4197be028dd37355bed2d5b720398f317b9f8474e5605dcab399d8fe448643"
+  },
+  {
+   "path": "voice/okafor_gorgon.mp3",
+   "bytes": 15378,
+   "sha256": "1eecfd77ddb93322a4a3458b2fc0dd0a885a80aa663c814ff71fb9085487bdba"
+  },
+  {
+   "path": "voice/okafor_hello.mp3",
+   "bytes": 18904,
+   "sha256": "3d060db9722d0e32e8839bf09ad736b2b8c6cd060353889d959876ec5c87775f"
+  },
+  {
+   "path": "voice/okafor_inhibitor.mp3",
+   "bytes": 58872,
+   "sha256": "723e926b12189ca96b149ebacd6fa6c78987881be77f48bef0942e6a14f0962a"
+  },
+  {
+   "path": "voice/okafor_samples0.mp3",
+   "bytes": 26611,
+   "sha256": "44d32269f0705e67ed50b0beac6f2faab07d759beeb7d24b4678151c0f5a84bf"
+  },
+  {
+   "path": "voice/okafor_samples1.mp3",
+   "bytes": 25566,
+   "sha256": "43da9e465c7acb32a3ecc528cc2a65b888996d8fb1c039a58bffadfd1314fc8d"
+  },
+  {
+   "path": "voice/okafor_samples3.mp3",
+   "bytes": 37713,
+   "sha256": "e638bb7667a6805fb3a527633b5250d8766d9cbaeb0a070457238548cc097f5b"
+  },
+  {
+   "path": "voice/okafor_specs.mp3",
+   "bytes": 58611,
+   "sha256": "2e605265668c1852a9fe02f8ec4360dbc35f5cafe203526e260bdd194e013fd5"
+  },
+  {
+   "path": "voice/okafor_stay.mp3",
+   "bytes": 38757,
+   "sha256": "c2e642bcd51122a74bdde402a28629e321cdb2aaf26b782fd76f77e0671e84d9"
+  },
+  {
+   "path": "voice/payoff_surgery.mp3",
+   "bytes": 8973,
+   "sha256": "900abb5b2f6a9c96ff42cd0dd878ff5fb54d303c454c781fa67f435d560faf2b"
+  },
+  {
+   "path": "voice/pharmacy_nocode.mp3",
+   "bytes": 34005,
+   "sha256": "98f8bad7046cee5cfc45beb18cab438675a28a9d4b8977fd266eb4c1eb1903c9"
+  },
+  {
+   "path": "voice/pharmacy_open.mp3",
+   "bytes": 10485,
+   "sha256": "f6f62be10c6bfa82e394376ccaac04c66ecd09b34b020baa1f89b2ee313011c0"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 26277,
+   "sha256": "c704f27c43ebeea031a93ed2a7da7458bdaabb45ec7924273b38c1ea4940dd97"
+  },
+  {
+   "path": "voice/stim.mp3",
+   "bytes": 25941,
+   "sha256": "5505790eba0f775c9504d2d255e09c83fe8610edf404a11f60637fee30fd7a35"
+  },
+  {
+   "path": "voice/stitch_door.mp3",
+   "bytes": 10317,
+   "sha256": "10ea85a24d32ac73e46f1b33665de33acf2875bdae918ca5a4d8016cca48b967"
+  }
+ ]
+}

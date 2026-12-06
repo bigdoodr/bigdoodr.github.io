@@ -109,6 +109,9 @@ export class HB {
   // Added for the full web version (Dec 2026). `has` tells the shell whether the module offers an export,
   // so a newer shell still runs on an older module.
   has(name) { return typeof this.x['hb_' + name] === 'function'; }
+  // Test tools (Deck 04, engine 1.8): the bot plays the open deck; a cut scene plays now.
+  walk(difficulty, seed = 1, mode = 0) { const n = this.x.hb_walk(difficulty, seed, mode); const p = this.x.hb_out(); const m = this.mem(); let e = p; while (m[e]) e++; return { ok: n === 0, log: dec.decode(m.slice(p, e)).split('\n') }; }
+  cut(id) { if (this.has('cut')) this.withStr(id, (p, n) => this.x.hb_cut(p, n)); }
   settings(obj) { if (this.has('settings')) this.withStr(JSON.stringify(obj), (p, n) => this.x.hb_settings(p, n)); }
   deck(id) { return this.has('deck') ? JSON.parse(this.withStr(id, (p, n) => this.outStr(this.x.hb_deck(p, n)))) : null; }
   code(deck) { return this.has('code') ? this.outStr(this.x.hb_code(deck)) : ''; }

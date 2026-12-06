@@ -1,4 +1,4 @@
-# Hull Breaker deck pack format, version 1 (engine 1.2)
+# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.8 are marked)
 
 A deck pack is everything one deck needs, as data and media files, with no code. The native apps download packs from GitHub Pages and the web game will read the same files. App Review guideline 2.5.2 forbids downloading code that changes features, so packs only describe a deck in a fixed vocabulary that the engine already understands. New mechanics (an enemy behavior, a weapon, a boss, a new rule verb) need an engine update, and a pack that uses them raises its `minEngine`.
 
@@ -270,6 +270,21 @@ An enemy may carry `parts`, an ordered list. It is then fought part by part: one
 - In the type's `super` object: `arena: 1` seals every non-secret door next to his zone once Buck is in that zone and has seen him (lock `sealed`); the doors open as plain doors when he dies. Minions come from the zone's vents every `summonEvery`, at most `summonMax` alive. Each minion's death may drop one of `drops` (ammo only for weapons Buck owns) with chance `dropChance`, at most `dropMax × heal` per fight, in place of the usual drop. `breakStagger` is how long he reels when a part breaks.
 - Any number in the `super` object may instead be a list with one value per part (the last repeats): `"summonEvery": [16, 13, 11, 10, 8]`.
 - Save files (engine 1.6) keep the part, its hit points and which pieces are gone.
+
+## Engine 1.8 additions (Deck 04, core 1.6.0)
+
+Packs that use any of these set `minEngine` 1.8.
+
+- **Items**: `flag` sets that deck flag on pickup and does nothing else (the Research Wing `card`, the `book`). The deck's `pickup` rule does the rest.
+- **Weapons**: the sixth weapon, `groovy` (weapon index 5, ammo `mix`). Held fire saws whatever is in front (range about 1.4). A limb it takes off is shredded, not left on the floor, and it shreds limbs lying in front of it. It burns about four mix a second. Kills by it count toward the stat `grooveKills`.
+- **Locks**: `saw: true` is a sewn-shut door. It never opens on its own; once `needs` is met, the Groovy's bar cuts it open in about a second (`doorUnlock` fires). Until then Buck gets `denied`.
+- **Enemies** (tuning): `carries` names an item dropped where it dies (never thinned on Very Easy). `named` is its name on the boss bar. `flees` (an object; `range`) makes it run from Buck inside its own room and fight only when cornered. A `stitcher` object (`seek`, `sewTime`, `giveRange`, `selfMax`) makes a stitcher. It picks up a severed limb lying within `seek` cells and sews it back onto the nearest wounded body missing that limb, or onto itself. Cutting off both of its arms disarms it, which counts toward the stat `stitchersDisarmed`. Limbs shredded by the Groovy or torn up by a blast can't be used.
+- **Boss parts**: a part may be `graft: true`. While the boss's last broken part is a graft and its limb lies on the floor, a stitcher can sew it back, and that part returns with `regraftHp` of its bar. A boss's drops may come from a `surgery` object, like `super` and `root`. The Head of Surgery (`headofsurgery`) is engine code: the parts fight, then in the `heart` part a surgical lamp hunts Buck. It locks on, and after `lampWarn` seconds a strike lands where it shines (`strikeDmg` within `strikeRadius`, every `lampEvery`).
+- **Rules**: action `{"drop": item, "cell": [x, y]}` puts an item on the floor (at the rule's cell if `cell` is left out). A `pickup` of a log carries `field: log`, the log's id.
+- **Cut scenes**: a step may have `if` (a condition, checked when the step comes due) and `tile: [x, y, texture]` (a wall cell takes that look; it is kept in saves and applied even when the scene is skipped). Buck pose `sign` is drawn as `hold`. Lines with `"speaker": "okafor_live"` are subtitled OKAFOR, timed like Moss. Shot kinds `tramcar`, `spine`, `ruinfall` and `endcard` are the Part One finale's.
+- **deck.json**: `outro.movie` names a cut scene that plays when the deck is cleared, before the clear screen. `carryIn` lists story flags from earlier decks that this deck reads; any the campaign holds are set before `start`. `carryCounts: false` keeps `carry` out of completion and off the SAMPLES line. `schematic.labels` (`[[x, y, text]]`) are words on Gorgon's copy; the engine parses them, but the map doesn't draw them yet.
+- **guide**: `{"nearestLog": [ids]}` points to the nearest of those logs still lying there, and `{"enemy": type}` to the nearest living enemy of that type, or to what it dropped.
+- **Campaign**: story flags travel in the loadout (`story`), and save codes version 2 carry them (see `SaveCode.swift`).
 
 ## Tools
 

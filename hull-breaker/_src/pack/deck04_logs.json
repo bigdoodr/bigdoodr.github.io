@@ -1,0 +1,67 @@
+{
+ "adeyemi_triage": {
+  "header": "AUDIO LOG // NURSE T. ADEYEMI",
+  "speaker": "NURSE T. ADEYEMI",
+  "text": "Triage, night shift. Eleven from the drill crew since oh four hundred, all the same: fever, then a hum they say they can hear through the bunk frames. Doctor Okafor wants every one of them restrained, even the ones asking for water. I don't like strapping down people who ask for water. I'm doing it anyway."
+ },
+ "sable_reclass": {
+  "header": "AUDIO LOG // CORWIN SABLE, GORGON LIAISON",
+  "speaker": "CORWIN SABLE, GORGON LIAISON",
+  "text": "Memo to Gorgon Consolidated, Research Division. As of today the medical deck is reclassified as a research site. Patients are to be logged as specimens. Discharges are suspended. The Research Wing is to be sealed with Doctor Okafor's team inside, to protect the integrity of the work. Their cooperation is noted with appreciation."
+ },
+ "reyes_start": {
+  "header": "AUDIO LOG // ORDERLY F. REYES",
+  "speaker": "ORDERLY F. REYES",
+  "text": "Reyes, orderly, second shift. Kowalczyk didn't come back from the morgue run. When I found him he had a needle in each hand, and he was sewing. Sewing a man's arm onto a different man. He looked up at me like I was interrupting."
+ },
+ "adeyemi_ward1": {
+  "header": "AUDIO LOG // NURSE T. ADEYEMI",
+  "speaker": "NURSE T. ADEYEMI",
+  "text": "Ward 1. The liaison's office changed the dispensary code again and only told the charge nurse. I'm leaving it for the night shift in two halves, because I don't trust the boards anymore. The first two numbers are four and one. The other half is on the isolation board in Ward 2."
+ },
+ "adeyemi_ward2": {
+  "header": "AUDIO LOG // NURSE T. ADEYEMI",
+  "speaker": "NURSE T. ADEYEMI",
+  "text": "Isolation. The last two numbers are two and zero. Four one two zero. The crew count. Somebody upstairs thinks that's funny. They're sending me up to the docking ring tonight with the overflow. Forty patients. I asked how many beds the ring has. Nobody answered."
+ },
+ "reyes_sewing": {
+  "header": "AUDIO LOG // ORDERLY F. REYES",
+  "speaker": "ORDERLY F. REYES",
+  "text": "They're all doing it now, the ones that were orderlies. They pick up whatever's on the floor and put it back on somebody. Anybody. If you see one working, take the hands. It's the hands that do the sewing. I'm in the dispensary. Don't open the back."
+ },
+ "okafor_autopsy": {
+  "header": "AUDIO LOG // DR. N. OKAFOR",
+  "speaker": "DR. N. OKAFOR",
+  "text": "Autopsy, drill platform crewman. Pronounced dead at oh six hundred. By oh nine hundred the tissue had begun to close over the bone. Not healing. Building. I removed the brain to stop it. It didn't stop. Whatever is doing this doesn't live in the head."
+ },
+ "brandt_drawers": {
+  "header": "AUDIO LOG // PATHOLOGIST I. BRANDT",
+  "speaker": "PATHOLOGIST I. BRANDT",
+  "text": "Pathology. The drawers in the bottom row have been knocking since the lockdown. Not all of them. Only the ones with all their limbs. I've stopped opening them. I've started labeling them instead."
+ },
+ "brandt_orderlies": {
+  "header": "AUDIO LOG // PATHOLOGIST I. BRANDT",
+  "speaker": "PATHOLOGIST I. BRANDT",
+  "text": "The orderlies stopped taking bodies out of Imaging. They take them apart in the scanner rooms and carry the pieces somewhere else. Reyes says they're sorting. I asked him, sorting by what? He said, by what still moves."
+ },
+ "whitcombe_reattach": {
+  "header": "AUDIO LOG // CHIEF SURGEON DR. H. WHITCOMBE",
+  "speaker": "CHIEF SURGEON DR. H. WHITCOMBE",
+  "text": "Surgical note. We reattached a severed arm on a drill tech this morning. Routine. The arm took in under an hour, and it needed no sutures. It pulled itself into place. Then the hand began working at the patient in the next bed. I've asked for the ward to be cleared."
+ },
+ "whitcombe_last": {
+  "header": "AUDIO LOG // CHIEF SURGEON DR. H. WHITCOMBE",
+  "speaker": "CHIEF SURGEON DR. H. WHITCOMBE",
+  "text": "This is Doctor Whitcombe, main theater. The orderlies sealed the doors with us inside. They keep bringing us parts. The gantry restraints are closing on my wrists. I am still the senior surgeon on this deck. Someone write down that I am still"
+ },
+ "okafor_specs": {
+  "header": "AUDIO LOG // DR. N. OKAFOR",
+  "speaker": "DR. N. OKAFOR",
+  "text": "The Research Wing was built to Gorgon's specifications, not mine. I signed them at the shipyard without asking why a mining hospital needs live-tissue containment, or restraint points in every bay. I'm asking now. Nobody at Gorgon answers."
+ },
+ "okafor_choir": {
+  "header": "AUDIO LOG // DR. N. OKAFOR",
+  "speaker": "DR. N. OKAFOR",
+  "text": "Patient four, before sedation, said the singing has a name now. The others say it too, in their sleep, in the same words. They call it the Choir. They say it is glad we came. I've stopped writing down what they say. It's always the same."
+ }
+}

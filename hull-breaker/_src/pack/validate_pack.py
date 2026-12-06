@@ -20,12 +20,13 @@ SIGNALS = {  # combat and score events, with the fields their conditions may rea
     'bossPhase': {'enemy', 'phase', 'part', 'broke'},       # engine 1.6: a parts boss lost a part (phase = the new one)                                # engine 1.4: Buck first sees a boss (the boss bar appears)
     'cheat': {'command'},                                  # engine 1.2: a console cheat was used
 }
-STATS = {'kickKills', 'limbsSevered', 'deaths', 'bodiesKicked', 'departStays', 'sleepersStomped', 'rootersBurned'}   # rootersBurned: engine 1.7
+STATS = {'kickKills', 'limbsSevered', 'deaths', 'bodiesKicked', 'departStays', 'sleepersStomped', 'rootersBurned', 'grooveKills', 'stitchersDisarmed'}   # rootersBurned: engine 1.7; grooveKills, stitchersDisarmed: 1.8
 EVENTS = {'start', 'enterZone', 'pickup', 'use', 'useDecor', 'doorUnlock', 'doorDenied', 'region', 'water'} | set(SIGNALS)   # water: engine 1.3
 ACTIONS = {'say', 'msg', 'objective', 'sfx', 'flash', 'shake', 'set', 'add', 'ambush', 'autosave', 'music', 'setTile', 'after', 'if', 'win', 'depart', 'achieve',
-           'scene', 'hint', 'floorplan'}   # engine 1.3: scene, hint, floorplan (swap Gorgon's schematic for the real map)
-HINTS = {'move', 'limbs', 'kick', 'stayDown', 'map', 'guide', 'stomp', 'lurker', 'swim', 'torch', 'rooter'}   # engine 1.3 tutorial prompts; torch, rooter: 1.7
-SPEAKERS = {'dispatch', 'moss', 'okafor'}   # okafor: engine 1.7 (played like a log)
+           'scene', 'hint', 'floorplan', 'drop'}   # drop: engine 1.8   # engine 1.3: scene, hint, floorplan (swap Gorgon's schematic for the real map)
+HINTS = {'move', 'limbs', 'kick', 'stayDown', 'map', 'guide', 'stomp', 'lurker', 'swim', 'torch', 'rooter', 'groovy', 'stitcher'}   # groovy, stitcher: 1.8; engine 1.3 tutorial prompts; torch, rooter: 1.7
+SPEAKERS = {'dispatch', 'moss', 'okafor', 'okafor_live'}   # okafor_live: engine 1.8 (the intercom)
+SPEAKERS = SPEAKERS   # okafor: engine 1.7 (played like a log)
 DIFFS = ['Very Easy', 'Easy', 'Normal', 'Hard', 'Nightmare']
 errors, warns = [], []
 err = errors.append
@@ -105,7 +106,7 @@ def validate_deck(pid, core, core_files):
         if z['floor'] not in core['art']['floors']: err(f'{pid}: zone {z["id"]} floor {z["floor"]}')
     sch = deck.get('schematic')                                   # engine 1.3
     if sch is not None:
-        for k in sch: assert k in ('hide', 'add'), ('schematic key', k)
+        for k in sch: assert k in ('hide', 'add', 'labels'), ('schematic key', k)   # labels: engine 1.8
         for r in sch.get('hide', []) + sch.get('add', []):
             assert len(r) == 4 and 0 <= r[0] <= r[2] < level['w'] and 0 <= r[1] <= r[3] < level['h'], ('schematic rect', r)
     uses = {w['use'] for w in leg['walls'].values() if 'use' in w} | {w['after']['use'] for w in leg['walls'].values() if 'use' in w.get('after', {})}
@@ -125,7 +126,8 @@ def validate_deck(pid, core, core_files):
         if k == 'set' and a['set'] not in flags: err(f'{pid}: set {a["set"]} is not a declared flag')
         if k == 'add' and a['add'] not in counters: err(f'{pid}: add {a["add"]} is not a declared counter')
         if k == 'ambush' and a['ambush'] not in deck['ambushes']: err(f'{pid}: ambush {a["ambush"]} undefined')
-        if k == 'scene' and a['scene'] not in deck.get('scenes', {}): err(f'{pid}: scene {a["scene"]} undefined')
+        if k == 'scene' and a['scene'] not in deck.get('scenes', {}) and a['scene'] not in deck.get('cutscenes', {}): err(f'{pid}: scene {a["scene"]} undefined')
+        if k == 'drop' and (a['drop'] not in items or len(a.get('cell', [])) != 2): err(f'{pid}: drop {a}')
         if k == 'hint' and a['hint'] not in HINTS: err(f'{pid}: hint {a["hint"]} unknown')
         if k == 'achieve': RULE_ACH.add(a['achieve'])
         if k == 'if': names = []; cond_names(a['if'], names); check_names(names)
@@ -144,6 +146,13 @@ def validate_deck(pid, core, core_files):
         if ev == 'water' and r['on'].get('depth') not in ('wade', 'swim'): err(f'{pid}: water rule needs depth wade or swim')
         names = []; cond_names(r.get('if'), names); check_names(names)
         walk_actions(r['do'], check_action)
+    for f in deck.get('carryIn', []) + deck.get('carry', []):   # engine 1.7 carry, 1.8 carryIn
+        if f not in flags: err(f'{pid}: carried flag {f} undeclared')
+    mv = deck.get('outro', {}).get('movie')
+    if mv and mv not in deck.get('cutscenes', {}): err(f'{pid}: outro movie {mv} undefined')
+    for e in set(o['enemy'] for o in leg['objects'].values() if 'enemy' in o):
+        c = enemies[e].get('carries')
+        if c and c not in items: err(f'{pid}: enemy {e} carries unknown item {c}')
     for step in deck['guide']:
         names = []; cond_names(step.get('until'), names); check_names(names)
     for k in ('music',):
@@ -206,6 +215,7 @@ def run_rules(pid, deck, level, start, diff=2):
          'tiles': {}, 'won': False, 'unlocked': set(), 'taken': set(), 'fired': set()}
     for f in ENGINE_FLAGS: S['flags'].setdefault(f, False)
     order = []
+    logat = {(p['x'], p['y']): p['log'] for p in level['logs']}
 
     ctx = {}
 
@@ -283,7 +293,11 @@ def run_rules(pid, deck, level, start, diff=2):
             if 'item' in od and (x, y) not in S['taken']:
                 S['taken'].add((x, y)); it = CORE['tuning']['items'][od['item']]
                 if 'key' in it: S['keys'].add(it['key']); order.append('key ' + it['key'])
-                fire('pickup', item=od['item']); progressed = True
+                fire('pickup', fields={'log': logat.get((x, y))} if od['item'] == 'log' else None, item=od['item']); progressed = True
+            c = 'enemy' in od and od['min'] <= diff and CORE['tuning']['enemies'][od['enemy']].get('carries')   # engine 1.8
+            if c and (x, y) not in S['taken']:
+                S['taken'].add((x, y)); order.append(f'{od["enemy"]} drops {c}')
+                fire('kill', fields=dict(enemy=od['enemy'], boss=False, cause='cutter', state='other')); fire('pickup', item=c); progressed = True
         for y in range(H):
             for x in range(W):
                 w = leg['walls'].get(G[y][x])
