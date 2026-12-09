@@ -3,14 +3,14 @@
  "id": "deck-03",
  "kind": "deck",
  "deck": 3,
- "version": "1.0.8",
+ "version": "1.0.9",
  "minEngine": "1.7",
  "title": "Root Cause",
  "place": "Hydroponics and Life Support",
  "requires": {
   "core": "1.5.4"
  },
- "bytes": 1293815,
+ "bytes": 1443805,
  "files": [
   {
    "path": "deck.json",
@@ -34,13 +34,13 @@
   },
   {
    "path": "logs/agro_a_harvest.mp3",
-   "bytes": 22094,
-   "sha256": "eb10e5fd31d097147495ad44ff9f847fd199f2c51da6e53be96cf16a562b8d74"
+   "bytes": 99492,
+   "sha256": "3e2c232120d87ecb69fdb12d84b0f3279cfc169be77d9cc5a5fb68d1a536bcbf"
   },
   {
    "path": "logs/agro_a_regrowth.mp3",
-   "bytes": 22094,
-   "sha256": "eb10e5fd31d097147495ad44ff9f847fd199f2c51da6e53be96cf16a562b8d74"
+   "bytes": 94686,
+   "sha256": "0a5b3324736d9b271a147836752b1723ed99c4c5959888dc10c3d3b1fbf4ddd0"
   },
   {
    "path": "logs/agro_b_hiding.mp3",

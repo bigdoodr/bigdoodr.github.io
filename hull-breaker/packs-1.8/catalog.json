@@ -35,11 +35,11 @@
   {
    "id": "deck-03",
    "kind": "deck",
-   "version": "1.0.8",
+   "version": "1.0.9",
    "minEngine": "1.7",
-   "bytes": 1293815,
+   "bytes": 1443805,
    "manifest": "deck-03/manifest.json",
-   "manifestSha256": "892589741e23ccf6a67602a7ca278fde1d559c65266aa8305dc849240ca67fef",
+   "manifestSha256": "0c7050a0485655523d1bdd1ec5609d006f5e2131413ff51cd00a6d96e3f4190a",
    "deck": 3
   },
   {
