@@ -389,7 +389,7 @@ Profile key to map IdP account to correct local username (instead of everyone sh
 #### What Intune Does Well
 - **M365 ecosystem:** built-in Entra IDP, easy Microsoft app deployment, Defender integration, Conditional Access + App Protection Policies
 - **Settings Catalog:** DDM-based settings alongside traditional MDM; sync workflow with Apple's GitHub repo
-- **Graph API:** RESTful access to create/update profiles, scripts, filters, packages, reports; [microsoftgraph/powershell-intune-samples](https://github.com/microsoftgraph/powershell-intune-samples); community tools: [IntuneCD](https://github.com/almenscorner/IntuneCD), Intuneomator
+- **Graph API:** RESTful access to create/update profiles, scripts, filters, packages, reports; [microsoftgraph/powershell-intune-samples](https://web.archive.org/web/20260812134440/https://github.com/microsoftgraph/powershell-intune-samples) (archived); community tools: [IntuneCD](https://github.com/almenscorner/IntuneCD), Intuneomator
 - **BYOD + MAM:** same enrollment UX across device types; App Protection Policies control corporate data access on non-corporate devices
 - Recovery Key lookups from web or mobile
 - **Remote Help:** web or app-based; managed and unmanaged connections (additional license required)
