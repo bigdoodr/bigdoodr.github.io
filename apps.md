@@ -48,6 +48,16 @@ A Pomodoro-style focus timer for iPhone, iPad, and Mac, with a twist: set an int
 
 ---
 
+## Voice Booth
+
+Record a line, pick a character, and hear yourself as an ogre, a robot, a ghost, a narrator and more. Voice Booth started as a [little web page](https://bigdoodr.github.io/voice-booth/) because GarageBand and Audacity were overkill for "make this sound like a monster". Now it's a native app for iPhone, iPad and Mac, with voice swap (female, male or child), fine-tune sliders for pitch, formant, robot, wobble, echo, reverb, grit, whisper, crowd, speed and reverse, trim handles, and your own saved characters. Export as WAV or M4A. Everything happens on your device.
+
+- 🌐 [Try it in your browser](https://bigdoodr.github.io/voice-booth/)
+- 🔒 [Privacy policy](https://bigdoodr.github.io/voice-booth/privacy.html)
+- *(App Store and TestFlight links coming soon)*
+
+---
+
 ## MacMoleManager
 
 A native Mac app that puts a friendly face on [Mole](https://github.com/tw93/Mole), the open-source command-line tool for cleaning, uninstalling, analyzing, and monitoring a Mac. System status, disk-usage browsing, app uninstalls that catch leftover files, cleanup previews before anything is deleted, stray installer cleanup, and a live stats dashboard — no Terminal required. It installs Mole for you if it isn't already there. Built for Mac admins first, but handy on any Mac.
