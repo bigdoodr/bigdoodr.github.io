@@ -1,0 +1,1219 @@
+{
+ "format": 1,
+ "id": "deck-07",
+ "deck": 7,
+ "title": "Lockdown",
+ "place": "Security and Brig",
+ "ship": "BRIMSTONE MAIDEN",
+ "blurb": "Sergeant Pruitt locked the ship down. Then he went into the vents.",
+ "intro": {
+  "objective": "Lift the security lockdown.\nSergeant Pruitt is somewhere in the vents.",
+  "tips": [
+   "Riot husks carry shields. Go around them, or take the shield arm.",
+   "Riot husks carry shields. Go around them, or take the shield arm.",
+   "Riot husks block from the front. Flank them or take the shield arm.",
+   "Riot husks hold doorways. Charge Bombs go over shields. Saves only happen at save stations.",
+   "Riot husks hold doorways. Charge Bombs go over shields. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_3"
+ },
+ "outro": {
+  "heading": "DECK 07 OF 12 CLEARED",
+  "body": "Pruitt's lockdown is lifted. Buck rides up toward the Executive Deck, where Gorgon kept the paperwork.",
+  "tease": "Deck 08: Hostile Takeover. Executive Deck.",
+  "music": "braam_4",
+  "line": "core:deck_clear"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   },
+   "n": {
+    "tex": "console"
+   },
+   "k": {
+    "tex": "locker"
+   },
+   "c": {
+    "tex": "clinic"
+   },
+   "M": {
+    "tex": "keypad",
+    "use": "idScan",
+    "light": [
+     1,
+     0.4,
+     0.4
+    ],
+    "map": "#ff5a5a",
+    "after": {
+     "tex": "keypadon",
+     "map": "#40ff80",
+     "use": "idScanAgain"
+    }
+   },
+   "C": {
+    "tex": "screenM",
+    "use": "cameras",
+    "light": [
+     0.5,
+     0.8,
+     1
+    ],
+    "map": "#5ab0ff",
+    "after": {
+     "tex": "screenM",
+     "map": "#40ff80",
+     "use": "camerasAgain"
+    }
+   },
+   "E": {
+    "tex": "labintercom",
+    "use": "prisoner",
+    "light": [
+     1,
+     0.85,
+     0.6
+    ],
+    "map": "#ffd27a",
+    "after": {
+     "tex": "labintercomoff",
+     "map": "#40ff80"
+    }
+   },
+   "J": {
+    "tex": "brk",
+    "use": "breaker",
+    "light": [
+     1,
+     0.5,
+     0.3
+    ],
+    "map": "#ff8c4a",
+    "after": {
+     "tex": "brkon",
+     "map": "#40ff80"
+    }
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "1": "B",
+   "2": "Y",
+   "3": "R",
+   "4": "range",
+   "5": "rangeDown"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "+": {
+    "item": "med"
+   },
+   "*": {
+    "item": "medbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "%": {
+    "item": "stim"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "<": {
+    "item": "keyB"
+   },
+   ">": {
+    "item": "keyY"
+   },
+   "^": {
+    "item": "keyR"
+   },
+   "K": {
+    "decor": "crate",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "table",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "bunk",
+    "solid": true,
+    "r": 0.42
+   },
+   "g": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "O": {
+    "barrel": true
+   },
+   "q": {
+    "enemy": "riot",
+    "min": 0
+   },
+   "Q": {
+    "enemy": "riot",
+    "min": 2
+   },
+   "2": {
+    "enemy": "riot",
+    "min": 3
+   },
+   "!": {
+    "enemy": "sergeant",
+    "min": 0
+   },
+   "?": {
+    "item": "repohook"
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "B": {
+   "tex": "blue",
+   "needs": {
+    "key": "B"
+   },
+   "denied": "LOCKED. NEEDS THE BLUE KEYCARD.",
+   "map": "#3c78ff"
+  },
+  "Y": {
+   "tex": "yel",
+   "needs": {
+    "key": "Y"
+   },
+   "denied": "LOCKED. NEEDS THE YELLOW KEYCARD.",
+   "map": "#ffd200"
+  },
+  "R": {
+   "tex": "lock",
+   "needs": {
+    "key": "R"
+   },
+   "denied": "LOCKED. NEEDS THE RED KEYCARD.",
+   "map": "#ff3030"
+  },
+  "range": {
+   "tex": "masterdoor",
+   "needs": {
+    "all": [
+     {
+      "flag": "lockdown"
+     },
+     {
+      "flag": "repohook"
+     }
+    ]
+   },
+   "denied": "FIRING RANGE. SEALED BY ORDER OF SGT. D. PRUITT.",
+   "map": "#ff8c4a"
+  },
+  "rangeDown": {
+   "tex": "bulkhead",
+   "needs": {
+    "flag": "sergeantDown"
+   },
+   "denied": "DOWN LINE. HELD UNTIL THE RANGE IS CLEAR.",
+   "map": "#ff8c1a"
+  }
+ },
+ "keys": {
+  "B": {
+   "color": "#3c78ff"
+  },
+  "Y": {
+   "color": "#ffd200"
+  },
+  "R": {
+   "color": "#ff3030"
+  }
+ },
+ "state": {
+  "flags": {
+   "floorplan": false,
+   "idScan": false,
+   "cameras": false,
+   "prisoner": false,
+   "lockdown": false,
+   "repohook": false,
+   "sergeantSeen": false,
+   "sergeantDown": false,
+   "arenaRed": false
+  },
+  "counters": {
+   "breakers": 0
+  }
+ },
+ "carry": [],
+ "carryCounts": false,
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "say": "moss_lockdown",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Get through the Security Checkpoint.",
+     "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "floorplan"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "floorplan"
+     },
+     "then": [
+      {
+       "msg": "FLOOR PLAN ALREADY DOWNLOADED"
+      }
+     ],
+     "else": [
+      {
+       "set": "floorplan",
+       "value": true
+      },
+      {
+       "floorplan": true
+      },
+      {
+       "sfx": "pickup"
+      },
+      {
+       "msg": "FLOOR PLAN DOWNLOADED"
+      },
+      {
+       "say": "floorplan",
+       "sub": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "idScan"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "set": "idScan",
+     "value": true
+    },
+    {
+     "sfx": "denied"
+    },
+    {
+     "msg": "ID SCAN: B. HAMMERSMITH. CONTRACTOR. NOT ON FILE. DETAIN."
+    },
+    {
+     "after": 1.5,
+     "do": [
+      {
+       "msg": "NO GUARDS ON DUTY TO DETAIN. ENTRY LOGGED."
+      }
+     ]
+    },
+    {
+     "after": 3,
+     "do": [
+      {
+       "say": "moss_scan",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "idScanAgain"
+   },
+   "do": [
+    {
+     "msg": "ENTRY ALREADY LOGGED."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "cameras"
+   },
+   "do": [
+    {
+     "set": "cameras",
+     "value": true
+    },
+    {
+     "sfx": "static"
+    },
+    {
+     "msg": "CAMERA 14, VENT JUNCTION: SOMETHING IN UNIFORM, ON ALL FOURS."
+    },
+    {
+     "after": 2.5,
+     "do": [
+      {
+       "say": "cameras",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "after": 6,
+     "do": [
+      {
+       "say": "moss_pruitt",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Three lockdown breakers: Lockdown Control, the Warden's Office, and the Armory past the vents."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "camerasAgain"
+   },
+   "do": [
+    {
+     "msg": "CAMERA 14: EMPTY NOW."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyB"
+   },
+   "do": [
+    {
+     "say": "blue",
+     "sub": 2
+    },
+    {
+     "objective": "Cell Block B is down the stairs from the checkpoint."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "cellblock"
+   },
+   "do": [
+    {
+     "ambush": "cellblock",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "vents"
+   },
+   "do": [
+    {
+     "ambush": "vents",
+     "delay": 2
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "armory"
+   },
+   "do": [
+    {
+     "ambush": "armory",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "prisoner"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "set": "prisoner",
+     "value": true
+    },
+    {
+     "sfx": "intercom"
+    },
+    {
+     "msg": "THROUGH THE GLASS, A PRISONER LEANS IN: \"GOT A SMOKE? NO? THEN WE'VE GOT NOTHING TO TALK ABOUT.\""
+    },
+    {
+     "after": 3.6,
+     "do": [
+      {
+       "msg": "THE CHAIR IS EMPTY. IT WAS EMPTY THE WHOLE TIME."
+      }
+     ]
+    },
+    {
+     "after": 6,
+     "do": [
+      {
+       "say": "prisoner",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyY"
+   },
+   "do": [
+    {
+     "say": "yellow",
+     "sub": 2
+    },
+    {
+     "objective": "The Evidence Lockers are through the cage in the Brig."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "repohook"
+   },
+   "do": [
+    {
+     "say": "hook",
+     "sub": 3
+    },
+    {
+     "after": 3.2,
+     "do": [
+      {
+       "say": "moss_hook",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breaker"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "add": "breakers",
+     "value": 1
+    },
+    {
+     "sfx": "breaker"
+    },
+    {
+     "if": {
+      "counter": "breakers",
+      "gte": 3
+     },
+     "then": [
+      {
+       "set": "lockdown",
+       "value": true
+      },
+      {
+       "msg": "LOCKDOWN LIFTED. RANGE DOOR RELEASED."
+      },
+      {
+       "sfx": "powerup"
+      },
+      {
+       "sfx": "klaxon"
+      },
+      {
+       "say": "lockdown_off",
+       "sub": 2.4
+      },
+      {
+       "after": 2.6,
+       "do": [
+        {
+         "say": "moss_range",
+         "sub": 4
+        }
+       ]
+      },
+      {
+       "objective": "The Firing Range is off Lockdown Control. Pruitt will be there."
+      },
+      {
+       "ambush": "lockdown",
+       "delay": 3
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "LOCKDOWN BREAKER THROWN: {breakers} OF 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorDenied",
+    "lock": "range"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "moss_rangeshut",
+     "sub": 3.4
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "range"
+   },
+   "once": true,
+   "do": [
+    {
+     "set": "arenaRed",
+     "value": true
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossSight"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "sergeant"
+   },
+   "do": [
+    {
+     "if": {
+      "not": {
+       "flag": "sergeantSeen"
+      }
+     },
+     "then": [
+      {
+       "set": "sergeantSeen",
+       "value": true
+      },
+      {
+       "music": 1
+      },
+      {
+       "msg": "A PARADE-GROUND VOICE: \"CONTRACTOR. YOU ARE OUT OF BOUNDS.\""
+      },
+      {
+       "after": 2.5,
+       "do": [
+        {
+         "say": "boss_sergeant",
+         "sub": 2.6
+        }
+       ]
+      },
+      {
+       "objective": "Put Sergeant Pruitt down."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "sergeant"
+   },
+   "do": [
+    {
+     "set": "sergeantDown",
+     "value": true
+    },
+    {
+     "music": 0.3
+    },
+    {
+     "set": "arenaRed",
+     "value": false
+    },
+    {
+     "say": "payoff_sergeant",
+     "sub": 2.4
+    },
+    {
+     "after": 2.6,
+     "do": [
+      {
+       "say": "moss_sergeantdown",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "The down line is past the range."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "downline"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "downline",
+     "sub": 3
+    },
+    {
+     "objective": "Break the glass and pull the departure lever."
+    },
+    {
+     "ambush": "downline",
+     "delay": 2
+    },
+    {
+     "after": 4,
+     "do": [
+      {
+       "say": "dispatch_memo",
+       "sub": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "cellblock": {
+   "zones": [
+    "cellblock"
+   ],
+   "spawns": [
+    "riot",
+    "husk",
+    "crawler"
+   ]
+  },
+  "vents": {
+   "zones": [
+    "vents"
+   ],
+   "spawns": [
+    "crawler",
+    "crawler",
+    "lurker"
+   ]
+  },
+  "armory": {
+   "zones": [
+    "armory"
+   ],
+   "spawns": [
+    "riot",
+    "riot",
+    "husk"
+   ]
+  },
+  "lockdown": {
+   "zones": [
+    "lockdown",
+    "evidence"
+   ],
+   "spawns": [
+    "riot",
+    "husk",
+    "spitter",
+    "riot"
+   ]
+  },
+  "downline": {
+   "zones": [
+    "downline"
+   ],
+   "spawns": [
+    "riot",
+    "husk",
+    "crawler"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "key": "B"
+   },
+   "to": {
+    "item": "keyB"
+   }
+  },
+  {
+   "until": {
+    "key": "Y"
+   },
+   "to": {
+    "item": "keyY"
+   }
+  },
+  {
+   "until": {
+    "flag": "repohook"
+   },
+   "to": {
+    "item": "repohook"
+   }
+  },
+  {
+   "until": {
+    "flag": "lockdown"
+   },
+   "to": {
+    "nearestUse": "breaker"
+   }
+  },
+  {
+   "until": {
+    "flag": "sergeantDown"
+   },
+   "to": {
+    "enemy": "sergeant"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "par": 1800,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.07",
+   "name": "Paid in Full: Deck 07",
+   "points": 10,
+   "desc": "Reach 100% on Deck 07.",
+   "earned": "Deck 07 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 7
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.dishonorable_discharge",
+   "name": "Dishonorable Discharge",
+   "points": 10,
+   "desc": "Beat the Sergeant.",
+   "earned": "Sergeant Pruitt, relieved of duty.",
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "sergeant"
+   }
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "BREAKER",
+   "#ff8c4a"
+  ],
+  [
+   "CAMERAS",
+   "#5ab0ff"
+  ],
+  [
+   "FLOOR PLAN",
+   "#5ff6ff"
+  ]
+ ],
+ "schematic": {
+  "hide": [
+   [
+    7,
+    6,
+    14,
+    12
+   ],
+   [
+    79,
+    6,
+    86,
+    12
+   ],
+   [
+    79,
+    34,
+    86,
+    40
+   ],
+   [
+    25,
+    48,
+    32,
+    54
+   ],
+   [
+    14,
+    8,
+    18,
+    10
+   ],
+   [
+    71,
+    8,
+    79,
+    10
+   ],
+   [
+    71,
+    36,
+    79,
+    38
+   ],
+   [
+    32,
+    50,
+    38,
+    52
+   ]
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "logs": [
+  {
+   "id": "pruitt_lockdown",
+   "order": 1,
+   "header": "LOG 01",
+   "speaker": "SGT. D. PRUITT",
+   "text": "This is Sergeant Pruitt. As of now this ship is in lockdown. Nobody moves between decks. Nobody opens a container. If you have a problem with that, bring it to me in person.",
+   "file": "logs/pruitt_lockdown.mp3",
+   "zone": "platform"
+  },
+  {
+   "id": "reyes_checkpoint",
+   "order": 2,
+   "header": "LOG 02",
+   "speaker": "CORPORAL T. REYES",
+   "text": "Checkpoint log. The scanner flagged three crew as not on file. They were on file yesterday. Sarge says stop asking the scanner questions it can't answer.",
+   "file": "logs/reyes_checkpoint.mp3",
+   "zone": "checkpoint"
+  },
+  {
+   "id": "moss_cameras",
+   "order": 3,
+   "header": "LOG 03",
+   "speaker": "MOSS",
+   "text": "If you're watching these tapes, skip to camera fourteen. Don't watch it at night. Don't watch it alone. I wish I hadn't.",
+   "file": "logs/moss_cameras.mp3",
+   "zone": "surveillance"
+  },
+  {
+   "id": "pruitt_vents",
+   "order": 4,
+   "header": "LOG 04",
+   "speaker": "SGT. D. PRUITT",
+   "text": "It's quiet in the ducts. It can't sing to me in here. I can hear it in the walls, but it's far away. I'm going to stay in here a while. I'm going to keep watch.",
+   "file": "logs/pruitt_vents.mp3",
+   "zone": "vents"
+  },
+  {
+   "id": "okoro_brig",
+   "order": 5,
+   "header": "LOG 05",
+   "speaker": "GUARD E. OKORO",
+   "text": "Prisoner count, brig. Eleven at oh-six-hundred. Eleven at noon. Fourteen at eighteen-hundred. The new ones won't say how they got in. They just smile and say it's warm.",
+   "file": "logs/okoro_brig.mp3",
+   "zone": "brig"
+  },
+  {
+   "id": "okoro_cells",
+   "order": 6,
+   "header": "LOG 06",
+   "speaker": "GUARD E. OKORO",
+   "text": "Somebody carved PRUITT WAS RIGHT in every bunk in Block B. I checked the cameras. Nobody went in. The carving's fresh.",
+   "file": "logs/okoro_cells.mp3",
+   "zone": "cellblock"
+  },
+  {
+   "id": "pruitt_interview",
+   "order": 7,
+   "header": "LOG 07",
+   "speaker": "SGT. D. PRUITT",
+   "text": "Interview with loader M. Ibarra. Subject states container nine called him by name. Subject states it promised him warmth. Subject asks to go back. Request denied.",
+   "file": "logs/pruitt_interview.mp3",
+   "zone": "interrogation"
+  },
+  {
+   "id": "okoro_armory",
+   "order": 8,
+   "header": "LOG 08",
+   "speaker": "GUARD E. OKORO",
+   "text": "Armory's empty. Sarge took every rifle into the vents. I asked what he needed them for. He said he wasn't sure yet, but he would be.",
+   "file": "logs/okoro_armory.mp3",
+   "zone": "armory"
+  },
+  {
+   "id": "reyes_evidence",
+   "order": 9,
+   "header": "LOG 09",
+   "speaker": "CORPORAL T. REYES",
+   "text": "Seized at the cargo yard: one repossession hook, contractor issue. The owner's on the manifest as Hammersmith, B. Not aboard. Not yet.",
+   "file": "logs/reyes_evidence.mp3",
+   "zone": "evidence"
+  },
+  {
+   "id": "pruitt_breakers",
+   "order": 10,
+   "header": "LOG 10",
+   "speaker": "SGT. D. PRUITT",
+   "text": "Three breakers, three rooms. Lockdown Control, the Warden's Office, the Armory. If you throw all three, you're letting it walk. Don't. Unless you're the one who's coming to end it.",
+   "file": "logs/pruitt_breakers.mp3",
+   "zone": "lockdown"
+  },
+  {
+   "id": "sable_security",
+   "order": 11,
+   "header": "LOG 11",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "Memo to Security. The lockdown is unauthorized and interferes with recovery. Sergeant Pruitt is relieved. Please return the ship to normal operations. Gorgon thanks you for your service.",
+   "file": "logs/sable_security.mp3",
+   "zone": "warden"
+  },
+  {
+   "id": "pruitt_range",
+   "order": 12,
+   "header": "LOG 12",
+   "speaker": "SGT. D. PRUITT",
+   "text": "(Heavy breathing. A whistle, then a calm drill-sergeant voice.) Range is hot. Range is always hot. Contractor, step up to the line.",
+   "file": "logs/pruitt_range.mp3",
+   "zone": "range"
+  }
+ ]
+}

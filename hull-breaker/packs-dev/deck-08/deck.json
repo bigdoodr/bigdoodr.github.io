@@ -1,0 +1,1251 @@
+{
+ "format": 1,
+ "id": "deck-08",
+ "deck": 8,
+ "title": "Hostile Takeover",
+ "place": "Executive Deck",
+ "ship": "BRIMSTONE MAIDEN",
+ "blurb": "Gorgon's liaison office, where the real contract is kept.",
+ "intro": {
+  "objective": "Find the real contract in Gorgon's records.\nThe Liaison's office is somewhere on this deck.",
+  "tips": [
+   "Managers call others to them. Take them out first.",
+   "Managers call others to them. Take them out first.",
+   "Managers rally the others. Drop them first.",
+   "Managers rally the others. Drop them first, and from range. Saves only happen at save stations.",
+   "Managers rally the others. Drop them first, and from range. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_3"
+ },
+ "outro": {
+  "heading": "DECK 08 OF 12 CLEARED",
+  "body": "Part Two is closed. Buck has the contract and the truth in it. Below the ship, the drill is still turning.",
+  "tease": "Deck 09: Deep Pockets. Mining Operations.",
+  "music": "braam_4",
+  "line": "core:deck_clear"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   },
+   "u": {
+    "tex": "bridge"
+   },
+   "q": {
+    "tex": "crew"
+   },
+   "n": {
+    "tex": "console"
+   },
+   "c": {
+    "tex": "pooltile"
+   },
+   "j": {
+    "tex": "shelf"
+   },
+   "J": {
+    "tex": "relay",
+    "use": "relay",
+    "light": [
+     0.5,
+     0.8,
+     1
+    ],
+    "map": "#5ab0ff",
+    "after": {
+     "tex": "relayon",
+     "map": "#40ff80"
+    }
+   },
+   "M": {
+    "tex": "screenM",
+    "use": "monitors",
+    "light": [
+     0.6,
+     0.8,
+     1
+    ],
+    "map": "#9ad8ff",
+    "after": {
+     "tex": "screenC",
+     "map": "#40ff80",
+     "use": "monitorsAgain"
+    }
+   },
+   "E": {
+    "tex": "term",
+    "use": "hrTerminal",
+    "light": [
+     0.8,
+     1,
+     0.6
+    ],
+    "map": "#b8ff4a",
+    "after": {
+     "tex": "term",
+     "map": "#40ff80",
+     "use": "hrAgain"
+    }
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "1": "B",
+   "2": "Y",
+   "3": "R",
+   "4": "visor",
+   "5": "galleryDown",
+   "6": "board"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "+": {
+    "item": "med"
+   },
+   "*": {
+    "item": "medbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "%": {
+    "item": "stim"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "<": {
+    "item": "keyB"
+   },
+   ">": {
+    "item": "keyY"
+   },
+   "^": {
+    "item": "keyR"
+   },
+   "K": {
+    "decor": "crate",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "table",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "bunk",
+    "solid": true,
+    "r": 0.42
+   },
+   "g": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "O": {
+    "barrel": true
+   },
+   "q": {
+    "enemy": "manager",
+    "min": 0
+   },
+   "Q": {
+    "enemy": "manager",
+    "min": 2
+   },
+   "2": {
+    "enemy": "manager",
+    "min": 3
+   },
+   "!": {
+    "enemy": "liaison",
+    "min": 0
+   },
+   "?": {
+    "item": "visor"
+   },
+   ";": {
+    "item": "contract"
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "B": {
+   "tex": "blue",
+   "needs": {
+    "key": "B"
+   },
+   "denied": "LOCKED. NEEDS THE BLUE KEYCARD.",
+   "map": "#3c78ff"
+  },
+  "Y": {
+   "tex": "yel",
+   "needs": {
+    "key": "Y"
+   },
+   "denied": "LOCKED. NEEDS THE YELLOW KEYCARD.",
+   "map": "#ffd200"
+  },
+  "R": {
+   "tex": "lock",
+   "needs": {
+    "key": "R"
+   },
+   "denied": "LOCKED. NEEDS THE RED KEYCARD.",
+   "map": "#ff3030"
+  },
+  "visor": {
+   "tex": "researchdoor",
+   "needs": {
+    "flag": "visor"
+   },
+   "denied": "RECORDS ARCHIVE. THE DOOR HAS NO HANDLE YOU CAN SEE.",
+   "map": "#b8a0ff"
+  },
+  "board": {
+   "tex": "masterdoor",
+   "needs": {
+    "all": [
+     {
+      "flag": "comms"
+     },
+     {
+      "flag": "contract"
+     }
+    ]
+   },
+   "denied": "BOARDROOM. IN SESSION. BRING THE CONTRACT, AND GET THE LINE TO DISPATCH UP.",
+   "map": "#ffd27a"
+  },
+  "galleryDown": {
+   "tex": "bulkhead",
+   "needs": {
+    "flag": "liaisonDown"
+   },
+   "denied": "OBSERVATION GALLERY. MEETING IN PROGRESS.",
+   "map": "#ff8c1a"
+  }
+ },
+ "keys": {
+  "B": {
+   "color": "#3c78ff"
+  },
+  "Y": {
+   "color": "#ffd200"
+  },
+  "R": {
+   "color": "#ff3030"
+  }
+ },
+ "state": {
+  "flags": {
+   "floorplan": false,
+   "visor": false,
+   "contract": false,
+   "comms": false,
+   "hrTerminal": false,
+   "monitors": false,
+   "liaisonSeen": false,
+   "liaisonDown": false,
+   "arenaRed": false
+  },
+  "counters": {
+   "relays": 0
+  }
+ },
+ "carry": [],
+ "carryCounts": false,
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "say": "moss_exec",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Find Sable's office. The lobby is ahead.",
+     "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "floorplan"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "floorplan"
+     },
+     "then": [
+      {
+       "msg": "FLOOR PLAN ALREADY DOWNLOADED"
+      }
+     ],
+     "else": [
+      {
+       "set": "floorplan",
+       "value": true
+      },
+      {
+       "floorplan": true
+      },
+      {
+       "sfx": "pickup"
+      },
+      {
+       "msg": "FLOOR PLAN DOWNLOADED"
+      },
+      {
+       "say": "floorplan",
+       "sub": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "lobby"
+   },
+   "once": true,
+   "do": [
+    {
+     "after": 1,
+     "do": [
+      {
+       "say": "moss_lobby",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "objective": "The Liaison Suite needs a blue card. Try the offices below the platform."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "hrTerminal"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "set": "hrTerminal",
+     "value": true
+    },
+    {
+     "sfx": "beep"
+    },
+    {
+     "msg": "HR RECORD: B. HAMMERSMITH. STATUS: INDEPENDENT CONTRACTOR. BENEFITS: NONE. NEXT OF KIN: N/A."
+    },
+    {
+     "after": 2.4,
+     "do": [
+      {
+       "say": "hr",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "hrAgain"
+   },
+   "do": [
+    {
+     "msg": "YOUR FILE IS UNCHANGED."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "cubicles"
+   },
+   "do": [
+    {
+     "ambush": "cubicles",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyB"
+   },
+   "do": [
+    {
+     "say": "blue",
+     "sub": 2
+    },
+    {
+     "objective": "The Liaison Suite is down the stairs from the lobby."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "visor"
+   },
+   "do": [
+    {
+     "say": "visor",
+     "sub": 3
+    },
+    {
+     "after": 3.2,
+     "do": [
+      {
+       "say": "moss_visor",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "objective": "The Records Archive is below the suite."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorDenied",
+    "lock": "visor"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "moss_archive",
+     "sub": 3
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "contract"
+   },
+   "do": [
+    {
+     "say": "contract",
+     "sub": 3.4
+    },
+    {
+     "after": 3.6,
+     "do": [
+      {
+       "say": "moss_contract",
+       "sub": 6
+      }
+     ]
+    },
+    {
+     "achieve": "hb.fine_print"
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyY"
+   },
+   "do": [
+    {
+     "say": "yellow",
+     "sub": 2
+    },
+    {
+     "objective": "The Wellness Spa is off the lobby. The comms are past it."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "spa"
+   },
+   "do": [
+    {
+     "ambush": "spa",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "archive"
+   },
+   "do": [
+    {
+     "ambush": "archive",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "relay"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "add": "relays",
+     "value": 1
+    },
+    {
+     "sfx": "breaker"
+    },
+    {
+     "if": {
+      "counter": "relays",
+      "gte": 3
+     },
+     "then": [
+      {
+       "set": "comms",
+       "value": true
+      },
+      {
+       "msg": "COMMS RESTORED. ONE INCOMING MESSAGE."
+      },
+      {
+       "sfx": "intercom"
+      },
+      {
+       "after": 1.4,
+       "do": [
+        {
+         "say": "dispatch_comms",
+         "sub": 6
+        }
+       ]
+      },
+      {
+       "after": 8,
+       "do": [
+        {
+         "say": "comms_on",
+         "sub": 3
+        }
+       ]
+      },
+      {
+       "objective": "The Boardroom is down the stairs from the Comms Array."
+      },
+      {
+       "ambush": "comms",
+       "delay": 3
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "COMMS RELAY ONLINE: {relays} OF 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorDenied",
+    "lock": "board"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "moss_board",
+     "sub": 4
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "boardroom"
+   },
+   "once": true,
+   "do": [
+    {
+     "set": "arenaRed",
+     "value": true
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossSight"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "liaison"
+   },
+   "do": [
+    {
+     "if": {
+      "not": {
+       "flag": "liaisonSeen"
+      }
+     },
+     "then": [
+      {
+       "set": "liaisonSeen",
+       "value": true
+      },
+      {
+       "music": 1
+      },
+      {
+       "msg": "A SMOOTH VOICE: \"MR. HAMMERSMITH. THANK YOU FOR COMING IN. PLEASE, SIT.\""
+      },
+      {
+       "after": 2.5,
+       "do": [
+        {
+         "say": "boss_liaison",
+         "sub": 2.6
+        }
+       ]
+      },
+      {
+       "objective": "Put the Liaison down."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "liaison"
+   },
+   "do": [
+    {
+     "set": "liaisonDown",
+     "value": true
+    },
+    {
+     "music": 0.3
+    },
+    {
+     "set": "arenaRed",
+     "value": false
+    },
+    {
+     "say": "payoff_liaison",
+     "sub": 2.4
+    },
+    {
+     "after": 2.6,
+     "do": [
+      {
+       "say": "moss_liaisondown",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "objective": "The Observation Gallery is past the boardroom. So is the down line."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "monitors"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "set": "monitors",
+     "value": true
+    },
+    {
+     "sfx": "static"
+    },
+    {
+     "msg": "EVERY MONITOR SHOWS THE SAME THING: THE DRILL SHAFT, AND SOMETHING SINGING AT THE BOTTOM OF IT."
+    },
+    {
+     "after": 3,
+     "do": [
+      {
+       "say": "monitors",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "after": 6.4,
+     "do": [
+      {
+       "say": "moss_monitors",
+       "sub": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "monitorsAgain"
+   },
+   "do": [
+    {
+     "msg": "THE SINGING IS LOUDER WITH THE SOUND OFF."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "downline"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "downline",
+     "sub": 3
+    },
+    {
+     "objective": "Break the glass and pull the departure lever."
+    },
+    {
+     "ambush": "downline",
+     "delay": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "cubicles": {
+   "zones": [
+    "cubicles"
+   ],
+   "spawns": [
+    "manager",
+    "husk",
+    "husk"
+   ]
+  },
+  "spa": {
+   "zones": [
+    "spa"
+   ],
+   "spawns": [
+    "manager",
+    "bloater",
+    "husk"
+   ]
+  },
+  "archive": {
+   "zones": [
+    "archive"
+   ],
+   "spawns": [
+    "lurker",
+    "manager",
+    "crawler"
+   ]
+  },
+  "comms": {
+   "zones": [
+    "comms",
+    "spa"
+   ],
+   "spawns": [
+    "manager",
+    "husk",
+    "spitter",
+    "manager"
+   ]
+  },
+  "downline": {
+   "zones": [
+    "downline",
+    "gallery"
+   ],
+   "spawns": [
+    "manager",
+    "husk",
+    "crawler"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "key": "B"
+   },
+   "to": {
+    "item": "keyB"
+   }
+  },
+  {
+   "until": {
+    "flag": "visor"
+   },
+   "to": {
+    "item": "visor"
+   }
+  },
+  {
+   "until": {
+    "flag": "contract"
+   },
+   "to": {
+    "item": "contract"
+   }
+  },
+  {
+   "until": {
+    "key": "Y"
+   },
+   "to": {
+    "item": "keyY"
+   }
+  },
+  {
+   "until": {
+    "flag": "comms"
+   },
+   "to": {
+    "nearestUse": "relay"
+   }
+  },
+  {
+   "until": {
+    "flag": "liaisonDown"
+   },
+   "to": {
+    "enemy": "liaison"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "par": 1800,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.08",
+   "name": "Paid in Full: Deck 08",
+   "points": 10,
+   "desc": "Reach 100% on Deck 08.",
+   "earned": "Deck 08 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 8
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.fine_print",
+   "name": "Fine Print",
+   "points": 10,
+   "desc": "Find the real contract in the Records Archive.",
+   "earned": "Read it. Wish you hadn't.",
+   "rule": true
+  },
+  {
+   "id": "hb.severance_package",
+   "name": "Severance Package",
+   "points": 10,
+   "desc": "Beat the Liaison.",
+   "earned": "Corwin Sable, let go.",
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "liaison"
+   }
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "RELAY",
+   "#5ab0ff"
+  ],
+  [
+   "MONITORS",
+   "#9ad8ff"
+  ],
+  [
+   "FLOOR PLAN",
+   "#5ff6ff"
+  ]
+ ],
+ "schematic": {
+  "hide": [
+   [
+    7,
+    6,
+    14,
+    12
+   ],
+   [
+    79,
+    6,
+    86,
+    12
+   ],
+   [
+    7,
+    34,
+    14,
+    40
+   ],
+   [
+    79,
+    34,
+    86,
+    40
+   ],
+   [
+    14,
+    8,
+    18,
+    10
+   ],
+   [
+    72,
+    8,
+    79,
+    10
+   ],
+   [
+    9,
+    28,
+    11,
+    34
+   ],
+   [
+    73,
+    36,
+    79,
+    38
+   ]
+  ]
+ }
+}

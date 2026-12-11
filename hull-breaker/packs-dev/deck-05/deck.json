@@ -1,0 +1,1410 @@
+{
+ "format": 1,
+ "id": "deck-05",
+ "deck": 5,
+ "title": "Cold Storage",
+ "place": "Cryo Vaults",
+ "ship": "BRIMSTONE MAIDEN",
+ "blurb": "Twenty-eight hundred relief miners were sleeping here. Were.",
+ "intro": {
+  "objective": "Restore the vault coolant before the pods thaw.\nFind out what container nine is.",
+  "tips": [
+   "Thaws are pods that already failed. They are fast and they break easily.",
+   "Thaws are pods that already failed. They are fast and they break easily.",
+   "Thaws are fast and fragile. The sleepers in the pods are not targets.",
+   "Thaws come in packs. Keep your back to a wall. Saves only happen at save stations.",
+   "Thaws come in packs. Keep your back to a wall. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_2_5"
+ },
+ "outro": {
+  "heading": "DECK 05 OF 12 CLEARED",
+  "body": "The vaults hold their cold. Buck rides down toward Engineering, where the lights have never gone off.",
+  "tease": "Deck 06: Overtime. Engineering Core.",
+  "music": "braam_4",
+  "line": "core:deck_clear"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   },
+   "k": {
+    "tex": "locker"
+   },
+   "n": {
+    "tex": "console"
+   },
+   "o": {
+    "tex": "cargo"
+   },
+   "y": {
+    "tex": "cargo2"
+   },
+   "c": {
+    "tex": "clinic"
+   },
+   "P": {
+    "tex": "labglass",
+    "use": "rheePod",
+    "light": [
+     0.6,
+     0.9,
+     1.2
+    ],
+    "map": "#9ad8ff",
+    "after": {
+     "tex": "hatchopen",
+     "map": "#40ff80"
+    }
+   },
+   "V": {
+    "tex": "valve",
+    "use": "valve",
+    "light": [
+     0.4,
+     0.7,
+     1
+    ],
+    "map": "#4aa8ff",
+    "after": {
+     "tex": "valveopen",
+     "map": "#40ff80"
+    }
+   },
+   "E": {
+    "tex": "term",
+    "use": "bloodTest",
+    "light": [
+     0.8,
+     1,
+     0.6
+    ],
+    "map": "#b8ff4a",
+    "after": {
+     "tex": "term",
+     "map": "#40ff80",
+     "use": "bloodTestAgain"
+    }
+   },
+   "C": {
+    "tex": "labglass",
+    "use": "catPod",
+    "light": [
+     0.6,
+     0.9,
+     1.2
+    ],
+    "map": "#9ad8ff",
+    "after": {
+     "tex": "labglass",
+     "map": "#40ff80",
+     "use": "catAgain"
+    }
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "1": "B",
+   "2": "Y",
+   "3": "R",
+   "4": "coolant",
+   "5": "cradle",
+   "6": "downLine"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "+": {
+    "item": "med"
+   },
+   "*": {
+    "item": "medbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "%": {
+    "item": "stim"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "<": {
+    "item": "keyB"
+   },
+   ">": {
+    "item": "keyY"
+   },
+   "^": {
+    "item": "keyR"
+   },
+   "K": {
+    "decor": "crate",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "table",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "bunk",
+    "solid": true,
+    "r": 0.42
+   },
+   "g": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "O": {
+    "barrel": true
+   },
+   "q": {
+    "enemy": "thaw",
+    "min": 0
+   },
+   "Q": {
+    "enemy": "thaw",
+    "min": 2
+   },
+   "2": {
+    "enemy": "thaw",
+    "min": 3
+   },
+   "!": {
+    "enemy": "nine",
+    "min": 0
+   },
+   "?": {
+    "item": "cryolance"
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "B": {
+   "tex": "blue",
+   "needs": {
+    "key": "B"
+   },
+   "denied": "LOCKED. NEEDS THE BLUE KEYCARD.",
+   "map": "#3c78ff"
+  },
+  "Y": {
+   "tex": "yel",
+   "needs": {
+    "key": "Y"
+   },
+   "denied": "LOCKED. NEEDS THE YELLOW KEYCARD.",
+   "map": "#ffd200"
+  },
+  "R": {
+   "tex": "lock",
+   "needs": {
+    "key": "R"
+   },
+   "denied": "LOCKED. NEEDS THE RED KEYCARD.",
+   "map": "#ff3030"
+  },
+  "coolant": {
+   "tex": "pwr",
+   "needs": {
+    "flag": "coolant"
+   },
+   "denied": "MAGLOCK OFFLINE. IT RUNS ON THE COOLANT CIRCUIT.",
+   "map": "#4aa8ff"
+  },
+  "cradle": {
+   "tex": "bulkhead",
+   "needs": {
+    "flag": "nineDown"
+   },
+   "denied": "CRADLE BAY. SEALED FROM INSIDE THE YARD.",
+   "map": "#ff4030"
+  },
+  "downLine": {
+   "tex": "pwr",
+   "needs": {
+    "flag": "nineDown"
+   },
+   "denied": "DOWN LINE. HELD WHILE THE YARD ALARM IS UP.",
+   "map": "#ff8c1a"
+  }
+ },
+ "keys": {
+  "B": {
+   "color": "#3c78ff"
+  },
+  "Y": {
+   "color": "#ffd200"
+  },
+  "R": {
+   "color": "#ff3030"
+  }
+ },
+ "state": {
+  "flags": {
+   "floorplan": false,
+   "coolant": false,
+   "manifest": false,
+   "cryolance": false,
+   "nineSeen": false,
+   "nineDown": false,
+   "rheeRescued": false,
+   "cat": false,
+   "bloodTest": false,
+   "arenaRed": false
+  },
+  "counters": {
+   "valves": 0
+  }
+ },
+ "carryIn": [
+  "rheeRescued"
+ ],
+ "carry": [
+  "rheeRescued"
+ ],
+ "carryCounts": false,
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "say": "moss_arrive",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Vault Control is south of the platform. Find out why the vaults are warming up.",
+     "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "floorplan"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "floorplan"
+     },
+     "then": [
+      {
+       "msg": "FLOOR PLAN ALREADY DOWNLOADED"
+      }
+     ],
+     "else": [
+      {
+       "set": "floorplan",
+       "value": true
+      },
+      {
+       "floorplan": true
+      },
+      {
+       "sfx": "pickup"
+      },
+      {
+       "msg": "FLOOR PLAN DOWNLOADED"
+      },
+      {
+       "say": "floorplan",
+       "sub": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "control"
+   },
+   "once": true,
+   "do": [
+    {
+     "after": 1,
+     "do": [
+      {
+       "say": "moss_coolant",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "The coolant plant is past Pod Row D. Row C needs a blue card: try the techs in Row B."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "rowA"
+   },
+   "do": [
+    {
+     "ambush": "rowA",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "rowC"
+   },
+   "do": [
+    {
+     "ambush": "rowC",
+     "delay": 4
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "thaw"
+   },
+   "do": [
+    {
+     "ambush": "thaw",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyB"
+   },
+   "do": [
+    {
+     "say": "blue",
+     "sub": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "cryolance"
+   },
+   "do": [
+    {
+     "say": "lance",
+     "sub": 3
+    },
+    {
+     "after": 3.2,
+     "do": [
+      {
+       "say": "moss_lance",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "coolant"
+   },
+   "once": true,
+   "do": [
+    {
+     "objective": "Open all three coolant valves."
+    },
+    {
+     "after": 1,
+     "do": [
+      {
+       "say": "moss_valves",
+       "sub": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "valve"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "add": "valves",
+     "value": 1
+    },
+    {
+     "sfx": "breaker"
+    },
+    {
+     "if": {
+      "counter": "valves",
+      "gte": 3
+     },
+     "then": [
+      {
+       "set": "coolant",
+       "value": true
+      },
+      {
+       "msg": "COOLANT RESTORED"
+      },
+      {
+       "sfx": "powerup"
+      },
+      {
+       "say": "coolant_on",
+       "sub": 2.4
+      },
+      {
+       "after": 2.6,
+       "do": [
+        {
+         "say": "moss_coolant_on",
+         "sub": 4
+        }
+       ]
+      },
+      {
+       "objective": "The Manifest Office maglock is live. It is off Pod Row B."
+      },
+      {
+       "ambush": "coolant",
+       "delay": 3
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "COOLANT VALVE OPEN: {valves} OF 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorDenied",
+    "lock": "coolant"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "moss_maglock",
+     "sub": 3
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "log"
+   },
+   "if": {
+    "field": "log",
+    "eq": "manifest_nine"
+   },
+   "do": [
+    {
+     "set": "manifest",
+     "value": true
+    },
+    {
+     "after": 0.5,
+     "do": [
+      {
+       "say": "manifest",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "after": 4,
+     "do": [
+      {
+       "say": "moss_manifest",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Take the yellow card. The Container Yard gate is off Pod Row D."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyY"
+   },
+   "do": [
+    {
+     "say": "yellow",
+     "sub": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "yard"
+   },
+   "once": true,
+   "do": [
+    {
+     "objective": "Something is loose in the yard."
+    },
+    {
+     "set": "arenaRed",
+     "value": true
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "rheePod"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "hatch"
+    },
+    {
+     "set": "rheeRescued",
+     "value": true
+    },
+    {
+     "achieve": "hb.thawed_relations"
+    },
+    {
+     "msg": "RHEE: \"You're not Pruitt. Good. Pruitt's not Pruitt anymore either.\""
+    },
+    {
+     "after": 3.5,
+     "do": [
+      {
+       "msg": "RHEE: \"Red card. My lockers go straight through to the yard. Don't open nine.\""
+      }
+     ]
+    },
+    {
+     "after": 3.6,
+     "do": [
+      {
+       "drop": "keyR",
+       "cell": [
+        22,
+        37
+       ]
+      }
+     ]
+    },
+    {
+     "after": 7.5,
+     "do": [
+      {
+       "say": "rhee_woken",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "after": 11,
+     "do": [
+      {
+       "say": "moss_rhee",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyR"
+   },
+   "do": [
+    {
+     "say": "red",
+     "sub": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossSight"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "nine"
+   },
+   "do": [
+    {
+     "if": {
+      "not": {
+       "flag": "nineSeen"
+      }
+     },
+     "then": [
+      {
+       "set": "nineSeen",
+       "value": true
+      },
+      {
+       "music": 1
+      },
+      {
+       "msg": "IT TALKS IN A LOADER'S VOICE: \"OPEN THE DOOR, IBARRA.\""
+      },
+      {
+       "after": 2.5,
+       "do": [
+        {
+         "say": "boss_nine",
+         "sub": 2.6
+        }
+       ]
+      },
+      {
+       "objective": "Put container nine down."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "nine"
+   },
+   "do": [
+    {
+     "set": "nineDown",
+     "value": true
+    },
+    {
+     "music": 0.3
+    },
+    {
+     "set": "arenaRed",
+     "value": false
+    },
+    {
+     "say": "payoff_nine",
+     "sub": 2.4
+    },
+    {
+     "after": 2.6,
+     "do": [
+      {
+       "msg": "A CHORUS, VERY FAINT: \"IT IS WARM. IT IS KIND.\""
+      }
+     ]
+    },
+    {
+     "after": 5,
+     "do": [
+      {
+       "say": "moss_ninedown",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "objective": "The down line is up the stairs from the Manifest Office."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "cradle"
+   },
+   "once": true,
+   "do": [
+    {
+     "after": 0.5,
+     "do": [
+      {
+       "say": "cradle",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "bloodTest"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "set": "bloodTest",
+     "value": true
+    },
+    {
+     "sfx": "beep"
+    },
+    {
+     "msg": "SAMPLE 1: CLEAN.  SAMPLE 2: CLEAN.  SAMPLE 3: CLEAN."
+    },
+    {
+     "after": 2,
+     "do": [
+      {
+       "msg": "SAMPLE 4: THE DISH IS EMPTY. THE LID IS OPEN."
+      }
+     ]
+    },
+    {
+     "after": 4.4,
+     "do": [
+      {
+       "say": "bloodtest",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "bloodTestAgain"
+   },
+   "do": [
+    {
+     "msg": "NO SAMPLES LEFT TO TEST."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "catPod"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "set": "cat",
+     "value": true
+    },
+    {
+     "msg": "POD 00: ONE CAT. VITALS GOOD. TAG SAYS \"BOSS.\""
+    },
+    {
+     "after": 1.2,
+     "do": [
+      {
+       "say": "cat",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "after": 4.6,
+     "do": [
+      {
+       "say": "moss_cat",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "achieve": "hb.cat_person"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "catAgain"
+   },
+   "do": [
+    {
+     "msg": "STILL ASLEEP. STILL PURRING."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "downline"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "downline",
+     "sub": 3
+    },
+    {
+     "objective": "Break the glass and pull the departure lever."
+    },
+    {
+     "ambush": "downline",
+     "delay": 2
+    },
+    {
+     "if": {
+      "flag": "rheeRescued"
+     },
+     "then": [
+      {
+       "after": 4,
+       "do": [
+        {
+         "say": "dispatch_rhee",
+         "sub": 6
+        }
+       ]
+      }
+     ],
+     "else": [
+      {
+       "after": 4,
+       "do": [
+        {
+         "say": "dispatch_norhee",
+         "sub": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "rowA": {
+   "zones": [
+    "rowA"
+   ],
+   "spawns": [
+    "thaw",
+    "thaw",
+    "crawler"
+   ]
+  },
+  "rowC": {
+   "zones": [
+    "rowC"
+   ],
+   "spawns": [
+    "thaw",
+    "husk",
+    "thaw"
+   ]
+  },
+  "thaw": {
+   "zones": [
+    "thaw"
+   ],
+   "spawns": [
+    "thaw",
+    "thaw",
+    "husk",
+    "crawler"
+   ]
+  },
+  "coolant": {
+   "zones": [
+    "coolant",
+    "rowD"
+   ],
+   "spawns": [
+    "thaw",
+    "thaw",
+    "husk",
+    "spitter",
+    "thaw"
+   ]
+  },
+  "downline": {
+   "zones": [
+    "downline"
+   ],
+   "spawns": [
+    "thaw",
+    "husk",
+    "crawler"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "key": "B"
+   },
+   "to": {
+    "item": "keyB"
+   }
+  },
+  {
+   "until": {
+    "flag": "coolant"
+   },
+   "to": {
+    "nearestUse": "valve"
+   }
+  },
+  {
+   "until": {
+    "flag": "manifest"
+   },
+   "to": {
+    "nearestLog": [
+     "manifest_nine"
+    ]
+   }
+  },
+  {
+   "until": {
+    "key": "Y"
+   },
+   "to": {
+    "item": "keyY"
+   }
+  },
+  {
+   "until": {
+    "flag": "nineDown"
+   },
+   "to": {
+    "enemy": "nine"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "par": 1800,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.05",
+   "name": "Paid in Full: Deck 05",
+   "points": 10,
+   "desc": "Reach 100% on Deck 05.",
+   "earned": "Deck 05 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 5
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.thawed_relations",
+   "name": "Thawed Relations",
+   "points": 10,
+   "desc": "Wake Rhee in Pod Row C.",
+   "earned": "Off the manifest, still on the ship.",
+   "rule": true
+  },
+  {
+   "id": "hb.cat_person",
+   "name": "Cat Person",
+   "points": 5,
+   "hidden": true,
+   "desc": "Find the cat in the cryo pod.",
+   "earned": "Let sleeping cats lie.",
+   "rule": true
+  },
+  {
+   "id": "hb.container_nine",
+   "name": "Do Not Open",
+   "points": 10,
+   "desc": "Put container nine down.",
+   "earned": "Container nine, closed.",
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "nine"
+   }
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "COOLANT",
+   "#4aa8ff"
+  ],
+  [
+   "RHEE",
+   "#9ad8ff"
+  ],
+  [
+   "FLOOR PLAN",
+   "#5ff6ff"
+  ]
+ ],
+ "schematic": {
+  "hide": [
+   [
+    7,
+    6,
+    14,
+    11
+   ],
+   [
+    79,
+    20,
+    86,
+    26
+   ],
+   [
+    79,
+    34,
+    86,
+    40
+   ],
+   [
+    7,
+    48,
+    14,
+    54
+   ],
+   [
+    9,
+    11,
+    11,
+    18
+   ],
+   [
+    71,
+    22,
+    79,
+    24
+   ],
+   [
+    72,
+    36,
+    79,
+    38
+   ],
+   [
+    9,
+    42,
+    11,
+    48
+   ]
+  ]
+ }
+}

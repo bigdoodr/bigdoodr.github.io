@@ -1,0 +1,107 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "Security. Everybody's under arrest. Nobody's left to do the arresting.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Gorgon's plan calls the brig a wellness suite.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "cameras",
+   "text": "Pruitt. Or what's wearing his uniform.",
+   "file": "voice/cameras.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue card. Cell block.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "prisoner",
+   "text": "Don't smoke. Never been so glad.",
+   "file": "voice/prisoner.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow. Evidence lockers.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "hook",
+   "text": "Repo hook. Now we're talking my language.",
+   "file": "voice/hook.mp3"
+  },
+  {
+   "id": "lockdown_off",
+   "text": "Lockdown's lifted. Somebody's gonna be mad.",
+   "file": "voice/lockdown_off.mp3"
+  },
+  {
+   "id": "boss_sergeant",
+   "text": "I'm not on your roster, Sarge.",
+   "file": "voice/boss_sergeant.mp3"
+  },
+  {
+   "id": "payoff_sergeant",
+   "text": "At ease.",
+   "file": "voice/payoff_sergeant.mp3"
+  },
+  {
+   "id": "downline",
+   "text": "Up to the executives. Finally, people I can bill.",
+   "file": "voice/downline.mp3"
+  },
+  {
+   "id": "moss_lockdown",
+   "text": "Pruitt locked the whole deck down when nine got loose. Then he went into the vents. He never came out.",
+   "file": "voice/moss_lockdown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_scan",
+   "text": "Contractor. Not on file. That's the funniest thing I've heard in a month.",
+   "file": "voice/moss_scan.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_pruitt",
+   "text": "That's him. He's been in the ducts for weeks. Three lockdown breakers lift his seal. Don't go near the vents if you can help it.",
+   "file": "voice/moss_pruitt.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_hook",
+   "text": "A repo hook. Of course Gorgon kept one in evidence. Pruitt's range is sealed till the lockdown's off.",
+   "file": "voice/moss_hook.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_range",
+   "text": "Range door's open. He's waiting there, Buck. He always liked the range.",
+   "file": "voice/moss_range.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_rangeshut",
+   "text": "Range stays sealed till the lockdown's lifted. And you'll want something with reach in there.",
+   "file": "voice/moss_rangeshut.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_sergeantdown",
+   "text": "He kept us safe for a long time. Longer than anybody. Down line's past the range.",
+   "file": "voice/moss_sergeantdown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "dispatch_memo",
+   "text": "Agent Hammersmith. Damage to company security assets will be itemized. Proceed to the Executive Deck.",
+   "file": "voice/dispatch_memo.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}

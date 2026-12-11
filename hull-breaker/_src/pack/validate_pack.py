@@ -212,7 +212,7 @@ def run_rules(pid, deck, level, start, diff=2):
     leg = deck['legend']; W, H, G, O = level['w'], level['h'], level['geo'], level['obj']
     floor, doorch, locks = leg['floor'], leg['doors'], deck['locks']
     S = {'flags': dict(deck['state']['flags']), 'counters': dict(deck['state']['counters']), 'keys': set(), 'visited': set(),
-         'tiles': {}, 'won': False, 'unlocked': set(), 'taken': set(), 'fired': set()}
+         'tiles': {}, 'won': False, 'unlocked': set(), 'taken': set(), 'fired': set(), 'dropped': []}
     for f in ENGINE_FLAGS: S['flags'].setdefault(f, False)
     order = []
     logat = {(p['x'], p['y']): p['log'] for p in level['logs']}
@@ -249,6 +249,7 @@ def run_rules(pid, deck, level, start, diff=2):
                 if S['flags'].get(a['set']) != a['value']: S['flags'][a['set']] = a['value']; changed = True; order.append(f'{a["set"]}={a["value"]}')
             elif 'add' in a: S['counters'][a['add']] += a['value']; changed = True
             elif 'setTile' in a and cell: S['tiles'][cell] = 'after'; changed = True
+            elif 'drop' in a: S['dropped'].append(a['drop']); changed = True   # engine 1.8: picked up on the next pass (it lands next to the player)
             elif 'win' in a: S['won'] = True; changed = True; order.append('WIN')
             elif 'depart' in a and not S['won']: S['won'] = True; changed = True; order.append('DEPART')  # the player may leave now
         return changed
@@ -286,6 +287,11 @@ def run_rules(pid, deck, level, start, diff=2):
     fire('start')
     for _ in range(200):
         seen = reach(); progressed = False
+        while S['dropped']:
+            d = S['dropped'].pop(0); it = CORE['tuning']['items'][d]; order.append('rule drops ' + d)
+            if 'key' in it: S['keys'].add(it['key']); order.append('key ' + it['key'])
+            if 'flag' in it and not S['flags'].get(it['flag']): S['flags'][it['flag']] = True; order.append(f'{it["flag"]}=True')
+            fire('pickup', item=d); progressed = True
         for (x, y) in sorted(seen):
             z = zone_of(level, x, y)
             if z and z not in S['visited']: S['visited'].add(z); fire('enterZone', zone=z); progressed = True
@@ -293,6 +299,7 @@ def run_rules(pid, deck, level, start, diff=2):
             if 'item' in od and (x, y) not in S['taken']:
                 S['taken'].add((x, y)); it = CORE['tuning']['items'][od['item']]
                 if 'key' in it: S['keys'].add(it['key']); order.append('key ' + it['key'])
+                if 'flag' in it and not S['flags'].get(it['flag']): S['flags'][it['flag']] = True; order.append(f'{it["flag"]}=True')   # engine 1.8
                 fire('pickup', fields={'log': logat.get((x, y))} if od['item'] == 'log' else None, item=od['item']); progressed = True
             c = 'enemy' in od and od['min'] <= diff and CORE['tuning']['enemies'][od['enemy']].get('carries')   # engine 1.8
             if c and (x, y) not in S['taken']:

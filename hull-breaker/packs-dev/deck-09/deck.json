@@ -1,0 +1,990 @@
+{
+ "format": 1,
+ "id": "deck-09",
+ "deck": 9,
+ "title": "Deep Pockets",
+ "place": "Mining Operations",
+ "ship": "BRIMSTONE MAIDEN",
+ "blurb": "The drill platform and the tunnels it cut into Ruin.",
+ "intro": {
+  "objective": "Restart the drill and cut down to whatever is nesting under the flats.\nThen take the drill-head lift down.",
+  "tips": [
+   "Burrowers come up out of the floor. Keep moving.",
+   "Burrowers come up out of the floor. Keep moving.",
+   "Burrowers come up from below. Keep moving and watch the dirt.",
+   "Burrowers hunt by sound. Walk when you can. Saves only happen at save stations.",
+   "Burrowers hunt by sound. Walk when you can. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_3"
+ },
+ "outro": {
+  "heading": "DECK 09 OF 12 CLEARED",
+  "body": "The drill head drops. Below the mine the rock turns soft and warm, and the ship begins to change around Buck.",
+  "tease": "Deck 10: Gut Check. The Biomass Decks.",
+  "music": "braam_4",
+  "line": "core:deck_clear"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   },
+   "x": {
+    "tex": "caverock"
+   },
+   "q": {
+    "tex": "crew"
+   },
+   "n": {
+    "tex": "console"
+   },
+   "c": {
+    "tex": "clinic"
+   },
+   "V": {
+    "tex": "valve",
+    "use": "bore",
+    "light": [
+     1,
+     0.6,
+     0.3
+    ],
+    "map": "#ffb060",
+    "after": {
+     "tex": "valveopen",
+     "map": "#40ff80"
+    }
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "1": "B",
+   "2": "Y",
+   "3": "R",
+   "4": "bore",
+   "5": "nestDown"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "+": {
+    "item": "med"
+   },
+   "*": {
+    "item": "medbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "%": {
+    "item": "stim"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "<": {
+    "item": "keyB"
+   },
+   ">": {
+    "item": "keyY"
+   },
+   "^": {
+    "item": "keyR"
+   },
+   "K": {
+    "decor": "crate",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "table",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "bunk",
+    "solid": true,
+    "r": 0.42
+   },
+   "g": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "O": {
+    "barrel": true
+   },
+   "q": {
+    "enemy": "burrower",
+    "min": 0
+   },
+   "Q": {
+    "enemy": "burrower",
+    "min": 2
+   },
+   "2": {
+    "enemy": "burrower",
+    "min": 3
+   },
+   "!": {
+    "enemy": "matriarch",
+    "min": 0
+   },
+   "?": {
+    "item": "mininglaser"
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "B": {
+   "tex": "blue",
+   "needs": {
+    "key": "B"
+   },
+   "denied": "LOCKED. NEEDS THE BLUE KEYCARD.",
+   "map": "#3c78ff"
+  },
+  "Y": {
+   "tex": "yel",
+   "needs": {
+    "key": "Y"
+   },
+   "denied": "LOCKED. NEEDS THE YELLOW KEYCARD.",
+   "map": "#ffd200"
+  },
+  "R": {
+   "tex": "lock",
+   "needs": {
+    "key": "R"
+   },
+   "denied": "LOCKED. NEEDS THE RED KEYCARD.",
+   "map": "#ff3030"
+  },
+  "bore": {
+   "tex": "hatch",
+   "needs": {
+    "flag": "drill"
+   },
+   "denied": "SOLID ROCK. THE DRILL HAS TO CUT THROUGH FIRST.",
+   "map": "#ffb060"
+  },
+  "nestDown": {
+   "tex": "bulkhead",
+   "needs": {
+    "flag": "matriarchDown"
+   },
+   "denied": "LIFT CAGE. SOMETHING IS HOLDING IT SHUT.",
+   "map": "#ff8c1a"
+  }
+ },
+ "keys": {
+  "B": {
+   "color": "#3c78ff"
+  },
+  "Y": {
+   "color": "#ffd200"
+  },
+  "R": {
+   "color": "#ff3030"
+  }
+ },
+ "state": {
+  "flags": {
+   "floorplan": false,
+   "mininglaser": false,
+   "drill": false,
+   "matriarchSeen": false,
+   "matriarchDown": false,
+   "arenaRed": false
+  },
+  "counters": {
+   "bores": 0
+  }
+ },
+ "carry": [],
+ "carryCounts": false,
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "say": "moss_mine",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Get into Ore Processing.",
+     "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "floorplan"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "floorplan"
+     },
+     "then": [
+      {
+       "msg": "FLOOR PLAN ALREADY DOWNLOADED"
+      }
+     ],
+     "else": [
+      {
+       "set": "floorplan",
+       "value": true
+      },
+      {
+       "floorplan": true
+      },
+      {
+       "sfx": "pickup"
+      },
+      {
+       "msg": "FLOOR PLAN DOWNLOADED"
+      },
+      {
+       "say": "floorplan",
+       "sub": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "oreproc"
+   },
+   "once": true,
+   "do": [
+    {
+     "after": 1,
+     "do": [
+      {
+       "say": "moss_lift",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "objective": "The Crew Lift needs a blue card. The dorms are below the platform."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyB"
+   },
+   "do": [
+    {
+     "say": "blue",
+     "sub": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "mininglaser"
+   },
+   "do": [
+    {
+     "say": "laser",
+     "sub": 3
+    },
+    {
+     "after": 3.2,
+     "do": [
+      {
+       "say": "moss_laser",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyY"
+   },
+   "do": [
+    {
+     "say": "yellow",
+     "sub": 2
+    },
+    {
+     "objective": "Tunnel 4 is below the Crew Lift. The drill needs three bore valves opened."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "tunnels"
+   },
+   "do": [
+    {
+     "ambush": "tunnels",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "flats"
+   },
+   "do": [
+    {
+     "ambush": "flats",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "bore"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "add": "bores",
+     "value": 1
+    },
+    {
+     "sfx": "breaker"
+    },
+    {
+     "if": {
+      "counter": "bores",
+      "gte": 3
+     },
+     "then": [
+      {
+       "set": "drill",
+       "value": true
+      },
+      {
+       "msg": "DRILL RESTARTED. CUTTING."
+      },
+      {
+       "sfx": "powerup"
+      },
+      {
+       "shake": 0.6
+      },
+      {
+       "say": "drill_on",
+       "sub": 2.4
+      },
+      {
+       "after": 2.6,
+       "do": [
+        {
+         "say": "moss_drill",
+         "sub": 4
+        }
+       ]
+      },
+      {
+       "objective": "The drill cut a hole in the floor of Burrower Flats."
+      },
+      {
+       "ambush": "drill",
+       "delay": 3
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "BORE VALVE OPEN: {bores} OF 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "nest"
+   },
+   "once": true,
+   "do": [
+    {
+     "set": "arenaRed",
+     "value": true
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossSight"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "matriarch"
+   },
+   "do": [
+    {
+     "if": {
+      "not": {
+       "flag": "matriarchSeen"
+      }
+     },
+     "then": [
+      {
+       "set": "matriarchSeen",
+       "value": true
+      },
+      {
+       "music": 1
+      },
+      {
+       "msg": "THE GROUND HEAVES. SOMETHING VERY LARGE TURNS TOWARD THE NOISE."
+      },
+      {
+       "after": 2.5,
+       "do": [
+        {
+         "say": "boss_matriarch",
+         "sub": 2.6
+        }
+       ]
+      },
+      {
+       "objective": "Put the Matriarch down."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "matriarch"
+   },
+   "do": [
+    {
+     "set": "matriarchDown",
+     "value": true
+    },
+    {
+     "music": 0.3
+    },
+    {
+     "set": "arenaRed",
+     "value": false
+    },
+    {
+     "say": "payoff_matriarch",
+     "sub": 2.4
+    },
+    {
+     "after": 2.6,
+     "do": [
+      {
+       "say": "moss_matriarchdown",
+       "sub": 4
+      }
+     ]
+    },
+    {
+     "objective": "The drill-head lift is past the nest."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "drillhead"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "drillhead",
+     "sub": 3
+    },
+    {
+     "objective": "Break the glass and pull the lift lever."
+    },
+    {
+     "ambush": "drillhead",
+     "delay": 2
+    },
+    {
+     "after": 4,
+     "do": [
+      {
+       "say": "dispatch_memo",
+       "sub": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "tunnels": {
+   "zones": [
+    "tunnels"
+   ],
+   "spawns": [
+    "burrower",
+    "burrower",
+    "crawler"
+   ]
+  },
+  "flats": {
+   "zones": [
+    "flats"
+   ],
+   "spawns": [
+    "burrower",
+    "burrower",
+    "husk",
+    "burrower"
+   ]
+  },
+  "drill": {
+   "zones": [
+    "flats",
+    "haulroad"
+   ],
+   "spawns": [
+    "burrower",
+    "brute",
+    "burrower",
+    "spitter"
+   ]
+  },
+  "drillhead": {
+   "zones": [
+    "drillhead"
+   ],
+   "spawns": [
+    "burrower",
+    "husk",
+    "crawler"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "key": "B"
+   },
+   "to": {
+    "item": "keyB"
+   }
+  },
+  {
+   "until": {
+    "key": "Y"
+   },
+   "to": {
+    "item": "keyY"
+   }
+  },
+  {
+   "until": {
+    "flag": "drill"
+   },
+   "to": {
+    "nearestUse": "bore"
+   }
+  },
+  {
+   "until": {
+    "flag": "matriarchDown"
+   },
+   "to": {
+    "enemy": "matriarch"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "par": 1800,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.09",
+   "name": "Paid in Full: Deck 09",
+   "points": 10,
+   "desc": "Reach 100% on Deck 09.",
+   "earned": "Deck 09 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 9
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.strike_it_rich",
+   "name": "Strike It Rich",
+   "points": 10,
+   "desc": "Beat the Matriarch.",
+   "earned": "The Matriarch, evicted.",
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "matriarch"
+   }
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "BORE VALVE",
+   "#ffb060"
+  ],
+  [
+   "FLOOR PLAN",
+   "#5ff6ff"
+  ]
+ ],
+ "schematic": {
+  "hide": [
+   [
+    61,
+    6,
+    68,
+    12
+   ],
+   [
+    7,
+    34,
+    14,
+    40
+   ],
+   [
+    79,
+    34,
+    86,
+    40
+   ],
+   [
+    54,
+    8,
+    61,
+    10
+   ],
+   [
+    9,
+    27,
+    11,
+    34
+   ],
+   [
+    72,
+    36,
+    79,
+    38
+   ]
+  ]
+ }
+}

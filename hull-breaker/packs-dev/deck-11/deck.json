@@ -1,0 +1,950 @@
+{
+ "format": 1,
+ "id": "deck-11",
+ "deck": 11,
+ "title": "Breach of Contract",
+ "place": "The Cavity Shaft",
+ "ship": "BRIMSTONE MAIDEN",
+ "blurb": "Down the drill shaft, into whatever was waiting under Ruin.",
+ "intro": {
+  "objective": "Reach the Seal at the bottom of the shaft.\nMoss says he can open it.",
+  "tips": [
+   "Angels are fast and they sing. Hit them while they sing.",
+   "Angels are fast and they sing. Hit them while they sing.",
+   "Angels are fast. Their singing tells you where they are.",
+   "Angels come from every side. There is no boss here, only the climb down. Saves only happen at save stations.",
+   "Angels come from every side. There is no boss here, only the climb down. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_5_5"
+ },
+ "outro": {
+  "heading": "DECK 11 OF 12 CLEARED",
+  "body": "The Seal is open. The radio is quiet. Buck walks on alone, toward the singing.",
+  "tease": "Deck 12: Final Notice. The Choir.",
+  "music": "braam_4",
+  "line": "core:deck_clear"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   },
+   "x": {
+    "tex": "caverock"
+   },
+   "S": {
+    "tex": "hatchinjector",
+    "use": "stone",
+    "light": [
+     0.8,
+     0.7,
+     1.2
+    ],
+    "map": "#c8a0ff",
+    "after": {
+     "tex": "hatch",
+     "map": "#40ff80"
+    }
+   },
+   "G": {
+    "tex": "gorgonseal",
+    "use": "seal",
+    "light": [
+     1,
+     0.85,
+     0.5
+    ],
+    "map": "#ffd27a",
+    "after": {
+     "tex": "gorgonseal",
+     "map": "#40ff80",
+     "use": "sealAgain"
+    }
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "1": "B",
+   "2": "Y",
+   "3": "R",
+   "4": "seal"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "+": {
+    "item": "med"
+   },
+   "*": {
+    "item": "medbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "%": {
+    "item": "stim"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "<": {
+    "item": "keyB"
+   },
+   ">": {
+    "item": "keyY"
+   },
+   "^": {
+    "item": "keyR"
+   },
+   "K": {
+    "decor": "crate",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "table",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "bunk",
+    "solid": true,
+    "r": 0.42
+   },
+   "g": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "O": {
+    "barrel": true
+   },
+   "q": {
+    "enemy": "angel",
+    "min": 0
+   },
+   "Q": {
+    "enemy": "angel",
+    "min": 2
+   },
+   "2": {
+    "enemy": "angel",
+    "min": 3
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "B": {
+   "tex": "blue",
+   "needs": {
+    "key": "B"
+   },
+   "denied": "LOCKED. NEEDS THE BLUE KEYCARD.",
+   "map": "#3c78ff"
+  },
+  "Y": {
+   "tex": "yel",
+   "needs": {
+    "key": "Y"
+   },
+   "denied": "LOCKED. NEEDS THE YELLOW KEYCARD.",
+   "map": "#ffd200"
+  },
+  "R": {
+   "tex": "lock",
+   "needs": {
+    "key": "R"
+   },
+   "denied": "LOCKED. NEEDS THE RED KEYCARD.",
+   "map": "#ff3030"
+  },
+  "seal": {
+   "tex": "gorgonseal",
+   "needs": {
+    "flag": "sealOpen"
+   },
+   "denied": "THE SEAL. GORGON CONSOLIDATED. DO NOT BREACH.",
+   "map": "#ffd27a"
+  }
+ },
+ "keys": {
+  "B": {
+   "color": "#3c78ff"
+  },
+  "Y": {
+   "color": "#ffd200"
+  },
+  "R": {
+   "color": "#ff3030"
+  }
+ },
+ "state": {
+  "flags": {
+   "floorplan": false,
+   "tuned": false,
+   "sealOpen": false,
+   "mossGone": false
+  },
+  "counters": {
+   "stones": 0
+  }
+ },
+ "carry": [],
+ "carryCounts": false,
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "say": "moss_shaft",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Varga's camp is up on the ledge.",
+     "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "floorplan"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "floorplan"
+     },
+     "then": [
+      {
+       "msg": "FLOOR PLAN ALREADY DOWNLOADED"
+      }
+     ],
+     "else": [
+      {
+       "set": "floorplan",
+       "value": true
+      },
+      {
+       "floorplan": true
+      },
+      {
+       "sfx": "pickup"
+      },
+      {
+       "msg": "FLOOR PLAN DOWNLOADED"
+      },
+      {
+       "say": "floorplan",
+       "sub": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyB"
+   },
+   "do": [
+    {
+     "say": "blue",
+     "sub": 2
+    },
+    {
+     "objective": "The survey gate is in the Bore Cavern."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyY"
+   },
+   "do": [
+    {
+     "say": "yellow",
+     "sub": 2
+    },
+    {
+     "objective": "The Choir Approach is past the Echo Gallery."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "ledge"
+   },
+   "do": [
+    {
+     "ambush": "ledge",
+     "delay": 2
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "cavern"
+   },
+   "do": [
+    {
+     "ambush": "cavern",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "echo"
+   },
+   "do": [
+    {
+     "ambush": "echo",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "approach"
+   },
+   "do": [
+    {
+     "ambush": "approach",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "approach"
+   },
+   "once": true,
+   "do": [
+    {
+     "after": 1,
+     "do": [
+      {
+       "say": "moss_stones",
+       "sub": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "stone"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "add": "stones",
+     "value": 1
+    },
+    {
+     "sfx": "breaker"
+    },
+    {
+     "if": {
+      "counter": "stones",
+      "gte": 3
+     },
+     "then": [
+      {
+       "set": "tuned",
+       "value": true
+      },
+      {
+       "msg": "ALL THREE STONES RING TOGETHER. SOMETHING ANSWERS FROM BEHIND THE SEAL."
+      },
+      {
+       "sfx": "choir_faint"
+      },
+      {
+       "say": "tuned",
+       "sub": 2.4
+      },
+      {
+       "objective": "Go to the Seal."
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "THE STONE RINGS. {stones} OF 3."
+      },
+      {
+       "sfx": "choir_faint"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "seal"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "tuned"
+     },
+     "then": [
+      {
+       "setTile": "after"
+      },
+      {
+       "set": "sealOpen",
+       "value": true
+      },
+      {
+       "sfx": "hatch"
+      },
+      {
+       "shake": 0.7
+      },
+      {
+       "say": "moss_seal",
+       "sub": 5
+      },
+      {
+       "after": 5.4,
+       "do": [
+        {
+         "say": "moss_goodbye",
+         "sub": 4
+        }
+       ]
+      },
+      {
+       "after": 9.6,
+       "do": [
+        {
+         "sfx": "static"
+        },
+        {
+         "set": "mossGone",
+         "value": true
+        },
+        {
+         "msg": "RADIO: NO SIGNAL"
+        }
+       ]
+      },
+      {
+       "after": 11,
+       "do": [
+        {
+         "say": "alone",
+         "sub": 3
+        }
+       ]
+      },
+      {
+       "objective": "Go through the Seal."
+      },
+      {
+       "ambush": "seal",
+       "delay": 4
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "THE SEAL DOES NOT MOVE. THE STONES ARE SILENT."
+      },
+      {
+       "say": "seal_shut",
+       "sub": 2.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "sealAgain"
+   },
+   "do": [
+    {
+     "msg": "THE SEAL STANDS OPEN."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "beyond"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "beyond",
+     "sub": 3
+    },
+    {
+     "objective": "Pull the lever to go on."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "ledge": {
+   "zones": [
+    "ledge"
+   ],
+   "spawns": [
+    "angel",
+    "crawler"
+   ]
+  },
+  "cavern": {
+   "zones": [
+    "cavern"
+   ],
+   "spawns": [
+    "angel",
+    "angel",
+    "husk"
+   ]
+  },
+  "echo": {
+   "zones": [
+    "echo"
+   ],
+   "spawns": [
+    "angel",
+    "lurker",
+    "angel"
+   ]
+  },
+  "approach": {
+   "zones": [
+    "approach"
+   ],
+   "spawns": [
+    "angel",
+    "angel",
+    "angel"
+   ]
+  },
+  "seal": {
+   "zones": [
+    "sealroom"
+   ],
+   "spawns": [
+    "angel",
+    "angel",
+    "brute",
+    "angel"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "key": "B"
+   },
+   "to": {
+    "item": "keyB"
+   }
+  },
+  {
+   "until": {
+    "key": "Y"
+   },
+   "to": {
+    "item": "keyY"
+   }
+  },
+  {
+   "until": {
+    "flag": "tuned"
+   },
+   "to": {
+    "nearestUse": "stone"
+   }
+  },
+  {
+   "until": {
+    "flag": "sealOpen"
+   },
+   "to": {
+    "use": "seal"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "par": 1500,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.11",
+   "name": "Paid in Full: Deck 11",
+   "points": 10,
+   "desc": "Reach 100% on Deck 11.",
+   "earned": "Deck 11 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 11
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "TUNING STONE",
+   "#c8a0ff"
+  ],
+  [
+   "THE SEAL",
+   "#ffd27a"
+  ],
+  [
+   "SURVEY",
+   "#5ff6ff"
+  ]
+ ],
+ "schematic": {
+  "hide": [
+   [
+    7,
+    6,
+    14,
+    12
+   ],
+   [
+    79,
+    20,
+    86,
+    26
+   ],
+   [
+    43,
+    34,
+    50,
+    40
+   ],
+   [
+    14,
+    8,
+    20,
+    10
+   ],
+   [
+    72,
+    22,
+    79,
+    24
+   ],
+   [
+    45,
+    28,
+    47,
+    34
+   ]
+  ]
+ }
+}
