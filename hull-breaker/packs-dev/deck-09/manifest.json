@@ -1,0 +1,161 @@
+{
+ "format": 1,
+ "id": "deck-09",
+ "kind": "deck",
+ "deck": 9,
+ "version": "0.1.0",
+ "minEngine": "1.8",
+ "title": "Deep Pockets",
+ "place": "Mining Operations",
+ "requires": {
+  "core": "1.7.50"
+ },
+ "bytes": 230320,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 13670,
+   "sha256": "0df30385d59265276a0c8f2a3628f333d934e910560907f3d3aadf59e4106a7b"
+  },
+  {
+   "path": "level.json",
+   "bytes": 18108,
+   "sha256": "0339279deae11c3f97503923d5abd12c162d0e1c18e213f6c1e45748d5f8155d"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 2106,
+   "sha256": "a1b1527cb23b0ceb4d231dd9869527820fd64ee7d041491a89bb0a353a25c24e"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 3336,
+   "sha256": "2c91522967626926ee34fdc95699763262f321906b0f35bf6c50c3129f126324"
+  },
+  {
+   "path": "logs/assay_choir.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/foreman_shift.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/geologist_burrow.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/geologist_depth.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/geologist_ore.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/miner_dorms.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/miner_tunnel.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/sable_ore.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/smelter_heat.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/varga_nest.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "voice/blue.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/boss_matriarch.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/dispatch_memo.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/drill_on.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/drillhead.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/floorplan.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/laser.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_drill.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_laser.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_lift.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_matriarchdown.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_mine.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/payoff_matriarch.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/yellow.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  }
+ ]
+}

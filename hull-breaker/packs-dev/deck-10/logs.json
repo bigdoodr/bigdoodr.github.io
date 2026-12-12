@@ -1,0 +1,76 @@
+{
+ "logs": [
+  {
+   "id": "okafor_biomass",
+   "order": 1,
+   "header": "LOG 01",
+   "speaker": "DR. N. OKAFOR",
+   "text": "It isn't an infection. It's a construction. The protein from the deep seam is building something out of the ship, the way a cell builds a body. We're not patients. We're materials.",
+   "file": "logs/okafor_biomass.mp3",
+   "zone": "platform"
+  },
+  {
+   "id": "moss_ribs",
+   "order": 2,
+   "header": "LOG 02",
+   "speaker": "MOSS",
+   "text": "I walked these corridors every day for two years. Now they have ribs. I touched one. It was warm. It was me, a little. I think it was me.",
+   "file": "logs/moss_ribs.mp3",
+   "zone": "ribbed"
+  },
+  {
+   "id": "cook_mess",
+   "order": 3,
+   "header": "LOG 03",
+   "speaker": "COOK L. PETROSYAN",
+   "text": "Last day of service. I made the soup anyway. Nobody came. I left it on the stove. When I came back the stove was part of the wall, and the soup was gone.",
+   "file": "logs/cook_mess.mp3",
+   "zone": "mess"
+  },
+  {
+   "id": "okafor_stomach",
+   "order": 4,
+   "header": "LOG 04",
+   "speaker": "DR. N. OKAFOR",
+   "text": "The hall digests anything metal or alive. It doesn't digest paper. Gorgon's badges come out the other end whole. Even the ship knows what isn't food.",
+   "file": "logs/okafor_stomach.mp3",
+   "zone": "stomach"
+  },
+  {
+   "id": "volkov_lung",
+   "order": 5,
+   "header": "LOG 05",
+   "speaker": "TECH S. VOLKOV",
+   "text": "The air scrubbers are lungs now. They breathe in on the hour. I timed it. When they breathe in, you can hear singing from below.",
+   "file": "logs/volkov_lung.mp3",
+   "zone": "lung"
+  },
+  {
+   "id": "pruitt_armory",
+   "order": 6,
+   "header": "LOG 06",
+   "speaker": "SGT. D. PRUITT",
+   "text": "Put the cannon in here and sealed it. When the ship comes for me, I want something with stopping power. Nobody gets repossessed on my watch.",
+   "file": "logs/pruitt_armory.mp3",
+   "zone": "armory"
+  },
+  {
+   "id": "okafor_nerve",
+   "order": 7,
+   "header": "LOG 07",
+   "speaker": "DR. N. OKAFOR",
+   "text": "Three ganglia. They carry everything the Heart feels. Cut them and it's blind and deaf. I could do it. I'm not sure I want to. It's beautiful, and it's killing us.",
+   "file": "logs/okafor_nerve.mp3",
+   "zone": "nerve"
+  },
+  {
+   "id": "varga_heart",
+   "order": 8,
+   "header": "LOG 08",
+   "speaker": "CAPT. I. VARGA",
+   "text": "The Heart pumps something down the shaft. Not blood. Us. A little of everyone, every beat. I've stopped being afraid of it. That should frighten me more than it does.",
+   "file": "logs/varga_heart.mp3",
+   "zone": "heart"
+  }
+ ]
+}

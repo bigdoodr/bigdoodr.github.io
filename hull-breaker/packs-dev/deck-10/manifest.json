@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "id": "deck-10",
+ "kind": "deck",
+ "deck": 10,
+ "version": "0.1.0",
+ "minEngine": "1.8",
+ "title": "Gut Check",
+ "place": "The Biomass Decks",
+ "requires": {
+  "core": "1.7.50"
+ },
+ "bytes": 217538,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 15301,
+   "sha256": "8cee91d42e008e00559d34d314157b4bad9aadd42532af589014ff5d85e3c7f8"
+  },
+  {
+   "path": "level.json",
+   "bytes": 17116,
+   "sha256": "11853e81170224e455de903fb1c12ecb2ccd425e54ac95a4f6ed7e14d8f360c7"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 2251,
+   "sha256": "2b2643ff7b4aa7d588296bc69b65a690f0f15c75e26c5d043f8011552e97d567"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 2614,
+   "sha256": "b28bcf5a5ebc22d54e77ef2f8e44581faf1462ab0121a720216d3345bb4f647b"
+  },
+  {
+   "path": "logs/cook_mess.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/moss_ribs.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/okafor_biomass.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/okafor_nerve.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/okafor_stomach.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/pruitt_armory.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/varga_heart.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "logs/volkov_lung.mp3",
+   "bytes": 9644,
+   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+  },
+  {
+   "path": "voice/artery.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/blue.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/boss_heart.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/cannon.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/dispatch_memo.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/floorplan.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_biomass.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_cannon.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_numb.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/moss_reveal.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/numb.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/payoff_heart.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/reveal_reply.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/vending.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  },
+  {
+   "path": "voice/yellow.mp3",
+   "bytes": 6444,
+   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+  }
+ ]
+}

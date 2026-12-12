@@ -1,0 +1,103 @@
+{
+ "logs": [
+  {
+   "id": "receptionist_welcome",
+   "order": 1,
+   "header": "LOG 01",
+   "speaker": "RECEPTION // RECORDED GREETING",
+   "text": "Welcome to the Executive Deck of the Brimstone Maiden, a Gorgon Consolidated vessel. Please wait to be seen. Your time is valuable to us. Your patience is appreciated.",
+   "file": "logs/receptionist_welcome.mp3",
+   "zone": "platform"
+  },
+  {
+   "id": "sable_welcome",
+   "order": 2,
+   "header": "LOG 02",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "To the crew. I know these are hard days. Gorgon is aware of the situation and a recovery team is on its way. In the meantime, please continue your duties. Everything is proceeding as planned.",
+   "file": "logs/sable_welcome.mp3",
+   "zone": "lobby"
+  },
+  {
+   "id": "hr_memo",
+   "order": 3,
+   "header": "LOG 03",
+   "speaker": "HUMAN RESOURCES",
+   "text": "Reminder. Crew who report hearing singing should be logged as fatigued, not ill. Fatigue is not a covered condition. Please do not use the word Choir in official reports.",
+   "file": "logs/hr_memo.mp3",
+   "zone": "hr"
+  },
+  {
+   "id": "intern_cubicles",
+   "order": 4,
+   "header": "LOG 04",
+   "speaker": "INTERN P. LANG",
+   "text": "Day nine. Nobody's come up from below in a week, but the targets still update every morning. Someone's still hitting them. The numbers are going up. I don't think it's us.",
+   "file": "logs/intern_cubicles.mp3",
+   "zone": "cubicles"
+  },
+  {
+   "id": "volkov_spa",
+   "order": 5,
+   "header": "LOG 05",
+   "speaker": "TECH S. VOLKOV",
+   "text": "Came up to fix the spa's steam line. Executives. The ship's falling apart and the spa has to be eucalyptus. I left a relay half wired in the wall. Someone else can finish it.",
+   "file": "logs/volkov_spa.mp3",
+   "zone": "spa"
+  },
+  {
+   "id": "sable_suite",
+   "order": 6,
+   "header": "LOG 06",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "Personal note. The visor works. When I wear it I can see the archive door, and the text under the text. I can see what they really sent us here for. I'm not sure I want to take it off.",
+   "file": "logs/sable_suite.mp3",
+   "zone": "suite"
+  },
+  {
+   "id": "archivist_archive",
+   "order": 7,
+   "header": "LOG 07",
+   "speaker": "RECORDS ARCHIVE // INDEX",
+   "text": "File K-9. Contract between Gorgon Consolidated and the Brimstone Maiden crew. Schedule C: supplementary biomass. See also: the 2,800 relief miners, consignment, delivery on arrival.",
+   "file": "logs/archivist_archive.mp3",
+   "zone": "archive"
+  },
+  {
+   "id": "shaw_final",
+   "order": 8,
+   "header": "LOG 08",
+   "speaker": "FIRST OFFICER K. SHAW",
+   "text": "Captain Varga went down the shaft this morning. She said she wanted to see it for herself. She hasn't called. I'm the ranking officer now, and I'm going down after her. If you're Gorgon, you knew. If you're not, run.",
+   "file": "logs/shaw_final.mp3",
+   "zone": "shaw"
+  },
+  {
+   "id": "varga_comms",
+   "order": 9,
+   "header": "LOG 09",
+   "speaker": "CAPT. I. VARGA",
+   "text": "Brimstone Maiden to Gorgon Dispatch. The cargo isn't cargo. The drill found something under Ruin and it's awake. Requesting evacuation. Dispatch, respond. Dispatch, please respond.",
+   "file": "logs/varga_comms.mp3",
+   "zone": "comms"
+  },
+  {
+   "id": "sable_board",
+   "order": 10,
+   "header": "LOG 10",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "Minutes of the final board meeting. Present: myself. Agenda: delivery. Motion to proceed carried, one vote to none. It's very warm in here now. I don't think I'll need the visor anymore.",
+   "file": "logs/sable_board.mp3",
+   "zone": "boardroom"
+  },
+  {
+   "id": "moss_gallery",
+   "order": 11,
+   "header": "LOG 11",
+   "speaker": "MOSS",
+   "text": "I come up here sometimes to look at the monitors. They all show the shaft. I know it's calling. I know it knows my name. I just want to be the one who decides when I answer.",
+   "file": "logs/moss_gallery.mp3",
+   "zone": "gallery"
+  }
+ ]
+}

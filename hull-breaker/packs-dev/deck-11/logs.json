@@ -1,0 +1,85 @@
+{
+ "logs": [
+  {
+   "id": "shaw_shaft",
+   "order": 1,
+   "header": "LOG 01",
+   "speaker": "FIRST OFFICER K. SHAW",
+   "text": "Made it to the bottom. The captain's rope was cut, clean, from below. Something wanted her down here and didn't want her climbing back.",
+   "file": "logs/shaw_shaft.mp3",
+   "zone": "shaftfoot"
+  },
+  {
+   "id": "varga_ledge",
+   "order": 2,
+   "header": "LOG 02",
+   "speaker": "CAPT. I. VARGA",
+   "text": "The angels don't attack if you hum along. I hummed all the way down the ledge. I'm not sure I'll be able to stop.",
+   "file": "logs/varga_ledge.mp3",
+   "zone": "ledge"
+  },
+  {
+   "id": "varga_camp",
+   "order": 3,
+   "header": "LOG 03",
+   "speaker": "CAPT. I. VARGA",
+   "text": "Survey complete. The shaft opens on a cavity the size of a city. The drill found it. Gorgon's surveyors found it first, years ago. They put a seal on it and wrote it down as an asset.",
+   "file": "logs/varga_camp.mp3",
+   "zone": "camp"
+  },
+  {
+   "id": "okonkwo_bones",
+   "order": 4,
+   "header": "LOG 04",
+   "speaker": "MINER J. OKONKWO",
+   "text": "The four from Tunnel 4. I found them in the garden. They're part of the garden now. They told me it doesn't hurt. They told me to stay.",
+   "file": "logs/okonkwo_bones.mp3",
+   "zone": "bonegarden"
+  },
+  {
+   "id": "geologist_cavern",
+   "order": 5,
+   "header": "LOG 05",
+   "speaker": "GEOLOGIST H. BRANDT-LEE",
+   "text": "The bore cavern isn't rock. It's shell. We drilled through the shell of something. Gorgon knew. The survey flag here is twenty years old.",
+   "file": "logs/geologist_cavern.mp3",
+   "zone": "cavern"
+  },
+  {
+   "id": "moss_echo",
+   "order": 6,
+   "header": "LOG 06",
+   "speaker": "MOSS",
+   "text": "Buck, if you find this, it means I've gone through. The Echo Gallery repeats what you say, a little changed. I said my name and it said it back as a number.",
+   "file": "logs/moss_echo.mp3",
+   "zone": "echo"
+  },
+  {
+   "id": "varga_approach",
+   "order": 7,
+   "header": "LOG 07",
+   "speaker": "CAPT. I. VARGA",
+   "text": "The carvings show a ship coming down. They show the crew going in. They show it every time. This has happened before. Gorgon has done this before.",
+   "file": "logs/varga_approach.mp3",
+   "zone": "approach"
+  },
+  {
+   "id": "sable_seal",
+   "order": 8,
+   "header": "LOG 08",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "Survey note, filed twenty years ago, countersigned last month. Seal intact. Asset dormant. Recommend delivery of biomass to wake it. Projected return: considerable.",
+   "file": "logs/sable_seal.mp3",
+   "zone": "sealroom"
+  },
+  {
+   "id": "unknown_beyond",
+   "order": 9,
+   "header": "LOG 09",
+   "speaker": "UNKNOWN",
+   "text": "(Many voices, very close, very kind.) Welcome. You have come so far to collect. We have been waiting to settle the account.",
+   "file": "logs/unknown_beyond.mp3",
+   "zone": "beyond"
+  }
+ ]
+}

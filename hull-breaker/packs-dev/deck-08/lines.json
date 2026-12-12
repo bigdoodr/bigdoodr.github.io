@@ -1,0 +1,118 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "Executive deck. Carpet's nicer. Smell's the same.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Gorgon's plan says the boardroom is a chapel. Close enough.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "hr",
+   "text": "No next of kin. Accurate.",
+   "file": "voice/hr.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue card. The suite.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "visor",
+   "text": "Sable's glasses. Everything looks different. Worse, mostly.",
+   "file": "voice/visor.mp3"
+  },
+  {
+   "id": "contract",
+   "text": "Supplementary biomass. That's us. That's the crew. That's me.",
+   "file": "voice/contract.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow. The spa. Of course there's a spa.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "comms_on",
+   "text": "Commission revised. Real funny.",
+   "file": "voice/comms_on.mp3"
+  },
+  {
+   "id": "boss_liaison",
+   "text": "I'm not here to sign anything.",
+   "file": "voice/boss_liaison.mp3"
+  },
+  {
+   "id": "payoff_liaison",
+   "text": "Your contract's terminated.",
+   "file": "voice/payoff_liaison.mp3"
+  },
+  {
+   "id": "monitors",
+   "text": "That's where we're going. Isn't it.",
+   "file": "voice/monitors.mp3"
+  },
+  {
+   "id": "downline",
+   "text": "Down to the mine. Down to whatever's singing.",
+   "file": "voice/downline.mp3"
+  },
+  {
+   "id": "moss_exec",
+   "text": "The executive deck. Sable lived up here. Didn't come down much, even before.",
+   "file": "voice/moss_exec.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_lobby",
+   "text": "Sable's suite is below the lobby. Blue card. HR kept spares in the cubicles.",
+   "file": "voice/moss_lobby.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_visor",
+   "text": "He wore those all the time. Said the archive door only opens for people who can see it.",
+   "file": "voice/moss_visor.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_archive",
+   "text": "That's the archive. You won't find a handle unless you see like Sable.",
+   "file": "voice/moss_archive.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_contract",
+   "text": "Supplementary biomass. They sent us here to feed it, Buck. All of us. The crew, the miners. And you.",
+   "file": "voice/moss_contract.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_board",
+   "text": "Boardroom's sealed. Bring the contract, and get the comms back up. Three relays.",
+   "file": "voice/moss_board.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_liaisondown",
+   "text": "That's the end of Sable. He'd have filed a complaint.",
+   "file": "voice/moss_liaisondown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_monitors",
+   "text": "The drill went down through Ruin's crust and found that. It's been calling up the shaft ever since.",
+   "file": "voice/moss_monitors.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "dispatch_comms",
+   "text": "Agent Hammersmith. The client has reviewed your progress. Please disregard any documents you may have found. Your commission has been revised.",
+   "file": "voice/dispatch_comms.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}

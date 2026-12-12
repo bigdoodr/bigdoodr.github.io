@@ -1,0 +1,234 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "Bedside manner. Let's see if they take my insurance.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Storage. Sure. Gorgon keeps a whole lab in storage.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "pharmacy_nocode",
+   "text": "Need the code. Somebody wrote it down. Somebody always does.",
+   "file": "voice/pharmacy_nocode.mp3"
+  },
+  {
+   "id": "pharmacy_open",
+   "text": "Prescription filled.",
+   "file": "voice/pharmacy_open.mp3"
+  },
+  {
+   "id": "stim",
+   "text": "Glows green. That's either medicine or a lawsuit.",
+   "file": "voice/stim.mp3"
+  },
+  {
+   "id": "stitch_door",
+   "text": "Elective surgery.",
+   "file": "voice/stitch_door.mp3"
+  },
+  {
+   "id": "card",
+   "text": "Thanks for holding my place.",
+   "file": "voice/card.mp3"
+  },
+  {
+   "id": "boss_surgery",
+   "text": "I'd like a second opinion.",
+   "file": "voice/boss_surgery.mp3"
+  },
+  {
+   "id": "payoff_surgery",
+   "text": "Discharged.",
+   "file": "voice/payoff_surgery.mp3"
+  },
+  {
+   "id": "book1",
+   "text": "Says do not read aloud. First sensible paperwork on this ship.",
+   "file": "voice/book1.mp3"
+  },
+  {
+   "id": "book2",
+   "text": "Lorem... ipsum... something. Close enough.",
+   "file": "voice/book2.mp3"
+  },
+  {
+   "id": "buck_name",
+   "text": "Buck Hammersmith. Gorgon Repossession.",
+   "file": "voice/buck_name.mp3"
+  },
+  {
+   "id": "buck_come",
+   "text": "Come with me.",
+   "file": "voice/buck_come.mp3"
+  },
+  {
+   "id": "buck_leave",
+   "text": "Account stays open, Doc.",
+   "file": "voice/buck_leave.mp3"
+  },
+  {
+   "id": "buck_final1",
+   "text": "Ship's repossessed.",
+   "file": "voice/buck_final1.mp3"
+  },
+  {
+   "id": "buck_final2",
+   "text": "Still a few rooms to check.",
+   "file": "voice/buck_final2.mp3"
+  },
+  {
+   "id": "moss_arrive",
+   "text": "Medical's been sealed since the lockdown. If Okafor's alive, she's at the far end, past the Research Wing.",
+   "file": "voice/moss_arrive.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_code",
+   "text": "Pharmacy runs on a code. The nurses always kept it written down somewhere.",
+   "file": "voice/moss_code.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_stitched",
+   "text": "Somebody sewed that door shut. You'll need something with teeth.",
+   "file": "voice/moss_stitched.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_card",
+   "text": "Research Wing is card-locked. Imaging staff carried those.",
+   "file": "voice/moss_card.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_bossdown",
+   "text": "Surgery is clear. The Research Wing is through the back of the theater.",
+   "file": "voice/moss_bossdown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_research",
+   "text": "That's the Research Wing. You'll need a card.",
+   "file": "voice/moss_research.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_okafor",
+   "text": "Gorgon built her a cage and called it a lab.",
+   "file": "voice/moss_okafor.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_shutter",
+   "text": "Service shutter's open now. It's the fast way back to the tram.",
+   "file": "voice/moss_shutter.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_notyet",
+   "text": "Not yet. You came down here for the doctor.",
+   "file": "voice/moss_notyet.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_downline",
+   "text": "Down-line platform. Cryo's the next stop.",
+   "file": "voice/moss_downline.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_final1",
+   "text": "Next stop's cryo. Two thousand eight hundred people asleep down there.",
+   "file": "voice/moss_final1.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_final2",
+   "text": "Hope they're still asleep.",
+   "file": "voice/moss_final2.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_mostly",
+   "text": "Mostly?",
+   "file": "voice/moss_mostly.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "okafor_hello",
+   "text": "You restarted the tram. Stay on that side of the glass.",
+   "file": "voice/okafor_hello.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_gorgon",
+   "text": "Gorgon. Of course they sent someone.",
+   "file": "voice/okafor_gorgon.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_specs",
+   "text": "Gorgon sent the specs for this lab before we reached Ruin. Containment for live tissue. A surgical suite with restraint points. They knew what we would find, and they built me a room to keep it in.",
+   "file": "voice/okafor_specs.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_choir",
+   "text": "Every patient said it before they turned. They hear singing. Near the end they stop calling it singing. They call it the Choir, and they say it's glad we came.",
+   "file": "voice/okafor_choir.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_samples0",
+   "text": "You didn't bring the case. It doesn't matter now. I worked with what I had.",
+   "file": "voice/okafor_samples0.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_samples1",
+   "text": "You brought some of it. It's more than I had. Put the case in the hatch.",
+   "file": "voice/okafor_samples1.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_samples3",
+   "text": "All three. The heartwood. That's what the roots were feeding on. It tells me the Inhibitor works the way I hoped.",
+   "file": "voice/okafor_samples3.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_inhibitor",
+   "text": "It stops tissue from hearing the song, and tissue that can't hear it dies. In a dish. I don't know what it does to anything bigger. It isn't ready. If you find whatever is singing, put it there.",
+   "file": "voice/okafor_inhibitor.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_stay",
+   "text": "I've had my hands in this since the first patient. I can't promise you I'm clean, and I won't carry it onto the tram to find out.",
+   "file": "voice/okafor_stay.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_again",
+   "text": "Go. And keep that injector cold.",
+   "file": "voice/okafor_again.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "okafor_final",
+   "text": "Hammersmith. When you find whatever is singing, don't listen to it. Everyone who listened went to it.",
+   "file": "voice/okafor_final.mp3",
+   "speaker": "okafor_live"
+  },
+  {
+   "id": "dispatch_final",
+   "text": "Agent Hammersmith. The client notes your contact with medical personnel, and your possession of an unregistered biological asset. Do not administer it. Retain it intact for collection. Commission revised.",
+   "file": "voice/dispatch_final.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}

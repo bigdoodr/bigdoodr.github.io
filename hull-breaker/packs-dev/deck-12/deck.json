@@ -1,0 +1,1042 @@
+{
+ "format": 1,
+ "id": "deck-12",
+ "deck": 12,
+ "title": "Final Notice",
+ "place": "The Choir",
+ "ship": "BRIMSTONE MAIDEN",
+ "blurb": "Every account comes due.",
+ "intro": {
+  "objective": "Find the Lienholder.\nClose the account.",
+  "tips": [
+   "Everything here is an echo of something you already beat.",
+   "Everything here is an echo of something you already beat.",
+   "Everything here is an echo of something you already beat. Echoes still bite.",
+   "Save your heavy ammo for the Lienholder. Saves only happen at save stations.",
+   "Save your heavy ammo for the Lienholder. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_6"
+ },
+ "outro": {
+  "heading": "ACCOUNT CLOSED",
+  "body": "The Choir is silent. The Brimstone Maiden is still out there, mostly. Buck goes home to file the paperwork.",
+  "tease": "Payment received.",
+  "music": "braam_4",
+  "line": "core:deck_clear"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   },
+   "x": {
+    "tex": "caverock"
+   },
+   "z": {
+    "tex": "chapel"
+   },
+   "j": {
+    "tex": "shelf"
+   },
+   "k": {
+    "tex": "locker"
+   },
+   "u": {
+    "tex": "bridge"
+   },
+   "J": {
+    "tex": "gorgonseal",
+    "use": "lien",
+    "light": [
+     1,
+     0.5,
+     0.9
+    ],
+    "map": "#ff6ad8",
+    "after": {
+     "tex": "crack_chapel",
+     "map": "#40ff80"
+    }
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "1": "B",
+   "2": "Y",
+   "3": "R",
+   "4": "liens",
+   "5": "lienDown"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "+": {
+    "item": "med"
+   },
+   "*": {
+    "item": "medbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "%": {
+    "item": "stim"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "<": {
+    "item": "keyB"
+   },
+   ">": {
+    "item": "keyY"
+   },
+   "^": {
+    "item": "keyR"
+   },
+   "K": {
+    "decor": "crate",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "table",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "bunk",
+    "solid": true,
+    "r": 0.42
+   },
+   "g": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "O": {
+    "barrel": true
+   },
+   "q": {
+    "enemy": "angel",
+    "min": 0
+   },
+   "Q": {
+    "enemy": "thaw",
+    "min": 2
+   },
+   "2": {
+    "enemy": "riot",
+    "min": 3
+   },
+   "!": {
+    "enemy": "lienholder",
+    "min": 0
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "B": {
+   "tex": "blue",
+   "needs": {
+    "key": "B"
+   },
+   "denied": "LOCKED. NEEDS THE BLUE KEYCARD.",
+   "map": "#3c78ff"
+  },
+  "Y": {
+   "tex": "yel",
+   "needs": {
+    "key": "Y"
+   },
+   "denied": "LOCKED. NEEDS THE YELLOW KEYCARD.",
+   "map": "#ffd200"
+  },
+  "R": {
+   "tex": "lock",
+   "needs": {
+    "key": "R"
+   },
+   "denied": "LOCKED. NEEDS THE RED KEYCARD.",
+   "map": "#ff3030"
+  },
+  "liens": {
+   "tex": "masterdoor",
+   "needs": {
+    "flag": "liensBroken"
+   },
+   "denied": "THE LAST DOOR. HELD BY THREE LIENS.",
+   "map": "#ff6ad8"
+  },
+  "lienDown": {
+   "tex": "bulkhead",
+   "needs": {
+    "flag": "lienholderDown"
+   },
+   "denied": "THE WAY OUT. NOT WHILE THE ACCOUNT IS OPEN.",
+   "map": "#ff8c1a"
+  }
+ },
+ "keys": {
+  "B": {
+   "color": "#3c78ff"
+  },
+  "Y": {
+   "color": "#ffd200"
+  },
+  "R": {
+   "color": "#ff3030"
+  }
+ },
+ "state": {
+  "flags": {
+   "liensBroken": false,
+   "lienholderSeen": false,
+   "lienholderDown": false,
+   "rheeRescued": false,
+   "arenaRed": false
+  },
+  "counters": {
+   "liens": 0
+  }
+ },
+ "carryIn": [
+  "rheeRescued"
+ ],
+ "carry": [],
+ "carryCounts": false,
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "msg": "THE RADIO HISSES. NOBODY IS ON IT."
+      }
+     ]
+    },
+    {
+     "objective": "Go into the Choir.",
+     "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "nave"
+   },
+   "once": true,
+   "do": [
+    {
+     "after": 0.8,
+     "do": [
+      {
+       "say": "nave",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyB"
+   },
+   "do": [
+    {
+     "say": "blue",
+     "sub": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyY"
+   },
+   "do": [
+    {
+     "say": "yellow",
+     "sub": 2
+    },
+    {
+     "objective": "Break the three liens. The Chancel is below the Pews."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "vaults"
+   },
+   "do": [
+    {
+     "ambush": "vaults",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "bridge"
+   },
+   "do": [
+    {
+     "ambush": "bridge",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "chancel"
+   },
+   "do": [
+    {
+     "ambush": "chancel",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lien"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "add": "liens",
+     "value": 1
+    },
+    {
+     "sfx": "breaker"
+    },
+    {
+     "if": {
+      "counter": "liens",
+      "gte": 3
+     },
+     "then": [
+      {
+       "set": "liensBroken",
+       "value": true
+      },
+      {
+       "msg": "ALL LIENS RELEASED. THE LAST DOOR IS OPEN."
+      },
+      {
+       "sfx": "stamp"
+      },
+      {
+       "shake": 0.6
+      },
+      {
+       "say": "liens",
+       "sub": 2.4
+      },
+      {
+       "objective": "The last door is off the Chancel."
+      },
+      {
+       "ambush": "liens",
+       "delay": 3
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "LIEN BROKEN: {liens} OF 3"
+      },
+      {
+       "sfx": "stamp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "seat"
+   },
+   "once": true,
+   "do": [
+    {
+     "set": "arenaRed",
+     "value": true
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossSight"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "lienholder"
+   },
+   "do": [
+    {
+     "if": {
+      "not": {
+       "flag": "lienholderSeen"
+      }
+     },
+     "then": [
+      {
+       "set": "lienholderSeen",
+       "value": true
+      },
+      {
+       "music": 1
+      },
+      {
+       "msg": "EVERY VOICE AT ONCE: \"MR. HAMMERSMITH. YOUR ACCOUNT IS PAST DUE.\""
+      },
+      {
+       "after": 2.5,
+       "do": [
+        {
+         "say": "boss_lienholder",
+         "sub": 2.6
+        }
+       ]
+      },
+      {
+       "objective": "Close the account."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "lienholder"
+   },
+   "do": [
+    {
+     "set": "lienholderDown",
+     "value": true
+    },
+    {
+     "music": 0.3
+    },
+    {
+     "set": "arenaRed",
+     "value": false
+    },
+    {
+     "say": "payoff_lienholder",
+     "sub": 2.4
+    },
+    {
+     "shake": 1.0
+    },
+    {
+     "after": 2.6,
+     "do": [
+      {
+       "msg": "THE CHOIR GOES QUIET. FOR THE FIRST TIME IN WEEKS, NOTHING IS SINGING."
+      }
+     ]
+    },
+    {
+     "after": 6,
+     "do": [
+      {
+       "say": "moss_last",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "after": 11.5,
+     "do": [
+      {
+       "say": "moss_reply",
+       "sub": 2.4
+      }
+     ]
+    },
+    {
+     "objective": "Take the way out."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "wayout"
+   },
+   "once": true,
+   "do": [
+    {
+     "objective": "Pull the lever. Go home."
+    },
+    {
+     "if": {
+      "flag": "rheeRescued"
+     },
+     "then": [
+      {
+       "after": 0.5,
+       "do": [
+        {
+         "msg": "RHEE, ON THE RADIO: \"HAMMERSMITH. IT'S RHEE. I'VE GOT A TRAM WARMING UP AT THE VAULTS. MOVE IT.\""
+        }
+       ]
+      },
+      {
+       "after": 4.6,
+       "do": [
+        {
+         "say": "rhee_reply",
+         "sub": 3
+        }
+       ]
+      }
+     ],
+     "else": [
+      {
+       "after": 0.5,
+       "do": [
+        {
+         "say": "alone_end",
+         "sub": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "after": 8,
+     "do": [
+      {
+       "say": "dispatch_final",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "after": 13.4,
+     "do": [
+      {
+       "say": "mostly",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "vaults": {
+   "zones": [
+    "vaults"
+   ],
+   "spawns": [
+    "thaw",
+    "thaw",
+    "angel"
+   ]
+  },
+  "bridge": {
+   "zones": [
+    "bridge"
+   ],
+   "spawns": [
+    "manager",
+    "riot",
+    "angel"
+   ]
+  },
+  "chancel": {
+   "zones": [
+    "chancel"
+   ],
+   "spawns": [
+    "angel",
+    "welder",
+    "angel"
+   ]
+  },
+  "liens": {
+   "zones": [
+    "chancel",
+    "pews"
+   ],
+   "spawns": [
+    "angel",
+    "burrower",
+    "swarmer",
+    "angel",
+    "brute"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "key": "B"
+   },
+   "to": {
+    "item": "keyB"
+   }
+  },
+  {
+   "until": {
+    "key": "Y"
+   },
+   "to": {
+    "item": "keyY"
+   }
+  },
+  {
+   "until": {
+    "flag": "liensBroken"
+   },
+   "to": {
+    "nearestUse": "lien"
+   }
+  },
+  {
+   "until": {
+    "flag": "lienholderDown"
+   },
+   "to": {
+    "enemy": "lienholder"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "par": 1800,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.12",
+   "name": "Paid in Full: Deck 12",
+   "points": 10,
+   "desc": "Reach 100% on Deck 12.",
+   "earned": "Deck 12 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 12
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.ships_repossessed_mostly",
+   "name": "Ship's Repossessed. Mostly.",
+   "points": 25,
+   "desc": "Finish the campaign.",
+   "earned": "Mostly.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "field": "deck",
+    "eq": 12
+   }
+  },
+  {
+   "id": "hb.hard_collections",
+   "name": "Hard Collections",
+   "points": 25,
+   "desc": "Clear Deck 12 on Hard or Nightmare.",
+   "earned": "Collected the hard way.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 12
+     },
+     {
+      "field": "difficulty",
+      "gte": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.no_payment_plans",
+   "name": "No Payment Plans",
+   "points": 50,
+   "desc": "Clear Deck 12 on Nightmare.",
+   "earned": "Paid up front.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 12
+     },
+     {
+      "field": "difficulty",
+      "eq": 4
+     }
+    ]
+   }
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "LIEN",
+   "#ff6ad8"
+  ]
+ ],
+ "schematic": {
+  "hide": [
+   [
+    7,
+    20,
+    14,
+    26
+   ],
+   [
+    79,
+    20,
+    86,
+    26
+   ],
+   [
+    25,
+    34,
+    32,
+    40
+   ],
+   [
+    61,
+    34,
+    68,
+    40
+   ],
+   [
+    14,
+    22,
+    21,
+    24
+   ],
+   [
+    72,
+    22,
+    79,
+    24
+   ],
+   [
+    32,
+    36,
+    39,
+    38
+   ],
+   [
+    54,
+    36,
+    61,
+    38
+   ]
+  ]
+ }
+}

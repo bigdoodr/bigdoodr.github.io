@@ -1,0 +1,2231 @@
+{
+ "format": 1,
+ "id": "deck-04",
+ "deck": 4,
+ "title": "Bedside Manner",
+ "place": "Medical and Research",
+ "ship": "BRIMSTONE MAIDEN",
+ "intro": {
+  "objective": "Find Dr. Okafor.\nShe is sealed in her lab at the far end of the Research Wing.",
+  "tips": [
+   "Stitchers sew loose limbs back on. Cut off both needle arms and they can't.",
+   "Stitchers sew loose limbs back on. Cut off both needle arms and they can't.",
+   "Take a stitcher's needle arms first. Stomp loose limbs so nothing can reuse them.",
+   "Take a stitcher's needle arms first. Saves only happen at save stations.",
+   "Take a stitcher's needle arms first. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_2_5"
+ },
+ "outro": {
+  "heading": "DECK 04 OF 12 CLEARED",
+  "body": "Part One is closed. Buck carries a cure that isn't ready, down a ship that isn't finished with him. Eight decks to go.",
+  "tease": "Deck 05: Cold Storage. Cryo Vaults.",
+  "music": "braam_4",
+  "line": "core:deck_clear",
+  "movie": "finale"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "c": {
+    "tex": "clinic"
+   },
+   "x": {
+    "tex": "lightbox",
+    "light": [
+     0.5,
+     0.7,
+     1
+    ]
+   },
+   "g": {
+    "tex": "labglass"
+   },
+   "m": {
+    "tex": "morguedrawers"
+   },
+   "O": {
+    "tex": "okaforglass",
+    "light": [
+     0.6,
+     1,
+     0.85
+    ],
+    "map": "#78ffc8"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "K": {
+    "tex": "keypad",
+    "use": "keypad",
+    "light": [
+     1,
+     0.8,
+     0.2
+    ],
+    "map": "#ffd23a",
+    "after": {
+     "tex": "keypadon",
+     "map": "#40ff80",
+     "use": "keypadDone"
+    }
+   },
+   "I": {
+    "tex": "labintercom",
+    "use": "intercom",
+    "light": [
+     0.6,
+     1,
+     0.85
+    ],
+    "map": "#ffffff",
+    "after": {
+     "tex": "labintercomoff",
+     "map": "#78ffc8",
+     "use": "intercomAgain"
+    }
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "5": "stitched",
+   "6": "pharmacy",
+   "7": "research",
+   "8": "downLine",
+   "9": "shutter"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "w": {
+    "enemy": "orderly",
+    "min": 0
+   },
+   "B": {
+    "enemy": "headofsurgery",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "+": {
+    "item": "stim"
+   },
+   "*": {
+    "item": "stimbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "V": {
+    "item": "groovy"
+   },
+   "j": {
+    "item": "book"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "K": {
+    "decor": "crate",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "table",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "stitched": {
+   "tex": "stitchdoor",
+   "saw": true,
+   "needs": {
+    "flag": "groovy"
+   },
+   "denied": "SEWN SHUT. YOU NEED SOMETHING WITH TEETH.",
+   "map": "#d04060"
+  },
+  "pharmacy": {
+   "tex": "pharmdoor",
+   "needs": {
+    "flag": "pharmacyOpen"
+   },
+   "denied": "PHARMACY. ACCESS CODE REQUIRED AT THE KEYPAD.",
+   "map": "#ffd23a"
+  },
+  "research": {
+   "tex": "researchdoor",
+   "needs": {
+    "all": [
+     {
+      "flag": "card"
+     },
+     {
+      "flag": "bossDown"
+     }
+    ]
+   },
+   "denied": "RESEARCH WING. CARD ACCESS ONLY. NO ENTRY DURING SURGERY.",
+   "map": "#3a8cff"
+  },
+  "downLine": {
+   "tex": "pwr",
+   "needs": {
+    "flag": "metOkafor"
+   },
+   "denied": "DOWN LINE. HOLD FOR CLEARANCE.",
+   "map": "#ff8c1a"
+  },
+  "shutter": {
+   "tex": "shutter",
+   "needs": {
+    "flag": "metOkafor"
+   },
+   "denied": "SERVICE SHUTTER. LOCKED FROM THE RESEARCH WING.",
+   "map": "#ff8c1a"
+  }
+ },
+ "keys": {},
+ "state": {
+  "flags": {
+   "floorplan": false,
+   "codeA": false,
+   "codeB": false,
+   "pharmacyOpen": false,
+   "groovy": false,
+   "card": false,
+   "bossSeen": false,
+   "bossDown": false,
+   "metOkafor": false,
+   "inhibitor": false,
+   "firstStim": false,
+   "book": false,
+   "sampleTissue": false,
+   "samplePod": false,
+   "sampleHeartwood": false
+  },
+  "counters": {
+   "samples": 0
+  }
+ },
+ "carryIn": [
+  "sampleTissue",
+  "samplePod",
+  "sampleHeartwood"
+ ],
+ "carry": [
+  "inhibitor"
+ ],
+ "carryCounts": false,
+ "schematic": {
+  "hide": [
+   [
+    3,
+    59,
+    39,
+    75
+   ],
+   [
+    19,
+    45,
+    23,
+    59
+   ]
+  ],
+  "add": [
+   [
+    18,
+    62,
+    30,
+    70
+   ]
+  ],
+  "labels": [
+   [
+    24,
+    66,
+    "STORAGE // NO ACCESS"
+   ]
+  ]
+ },
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "say": "moss_arrive",
+       "sub": 5
+      }
+     ]
+    },
+    {
+     "objective": "Get into the hospital. The Pharmacy is south of the lobby.",
+     "show": 7
+    },
+    {
+     "if": {
+      "flag": "sampleTissue"
+     },
+     "then": [
+      {
+       "add": "samples",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "if": {
+      "flag": "samplePod"
+     },
+     "then": [
+      {
+       "add": "samples",
+       "value": 1
+      }
+     ]
+    },
+    {
+     "if": {
+      "flag": "sampleHeartwood"
+     },
+     "then": [
+      {
+       "add": "samples",
+       "value": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "floorplan"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "floorplan"
+     },
+     "then": [
+      {
+       "msg": "FLOOR PLAN ALREADY DOWNLOADED"
+      }
+     ],
+     "else": [
+      {
+       "set": "floorplan",
+       "value": true
+      },
+      {
+       "floorplan": true
+      },
+      {
+       "sfx": "pickup"
+      },
+      {
+       "msg": "FLOOR PLAN DOWNLOADED"
+      },
+      {
+       "say": "floorplan",
+       "sub": 3.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "lobby"
+   },
+   "once": true,
+   "do": [
+    {
+     "ambush": "lobby",
+     "delay": 5
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "triage"
+   },
+   "once": true,
+   "do": [
+    {
+     "ambush": "triage",
+     "delay": 3
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "ward2"
+   },
+   "once": true,
+   "do": [
+    {
+     "ambush": "ward2",
+     "delay": 4
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "log"
+   },
+   "if": {
+    "field": "log",
+    "eq": "adeyemi_ward1"
+   },
+   "do": [
+    {
+     "set": "codeA",
+     "value": true
+    },
+    {
+     "msg": "PHARMACY CODE: 4 1 _ _"
+    },
+    {
+     "if": {
+      "flag": "codeB"
+     },
+     "then": [
+      {
+       "objective": "You have the whole code. The Pharmacy keypad is south of the lobby."
+      }
+     ],
+     "else": [
+      {
+       "objective": "Adeyemi left the other half of the code in Ward 2."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "log"
+   },
+   "if": {
+    "field": "log",
+    "eq": "adeyemi_ward2"
+   },
+   "do": [
+    {
+     "set": "codeB",
+     "value": true
+    },
+    {
+     "msg": "PHARMACY CODE: _ _ 2 0"
+    },
+    {
+     "if": {
+      "flag": "codeA"
+     },
+     "then": [
+      {
+       "objective": "You have the whole code. The Pharmacy keypad is south of the lobby."
+      }
+     ],
+     "else": [
+      {
+       "objective": "Adeyemi left the other half of the code in Ward 1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "keypad"
+   },
+   "do": [
+    {
+     "if": {
+      "all": [
+       {
+        "flag": "codeA"
+       },
+       {
+        "flag": "codeB"
+       }
+      ]
+     },
+     "then": [
+      {
+       "setTile": "after"
+      },
+      {
+       "set": "pharmacyOpen",
+       "value": true
+      },
+      {
+       "sfx": "key"
+      },
+      {
+       "msg": "CODE 4120 ACCEPTED"
+      },
+      {
+       "say": "pharmacy_open",
+       "sub": 2
+      },
+      {
+       "objective": "Through the Pharmacy. Its back door leads to Pathology."
+      },
+      {
+       "ambush": "pharmacy",
+       "delay": 4
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "ACCESS CODE REQUIRED"
+      },
+      {
+       "if": {
+        "any": [
+         {
+          "flag": "codeA"
+         },
+         {
+          "flag": "codeB"
+         }
+        ]
+       },
+       "then": [
+        {
+         "msg": "YOU HAVE HALF OF IT."
+        }
+       ],
+       "else": [
+        {
+         "say": "pharmacy_nocode",
+         "sub": 3.4
+        },
+        {
+         "after": 3.6,
+         "do": [
+          {
+           "say": "moss_code",
+           "sub": 3.6
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "objective": "Find the pharmacy code. The ward nurses kept it: try Ward 1 and Ward 2, off Triage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "keypadDone"
+   },
+   "do": [
+    {
+     "msg": "PHARMACY OPEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "groovy"
+   },
+   "do": [
+    {
+     "set": "groovy",
+     "value": true
+    },
+    {
+     "hint": "groovy"
+    },
+    {
+     "objective": "Cut through the stitched door on the east side of Pathology, into Imaging."
+    },
+    {
+     "ambush": "pathology",
+     "delay": 2.5
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorDenied",
+    "lock": "stitched"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "moss_stitched",
+     "sub": 3.4
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorUnlock",
+    "lock": "stitched"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "stitch_door",
+     "sub": 1.8
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "imaging"
+   },
+   "once": true,
+   "do": [
+    {
+     "objective": "The Research Wing needs a card. An orderly in Imaging is wearing one."
+    },
+    {
+     "after": 1.5,
+     "do": [
+      {
+       "say": "moss_card",
+       "sub": 3.4
+      }
+     ]
+    },
+    {
+     "ambush": "imaging",
+     "delay": 6
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "card"
+   },
+   "do": [
+    {
+     "set": "card",
+     "value": true
+    },
+    {
+     "say": "card",
+     "sub": 2.2
+    },
+    {
+     "objective": "The Research Wing is through the main Operating Theater, south of the Scrub Hall."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "scrub"
+   },
+   "once": true,
+   "do": [
+    {
+     "ambush": "scrub",
+     "delay": 3
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossSight"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "headofsurgery"
+   },
+   "do": [
+    {
+     "if": {
+      "not": {
+       "flag": "bossSeen"
+      }
+     },
+     "then": [
+      {
+       "set": "bossSeen",
+       "value": true
+      },
+      {
+       "say": "boss_surgery",
+       "sub": 2.4
+      },
+      {
+       "music": 1
+      },
+      {
+       "objective": "Cut off her grafted arms. Don't let the stitchers sew them back on."
+      },
+      {
+       "after": 3,
+       "do": [
+        {
+         "msg": "SHRED OR STOMP A FALLEN ARM BEFORE A STITCHER REACHES IT."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossPhase"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "headofsurgery"
+   },
+   "do": [
+    {
+     "if": {
+      "field": "part",
+      "eq": "heart"
+     },
+     "then": [
+      {
+       "set": "lightsOut",
+       "value": true
+      },
+      {
+       "msg": "THE LAMP FOLLOWS YOU. HER HEART IS OPEN."
+      },
+      {
+       "autosave": "events"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "headofsurgery"
+   },
+   "do": [
+    {
+     "set": "bossDown",
+     "value": true
+    },
+    {
+     "set": "lightsOut",
+     "value": false
+    },
+    {
+     "set": "arenaRed",
+     "value": false
+    },
+    {
+     "music": 0.3
+    },
+    {
+     "scene": "surgery_payoff"
+    },
+    {
+     "after": 1,
+     "do": [
+      {
+       "say": "moss_bossdown",
+       "sub": 3.6
+      }
+     ]
+    },
+    {
+     "objective": "The Research Wing door is on the theater's west wall."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorDenied",
+    "lock": "research"
+   },
+   "if": {
+    "not": {
+     "flag": "card"
+    }
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "moss_research",
+     "sub": 3
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "research"
+   },
+   "once": true,
+   "do": [
+    {
+     "objective": "Okafor's lab is at the west end of the Research Wing."
+    },
+    {
+     "ambush": "research",
+     "delay": 3
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "intercom"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "scene": "okafor_meet"
+    },
+    {
+     "set": "metOkafor",
+     "value": true
+    },
+    {
+     "set": "inhibitor",
+     "value": true
+    },
+    {
+     "msg": "THE INHIBITOR: ONE DOSE. NOT READY."
+    },
+    {
+     "if": {
+      "counter": "samples",
+      "gte": 1
+     },
+     "then": [
+      {
+       "drop": "stim",
+       "cell": [
+        4,
+        67
+       ]
+      }
+     ]
+    },
+    {
+     "if": {
+      "counter": "samples",
+      "gte": 2
+     },
+     "then": [
+      {
+       "drop": "stim",
+       "cell": [
+        4,
+        67
+       ]
+      }
+     ]
+    },
+    {
+     "if": {
+      "counter": "samples",
+      "gte": 3
+     },
+     "then": [
+      {
+       "drop": "stimbig",
+       "cell": [
+        4,
+        67
+       ]
+      },
+      {
+       "drop": "armor",
+       "cell": [
+        4,
+        67
+       ]
+      },
+      {
+       "achieve": "hb.second_opinion"
+      }
+     ]
+    },
+    {
+     "after": 0.6,
+     "do": [
+      {
+       "say": "moss_okafor",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "after": 4,
+     "do": [
+      {
+       "say": "moss_shutter",
+       "sub": 3.4
+      }
+     ]
+    },
+    {
+     "objective": "Take the service shutter north of the Research Wing back to the tram."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "intercomAgain"
+   },
+   "do": [
+    {
+     "say": "okafor_again",
+     "sub": 3
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "triage"
+   },
+   "if": {
+    "flag": "metOkafor"
+   },
+   "do": [
+    {
+     "ambush": "return_triage",
+     "delay": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "lobby"
+   },
+   "if": {
+    "flag": "metOkafor"
+   },
+   "do": [
+    {
+     "ambush": "return_lobby",
+     "delay": 2.5
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "doorDenied",
+    "lock": "downLine"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "moss_notyet",
+     "sub": 2.6
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "downline"
+   },
+   "do": [
+    {
+     "say": "moss_downline",
+     "sub": 3
+    },
+    {
+     "objective": "Break the glass and pull the departure lever."
+    },
+    {
+     "ambush": "downline",
+     "delay": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "stim"
+   },
+   "if": {
+    "not": {
+     "flag": "firstStim"
+    }
+   },
+   "do": [
+    {
+     "set": "firstStim",
+     "value": true
+    },
+    {
+     "say": "stim",
+     "sub": 2.8
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "stimbig"
+   },
+   "if": {
+    "not": {
+     "flag": "firstStim"
+    }
+   },
+   "do": [
+    {
+     "set": "firstStim",
+     "value": true
+    },
+    {
+     "say": "stim",
+     "sub": 2.8
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "book"
+   },
+   "do": [
+    {
+     "set": "book",
+     "value": true
+    },
+    {
+     "msg": "A BOOK IN A GLASS CASE. THE LABEL SAYS DO NOT READ ALOUD."
+    },
+    {
+     "say": "book1",
+     "sub": 3.4
+    },
+    {
+     "after": 3.8,
+     "do": [
+      {
+       "say": "book2",
+       "sub": 3.2
+      }
+     ]
+    },
+    {
+     "achieve": "hb.overdue"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "lobby": {
+   "zones": [
+    "lobby"
+   ],
+   "spawns": [
+    "husk",
+    "crawler",
+    "husk"
+   ]
+  },
+  "triage": {
+   "zones": [
+    "triage"
+   ],
+   "spawns": [
+    "stitcher",
+    "husk",
+    "crawler"
+   ]
+  },
+  "ward2": {
+   "zones": [
+    "ward2"
+   ],
+   "spawns": [
+    "sleeper",
+    "husk",
+    "crawler"
+   ]
+  },
+  "pharmacy": {
+   "zones": [
+    "pharmacy",
+    "lobby"
+   ],
+   "spawns": [
+    "stitcher",
+    "husk",
+    "husk",
+    "crawler"
+   ]
+  },
+  "pathology": {
+   "zones": [
+    "pathology"
+   ],
+   "spawns": [
+    "stitcher",
+    "stitcher",
+    "husk",
+    "husk",
+    "crawler",
+    "spitter"
+   ]
+  },
+  "imaging": {
+   "zones": [
+    "imaging"
+   ],
+   "spawns": [
+    "stitcher",
+    "husk",
+    "crawler",
+    "crawler",
+    "bloater"
+   ]
+  },
+  "scrub": {
+   "zones": [
+    "scrub"
+   ],
+   "spawns": [
+    "stitcher",
+    "husk",
+    "spitter"
+   ]
+  },
+  "research": {
+   "zones": [
+    "research"
+   ],
+   "spawns": [
+    "stitcher",
+    "husk",
+    "crawler",
+    "spitter"
+   ]
+  },
+  "return_triage": {
+   "zones": [
+    "triage",
+    "ward2"
+   ],
+   "spawns": [
+    "stitcher",
+    "stitcher",
+    "husk",
+    "husk",
+    "crawler",
+    "spitter",
+    "bloater"
+   ]
+  },
+  "return_lobby": {
+   "zones": [
+    "lobby"
+   ],
+   "spawns": [
+    "stitcher",
+    "husk",
+    "husk",
+    "crawler",
+    "brute"
+   ]
+  },
+  "downline": {
+   "zones": [
+    "downline"
+   ],
+   "spawns": [
+    "husk",
+    "stitcher",
+    "crawler",
+    "spitter"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "all": [
+     {
+      "flag": "codeA"
+     },
+     {
+      "flag": "codeB"
+     }
+    ]
+   },
+   "to": {
+    "nearestLog": [
+     "adeyemi_ward1",
+     "adeyemi_ward2"
+    ]
+   }
+  },
+  {
+   "until": {
+    "flag": "pharmacyOpen"
+   },
+   "to": {
+    "use": "keypad"
+   }
+  },
+  {
+   "until": {
+    "flag": "groovy"
+   },
+   "to": {
+    "item": "groovy"
+   }
+  },
+  {
+   "until": {
+    "flag": "card"
+   },
+   "to": {
+    "enemy": "orderly"
+   }
+  },
+  {
+   "until": {
+    "flag": "bossDown"
+   },
+   "to": {
+    "cell": [
+     51,
+     68
+    ]
+   }
+  },
+  {
+   "until": {
+    "flag": "metOkafor"
+   },
+   "to": {
+    "use": "intercom"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "par": 1800,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.04",
+   "name": "Paid in Full: Deck 04",
+   "points": 10,
+   "desc": "Reach 100% on Deck 04.",
+   "earned": "Deck 04 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 4
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.malpractice",
+   "name": "Malpractice",
+   "points": 10,
+   "desc": "Beat the Head of Surgery.",
+   "earned": "The Head of Surgery, discharged.",
+   "on": {
+    "event": "kill"
+   },
+   "line": "ach_malpractice",
+   "if": {
+    "field": "enemy",
+    "eq": "headofsurgery"
+   }
+  },
+  {
+   "id": "hb.hands_on_approach",
+   "name": "Hands-On Approach",
+   "points": 10,
+   "desc": "Kill 25 enemies with the Groovy.",
+   "earned": "Twenty-five, by hand.",
+   "progress": {
+    "stat": "grooveKills",
+    "target": 25
+   },
+   "line": "ach_hands_on"
+  },
+  {
+   "id": "hb.second_opinion",
+   "name": "Second Opinion",
+   "points": 10,
+   "desc": "Deliver all three of Okafor's samples.",
+   "earned": "Samples delivered. The doctor will see you now.",
+   "rule": true,
+   "line": "ach_second_opinion"
+  },
+  {
+   "id": "hb.loose_threads",
+   "name": "Loose Threads",
+   "points": 5,
+   "desc": "Take both needle arms off 10 stitchers before they finish a stitch.",
+   "earned": "Ten stitchers, out of work.",
+   "progress": {
+    "stat": "stitchersDisarmed",
+    "target": 10
+   },
+   "line": "ach_loose_threads"
+  },
+  {
+   "id": "hb.overdue",
+   "name": "Overdue",
+   "points": 5,
+   "hidden": true,
+   "desc": "Find the book in the records vault.",
+   "earned": "Checked out. Never returned.",
+   "rule": true,
+   "line": "ach_overdue"
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "STITCHED",
+   "#d04060"
+  ],
+  [
+   "PHARMACY",
+   "#ffd23a"
+  ],
+  [
+   "RESEARCH",
+   "#3a8cff"
+  ],
+  [
+   "SHUTTER",
+   "#ff8c1a"
+  ],
+  [
+   "OKAFOR",
+   "#78ffc8"
+  ],
+  [
+   "FLOOR PLAN",
+   "#5ff6ff"
+  ]
+ ],
+ "cutscenes": {
+  "okafor_meet": {
+   "duration": 66.0,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 9.5,
+     "y": 66.2,
+     "ang": 3.2615926535897932,
+     "cut": true
+    },
+    {
+     "t": 3.0,
+     "x": 7.6,
+     "y": 66.0,
+     "ang": 3.221592653589793
+    },
+    {
+     "t": 3.1,
+     "x": 5.0,
+     "y": 64.4,
+     "ang": 3.141592653589793,
+     "cut": true
+    },
+    {
+     "t": 15.0,
+     "x": 5.0,
+     "y": 64.4,
+     "ang": 3.141592653589793
+    },
+    {
+     "t": 15.1,
+     "x": 6.2,
+     "y": 63.0,
+     "ang": 2.5915926535897933,
+     "cut": true
+    },
+    {
+     "t": 31.0,
+     "x": 6.0,
+     "y": 63.1,
+     "ang": 2.641592653589793
+    },
+    {
+     "t": 31.1,
+     "x": 6.6,
+     "y": 66.3,
+     "ang": 2.921592653589793,
+     "cut": true
+    },
+    {
+     "t": 47.0,
+     "x": 6.4,
+     "y": 66.3,
+     "ang": 2.941592653589793
+    },
+    {
+     "t": 47.1,
+     "x": 5.0,
+     "y": 64.4,
+     "ang": 3.141592653589793,
+     "cut": true
+    },
+    {
+     "t": 58.0,
+     "x": 5.1,
+     "y": 64.5,
+     "ang": 3.141592653589793
+    },
+    {
+     "t": 58.1,
+     "x": 8.5,
+     "y": 65.5,
+     "ang": 3.141592653589793,
+     "cut": true
+    },
+    {
+     "t": 66.0,
+     "x": 8.6,
+     "y": 65.5,
+     "ang": 3.141592653589793
+    }
+   ],
+   "buck": [
+    {
+     "t": 0.0,
+     "x": 7.0,
+     "y": 65.5,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 1.6,
+     "x": 7.0,
+     "y": 65.5,
+     "view": "back",
+     "pose": "walk"
+    },
+    {
+     "t": 2.8,
+     "x": 4.6,
+     "y": 65.5,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 3.1,
+     "x": 4.6,
+     "y": 65.5,
+     "view": "back",
+     "pose": "idle",
+     "hide": true
+    },
+    {
+     "t": 15.1,
+     "x": 4.6,
+     "y": 65.5,
+     "view": "side",
+     "pose": "idle",
+     "flip": true
+    },
+    {
+     "t": 31.1,
+     "x": 4.6,
+     "y": 66.8,
+     "view": "side",
+     "pose": "reach",
+     "flip": true
+    },
+    {
+     "t": 40.0,
+     "x": 4.6,
+     "y": 66.8,
+     "view": "front",
+     "pose": "hold"
+    },
+    {
+     "t": 47.1,
+     "x": 4.6,
+     "y": 65.5,
+     "view": "back",
+     "pose": "idle",
+     "hide": true
+    },
+    {
+     "t": 58.1,
+     "x": 4.6,
+     "y": 65.5,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 61.5,
+     "x": 4.6,
+     "y": 65.5,
+     "view": "front",
+     "pose": "walk"
+    },
+    {
+     "t": 62.9,
+     "x": 7.4,
+     "y": 65.6,
+     "view": "front",
+     "pose": "walk"
+    },
+    {
+     "t": 63.0,
+     "x": 7.4,
+     "y": 65.6,
+     "view": "front",
+     "pose": "walk",
+     "hide": true
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.2,
+     "sfx": "intercom"
+    },
+    {
+     "t": 3.1,
+     "tile": [
+      3,
+      64,
+      "okafor_turn"
+     ]
+    },
+    {
+     "t": 3.6,
+     "say": "okafor_hello",
+     "sub": 3
+    },
+    {
+     "t": 7.0,
+     "say": "buck_name",
+     "sub": 2.4
+    },
+    {
+     "t": 9.6,
+     "tile": [
+      3,
+      64,
+      "okafor_glass"
+     ]
+    },
+    {
+     "t": 9.8,
+     "say": "okafor_gorgon",
+     "sub": 2.6
+    },
+    {
+     "t": 15.4,
+     "say": "okafor_specs",
+     "sub": 11
+    },
+    {
+     "t": 23.0,
+     "tile": [
+      3,
+      64,
+      "okafor_hand"
+     ]
+    },
+    {
+     "t": 26.8,
+     "say": "okafor_choir",
+     "sub": 9
+    },
+    {
+     "t": 31.4,
+     "sfx": "hatch",
+     "tile": [
+      3,
+      67,
+      "hatchopen"
+     ]
+    },
+    {
+     "t": 32.2,
+     "if": {
+      "counter": "samples",
+      "eq": 0
+     },
+     "say": "okafor_samples0",
+     "sub": 4
+    },
+    {
+     "t": 32.2,
+     "if": {
+      "all": [
+       {
+        "counter": "samples",
+        "gte": 1
+       },
+       {
+        "counter": "samples",
+        "lte": 2
+       }
+      ]
+     },
+     "say": "okafor_samples1",
+     "sub": 4
+    },
+    {
+     "t": 32.2,
+     "if": {
+      "counter": "samples",
+      "gte": 3
+     },
+     "say": "okafor_samples3",
+     "sub": 5.4
+    },
+    {
+     "t": 37.8,
+     "sfx": "hatch"
+    },
+    {
+     "t": 38.4,
+     "sfx": "key",
+     "tile": [
+      3,
+      67,
+      "hatchinjector"
+     ]
+    },
+    {
+     "t": 39.0,
+     "say": "okafor_inhibitor",
+     "sub": 9
+    },
+    {
+     "t": 40.0,
+     "tile": [
+      3,
+      67,
+      "hatch"
+     ]
+    },
+    {
+     "t": 47.1,
+     "tile": [
+      3,
+      64,
+      "okafor_glass"
+     ]
+    },
+    {
+     "t": 47.4,
+     "say": "buck_come",
+     "sub": 1.6
+    },
+    {
+     "t": 49.4,
+     "tile": [
+      3,
+      64,
+      "okafor_away"
+     ]
+    },
+    {
+     "t": 49.6,
+     "say": "okafor_stay",
+     "sub": 7.6
+    },
+    {
+     "t": 58.1,
+     "tile": [
+      3,
+      64,
+      "okafor_hand"
+     ]
+    },
+    {
+     "t": 58.6,
+     "say": "buck_leave",
+     "sub": 2.4
+    }
+   ],
+   "handoff": {
+    "x": 7.6,
+    "y": 65.5,
+    "ang": 0.0
+   }
+  },
+  "surgery_payoff": {
+   "anchor": "lastBoss",
+   "duration": 10.6,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 5.0,
+     "y": 1.2,
+     "ang": 2.921592653589793
+    },
+    {
+     "t": 2.8,
+     "x": 4.2,
+     "y": 0.9,
+     "ang": 2.981592653589793
+    },
+    {
+     "t": 2.9,
+     "x": 1.4,
+     "y": 1.9,
+     "ang": -1.5707963267948966,
+     "cut": true
+    },
+    {
+     "t": 6.6,
+     "x": 1.4,
+     "y": 1.8,
+     "ang": -1.5707963267948966
+    },
+    {
+     "t": 6.7,
+     "x": 2.6,
+     "y": 0.2,
+     "ang": 3.141592653589793,
+     "cut": true
+    },
+    {
+     "t": 10.5,
+     "x": 2.5,
+     "y": 0.2,
+     "ang": 3.141592653589793
+    },
+    {
+     "t": 10.6,
+     "x": 2.2,
+     "y": 0.6,
+     "ang": 0.0,
+     "cut": true
+    }
+   ],
+   "buck": [
+    {
+     "t": 0.0,
+     "x": 3.8,
+     "y": -0.3,
+     "view": "back",
+     "pose": "walk"
+    },
+    {
+     "t": 2.8,
+     "x": 1.3,
+     "y": -0.1,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 2.9,
+     "x": 1.2,
+     "y": 0.0,
+     "view": "side",
+     "pose": "reach",
+     "flip": true
+    },
+    {
+     "t": 4.4,
+     "x": 1.2,
+     "y": 0.0,
+     "view": "side",
+     "pose": "sign",
+     "flip": true
+    },
+    {
+     "t": 6.7,
+     "x": 1.3,
+     "y": 0.0,
+     "view": "front",
+     "pose": "sign"
+    },
+    {
+     "t": 9.4,
+     "x": 1.3,
+     "y": 0.0,
+     "view": "front",
+     "pose": "idle"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "sfx": "groan",
+     "shake": 0.4
+    },
+    {
+     "t": 0.8,
+     "sfx": "gantry"
+    },
+    {
+     "t": 3.4,
+     "sfx": "clank"
+    },
+    {
+     "t": 5.0,
+     "sfx": "pen"
+    },
+    {
+     "t": 7.4,
+     "stamp": "DISCHARGED"
+    },
+    {
+     "t": 7.6,
+     "sfx": "stamp",
+     "shake": 0.25
+    },
+    {
+     "t": 8.0,
+     "say": "payoff_surgery",
+     "sub": 2
+    }
+   ],
+   "handoff": {
+    "x": 2.2,
+    "y": 0.6,
+    "ang": 0.0
+   }
+  },
+  "finale": {
+   "duration": 72.0,
+   "blackUntil": 0.6,
+   "shots": [
+    {
+     "t": 0.6,
+     "end": 22.0,
+     "kind": "tramcar"
+    },
+    {
+     "t": 22.0,
+     "end": 32.0,
+     "kind": "spine"
+    },
+    {
+     "t": 32.0,
+     "end": 52.0,
+     "kind": "ruinfall"
+    },
+    {
+     "t": 52.0,
+     "end": 62.0,
+     "kind": "tramcar"
+    },
+    {
+     "t": 62.0,
+     "end": 72.0,
+     "kind": "endcard"
+    }
+   ],
+   "cam": [],
+   "buck": [],
+   "steps": [
+    {
+     "t": 0.6,
+     "sfx": "tram_depart",
+     "shake": 0.3
+    },
+    {
+     "t": 4.0,
+     "say": "okafor_final",
+     "sub": 6.4
+    },
+    {
+     "t": 12.0,
+     "say": "moss_final1",
+     "sub": 4.3
+    },
+    {
+     "t": 17.4,
+     "say": "moss_final2",
+     "sub": 1.8
+    },
+    {
+     "t": 32.5,
+     "sfx": "choir_faint"
+    },
+    {
+     "t": 37.0,
+     "say": "dispatch_final",
+     "sub": 14.9
+    },
+    {
+     "t": 53.5,
+     "say": "buck_final1",
+     "sub": 1.8
+    },
+    {
+     "t": 55.6,
+     "say": "moss_mostly",
+     "sub": 1.4
+    },
+    {
+     "t": 57.3,
+     "say": "buck_final2",
+     "sub": 2.2
+    },
+    {
+     "t": 62.0,
+     "card": "HULL BREAKER"
+    },
+    {
+     "t": 64.8,
+     "card": "END OF PART ONE"
+    },
+    {
+     "t": 68.0,
+     "stamp": "ACCOUNT REMAINS OPEN"
+    },
+    {
+     "t": 68.2,
+     "sfx": "stamp",
+     "shake": 0.2
+    }
+   ]
+  }
+ },
+ "scenes": {
+  "surgery_payoff": {
+   "target": "lastBossKill",
+   "steps": [
+    {
+     "t": 0,
+     "camera": "faceTarget",
+     "dur": 0.6
+    },
+    {
+     "t": 1,
+     "say": "payoff_surgery",
+     "sub": 2
+    },
+    {
+     "t": 3,
+     "end": true
+    }
+   ]
+  }
+ },
+ "blurb": "Dr. Okafor's labs, and the specs Gorgon sent before anyone reached Ruin."
+}

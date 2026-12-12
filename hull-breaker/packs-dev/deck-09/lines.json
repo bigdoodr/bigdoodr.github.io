@@ -1,0 +1,85 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "The mine. Gorgon's favorite place. Mine.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Gorgon's plan stops at Tunnel 4. The tunnels don't.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue card. Crew lift.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "laser",
+   "text": "Mining laser. Cuts rock. Cuts anything.",
+   "file": "voice/laser.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow. Tunnel 4.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "drill_on",
+   "text": "Drill's cutting. Hope it doesn't hit anything important.",
+   "file": "voice/drill_on.mp3"
+  },
+  {
+   "id": "boss_matriarch",
+   "text": "Ma'am, you're behind on rent.",
+   "file": "voice/boss_matriarch.mp3"
+  },
+  {
+   "id": "payoff_matriarch",
+   "text": "Evicted.",
+   "file": "voice/payoff_matriarch.mp3"
+  },
+  {
+   "id": "drillhead",
+   "text": "Going down. Further than anybody should.",
+   "file": "voice/drillhead.mp3"
+  },
+  {
+   "id": "moss_mine",
+   "text": "Mining Operations. The drill platform's right above the shaft. You're close now, Buck.",
+   "file": "voice/moss_mine.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_lift",
+   "text": "Crew lift needs a blue card. The miners bunked below the platform.",
+   "file": "voice/moss_lift.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_laser",
+   "text": "That cut the shaft. Every meter of it. Now it's yours.",
+   "file": "voice/moss_laser.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_drill",
+   "text": "Drill's through. It opened the nest. Whatever's in there is awake now.",
+   "file": "voice/moss_drill.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_matriarchdown",
+   "text": "That was guarding the way down. The drill-head lift goes all the way to the bottom.",
+   "file": "voice/moss_matriarchdown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "dispatch_memo",
+   "text": "Agent Hammersmith. Descent below the drill platform voids all coverage. Please confirm.",
+   "file": "voice/dispatch_memo.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}
