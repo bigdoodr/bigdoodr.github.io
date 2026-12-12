@@ -8,7 +8,7 @@
  "title": "Hostile Takeover",
  "place": "Executive Deck",
  "requires": {
-  "core": "1.6.50"
+  "core": "1.6.51"
  },
  "bytes": 284713,
  "files": [

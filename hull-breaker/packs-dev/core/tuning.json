@@ -943,7 +943,23 @@
     "legR"
    ],
    "sever": 5,
-   "named": "THE SERGEANT"
+   "named": "THE SERGEANT",
+   "stalker": {
+    "flag": "cellOpen",
+    "hearNoise": 0.5,
+    "hearRun": 2.5,
+    "hearWalk": 0.2,
+    "hearDecay": 0.6,
+    "emergeAt": 12,
+    "emergeMin": 5,
+    "emergeMax": 14,
+    "patrolMin": 30,
+    "patrolMax": 60,
+    "loseTime": 6,
+    "huntMax": 60,
+    "catch": 0.25,
+    "hookMul": 6
+   }
   },
   "manager": {
    "hp": 22,
@@ -1201,7 +1217,13 @@
    "cooldown": 0.5,
    "limbDamage": 4,
    "torsoDamage": 2,
-   "sfx": "cutter"
+   "sfx": "cutter",
+   "alt": {
+    "id": "vertical",
+    "perShot": 1,
+    "damage": 1,
+    "cooldown": 0.5
+   }
   },
   {
    "id": "boomstick",
@@ -1211,7 +1233,13 @@
    "pellets": 9,
    "nearDamage": 2.6,
    "farDamage": 1.8,
-   "sfx": "shotgun"
+   "sfx": "shotgun",
+   "alt": {
+    "id": "both",
+    "perShot": 2,
+    "damage": 1.5,
+    "cooldown": 1.25
+   }
   },
   {
    "id": "rivet",
@@ -1220,7 +1248,14 @@
    "cooldown": 0.095,
    "limbDamage": 1.25,
    "torsoDamage": 1,
-   "sfx": "rivet"
+   "sfx": "rivet",
+   "alt": {
+    "id": "burst",
+    "perShot": 3,
+    "burst": 3,
+    "damage": 1.75,
+    "cooldown": 0.45
+   }
   },
   {
    "id": "charges",
@@ -1230,7 +1265,11 @@
    "radius": 2.9,
    "damage": 46,
    "fuse": 1.9,
-   "sfx": "whoosh"
+   "sfx": "whoosh",
+   "alt": {
+    "id": "remote",
+    "cooldown": 0.75
+   }
   },
   {
    "id": "torch",
@@ -1275,13 +1314,24 @@
    "sfx": "saw",
    "idleSfx": "sawidle",
    "alt": {
-    "id": "rev",
+    "id": "whirlwind",
     "perShot": 8,
-    "lunge": 1.6,
+    "spin": 0.45,
+    "radius": 1.7,
     "damage": 9,
     "cooldown": 1.2,
     "sfx": "sawrev"
    }
+  },
+  {
+   "id": "hook",
+   "name": "REPO HOOK",
+   "range": 9,
+   "pull": 4.5,
+   "damage": 4,
+   "cooldown": 0.9,
+   "stun": 1.4,
+   "hazardDamage": 60
   }
  ],
  "ammo": {
@@ -1585,11 +1635,12 @@
   },
   "repohook": {
    "flag": "repohook",
-   "msg": "THE REPO HOOK  (PROTOTYPE: NOT WIRED UP IN THIS BUILD)",
+   "msg": "PICKED UP THE REPO HOOK  [7]",
    "sprite": "satchel",
    "height": 0.22,
    "glow": 0.8,
-   "mapItem": true
+   "mapItem": true,
+   "weapon": 6
   },
   "visor": {
    "flag": "visor",

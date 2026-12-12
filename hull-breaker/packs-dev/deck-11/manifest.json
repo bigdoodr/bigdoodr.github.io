@@ -8,7 +8,7 @@
  "title": "Breach of Contract",
  "place": "The Cavity Shaft",
  "requires": {
-  "core": "1.6.50"
+  "core": "1.6.51"
  },
  "bytes": 198515,
  "files": [

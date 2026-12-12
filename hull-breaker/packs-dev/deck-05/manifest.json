@@ -8,7 +8,7 @@
  "title": "Cold Storage",
  "place": "Cryo Vaults",
  "requires": {
-  "core": "1.6.50"
+  "core": "1.6.51"
  },
  "bytes": 337061,
  "files": [

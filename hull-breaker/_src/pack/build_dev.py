@@ -26,7 +26,7 @@ DECKS = [int(n) for n in opt('--decks', '5,6,7,8,9,10,11,12').split(',')]
 STAGE = os.path.abspath(args[0]) if args else os.path.join(ROOT, 'packs-dev')
 LIVE = {os.path.join(ROOT, p) for p in ('packs', 'packs-1.3', 'packs-1.5', 'packs-1.6', 'packs-1.7', 'packs-1.8')}
 assert STAGE != SRC and STAGE not in LIVE, 'refusing to overwrite live packs'
-ENGINE, CORE_VERSION, DECK_VERSION = '1.8', '1.6.50', '0.1.0'
+ENGINE, CORE_VERSION, DECK_VERSION = '1.8', '1.6.51', '0.1.0'   # core 1.6.51: the hook and alt-fire tuning (engine 1.10, ignored by older)
 BASE_URL = 'https://raw.githubusercontent.com/bigdoodr/bigdoodr.github.io/claude/hull-breaker-decks-05-12/hull-breaker/packs-dev/'
 PLACEHOLDERS = []
 
@@ -53,6 +53,11 @@ for k, v in devkit.stand_in_enemies(tun['enemies']).items():
 for k, v in devkit.STAND_IN_ITEMS.items():
     assert k not in tun['items'], k
     tun['items'][k] = v
+# engine 1.10: the Repo Hook's tuning and the alt fires (an older engine reads only the torch's alt)
+assert all(w['id'] != 'hook' for w in tun['weapons'])
+tun['weapons'].append(devkit.HOOK)
+for w in tun['weapons']:
+    if w['id'] in devkit.ALTS: w['alt'] = devkit.ALTS[w['id']]
 jsave(os.path.join(core, 'tuning.json'), tun)
 
 
@@ -102,9 +107,10 @@ def build_deck(n):
         logs.append(dict(id=lid, order=i + 1, header=f'LOG {i + 1:02d}', speaker=speaker, text=text, file=f, zone=lv.zone_at(p['x'], p['y'])))
     jsave(os.path.join(d, 'logs.json'), {'logs': logs})
 
-    m, sha = manifest(pid, dict(kind='deck', deck=n, version=DECK_VERSION, minEngine=ENGINE, title=mod.DECK['title'],
+    eng = getattr(mod, 'MIN_ENGINE', ENGINE)   # engine 1.10: a deck that needs a newer engine than the rest (Deck 07)
+    m, sha = manifest(pid, dict(kind='deck', deck=n, version=DECK_VERSION, minEngine=eng, title=mod.DECK['title'],
                                 place=mod.DECK['place'], requires={'core': CORE_VERSION}))
-    return dict(id=pid, kind='deck', version=DECK_VERSION, minEngine=ENGINE, bytes=m['bytes'], manifest=f'{pid}/manifest.json',
+    return dict(id=pid, kind='deck', version=DECK_VERSION, minEngine=eng, bytes=m['bytes'], manifest=f'{pid}/manifest.json',
                 manifestSha256=sha, deck=n), mod
 
 

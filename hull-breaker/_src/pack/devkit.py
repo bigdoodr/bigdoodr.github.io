@@ -27,8 +27,9 @@ def stand_in_enemies(E):
         'foreman': boss(340, speed=.8, dmg=28, reach=1.9, r=.8, height=2.2, named='THE FOREMAN'),
         # Deck 07: a riot husk with a shield fused to one arm. Meant to block from the front.
         'riot': dict(brute, hp=30, lhp=[8, 14, 8, 8, 8], speed=1.15, dmg=16, r=.32, height=1.15, sever=3),
-        # Deck 07 boss: the Sergeant (Pruitt). Meant to stalk through the vents, unbeatable until the Repo Hook.
-        'sergeant': boss(280, speed=1.6, dmg=22, reach=1.3, r=.4, height=1.5, named='THE SERGEANT'),
+        # Deck 07 boss: the Sergeant (Pruitt). Engine 1.10: a stalker (STALKER below); an older engine ignores the
+        # `stalker` group and plays him as an ordinary boss.
+        'sergeant': boss(280, speed=1.6, dmg=22, reach=1.3, r=.4, height=1.5, named='THE SERGEANT', stalker=STALKER),
         # Deck 08: a middle manager. Meant to buff and summon others.
         'manager': dict(husk, hp=22, speed=1.0, dmg=12, sever=3),
         # Deck 08 boss: the Liaison (Sable), half-turned and still presenting.
@@ -49,6 +50,22 @@ def stand_in_enemies(E):
     }
 
 
+# Engine 1.10: how the Sergeant hunts (FORMAT.md, "Stalkers"). He starts hunting when Buck gets out of the cell.
+STALKER = dict(flag='cellOpen', hearNoise=.5, hearRun=2.5, hearWalk=.2, hearDecay=.6, emergeAt=12, emergeMin=5, emergeMax=14,
+               patrolMin=30, patrolMax=60, loseTime=6, huntMax=60, catch=.25, hookMul=6)
+
+# Engine 1.10: the Repo Hook's tuning (weapon 7) and every weapon's alt fire (Casey's designs, Dec 12, 2026). Data only;
+# an older engine ignores the hook entry and every `alt` but the torch's.
+HOOK = dict(id='hook', name='REPO HOOK', range=9, pull=4.5, damage=4, cooldown=.9, stun=1.4, hazardDamage=60)
+ALTS = {
+    'cutter': dict(id='vertical', perShot=1, damage=1, cooldown=.5),                       # the beam stands up
+    'boomstick': dict(id='both', perShot=2, damage=1.5, cooldown=1.25),                    # both barrels
+    'rivet': dict(id='burst', perShot=3, burst=3, damage=1.75, cooldown=.45),              # a three-round burst
+    'charges': dict(id='remote', cooldown=.75),                                            # thrown, set off by the next press
+    'groovy': dict(id='whirlwind', perShot=8, spin=.45, radius=1.7, damage=9, cooldown=1.2, sfx='sawrev'),   # replaces the unused "rev"
+}
+
+
 def gear(flag, name, sprite):
     """A stand-in for a new weapon or tool: a flag item. It gates the same doors the real one will, but does nothing in
     Buck's hands yet (new weapon behavior is engine code)."""
@@ -58,7 +75,8 @@ def gear(flag, name, sprite):
 STAND_IN_ITEMS = {
     'cryolance': gear('cryolance', 'THE CRYO LANCE', 'torch'),
     'arcwelder': gear('arcwelder', 'THE ARC WELDER', 'rivetgun'),
-    'repohook': gear('repohook', 'THE REPO HOOK', 'satchel'),
+    # engine 1.10: the flag item is also weapon 7 (an older engine keeps only the flag)
+    'repohook': dict(gear('repohook', 'THE REPO HOOK', 'satchel'), weapon=6, msg='PICKED UP THE REPO HOOK  [7]'),
     'visor': gear('visor', 'THE VISOR FILTER', 'card'),
     'mininglaser': gear('mininglaser', 'THE MINING LASER', 'torch'),
     'foreclosure': gear('foreclosure', 'THE FORECLOSURE CANNON', 'shotgun'),
