@@ -4,6 +4,28 @@
   url: "/apps/"
   description: "Built and published ExpandableExerciseTimer, Bodyweight WorkoutRandomizer, and PomoLedger in Swift for iPhone, iPad, Mac, and Apple Watch, using AI coding assistants. Details on the [apps page](/apps/)."
 
+- role: Developer
+  activity: Character Voices
+  year: Upcoming
+  description: "An upcoming app for Apple platforms, now in development."
+
+- role: Developer
+  activity: Hull Breaker
+  year: In development
+  url: "/hull-breaker/"
+  description: "A retro-style video game with a playable browser build, planned for Apple platforms."
+
+- role: Maintainer
+  activity: bigdoodr.github.io
+  year: Ongoing
+  url: "/"
+  description: "Build and maintain this personal website, including its resume, blog and app pages."
+
+- role: Contributor
+  activity: Mac Health Check and Mongoose
+  year: Open source
+  description: "Contributed to Dan Snelson's open-source Mac Health Check project and his Mongoose AI skill on GitHub."
+
 - role: Presenter
   activity: WKU Pro Dev Day
   year: 2026
@@ -43,3 +65,8 @@
   year: 2010 - 2014
   url: "https://www.wku.edu/staffsenate"
   description: "Actively contributed to staﬀ initiatives, representing university employees and helping shape campus policies."
+
+- role: Volunteer
+  activity: Meals Inc BG
+  year: Ongoing
+  description: "Take part regularly, with my family, in a local meal delivery program."
