@@ -8,7 +8,7 @@
  "title": "Gut Check",
  "place": "The Biomass Decks",
  "requires": {
-  "core": "1.6.50"
+  "core": "1.7.50"
  },
  "bytes": 217538,
  "files": [

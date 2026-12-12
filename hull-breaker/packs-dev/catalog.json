@@ -6,11 +6,11 @@
   {
    "id": "core",
    "kind": "core",
-   "version": "1.6.50",
+   "version": "1.7.50",
    "minEngine": "1.8",
-   "bytes": 6854721,
+   "bytes": 6881548,
    "manifest": "core/manifest.json",
-   "manifestSha256": "22d802c203de431e56494d01c450533d46ad842d479f2d382ccfb9f30e444d2e"
+   "manifestSha256": "0df939fae2746a56fc3343b2b50eb5af880968d17039e742288e3b0a2b145864"
   },
   {
    "id": "deck-01",
@@ -59,7 +59,7 @@
    "minEngine": "1.8",
    "bytes": 337061,
    "manifest": "deck-05/manifest.json",
-   "manifestSha256": "87b053415be1c2db2c36acb8a4a31e19dce269d17226ac4b470d860c087789db",
+   "manifestSha256": "67a1692b4ab5b9ebda2ddaad3f2b06afc83338d75c64fccc80c7da2049a8a5c5",
    "deck": 5
   },
   {
@@ -69,7 +69,7 @@
    "minEngine": "1.8",
    "bytes": 294438,
    "manifest": "deck-06/manifest.json",
-   "manifestSha256": "9aeeccf6259398e8bddc8b46da61772a693749378fd25bcf041854c1d00690cc",
+   "manifestSha256": "7d11e1d64f1236bd4d4f7cfee715c3c0568ebc5c3a4e30a3b7cbf72267b47b32",
    "deck": 6
   },
   {
@@ -79,7 +79,7 @@
    "minEngine": "1.8",
    "bytes": 334409,
    "manifest": "deck-07/manifest.json",
-   "manifestSha256": "eb54069c69335148f894fa37ae1ed07787d77f9ed28f2ebfa87837e1fd73d4fa",
+   "manifestSha256": "a6efdd5af122e189166ddf52de18c2d2ca80d77c48d4777ec5db4ad811cb7618",
    "deck": 7
   },
   {
@@ -89,7 +89,7 @@
    "minEngine": "1.8",
    "bytes": 284713,
    "manifest": "deck-08/manifest.json",
-   "manifestSha256": "24c04876dd909dbc6ff55866ac061ec842870fbfa0c364e5b567ac0b3c624877",
+   "manifestSha256": "a8cb8db383fd80311ed460a10de923a407443af51d9fc983a14c3045102ad4b3",
    "deck": 8
   },
   {
@@ -99,7 +99,7 @@
    "minEngine": "1.8",
    "bytes": 230320,
    "manifest": "deck-09/manifest.json",
-   "manifestSha256": "4ac7f2c8b37de90e71946076347d1fed705f280aecf4e59c35708e0330e70724",
+   "manifestSha256": "f950ee81398f27d35af9006c7922affe60697f719b6b839190f97861c318052c",
    "deck": 9
   },
   {
@@ -109,7 +109,7 @@
    "minEngine": "1.8",
    "bytes": 217538,
    "manifest": "deck-10/manifest.json",
-   "manifestSha256": "9337feaa45d0855d6fd5e06a61a1d1e2d00183b0c0ae827b6cdbeecd56e6837c",
+   "manifestSha256": "7d4eea37d1275d8123a7fe58bebf9a8b3120d763f5dbbcb4ad9e99bbcdb99694",
    "deck": 10
   },
   {
@@ -119,7 +119,7 @@
    "minEngine": "1.8",
    "bytes": 198515,
    "manifest": "deck-11/manifest.json",
-   "manifestSha256": "077af8479e9d9a4e0c019edfabfd13d01328c507a57f74ffee32c3144685fb55",
+   "manifestSha256": "4c07863aa1c560f64a13dab2883fafc79edd46cac54db9bdfbf640de31ac2c89",
    "deck": 11
   },
   {
@@ -129,7 +129,7 @@
    "minEngine": "1.8",
    "bytes": 196677,
    "manifest": "deck-12/manifest.json",
-   "manifestSha256": "15fa31feccf6d2c85ff1fb1f584c122ae1304a44a95e438390f5eee8bcce3fe9",
+   "manifestSha256": "587e9ae3fa75e61c3f66d729e8be80e265d43672c1cd6cedcf929f2688629fd2",
    "deck": 12
   }
  ],

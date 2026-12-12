@@ -8,7 +8,7 @@
  "title": "Deep Pockets",
  "place": "Mining Operations",
  "requires": {
-  "core": "1.6.50"
+  "core": "1.7.50"
  },
  "bytes": 230320,
  "files": [

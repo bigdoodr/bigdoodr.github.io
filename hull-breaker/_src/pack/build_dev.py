@@ -3,7 +3,7 @@
     python3 build_dev.py [stage_dir] [--from ../../packs-1.8] [--decks 5,6,7,8]
 
 Copies packs-1.8 (core and Decks 01 to 04, unchanged), adds the stand-in enemies and gear the new decks use to core
-(data only: tuning numbers and flag items, version 1.6.50, still engine 1.8), and writes each new deck from its
+(data only: tuning numbers and flag items, version 1.7.50, still engine 1.8), and writes each new deck from its
 deckNN.py. Voice lines and audio logs aren't recorded, so each one is a short silent placeholder and listed at the
 end: this folder is for playtesting, never for release. The live packs folders are never written.
 
@@ -26,7 +26,7 @@ DECKS = [int(n) for n in opt('--decks', '5,6,7,8,9,10,11,12').split(',')]
 STAGE = os.path.abspath(args[0]) if args else os.path.join(ROOT, 'packs-dev')
 LIVE = {os.path.join(ROOT, p) for p in ('packs', 'packs-1.3', 'packs-1.5', 'packs-1.6', 'packs-1.7', 'packs-1.8')}
 assert STAGE != SRC and STAGE not in LIVE, 'refusing to overwrite live packs'
-ENGINE, CORE_VERSION, DECK_VERSION = '1.8', '1.6.50', '0.1.0'
+ENGINE, CORE_VERSION, DECK_VERSION = '1.8', '1.7.50', '0.1.0'
 BASE_URL = 'https://raw.githubusercontent.com/bigdoodr/bigdoodr.github.io/claude/hull-breaker-decks-05-12/hull-breaker/packs-dev/'
 PLACEHOLDERS = []
 

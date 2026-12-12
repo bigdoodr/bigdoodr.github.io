@@ -889,7 +889,7 @@ function startDeck(n, diff, resume = null, carry = undefined) {
   hb.scheme(scheme);
   info = hb.info();
   // start rendering the deck's track now, so it is ready when the opening scene hands over
-  soundtrack?.prefetch?.(soundtrack.deckTrack(packId(n), jsonFiles.get(`${packId(n)}/deck.json`)));
+  soundtrack?.prefetch?.(soundtrack.deckTrack?.(packId(n), jsonFiles.get(`${packId(n)}/deck.json`)));
   deckChoice = n; difficulty = diff; store.set('difficulty', diff);
   titleSel = 0;
   if (resume && !hb.restore(resume)) console.warn('save did not load');

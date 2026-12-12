@@ -45,7 +45,7 @@ earned with these packs are recorded in that browser like any others.
 - `validate_pack.py` learned two engine 1.8 behaviors it didn't simulate yet: a rule `drop` (the item is picked up on
   the next pass) and an item's `flag` being set on pickup.
 
-Core in this folder is `1.6.50` (core 1.6.0 plus the stand-ins), still `minEngine 1.8`. Decks are `0.1.0`.
+Core in this folder is `1.7.50` (core 1.7.0 from packs-1.8, with the soundtrack, plus the stand-ins), still `minEngine 1.8`. Decks are `0.1.0`. Each new deck plays its own track from `core/music.json`.
 
 ## What was checked
 

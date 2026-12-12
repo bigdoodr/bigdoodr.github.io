@@ -2,10 +2,10 @@
  "format": 1,
  "id": "core",
  "kind": "core",
- "version": "1.6.50",
+ "version": "1.7.50",
  "minEngine": "1.8",
  "title": "Hull Breaker shared content",
- "bytes": 6854721,
+ "bytes": 6881548,
  "files": [
   {
    "path": "achievements.json",
@@ -71,6 +71,11 @@
    "path": "lines.json",
    "bytes": 8363,
    "sha256": "94e24a814050894352832e6042db2ef499064469ebcd29408b732d5875f5e340"
+  },
+  {
+   "path": "music.json",
+   "bytes": 26827,
+   "sha256": "e5912da8a1ee8d9897d9b6606124a75261549b83d39bb3f18003f924b1a822b7"
   },
   {
    "path": "sfx.json",
