@@ -1,0 +1,1923 @@
+{
+  "_about": "Hand-kept data for build_exercises.py. catalogMuscles covers WorkoutRandomizer's catalog; entries with check=true are best guesses from the name.",
+  "vaultPatterns": {
+    "DB 30° Incline Bench Press": "push-horizontal",
+    "DB Flat Bench Press": "push-horizontal",
+    "DB Elbows Tucked Bench Press": "push-horizontal",
+    "Pushups": "push-horizontal",
+    "Taps": "push-horizontal",
+    "Dips": "push-vertical",
+    "DB Push Press": "push-vertical",
+    "DB Overhead Press": "push-vertical",
+    "DB Floor Flys": "fly",
+    "DB 30° Incline Bench Fly": "fly",
+    "Cable Crossover": "fly",
+    "DB T's": "shoulder-raise",
+    "DB Side Laterals": "shoulder-raise",
+    "DB Raises": "shoulder-raise",
+    "DB High Pull": "shoulder-raise",
+    "W Raises": "shoulder-raise",
+    "Plate 8's": "shoulder-raise",
+    "Rotator Cuff External Rotations": "shoulder-rotation",
+    "Cable Face Pulls": "pull-horizontal",
+    "Abduction Rows": "pull-horizontal",
+    "DB Seal Row": "pull-horizontal",
+    "DB Single Arm Row": "pull-horizontal",
+    "DB Dead Rows": "pull-horizontal",
+    "DB Gorilla Rows": "pull-horizontal",
+    "TRX Reach Row to Perfect Row": "pull-horizontal",
+    "Inverted Chin Curls": "pull-horizontal",
+    "Pulldowns": "pull-vertical",
+    "Pullups": "pull-vertical",
+    "Straight Arm Pushdowns": "pull-vertical",
+    "DB Pullovers": "pull-vertical",
+    "DB Curls": "curl",
+    "DB Hammer Curls": "curl",
+    "DB Waiter Curls": "curl",
+    "DB 60° Incline Curls": "curl",
+    "DB Alt. Step Back Curls": "curl",
+    "BW Triceps Extensions": "elbow-extension",
+    "Triceps Pushdowns": "elbow-extension",
+    "DB Lying Triceps Extensions": "elbow-extension",
+    "DB Inverted Tricep Kickbacks": "elbow-extension",
+    "DB Banded Skullcrusher Combo": "elbow-extension",
+    "Woodchopper Extensions": "elbow-extension",
+    "Alt. Rev. DB Lunges": "lunge",
+    "3-Way Lunge": "lunge",
+    "DB Overhead Lunges": "lunge",
+    "DB Step Ups": "lunge",
+    "DB Bulgarian Split Squats": "lunge",
+    "DB Split Hang Clean > Split Squats": "lunge",
+    "DB Squats": "squat",
+    "DB Goblet Squats": "squat",
+    "DB Crush Grip Squats": "squat",
+    "DB Deadlifts": "hinge",
+    "DB Romanian Deadlift": "hinge",
+    "DB Swings": "hinge",
+    "DB Hip Thrusts": "bridge",
+    "Physioball Glute and Ham Raises": "leg-curl",
+    "Physioball Around the Worlds": "leg-curl",
+    "DB Calf Raises - Toes Out": "calf",
+    "DB Seated Calf Raises": "calf",
+    "Box Jumps": "jump",
+    "Ice Skaters": "jump",
+    "Jumping Jacks": "cardio",
+    "Shuffle Shuffle Pickups": "cardio",
+    "Jump Rope - Squats": "cardio",
+    "Mountain Climbers": "cardio",
+    "Angels and Devils": "back-extension",
+    "Dragon Flag": "core-flexion",
+    "Cable Crunch": "core-flexion",
+    "Dumbbell Situp to Overhead Reach": "core-flexion",
+    "Hanging Leg Raises": "core-flexion",
+    "Hanging Scissors": "core-flexion",
+    "Physioball Ball Passes": "core-flexion",
+    "Crunches": "core-flexion",
+    "Dragon Thrusts": "core-flexion",
+    "Figure 8's": "core-flexion",
+    "V Sit Rope Climbs": "core-flexion",
+    "Jackknives": "core-flexion",
+    "Upper Crunch": "core-flexion",
+    "Ball Slam": "core-flexion",
+    "L-Sit": "core-stability",
+    "Plank Pull": "core-stability",
+    "Ab Wheel Rollout": "core-stability",
+    "Bird Dog": "core-stability",
+    "Hollow Hold": "core-stability",
+    "Planks": "core-stability",
+    "Sidewalk Planks": "core-stability",
+    "Plank Jax": "core-stability",
+    "Floor to Wall Plank Hops": "core-stability",
+    "Physioball Ab Alphabet": "core-stability",
+    "3-Step Core Getup": "core-stability",
+    "Russian Twist": "core-rotation",
+    "Kick Through": "core-rotation",
+    "Pallof Press": "core-rotation",
+    "Swipers": "core-rotation",
+    "Hanging Clocks": "core-rotation",
+    "Copenhagen Plank": "core-lateral",
+    "Half-Kneeling Kettlebell Windmill": "core-lateral",
+    "Side Plank": "core-lateral",
+    "Overhead Tricep Extensions": "elbow-extension",
+    "Plate Squeezes": "push-horizontal",
+    "Tubing Rotational Chest Press": "push-horizontal",
+    "Tubing Sunrise-Sunset": "fly",
+    "Tubing Woodchopper Pushdowns": "core-rotation",
+    "Dead Arm Hang": "grip",
+    "Jump Rope - Double Unders": "cardio",
+    "Jump Rope - High Knees": "cardio",
+    "Jump Rope - Two Foot Hops": "cardio",
+    "Jump Squats": "jump",
+    "Running": "cardio",
+    "Bear Crawl": "core-stability",
+    "Corkscrews": "core-rotation",
+    "DB Suitcase Carry": "carry",
+    "Physioball Hamstring Circle Curls": "leg-curl",
+    "Plank Walkouts": "core-stability",
+    "Starfish Crunches": "core-flexion",
+    "3-D Curls": "curl",
+    "DB 45° Incline Drag Curls": "curl",
+    "DB Fielder Curls": "curl",
+    "DB No Mo Curls": "curl",
+    "DB Spider Curls": "curl",
+    "Tubing Bicep Curls": "curl",
+    "Slick Floor Bridge Hamstring Curls": "leg-curl",
+    "Single Leg Cable RDLs": "hinge",
+    "DB Sprinter Lunges": "lunge",
+    "1 Arm High Cable Row": "pull-horizontal",
+    "DB Renegade Row": "pull-horizontal",
+    "Landmine Row": "pull-horizontal",
+    "Lip Busters": "curl",
+    "Seated Cable Rows": "pull-horizontal",
+    "Cavaliere Crossover": "fly",
+    "DB Single Arm OHP": "push-vertical",
+    "DB Wide Arc Shoulder Press": "push-vertical",
+    "Landmine Shoulder Press": "push-vertical",
+    "Reverse Iron Cross": "back-extension",
+    "Tubing External Rotation": "shoulder-rotation",
+    "Bodyweight Squats": "squat",
+    "DB Spanish Goblet Squats": "squat",
+    "DB Incline Triceps X-Tensions": "elbow-extension",
+    "Tubing Tricep Kickbacks": "elbow-extension",
+    "Tubing Tricep Push Aways": "elbow-extension"
+  },
+  "catalogMuscles": {
+    "180° Squat Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "core"
+      ]
+    },
+    "3-Point Alternating Hops": {
+      "pattern": "jump",
+      "primary": [
+        "calves",
+        "quads"
+      ],
+      "secondary": [
+        "glutes"
+      ],
+      "check": true
+    },
+    "3-Way Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "hamstrings"
+      ]
+    },
+    "90/90 Crunches": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Ab-Roller": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Air Jacks": {
+      "pattern": "jump",
+      "primary": [
+        "calves",
+        "quads"
+      ],
+      "secondary": [
+        "glutes",
+        "shoulders"
+      ]
+    },
+    "Alpine Climbers": {
+      "pattern": "cardio",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "front-delts",
+        "quads"
+      ]
+    },
+    "Alternating Lunge Slams to Center Pop": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "core"
+      ],
+      "check": true
+    },
+    "Alternating Rainbow Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "core"
+      ],
+      "check": true
+    },
+    "Alternating Reverse Lunge to Chest Opener": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "chest"
+      ]
+    },
+    "Alternating Reverse Lunge to High Knee Pop": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hip-flexors"
+      ]
+    },
+    "Alternating Split Squats": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "adductors"
+      ]
+    },
+    "Ankle Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "Ankle Tap Runs": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "quads",
+        "hip-flexors"
+      ],
+      "check": true
+    },
+    "Arm Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "rotator-cuff"
+      ]
+    },
+    "Bear Crawls": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "front-delts"
+      ],
+      "secondary": [
+        "quads",
+        "triceps"
+      ]
+    },
+    "Bear Taps": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "front-delts"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Bench Dips": {
+      "pattern": "elbow-extension",
+      "primary": [
+        "triceps"
+      ],
+      "secondary": [
+        "front-delts",
+        "chest"
+      ]
+    },
+    "Bicycle Crunches": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Bicycle Crunches: Low, Core Focus": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Bird Dogs": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "lower-back"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Box Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hamstrings"
+      ]
+    },
+    "Box Step-Ups": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "Bridge and Reach Over": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "obliques",
+        "hamstrings"
+      ]
+    },
+    "Bridges": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower-back"
+      ]
+    },
+    "Broad Jump to High Knees Back": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hamstrings"
+      ]
+    },
+    "Bulgarian Split Squats": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "hamstrings"
+      ]
+    },
+    "Burpees - Level 1": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts",
+        "triceps",
+        "core"
+      ]
+    },
+    "Burpees - Level 2": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts",
+        "triceps",
+        "core"
+      ]
+    },
+    "Butt Kick Jump and Push Out": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "hamstrings"
+      ],
+      "secondary": [
+        "calves",
+        "chest"
+      ],
+      "check": true
+    },
+    "Butt Kickers": {
+      "pattern": "cardio",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "calves",
+        "quads"
+      ]
+    },
+    "Butterfly Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "adductors"
+      ],
+      "secondary": []
+    },
+    "Calf & Hamstring Wall Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "calves",
+        "hamstrings"
+      ],
+      "secondary": []
+    },
+    "Cat-Cow Stretch": {
+      "pattern": "mobility",
+      "primary": [
+        "lower-back"
+      ],
+      "secondary": [
+        "mid-back",
+        "core"
+      ]
+    },
+    "Child's Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "lower-back",
+        "lats"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Clamshells": {
+      "pattern": "hip-abduction",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": []
+    },
+    "Clapping Plyo Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ]
+    },
+    "Close-Grip Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "triceps",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ]
+    },
+    "Crescent Tucks": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": [],
+      "check": true
+    },
+    "Cross-Body Shoulder Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "rear-delts"
+      ],
+      "secondary": [
+        "mid-back"
+      ]
+    },
+    "Crunch and Reach Legs High": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": []
+    },
+    "Crunch and Reach Table Top": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Decline Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest",
+        "front-delts"
+      ],
+      "secondary": [
+        "triceps"
+      ]
+    },
+    "Deep Belly Breathing": {
+      "pattern": "breathing",
+      "primary": [],
+      "secondary": []
+    },
+    "Deep Squat Hold": {
+      "pattern": "mobility",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves"
+      ]
+    },
+    "Diagonal Hip Hinge to Tip Toe Reach": {
+      "pattern": "hinge",
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "lower-back"
+      ]
+    },
+    "Diamond Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "triceps",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ]
+    },
+    "Doorway Chest Opener": {
+      "pattern": "stretch",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ]
+    },
+    "Elevated Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ]
+    },
+    "Fast Feet": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Fast Feet Punches": {
+      "pattern": "cardio",
+      "primary": [
+        "calves",
+        "shoulders"
+      ],
+      "secondary": [
+        "quads",
+        "core"
+      ]
+    },
+    "Figure-4 Hip Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": []
+    },
+    "Fire Hydrants": {
+      "pattern": "hip-abduction",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "Forward Fold": {
+      "pattern": "stretch",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower-back",
+        "calves"
+      ]
+    },
+    "Frog Hops": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves"
+      ]
+    },
+    "Frog V-Ups": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": []
+    },
+    "Good Mornings": {
+      "pattern": "hinge",
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "lower-back"
+      ]
+    },
+    "Hand Release Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts",
+        "mid-back"
+      ]
+    },
+    "Happy Baby": {
+      "pattern": "stretch",
+      "primary": [
+        "adductors",
+        "lower-back"
+      ],
+      "secondary": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "High Alternating Reverse Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "High Knee Skier Hops": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "calves"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "glutes"
+      ]
+    },
+    "High Knees": {
+      "pattern": "cardio",
+      "primary": [
+        "hip-flexors",
+        "quads"
+      ],
+      "secondary": [
+        "calves",
+        "core"
+      ]
+    },
+    "Hip 90/90 Rotations": {
+      "pattern": "mobility",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "adductors"
+      ]
+    },
+    "Hip Bucks": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Hip Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "glutes",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "adductors"
+      ]
+    },
+    "Hip Flexor Lunge Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Hip Flexor Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Hip Hinge and Torso Bend": {
+      "pattern": "mobility",
+      "primary": [
+        "hamstrings",
+        "lower-back"
+      ],
+      "secondary": [
+        "obliques"
+      ],
+      "check": true
+    },
+    "Hollow Rocks": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Inchworm Walk-Outs": {
+      "pattern": "mobility",
+      "primary": [
+        "hamstrings",
+        "core"
+      ],
+      "secondary": [
+        "front-delts",
+        "chest"
+      ]
+    },
+    "Incline Push-Up to Mountain Climber": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest",
+        "core"
+      ],
+      "secondary": [
+        "triceps",
+        "hip-flexors"
+      ]
+    },
+    "Jackknives - Level 1": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": []
+    },
+    "Jackknives - Level 2": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": []
+    },
+    "Jump/Air Rope": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "quads",
+        "shoulders"
+      ]
+    },
+    "Jumping Jacks": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "glutes",
+        "shoulders"
+      ]
+    },
+    "Jumping Jacks to Alternating Lunge Slams": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "Kneeling Lunge and Torso Twist": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "obliques"
+      ],
+      "secondary": [
+        "mid-back"
+      ]
+    },
+    "Kneeling Spider-Man Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "obliques"
+      ]
+    },
+    "Lateral Leap to Hip Switch": {
+      "pattern": "jump",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "adductors"
+      ],
+      "check": true
+    },
+    "Lateral Leaps and Tuck Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "calves",
+        "core"
+      ]
+    },
+    "Lateral Lunge Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "adductors"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Lateral Shuffles to Squats": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves"
+      ]
+    },
+    "Lateral Squats": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes",
+        "adductors"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Leg Swings": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Low Alternating Reverse Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Lying Quad Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Modified Pigeon Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Mountain Climbers": {
+      "pattern": "cardio",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "front-delts",
+        "quads"
+      ]
+    },
+    "Mountain Hip Dips": {
+      "pattern": "core-rotation",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core",
+        "front-delts"
+      ],
+      "check": true
+    },
+    "Mountain Mules": {
+      "pattern": "cardio",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "glutes",
+        "front-delts"
+      ],
+      "check": true
+    },
+    "Neck Rolls": {
+      "pattern": "mobility",
+      "primary": [
+        "neck"
+      ],
+      "secondary": []
+    },
+    "Neck Rotations": {
+      "pattern": "mobility",
+      "primary": [
+        "neck"
+      ],
+      "secondary": []
+    },
+    "Neck Side Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "neck"
+      ],
+      "secondary": [
+        "traps"
+      ]
+    },
+    "Ninja Tuck Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "core",
+        "hip-flexors"
+      ],
+      "check": true
+    },
+    "One-Legged Skier Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts",
+        "core"
+      ]
+    },
+    "Overhead Tricep Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "triceps"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Pigeon Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Pike Push-Ups": {
+      "pattern": "push-vertical",
+      "primary": [
+        "front-delts"
+      ],
+      "secondary": [
+        "triceps",
+        "traps"
+      ]
+    },
+    "Plank Elbow Ups": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ]
+    },
+    "Plank Elbow to Knee Taps": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Prisoner Ninja Tuck Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "check": true
+    },
+    "Prisoner Squat Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "Punching Skaters: 4 Corners": {
+      "pattern": "cardio",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "Punching Skaters: Punch Across": {
+      "pattern": "cardio",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "Punching Skaters: Punch Up, Punch Down": {
+      "pattern": "cardio",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "Push-Up to Row to Side Bend": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "obliques"
+      ]
+    },
+    "Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts",
+        "core"
+      ]
+    },
+    "QL Pull Through": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques",
+        "lower-back"
+      ],
+      "secondary": [],
+      "check": true
+    },
+    "Rainbow Wipers": {
+      "pattern": "core-rotation",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core",
+        "hip-flexors"
+      ]
+    },
+    "Raised Forearms Child's Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "triceps",
+        "lower-back"
+      ]
+    },
+    "Reverse Corkscrews": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "obliques",
+        "hip-flexors"
+      ],
+      "check": true
+    },
+    "Reverse Lunge to High Knee": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "calves"
+      ]
+    },
+    "Russian V-Twists": {
+      "pattern": "core-rotation",
+      "primary": [
+        "obliques",
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Seated Forward Fold": {
+      "pattern": "stretch",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower-back"
+      ]
+    },
+    "Shadow Boxing": {
+      "pattern": "cardio",
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "core",
+        "calves"
+      ]
+    },
+    "Shadow Boxing: Jab, Cross, Elbows": {
+      "pattern": "cardio",
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "core",
+        "calves"
+      ]
+    },
+    "Shoulder Tap Pike Push-Ups": {
+      "pattern": "push-vertical",
+      "primary": [
+        "front-delts"
+      ],
+      "secondary": [
+        "triceps",
+        "core"
+      ]
+    },
+    "Shoulder Taps": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "front-delts",
+        "obliques"
+      ]
+    },
+    "Side Bridge & Reach": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core",
+        "glutes"
+      ]
+    },
+    "Side Cycles": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ],
+      "check": true
+    },
+    "Side Kickthroughs": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "front-delts",
+        "hip-flexors"
+      ]
+    },
+    "Side Plank to Side Crunch": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "Side Scissor Crunches": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "adductors",
+        "hip-flexors"
+      ],
+      "check": true
+    },
+    "Single Leg Hip Bucks": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "core"
+      ]
+    },
+    "Skier Hops": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "adductors"
+      ]
+    },
+    "Slow High Knees": {
+      "pattern": "cardio",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "core",
+        "calves"
+      ]
+    },
+    "Spider-Man Lunges": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "adductors"
+      ],
+      "secondary": [
+        "glutes",
+        "core"
+      ]
+    },
+    "Spider-Man Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "obliques",
+        "hip-flexors"
+      ]
+    },
+    "Sprinter Plyo Lunges": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hamstrings"
+      ]
+    },
+    "Sprinter Sit-Ups": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "obliques"
+      ]
+    },
+    "Squat Fold": {
+      "pattern": "mobility",
+      "primary": [
+        "hamstrings",
+        "adductors"
+      ],
+      "secondary": [
+        "calves",
+        "lower-back"
+      ]
+    },
+    "Squat Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "Squat and Reach": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "Squat to Curtsy Lunge": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors"
+      ]
+    },
+    "Squat to Hip Opener": {
+      "pattern": "mobility",
+      "primary": [
+        "adductors",
+        "glutes"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Squat to Inchworms": {
+      "pattern": "mobility",
+      "primary": [
+        "quads",
+        "hamstrings"
+      ],
+      "secondary": [
+        "core",
+        "front-delts"
+      ]
+    },
+    "Squat to Knee Hold": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "core"
+      ]
+    },
+    "Squat to Side Kicks": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "Squats": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "adductors"
+      ]
+    },
+    "Standing Alternating Reverse Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Standing Calf Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "Standing Hamstring Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": []
+    },
+    "Standing Hip Swings": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors"
+      ]
+    },
+    "Standing Quad Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Standing Side Bend": {
+      "pattern": "stretch",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Starfish Crunches": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Striders to Alternating Lunges": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "calves"
+      ]
+    },
+    "Superhuman Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ],
+      "check": true
+    },
+    "Supine Spinal Twist": {
+      "pattern": "stretch",
+      "primary": [
+        "lower-back",
+        "obliques"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Swipers": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ],
+      "check": true
+    },
+    "Thoracic Spine Extension": {
+      "pattern": "mobility",
+      "primary": [
+        "mid-back"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Thread the Needle": {
+      "pattern": "mobility",
+      "primary": [
+        "mid-back",
+        "rear-delts"
+      ],
+      "secondary": [
+        "obliques"
+      ]
+    },
+    "Toe Taps": {
+      "pattern": "cardio",
+      "primary": [
+        "calves",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "quads"
+      ],
+      "check": true
+    },
+    "Triple Bicycle Crunches": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Trunk Rotations": {
+      "pattern": "mobility",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "mid-back"
+      ]
+    },
+    "Twisting Piston Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "obliques"
+      ],
+      "check": true
+    },
+    "Twisting Pogos": {
+      "pattern": "jump",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "obliques",
+        "core"
+      ],
+      "check": true
+    },
+    "V-Sit Cross Punches": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "shoulders"
+      ]
+    },
+    "Walking Marches": {
+      "pattern": "cardio",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "glutes",
+        "calves"
+      ]
+    },
+    "World's Greatest Stretch": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "secondary": [
+        "mid-back",
+        "adductors"
+      ]
+    },
+    "Wrist Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "Wrist Flexor Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    }
+  },
+  "catalogUnplaced": [
+    "1 Up 1 Down",
+    "Ab Halos",
+    "Air Ball Ankle Juggle Run",
+    "Backward 7s",
+    "Corpse Crunch",
+    "Hip Switch & Lean",
+    "Hip Switch Ratchet Squats",
+    "London Bridge",
+    "QL Slide",
+    "Triple Skyfalls"
+  ],
+  "sameExercise": {
+    "Pushups": "Push-Ups",
+    "Bird Dog": "Bird Dogs",
+    "Mountain Climbers": "Mountain Climbers",
+    "Box Jumps": "Box Jumps",
+    "Jumping Jacks": "Jumping Jacks",
+    "Swipers": "Swipers",
+    "Starfish Crunches": "Starfish Crunches"
+  },
+  "variationOf": {
+    "Alpine Climbers": "Mountain Climbers",
+    "Mountain Mules": "Mountain Climbers",
+    "Starfish Crunches": "Crunches",
+    "90/90 Crunches": "Crunches",
+    "Plank Elbow Ups": "Planks",
+    "Jackknives - Level 1": "Jackknives",
+    "Jackknives - Level 2": "Jackknives",
+    "DB Goblet Squats": "DB Squats",
+    "Burpees - Level 2": "Burpees - Level 1",
+    "Close-Grip Push-Ups": "Push-Ups",
+    "Diamond Push-Ups": "Push-Ups",
+    "Decline Push-Ups": "Push-Ups",
+    "Elevated Push-Ups": "Push-Ups",
+    "Hand Release Push-Ups": "Push-Ups",
+    "Spider-Man Push-Ups": "Push-Ups",
+    "Bicycle Crunches: Low, Core Focus": "Bicycle Crunches",
+    "Triple Bicycle Crunches": "Bicycle Crunches",
+    "Single Leg Hip Bucks": "Hip Bucks"
+  },
+  "swaps": [
+    [
+      "DB Seal Row",
+      "DB Single Arm Row",
+      "no incline bench"
+    ],
+    [
+      "DB 30° Incline Bench Press",
+      "Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Flat Bench Press",
+      "Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Elbows Tucked Bench Press",
+      "Close-Grip Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Overhead Press",
+      "Pike Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Bulgarian Split Squats",
+      "Alt. Rev. DB Lunges",
+      "no bench"
+    ],
+    [
+      "DB Goblet Squats",
+      "Squats",
+      "no dumbbells"
+    ],
+    [
+      "DB Squats",
+      "Squats",
+      "no dumbbells"
+    ],
+    [
+      "DB Hip Thrusts",
+      "Bridges",
+      "no dumbbells"
+    ],
+    [
+      "DB Romanian Deadlift",
+      "Good Mornings",
+      "no dumbbells"
+    ],
+    [
+      "Dips",
+      "Bench Dips",
+      "no rack"
+    ],
+    [
+      "Pullups",
+      "Pulldowns",
+      "no pull-up bar"
+    ],
+    [
+      "Pulldowns",
+      "DB Pullovers",
+      "no bands"
+    ],
+    [
+      "Ab Wheel Rollout",
+      "Planks",
+      "no ab wheel"
+    ],
+    [
+      "Hanging Leg Raises",
+      "Jackknives",
+      "no pull-up bar"
+    ],
+    [
+      "DB Floor Flys",
+      "Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Step Ups",
+      "Box Step-Ups",
+      "no dumbbells"
+    ]
+  ],
+  "freeExerciseDb": {
+    "Pushups": "Pushups",
+    "Dips": "Dips - Triceps Version",
+    "DB Side Laterals": "Side Lateral Raise",
+    "Crunches": "Crunches",
+    "Jumping Jacks": "Jumping Jacks",
+    "Box Jumps": "Box Jump (Multiple Response)",
+    "DB Step Ups": "Dumbbell Step Ups"
+  },
+  "vaultMuscles": {
+    "Ice Skaters": {
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "adductors",
+        "calves"
+      ]
+    },
+    "Shuffle Shuffle Pickups": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "adductors"
+      ]
+    }
+  }
+}
