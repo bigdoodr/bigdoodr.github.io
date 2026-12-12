@@ -1,4 +1,4 @@
-# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.8 are marked)
+# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.9 are marked)
 
 A deck pack is everything one deck needs, as data and media files, with no code. The native apps download packs from GitHub Pages and the web game will read the same files. App Review guideline 2.5.2 forbids downloading code that changes features, so packs only describe a deck in a fixed vocabulary that the engine already understands. New mechanics (an enemy behavior, a weapon, a boss, a new rule verb) need an engine update, and a pack that uses them raises its `minEngine`.
 
@@ -13,6 +13,7 @@ packs/
     manifest.json
     art.json              textures, floors, ceilings, sprites
     sfx.json              sound effects and music loops
+    music.json            the soundtrack: scores the engine renders itself (engine 1.9, optional)
     lines.json            Buck's shared lines (kill quips, secrets, weapon pickups, deck clear...)
     tuning.json           difficulty table, enemies, weapons, items, ranks
     achievements.json     series-wide achievements (engine 1.1)
@@ -245,7 +246,7 @@ World sizes come from `tuning.json` (`height` of items, decor, barrels, enemies,
 
 ## core/sfx.json
 
-`id → {file, gain, seconds, loop?}`. 22.05 kHz 16-bit mono WAV, normalized; multiply by `gain` to restore the original level, then by distance volume `clamp(1.5/(1 + d*.35), 0, 1)` and pan `clamp(lateral/(d+.3), -1, 1)`. Mix through a compressor (threshold −12 dB, knee 10, ratio 5, attack 3 ms, release 200 ms). `shriek_1_3` means pitch 1.3; `braam_4` is the 4-second swell. `ambient` (28.6 s) and `music` (32 eighth notes at 138 bpm, 6.96 s) loop seamlessly. Music volume follows the engine's combat target and ducks to 40% under Buck and 50% under logs.
+`id → {file, gain, seconds, loop?}`. 22.05 kHz 16-bit mono WAV, normalized; multiply by `gain` to restore the original level, then by distance volume `clamp(1.5/(1 + d*.35), 0, 1)` and pan `clamp(lateral/(d+.3), -1, 1)`. Mix through a compressor (threshold −12 dB, knee 10, ratio 5, attack 3 ms, release 200 ms). `shriek_1_3` means pitch 1.3; `braam_4` is the 4-second swell. `ambient` (28.6 s) and `music` (32 eighth notes at 138 bpm, 6.96 s) loop seamlessly. Music volume follows the engine's combat target and ducks to 40% under Buck and 50% under logs. When core has a `music.json` (engine 1.9), the `music` loop is not played; `ambient` still is.
 
 ## core/tuning.json
 
@@ -286,6 +287,28 @@ Packs that use any of these set `minEngine` 1.8.
 - **guide**: `{"nearestLog": [ids]}` points to the nearest of those logs still lying there, and `{"enemy": type}` to the nearest living enemy of that type, or to what it dropped.
 - **Campaign**: story flags travel in the loadout (`story`), and save codes version 2 carry them (see `SaveCode.swift`).
 
+## Engine 1.9 additions (the soundtrack: core 1.7.0 in packs-1.8, 1.5.6 in packs-1.7)
+
+`core/music.json` is the soundtrack as a score, not as audio files: instruments, chords, patterns and cues that the engine renders with its own synth (`MusicRenderer` in HullBreakerCore, the same on every platform) the first time a track is needed. The whole soundtrack is about 27 KB. It is optional and data only, so engines before 1.9 ignore it and the pack keeps `minEngine` 1.8. The file is written by `music.py`; edit that, not the JSON.
+
+```json
+{"format": 1, "rate": 32000, "gain": 1.5,
+ "instruments": {"pad": {"osc": "saw", "voices": 5, "detune": 22, "env": [1.4, 1.2, 0.85, 2.8], "cutoff": 2400, "chorus": 0.6, "rev": 0.55, "gain": 0.3}, ...},
+ "tracks": {"deck-01": {"bpm": 104, "bars": 16, "chords": "Em:2 C:2 G:2 D:2", "levels": {"bed": 0.6, "air": 1},
+                        "stems": {"bed": [{"inst": "pad", "play": "chord", "oct": 4}, ...], "drive": [...], "air": [...]}}, ...},
+ "cues": {"title": "title", "clear": "clear", "death": "death",
+          "decks": {"deck-01": "deck-01", "default": "deck-01"},
+          "cutscenes": {"deck-01/opening": "cut-opening", "deck-04/finale": "cut-finale"}}}
+```
+
+- **Stems**: every track renders as up to three stereo stems that play in step. `bed` (pads, bass) always plays. `drive` (drums, driving bass, leads) follows the engine's combat level, the same target the old `music` loop used: silent while exploring, up in a fight; on the title screen and in one-shot tracks it is always up. `air` (wind, hiss, pings) is the ambience and follows the Ambience setting. `levels` sets each stem's share (defaults bed 0.85, drive 1, air 0.7). The mix is normalized to peak 0.89, times the track's `master`; `gain` scales playback.
+- **Tracks**: `bpm`, `bars` (up to 64), `beats` per bar (default 4), `chords` (`"Am:2 F:2 C:1 G:1"`, bars each, fractions allowed, repeated to fill the track; qualities `m 5 7 m7 maj7 m9 maj9 9 add9 madd9 sus2 sus4 dim aug 6 m6 mmaj7 m7b5 7sus4 m11`, slash bass `C/D`), `transpose`, `loop` (default true; a loop's tail is folded onto its start so it repeats without a seam), `tail` (seconds a one-shot rings on), `reverb` `{size, damp, wet}`, `delay` `{steps, feedback, wet, tone}` (ping-pong, in sixteenths), `pump` `{depth, release}` (sidechain-style ducking on each beat).
+- **Parts** (`inst`, `play`, and `oct`, `vel`, `rate` in sixteenths, `len` as a fraction): `chord` and `stab` (the chord, held, or on `rhythm`), `bass` (`rhythm` with `x` root, `o` octave, `f` fifth, `t` third, `-` hold), `arp` (`pattern` of chord-tone indexes), `seq` (`notes`: `E5 - D5 . C5!`, one token per `rate`, `-` ties, `.` rests, `!` accent, `?` soft), `drone` (a held `note`, or each chord's root), `sparse` (`density` random chord tones a bar, the same every render), `drum` (`rhythm`: `x` hit, `X` accent, `g` ghost). `bars` (`"0-7,12-15"`) or `every` with `at` limit a part to some bars.
+- **Instruments**: synths (`osc` saw, square, pulse with `pw`, tri, sine, noise; `osc2` with `osc2Semi`, `osc2Cents`, `osc2Mix`; `sub`; `voices`, `detune` in cents, `width`; `env` attack, decay, sustain, release; `cutoff`, `res`, `poles` 2 or 4, `filter` lp, bp or hp, `keytrack`, `fenv` octaves with `fenvAdsr`; `vib` [rate, cents]; `flfo` [rate, octaves]; `bend` semitones over `bendTime`) or drums (`drum`: kick, snare, clap, hat, tom, crash, with `pitch`, `pitchEnd`, `decay`, `tone`, `noise`, `gate`, `snap`). Both take `gain`, `pan`, `rev`, `dly`, `chorus`, `drive` and `pump` (how much the beat ducks it).
+- **Cues**: the engine asks for a track by id. `title` plays on the title screen and in the menus, `decks[deck id]` (or `default`) while a deck is played, `cutscenes["deck-01/opening"]` (or a bare scene id) under a cut scene, which then returns to the deck's track; `clear` when a deck is cleared without an outro movie, `death` when Buck dies. A cut scene with no cue keeps the deck's track playing; with no `clear` or `death` cue the music fades out there. A deck may pick its own in `deck.json`: `"music": {"track": "deck-05", "cutscenes": {"opening": "cut-opening"}}`; those ids must be tracks in core's `music.json`.
+- **A new deck or cut scene**: write its track in `music.py` (copy a deck track and change the chords, `bpm` and parts), add its cue, run `python3 music.py <packs>/core/music.json` and `remanifest.py <packs> core <version>`. Listen with `hbtool music <music.json> <folder> <track>` from the engine repo. A one-shot cut scene track is timed in bars: pick a `bpm` so the scene's big moments land on bar lines (a 2-second bar is 120 bpm).
+- **Players**: the engine sends `track` audio events (`""` fades out). Apple renders off the main thread and plays the stems on `AVAudioPlayerNode`s; the web build renders in a worker (`music.js`, exports `hb_music_load` and `hb_music_render`). Both crossfade over 1.6 s and keep the last two rendered tracks (a 40-second track is about 30 MB as floats).
+
 ## Tools
 
 | Script | Use |
@@ -293,6 +316,7 @@ Packs that use any of these set `minEngine` 1.8.
 | `dump.py raw` | Runs the shipped `index.html` in headless Chromium and dumps its data, art (as PNG), voice and log MP3s, and every procedural sound rendered offline. |
 | `extract.py raw ../../packs` | Builds `core`, `deck-01` and `catalog.json` from the dump plus `deck01.py` (the deck's rules as data). |
 | `validate_pack.py` | Checks hashes, every cross-reference, the map layout, and runs the deck's rules to prove the deck can be won and 100% reached on every difficulty. |
+| `music.py <packs>/core/music.json` | Writes the soundtrack score (engine 1.9). |
 | `parity.py` | Starts the real game on every difficulty and checks it spawns exactly what the pack describes. |
 
 Later decks are authored as packs directly: a `build_level.py` for the map, a `deckNN.py` for the rules, recorded lines and logs, then `validate_pack.py` before anything ships.

@@ -185,7 +185,7 @@ Reserve a recurring block (e.g., Fridays) for no-risk work:
 - [Mist](https://github.com/ninxsoft/Mist-CLI) — download macOS installers and firmware
 - [lowprofile](https://github.com/ninxsoft/LowProfile) — inspect and validate config profiles
 - [Particulars](https://particulars.app) — system info in the menu bar
-- [DFU Blaster](https://github.com/hpux735/dfublaster) — put Macs in DFU mode via GUI
+- [DFU Blaster](https://twocanoes.com/products/mac/dfu-blaster/) — put Macs in DFU mode via GUI (now Twocanoes' DFU Blaster Pro)
 - `macvdmtool` — command-line equivalent of DFU Blaster
 - [Apparency](https://www.mothersruin.com/software/Apparency/) & [Suspicious Package](https://www.mothersruin.com/software/SuspiciousPackage/) — inspect app bundles and packages before installing
 - [iMazing Profile Editor](https://imazing.com/profile-editor) — create and edit config profiles
@@ -389,7 +389,7 @@ Profile key to map IdP account to correct local username (instead of everyone sh
 #### What Intune Does Well
 - **M365 ecosystem:** built-in Entra IDP, easy Microsoft app deployment, Defender integration, Conditional Access + App Protection Policies
 - **Settings Catalog:** DDM-based settings alongside traditional MDM; sync workflow with Apple's GitHub repo
-- **Graph API:** RESTful access to create/update profiles, scripts, filters, packages, reports; [microsoft/msgraph-intune-samples](https://github.com/microsoft/msgraph-intune-samples); community tools: [IntuneCD](https://github.com/almenscorner/IntuneCD), [Intuneomator](https://github.com/almenscorner/Intuneomator)
+- **Graph API:** RESTful access to create/update profiles, scripts, filters, packages, reports; [microsoftgraph/powershell-intune-samples](https://web.archive.org/web/20260812134440/https://github.com/microsoftgraph/powershell-intune-samples) (archived); community tools: [IntuneCD](https://github.com/almenscorner/IntuneCD), Intuneomator
 - **BYOD + MAM:** same enrollment UX across device types; App Protection Policies control corporate data access on non-corporate devices
 - Recovery Key lookups from web or mobile
 - **Remote Help:** web or app-based; managed and unmanaged connections (additional license required)
