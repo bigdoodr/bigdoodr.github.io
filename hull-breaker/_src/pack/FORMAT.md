@@ -1,4 +1,4 @@
-# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.8 are marked)
+# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.10 are marked)
 
 A deck pack is everything one deck needs, as data and media files, with no code. The native apps download packs from GitHub Pages and the web game will read the same files. App Review guideline 2.5.2 forbids downloading code that changes features, so packs only describe a deck in a fixed vocabulary that the engine already understands. New mechanics (an enemy behavior, a weapon, a boss, a new rule verb) need an engine update, and a pack that uses them raises its `minEngine`.
 
@@ -285,6 +285,38 @@ Packs that use any of these set `minEngine` 1.8.
 - **deck.json**: `outro.movie` names a cut scene that plays when the deck is cleared, before the clear screen. `carryIn` lists story flags from earlier decks that this deck reads; any the campaign holds are set before `start`. `carryCounts: false` keeps `carry` out of completion and off the SAMPLES line. `schematic.labels` (`[[x, y, text]]`) are words on Gorgon's copy; the engine parses them, but the map doesn't draw them yet.
 - **guide**: `{"nearestLog": [ids]}` points to the nearest of those logs still lying there, and `{"enemy": type}` to the nearest living enemy of that type, or to what it dropped.
 - **Campaign**: story flags travel in the loadout (`story`), and save codes version 2 carry them (see `SaveCode.swift`).
+
+## Engine 1.10 additions (Deck 07, core 1.6.51 in packs-dev)
+
+Packs that use any of these set `minEngine` 1.10. Core can carry the tuning below and stay at its own `minEngine`:
+an older engine ignores it.
+
+- **Rules**: action `{"stashWeapons": true}` takes every weapon Buck has into a stash (he keeps his kick and his ammo;
+  a remote charge bomb that is out goes off). `{"returnWeapons": true}` gives the stash back on top of whatever he found
+  meanwhile and switches to the best of them. The stash is kept in saves and counts as carried in the loadout, and
+  clearing the deck gives it back. New signals: `caught` (field `enemy`): a stalker caught Buck (he dies, cause
+  `caught`); `hazard` (fields `enemy`, `hazard`: `barrel` or `wall`): the Repo Hook dragged an enemy into one.
+- **level.json zones**: `"safe": true` is a safe room. A stalker never steps into it, never opens a door beside it,
+  never comes out of a vent in it, and stops hunting Buck while he's inside.
+- **Walls**: role `hazard` (a live panel, a fan) hurts an enemy the Repo Hook drags against it (`hazardDamage`).
+- **Enemies** (tuning): a `stalker` object makes an enemy a stalker (the Sergeant). Placed on the map, he starts in the
+  vents. Nothing hurts him but the Repo Hook (`hookMul` times its damage) and a hazard he's dragged through. Contact is
+  death whatever Buck's health. Numbers, with defaults: `flag` (he waits until this deck flag is set; none: from the
+  start), `hearNoise` .5 (a gunshot's or kick's noise × this adds to what he's heard), `hearRun` 2.5 and `hearWalk` .2
+  (a second of running or walking), `hearDecay` .6 a second, `emergeAt` 12 (he comes out when he's heard this much, or
+  when his patrol comes round, every `patrolMin` 30 to `patrolMax` 60 seconds Buck spends outside safe rooms), out of a
+  vent between `emergeMin` 5 and `emergeMax` 14 cells from Buck; he goes back after `loseTime` 6 seconds without seeing
+  Buck or `huntMax` 60 seconds of hunting; `catch` .25 (reach past touching), `hookMul` 3.
+- **Weapons**: the seventh weapon, `hook` (the Repo Hook, weapon index 6, no ammo). Tuning: a `weapons` entry with
+  `id: "hook"` and `range` 9, `pull` 4.5 (cells it drags an enemy toward Buck), `damage` 4, `cooldown` .9, `stun` 1.4
+  (how long a hooked stalker reels), `hazardDamage` 60. A hook that hits no enemy throws a `use` wall it lands on
+  ("YANKED"), as if Buck used it. An item may have both `flag` and `weapon`: an older engine sets only the flag.
+- **Alt fire** (a weapon's `alt` object; everything but the torch's is new in 1.10): `cutter` a vertical beam
+  (`perShot` 1, `damage` 1 × the beam's damage, `cooldown` .5); `boomstick` both barrels (`perShot` 2, `damage` 1.5 ×,
+  `cooldown` 1.25); `rivet` a burst (`perShot` 3, `burst` 3, `damage` 1.75 ×, `cooldown` .45 after the burst);
+  `charges` a remote bomb that goes off on the next alt-fire press (`cooldown` .75); `torch` the Backburn (engine 1.7's
+  numbers); `groovy` a whirlwind, a full turn that hits everything within `radius` 1.7 (`perShot` 8, `spin` .45
+  seconds, `damage` 9, `cooldown` 1.2; this replaces the never-wired `rev`). The Repo Hook has no alt fire yet.
 
 ## Tools
 

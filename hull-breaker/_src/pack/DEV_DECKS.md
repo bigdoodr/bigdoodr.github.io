@@ -100,26 +100,26 @@ back and forth through the Armory, the vents, the Brig, the checkpoint, Cell Blo
 Lockers (the Repo Hook) and the three lockdown breakers. The Sergeant is fought on the Firing Range. The Property Room off
 the down line has Buck's gear, and the departure lever won't work until he has it.
 
-What it needs from the engine (an app update), none of which a pack can do in engine 1.8:
-- **Take the weapons and give them back**: a rule action that stashes Buck's weapons (the Cutter's kick stays) and one
-  that returns them, saved and carried like the rest of the loadout. Until then Buck keeps his weapons in this deck.
-- **The stalker**: an unkillable Pruitt who hunts by sound through the vents, loses Buck behind a safe-room door, and
-  kills on contact with a cut scene. A pack can make an enemy hard to kill, but a deck can't reach 100% while it's alive,
-  and a rule can't make it killable later, so this build keeps the Sergeant as an ordinary boss who waits on the range.
-- **The Repo Hook**: the harpoon that pulls enemies and grabs switches, and the takedown (pulling Pruitt into a hazard is
-  already an achievement idea in the bible).
+What it needs from the engine (an app update), none of which a pack can do in engine 1.8, is engine 1.10 (game repo
+branch `claude/project-thread-k0y3sr`, not shipped yet). On this branch Deck 07 uses it and sets `minEngine` 1.10, so
+it plays only on that engine; every other dev deck stays on 1.8:
+- **Weapons taken and given back**: the start rule stashes them (the kick stays), picking up the gear returns them.
+- **The stalker**: Pruitt starts hunting from the vents once the cell is open. He hears gunfire, kicks and running,
+  can't be hurt by anything but the Repo Hook, never enters a safe room (the checkpoint, the surveillance hub,
+  interrogation, the warden's office) and goes back into the vents when he loses Buck. Contact is death. The deck's
+  `caught` rule shows a line; the cut scene for the catch isn't made yet.
+- **The Repo Hook** (weapon 7): drags enemies toward Buck, stuns Pruitt, throws switches it hits, and a barrel or a
+  `hazard` wall it drags him through hurts him (Reel Estate). The Sergeant can be taken down anywhere, not only on the
+  range.
 
 ## Alternate fire
 
-No alternate fire is in the engine yet: there is no second fire button on any platform. Pieces exist: the Purge Torch's
-Backburn is written (`fireTorch(alt: true)` in `Deck03.swift`) but nothing calls it, and the Groovy's Rev has tuning
-(`weapons[].alt` in core `tuning.json`) but no behavior (the bible lists it as a Deck 04 gap). Setting it up is engine
-work for an app update:
-- an alt-fire input everywhere: keyboard and mouse (right click), touch (a second fire button), and game controllers in
-  the web shell and the Apple apps, plus Settings > Controls;
-- wiring the Torch's Backburn and building the Groovy's Rev;
-- an alt fire for each new weapon (Cryo Lance, Arc Welder, Repo Hook, Mining Laser, Foreclosure Cannon), once each
-  weapon exists. The bible says every new weapon gets one but doesn't yet say what each does.
+Engine 1.10 (same branch) adds an alt-fire input everywhere: right click or R, the left trigger on controllers, an ALT
+touch button, and a row in Settings > Controls. Kick moves to F or the middle mouse button on a keyboard, and off the
+left trigger on controllers. Casey's designs (Dec 12, 2026): the Cutter's beam stands up, the Boomstick fires both
+barrels (two shells, 1.5×), the Rivet Driver fires a three-round burst (1.75×), a Charge Bomb waits for the next press
+(remote detonation), the Torch keeps its Backburn, and the Groovy whirls a full turn hitting everything around Buck
+(replacing the unbuilt Rev). Still open: the Repo Hook's alt fire, and one for each of the other new weapons.
 
 ## Engine pointers (hull-breaker-apple, as of engine 1.9 on main)
 

@@ -4,23 +4,23 @@
  "kind": "deck",
  "deck": 7,
  "version": "0.1.0",
- "minEngine": "1.8",
+ "minEngine": "1.10",
  "title": "Lockdown",
  "place": "Security and Brig",
  "requires": {
-  "core": "1.6.50"
+  "core": "1.6.51"
  },
- "bytes": 334409,
+ "bytes": 335296,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 20017,
-   "sha256": "a3be51f68976be8c2d40ba143deb0f105f17f709bc53ff5086624565fad6e84e"
+   "bytes": 20848,
+   "sha256": "d1062e47baa018a4bb6936dc9c27d54007152bc962307f9e2baaf3eba3e409be"
   },
   {
    "path": "level.json",
-   "bytes": 19948,
-   "sha256": "db8224cb03dfb08cd37b7e9b0656937f93a5e9f62ce166712b78592da52c1e3d"
+   "bytes": 20004,
+   "sha256": "1ddd686721ae5c8edd5b549cb9b749de4157eb3ddc56feda53b7ecf0953c1e26"
   },
   {
    "path": "lines.json",
