@@ -22,7 +22,7 @@ For other accounts and passwords, my designated legacy contacts will have the ne
 Resources:
 - [Recompose](https://recompose.life/) (Washington)
 - [Return Home](https://www.returnhomenow.com/) (Washington)
-- [Earth Funeral](https://earth-funeral.com/) (California, Colorado)
+- [Earth Funeral](https://earthfuneral.com/) (California, Colorado)
 
 Please honor this wish if legally and practically possible in your location. If not available, cremation is an acceptable alternative.
 

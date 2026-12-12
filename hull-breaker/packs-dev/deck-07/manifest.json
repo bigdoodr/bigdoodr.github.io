@@ -8,7 +8,7 @@
  "title": "Lockdown",
  "place": "Security and Brig",
  "requires": {
-  "core": "1.6.51"
+  "core": "1.7.51"
  },
  "bytes": 335296,
  "files": [

@@ -1,8 +1,8 @@
 // Hull Breaker's service worker: the game page works offline once it has loaded, and can be added to the Home Screen.
 // The page's own files are fetched fresh when the network is there (so an update shows on the next visit) and
 // come from this cache when it isn't. The deck packs are cached by the page itself (shell.js, cache "hb-packs").
-const CACHE = 'hb-shell-v1';
-const SHELL = ['./', 'index.html', 'shell.js', 'hb.js', 'store.js', 'trailer.js', 'hullbreaker.wasm', 'manifest.webmanifest',
+const CACHE = 'hb-shell-v2';
+const SHELL = ['./', 'index.html', 'shell.js', 'hb.js', 'store.js', 'trailer.js', 'music.js', 'hullbreaker.wasm', 'manifest.webmanifest',
   'fonts/Silkscreen-Regular.ttf', 'fonts/Teko.ttf', 'fonts/VT323-Regular.ttf', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 
 self.addEventListener('install', (e) => {

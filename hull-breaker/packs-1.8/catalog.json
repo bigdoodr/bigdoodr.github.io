@@ -6,11 +6,11 @@
   {
    "id": "core",
    "kind": "core",
-   "version": "1.6.0",
+   "version": "1.7.0",
    "minEngine": "1.8",
-   "bytes": 6848179,
+   "bytes": 6875006,
    "manifest": "core/manifest.json",
-   "manifestSha256": "9d76dcaef1c971fbc5b6ed8d649605f92e571b6303a2ceba905e11134899e89d"
+   "manifestSha256": "2ea7e50899749de7a726efd0185eaf811ce192968ba8dd314766a82a08d072d1"
   },
   {
    "id": "deck-01",

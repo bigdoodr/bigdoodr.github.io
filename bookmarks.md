@@ -457,11 +457,6 @@ description: "Links worth saving"
 <div class="category-title">Community Events</div>
 <div class="bookmarks-grid">
 
-<a href="https://www.mudhappensfec.com/" class="bookmark-card">
-<div class="bookmark-icon"><i class="fas fa-running"></i></div>
-<div class="bookmark-label">Mud Happens Annual Fundraiser</div>
-</a>
-
 <a href="https://www.lostrivercave.org/event/snow-flurry-scurry/" class="bookmark-card">
 <div class="bookmark-icon"><i class="fas fa-snowflake"></i></div>
 <div class="bookmark-label">Snow Flurry Scurry Annual Fundraiser</div>
