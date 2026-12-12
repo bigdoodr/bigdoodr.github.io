@@ -104,4 +104,4 @@ My definitive top 3 favorites — plus an honorable mention — across a bunch o
 
 ---
 
-*This page was inspired by [slashpages.net](https://slashpages.net) and [topfour.net](https://topfour.net).*
+*This page was inspired by [slashpages.net](https://slashpages.net) and [topfour.net](https://web.archive.org/web/20260811225538/https://topfour.net/).*

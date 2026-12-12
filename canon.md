@@ -55,4 +55,4 @@ This is my personal canon - the books, films, music, games, experiences, and oth
 
 *This is a living document. As I continue to reflect on what has shaped me, I'll add to this list.*
 
-*Inspired by [Brendan Schlagel's canon concept](https://www.brendanschlagel.com/2017/11/05/canonize-creating-personal-canon-template/).*
+*Inspired by [Brendan Schlagel's canon concept](https://web.archive.org/web/20260521173556/https://www.brendanschlagel.com/2017/11/05/canonize-creating-personal-canon-template/).*
