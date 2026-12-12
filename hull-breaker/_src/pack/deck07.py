@@ -1,4 +1,4 @@
-"""Deck 07, Lockdown (Security and Brig). Early playtest build. Engine 1.8 vocabulary.
+"""Deck 07, Lockdown (Security and Brig). Early playtest build. Engine 1.10 (MIN_ENGINE below).
 
 Casey's design (Dec 11, 2026): Buck's gear is confiscated and he's put in a cell. Once he escapes, the deck is survival
 horror: he hides from the Sergeant, who can't be beaten, while he goes back and forth through the deck solving puzzles,
@@ -10,9 +10,11 @@ the Evidence Lockers (the Repo Hook). Three lockdown breakers (the Armory, Lockd
 the lockdown, the Sergeant goes down on the Firing Range, the Property Room past the down line has Buck's gear, and
 only then does the departure lever work.
 
-Stand-ins (DEV_DECKS.md): engine 1.8 can't take weapons away, can't hide Buck, and can't keep a boss unbeatable until
-a weapon turns up, so in this build Buck keeps his weapons, the Sergeant waits on the range as an ordinary boss, and
-the Repo Hook and the gear are flag items. Riot husks fight like brutes.
+Engine 1.10 (Dec 12, 2026): the start rule stashes Buck's weapons (he keeps his kick) and picking up his gear gives
+them back. The Sergeant is a stalker: he starts hunting from the vents once the cell is open, hears gunfire and
+running, can't be hurt by anything but the Repo Hook (or a barrel it drags him through), and never steps into a safe
+room (the checkpoint, the surveillance hub, interrogation and the warden's office). Contact is death. The Repo Hook
+is weapon 7. Riot husks still fight like brutes.
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,6 +23,8 @@ from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
 
 N = 7
+MIN_ENGINE = '1.10'   # stashWeapons, returnWeapons, safe zones, the stalker and the Repo Hook
+SAFE = ('checkpoint', 'surveillance', 'interrogation', 'warden')
 
 
 def build_level():
@@ -107,6 +111,8 @@ def build_level():
     F('lockerroom', '$:Shower_drain_(clogged) * a')
     F('range', '!@.5,.6 q Q 2 h c O O K $:Paper_target_(shredded) $:Range_master_whistle l:pruitt_range + + * e e a a i')
     F('downline', 'q h Q c $:Down-line_signal_box_(security) + e')
+    for z in lv.zones:   # engine 1.10: the Sergeant never comes in
+        if z['id'] in SAFE: z['safe'] = True
     return lv
 
 
@@ -154,6 +160,7 @@ DECK = {
     'carryCounts': False,
     'rules': [
         {'on': {'event': 'start'}, 'do': [
+            {'stashWeapons': True},
             {'msg': 'SECURITY CHECKPOINT: CONTRACTOR DETAINED. PERSONAL PROPERTY CONFISCATED.'}, later(2.4, say('start', 3)),
             later(6, say('moss_lockdown', 5)), objective('Get out of the cell.', 7)]},
         r_pickup('spoon', say('spoon', 2.4), objective('There\'s a wiring panel by the cell door.')),
@@ -182,7 +189,10 @@ DECK = {
             {'msg': 'THROUGH THE GLASS, A PRISONER LEANS IN: "GOT A SMOKE? NO? THEN WE\'VE GOT NOTHING TO TALK ABOUT."'},
             later(3.6, {'msg': 'THE CHAIR IS EMPTY. IT WAS EMPTY THE WHOLE TIME.'}), later(6, say('prisoner', 3))]},
         r_pickup('keyY', say('yellow', 2), objective('The Evidence Lockers are through the cage in the Brig.')),
-        r_pickup('repohook', say('hook', 3), later(3.2, say('moss_hook', 4)), {'autosave': 'events'}),
+        r_pickup('repohook', say('hook', 3), later(3.2, say('moss_hook', 4)),
+                 objective('The Repo Hook can hurt Pruitt. Drag him through a barrel if you can.'), {'autosave': 'events'}),
+        # engine 1.10: the Sergeant caught Buck (the catch itself is the engine's; a cut scene can go here later)
+        {'on': {'event': 'caught'}, 'do': [{'msg': 'A HAND ON YOUR COLLAR. "CONTRACTOR. YOU ARE DETAINED."'}]},
         r_counted_use('breaker', 'breakers', 3, 'lockdown',
                       each=[{'msg': 'LOCKDOWN BREAKER THROWN: {breakers} OF 3'}],
                       done=[{'msg': 'LOCKDOWN LIFTED. RANGE DOOR RELEASED.'}, {'sfx': 'powerup'}, {'sfx': 'klaxon'},
@@ -192,13 +202,14 @@ DECK = {
         r_enter('range', {'set': 'arenaRed', 'value': True}),
         *r_boss('sergeant', 'sergeantSeen', 'sergeantDown',
                 sight=[{'msg': 'A PARADE-GROUND VOICE: "CONTRACTOR. YOU ARE OUT OF BOUNDS."'}, later(2.5, say('boss_sergeant', 2.6)),
-                       objective('Put Sergeant Pruitt down.')],
+                       {'if': {'flag': 'repohook'}, 'then': [objective('Put Sergeant Pruitt down.')],
+                        'else': [objective('You can\'t hurt him. Get to a safe room.')]}],
                 kill=[say('payoff_sergeant', 2.4), later(2.6, say('moss_sergeantdown', 5)),
                       objective('The down line is past the range.')]),
         r_enter('downline', say('downline', 3), objective('Your gear is in the Property Room, off the down line.'), {'ambush': 'downline', 'delay': 2},
                 later(4, say('dispatch_memo', 6))),
         r_enter('property', say('property', 3), cond={'not': {'flag': 'gear'}}),
-        r_pickup('gear', say('gear', 3), objective('Back to the down line. Break the glass and pull the lever.'), {'autosave': 'events'}),
+        r_pickup('gear', {'returnWeapons': True}, say('gear', 3), objective('Back to the down line. Break the glass and pull the lever.'), {'autosave': 'events'}),
         {'on': {'event': 'use', 'target': 'breakGlass'}, 'do': [
             {'if': {'flag': 'gear'}, 'then': [{'setTile': 'after'}, {'sfx': 'glass'}, {'shake': .25}, {'msg': 'GLASS BROKEN'}],
              'else': [say('nogear', 2.6), objective('Your gear is in the Property Room, past the down line.')]}]},
@@ -227,6 +238,9 @@ DECK = {
         paid_in_full(N),
         dict(id='hb.dishonorable_discharge', name='Dishonorable Discharge', points=10, desc='Beat the Sergeant.',
              earned='Sergeant Pruitt, relieved of duty.', on=dict(event='kill'), cond={'field': 'enemy', 'eq': 'sergeant'}, line=None),
+        # engine 1.10: the bible's idea, dragging Pruitt into a hazard with the Repo Hook (a barrel on the range will do)
+        dict(id='hb.reel_estate', name='Reel Estate', points=10, desc='Drag Sergeant Pruitt into a hazard with the Repo Hook.',
+             earned='Location, location, location.', on=dict(event='hazard'), cond={'field': 'enemy', 'eq': 'sergeant'}, line=None),
     ],
     'mapLegend': [['SAVE', '#ff4fd8'], ['BREAKER', '#ff8c4a'], ['CAMERAS', '#5ab0ff'], ['FLOOR PLAN', '#5ff6ff']],
 }

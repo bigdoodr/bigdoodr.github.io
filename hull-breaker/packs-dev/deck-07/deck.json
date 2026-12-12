@@ -514,6 +514,9 @@
    },
    "do": [
     {
+     "stashWeapons": true
+    },
+    {
      "msg": "SECURITY CHECKPOINT: CONTRACTOR DETAINED. PERSONAL PROPERTY CONFISCATED."
     },
     {
@@ -894,7 +897,20 @@
      ]
     },
     {
+     "objective": "The Repo Hook can hurt Pruitt. Drag him through a barrel if you can."
+    },
+    {
      "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "caught"
+   },
+   "do": [
+    {
+     "msg": "A HAND ON YOUR COLLAR. \"CONTRACTOR. YOU ARE DETAINED.\""
     }
    ]
   },
@@ -1027,7 +1043,19 @@
        ]
       },
       {
-       "objective": "Put Sergeant Pruitt down."
+       "if": {
+        "flag": "repohook"
+       },
+       "then": [
+        {
+         "objective": "Put Sergeant Pruitt down."
+        }
+       ],
+       "else": [
+        {
+         "objective": "You can't hurt him. Get to a safe room."
+        }
+       ]
       }
      ]
     }
@@ -1127,6 +1155,9 @@
     "item": "gear"
    },
    "do": [
+    {
+     "returnWeapons": true
+    },
     {
      "say": "gear",
      "sub": 3
@@ -1347,6 +1378,20 @@
    "earned": "Sergeant Pruitt, relieved of duty.",
    "on": {
     "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "sergeant"
+   }
+  },
+  {
+   "id": "hb.reel_estate",
+   "name": "Reel Estate",
+   "points": 10,
+   "desc": "Drag Sergeant Pruitt into a hazard with the Repo Hook.",
+   "earned": "Location, location, location.",
+   "on": {
+    "event": "hazard"
    },
    "if": {
     "field": "enemy",

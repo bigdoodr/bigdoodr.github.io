@@ -19,11 +19,12 @@ SIGNALS = {  # combat and score events, with the fields their conditions may rea
     'bossSight': {'enemy'},
     'bossPhase': {'enemy', 'phase', 'part', 'broke'},       # engine 1.6: a parts boss lost a part (phase = the new one)                                # engine 1.4: Buck first sees a boss (the boss bar appears)
     'cheat': {'command'},                                  # engine 1.2: a console cheat was used
+    'caught': {'enemy'}, 'hazard': {'enemy', 'hazard'},    # engine 1.10: a stalker caught Buck; the Repo Hook dragged one through a hazard
 }
 STATS = {'kickKills', 'limbsSevered', 'deaths', 'bodiesKicked', 'departStays', 'sleepersStomped', 'rootersBurned', 'grooveKills', 'stitchersDisarmed'}   # rootersBurned: engine 1.7; grooveKills, stitchersDisarmed: 1.8
 EVENTS = {'start', 'enterZone', 'pickup', 'use', 'useDecor', 'doorUnlock', 'doorDenied', 'region', 'water'} | set(SIGNALS)   # water: engine 1.3
 ACTIONS = {'say', 'msg', 'objective', 'sfx', 'flash', 'shake', 'set', 'add', 'ambush', 'autosave', 'music', 'setTile', 'after', 'if', 'win', 'depart', 'achieve',
-           'scene', 'hint', 'floorplan', 'drop'}   # drop: engine 1.8   # engine 1.3: scene, hint, floorplan (swap Gorgon's schematic for the real map)
+           'scene', 'hint', 'floorplan', 'drop', 'stashWeapons', 'returnWeapons'}   # stashWeapons, returnWeapons: engine 1.10   # drop: engine 1.8   # engine 1.3: scene, hint, floorplan (swap Gorgon's schematic for the real map)
 HINTS = {'move', 'limbs', 'kick', 'stayDown', 'map', 'guide', 'stomp', 'lurker', 'swim', 'torch', 'rooter', 'groovy', 'stitcher'}   # groovy, stitcher: 1.8; engine 1.3 tutorial prompts; torch, rooter: 1.7
 SPEAKERS = {'dispatch', 'moss', 'okafor', 'okafor_live'}   # okafor_live: engine 1.8 (the intercom)
 SPEAKERS = SPEAKERS   # okafor: engine 1.7 (played like a log)
