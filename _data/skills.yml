@@ -14,7 +14,7 @@
   description: macOS, iPadOS, Apple Configurator, Apple School Manager
 - skill: Apple Device Management
   level: 100
-  description: Mosyle Business MDM Solution
+  description: Mosyle Business MDM Solution, Microsoft Intune
 - skill: Problem Solving & Troubleshooting
   level: 100
   description: Identifying and resolving complex technical issues through logical analysis, root cause identification, and creative solutions, ensuring minimal downtime and optimal system performance.
@@ -23,7 +23,7 @@
   description: Planning, coordinating, and executing projects by defining objectives, managing resources, and ensuring timely delivery while maintaining alignment with stakeholder expectations and organizational goals.
 - skill: Scripting and Automation
   level: 70
-  description: Bash, Python, Zsh
+  description: Bash, Python, Swift, Zsh
 - skill: Technical Writing & Documentation
   level: 100
   description: Creating clear, concise, and user-focused documentation, chiefly in the form of knowledge-base articles and web pages, for both end-users and support team members. Skilled in translating complex technical concepts into accessible information tailored to diverse audiences.
@@ -32,12 +32,14 @@
   description: Providing responsive and empathetic technical assistance to end-users, diagnosing and resolving hardware, software, and network issues. Skilled in delivering clear guidance, minimizing downtime, and enhancing user satisfaction through effective communication and problem resolution.
 - skill: Tools & Technologies
   list:
+    - AI Assistants => Claude, ChatGPT
+    - BeyondTrust Remote Support
     - Confluence
     - Data Processing => Airtable, Microsoft Excel, Notion
     - Docker
     - GitHub
     - Obsidian
     - Remote Collaboration => Microsoft Teams, Slack, Zoom
-    - TeamDynamix => Ticket Tracking, Knowledge-Base, Asset Management, Project Management
+    - TeamDynamix => Ticket Tracking, Knowledge-Base, Asset Management, Project Management, Workflows & Integrations
     - Web Coding => html, markdown, yaml
 

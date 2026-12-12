@@ -8,13 +8,17 @@
   - title: "Systems Engineer/Endpoint Engineer"
     startdate: 2019-08
 #   enddate:
-    description: "Responsible for supporting Apple equipment and software. Oversee the installation, configuration and upgrading of workstations, servers and related hardware and software in a LAN, WAN, and stand-alone environment. Responsible for researching, developing, and implementing new technologies related to endpoints."
+    description: "Administer the macOS environment for students, faculty, and staff, the campus-wide application streaming platform, and Mac and iOS management in Mosyle and Intune. Oversee the installation, configuration and upgrading of workstations, servers and related hardware and software in a LAN, WAN, and stand-alone environment. Responsible for researching, developing, and implementing new technologies related to endpoints."
     duties:
       - "Primary lead on maintenance of Mosyle MDM solution, setting the pace for change implementation to enhance the user experience and security of nearly 1,000 macOS devices"
+      - "Helped build and launch the TopperTech Laptop Request System, a production TeamDynamix workflow for requesting and tracking loaner laptops"
+      - "Building integrations that sync Microsoft Intune, Apple School Manager, and Mosyle device data into TeamDynamix assets"
       - "Improved macOS software update compliance and app updates by implementing the “Nice-Updater” and “Installomator” scripts"
       - "Supports system users, educating employees on troubleshooting and problem-solving protocols"
       - "Researches software and systems products to determine purchase recommendations"
-      - "Created newsletter to communicate features of & upcoming changes to devices; currently in third year"
+      - "Created and publish a newsletter to communicate features of & upcoming changes to devices, and run a Viva Engage community for WKU Mac users"
+      - "Organization Admin for the move of WKU's BeyondTrust Remote Support to the Pathfinder platform, working with Service Desk and Cybersecurity staff"
+      - "Member of the ITS Knowledge Base Content Audit and Restructure project"
       - "Streamlined troubleshooting processes to improve system support and enhance communication between support team and end-users"
       - "Co-managed implementation and ongoing maintenance of VMware (now Omnissa) Horizon remote desktop virtualization"
       - "Extensive use of project management software while leading and collaborating on multiple initiatives"
