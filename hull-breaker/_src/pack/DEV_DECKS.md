@@ -121,6 +121,22 @@ work for an app update:
 - an alt fire for each new weapon (Cryo Lance, Arc Welder, Repo Hook, Mining Laser, Foreclosure Cannon), once each
   weapon exists. The bible says every new weapon gets one but doesn't yet say what each does.
 
+## Engine pointers (hull-breaker-apple, as of engine 1.9 on main)
+
+- `Engine/Combat.swift` `fireWeapon()`: one switch on `player.wpn`; there is no alt input in `GameInput` (`Game.swift`)
+  or `Input.swift`, the web shell (`Web/shell.js`, `Web.swift` `hb_tick`) or `HullBreakerApple/ControllerInput.swift`.
+- `Engine/Deck03.swift` `fireTorch(alt:)`: the Backburn branch is written; only `fireTorch(alt: false)` is called.
+  `Pack/Models.swift` reads `alt` tuning for the torch only; the Groovy's `alt` ("rev": perShot, lunge, damage,
+  cooldown, sfx `sawrev`) in core `tuning.json` is not read.
+- Safe rooms: `Game.swift` `updateDoors` lets an awake enemy open any plain door ("engine 1.6"), and a lock with
+  `needs` turns into a plain door once Buck opens it, so nothing keeps a chaser out today.
+- An enemy that can't die blocks 100%: `percent` counts `countedKillTotal`, which includes every enemy not dormant.
+- Weapons and boots live in `Loadout` (`Console.swift`) and carry between decks; a stash and return would need to save
+  and carry too (`SaveState.swift`, `SaveCode.swift`).
+- Rule actions are parsed in `Pack/Rules.swift` (`Action.parse`); the pack validator (`_src/pack/validate_pack.py`)
+  needs the same new actions to simulate a deck to its win.
+- `Console.swift` `warp` only allows the current deck or Deck 01 ("IS IN PRODUCTION" otherwise).
+
 ## Decisions for Casey
 
 - **What each new weapon's alt fire does.** The bible names the weapons' main fire only.
