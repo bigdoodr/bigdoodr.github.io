@@ -7,6 +7,7 @@
 //   hb.tick(dt, keysString, {moveX, moveY, turn, pitch, lookX, lookY, flags})
 //   hb.render()  -> Uint8ClampedArray view, 320x180 RGBA
 //   hb.state()   -> object (HUD, player, status, audio and achievement events)
+//   hb.musicLoad(bytes) / hb.musicRender(id)   the soundtrack (engine 1.9; music.js runs these in a worker)
 
 const ENOSYS = 52, EBADF = 8, SUCCESS = 0;
 export const W = 320, H = 180;
@@ -122,4 +123,17 @@ export class HB {
     return p ? new Uint8ClampedArray(this.x.memory.buffer, p, W * H * 4) : null;
   }
   trailerClose() { if (this.has('trailer_close')) this.x.hb_trailer_close(); }
+  // Engine 1.9: the soundtrack. musicLoad(core/music.json bytes); musicRender(id) -> { rate, frames, loop, gain, levels,
+  // stems: { bed: Float32Array, ... } } with each stem stereo and interleaved (copies, safe to transfer), or null.
+  musicLoad(bytes) { return this.has('music_load') && this.withBytes(bytes, (p, n) => this.x.hb_music_load(p, n)) === 0; }
+  musicRender(id) {
+    if (!this.has('music_render')) return null;
+    const p = this.withStr(id, (ip, n) => this.x.hb_music_render(ip, n));
+    const o = this.mem(); let e = this.x.hb_out(); const s0 = e; while (o[e]) e++;
+    const info = JSON.parse(dec.decode(o.slice(s0, e)));
+    if (!p || !info.stems) return null;
+    const per = info.frames * 2;
+    info.stems = Object.fromEntries(info.stems.map((k, i) => [k, new Float32Array(this.x.memory.buffer, p + i * per * 4, per).slice()]));
+    return info;
+  }
 }

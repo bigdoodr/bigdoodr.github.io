@@ -7,6 +7,7 @@ import { HB, W, H, FIRE, RUN, MENU } from './hb.js';
 import { store, b64, unb64, packId, deckNo, TURNS, FOVS, LOOKS, loadSettings, saveSettings, engineSettings, rememberHints,
   loadCampaign, saveCampaign, recordClear, best, logsFound, addLogsFound, saveFor, savesFor, writeAutosave, clearSaves, migrateLegacy } from './store.js';
 import { createTrailer } from './trailer.js';
+import { createSoundtrack } from './music.js';
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
@@ -52,7 +53,7 @@ async function sha256(buf) {
 const isAudio = (p) => /\.(wav|mp3|m4a|ogg)$/.test(p);
 const audioBytes = new Map();   // "pack/path" -> ArrayBuffer (decoded on first use)
 const jsonFiles = new Map();    // the few pack files the shell reads itself (sfx, logs, achievements, levels)
-let catalog = null, hb = null, packCache = null;
+let catalog = null, hb = null, packCache = null, wasmModule = null, soundtrack = null;
 const decks = {};               // deck number -> { id, deck, title, ..., logs, logCells } (hb_deck, or the pack's own files)
 let fromCache = 0, fromNet = 0;
 
@@ -78,14 +79,14 @@ async function fetchVerified(url, want) {
   if (packCache) packCache.put(key || url + '#latest', new Response(buf.slice(0))).catch(() => {});
   return buf;
 }
-const SHELL_JSON = /^(sfx\.json|achievements\.json|deck\.json|logs\.json|level\.json)$/;
+const SHELL_JSON = /^(sfx\.json|achievements\.json|deck\.json|logs\.json|level\.json|music\.json)$/;
 
 async function loadAll() {
   const setLoad = (t, f) => { $('#loadText').textContent = t; if (f != null) $('#loadBar').style.width = (f * 100).toFixed(1) + '%'; };
   setLoad('Loading the engine…', 0);
   await openPackCache();
   const wasmBuf = await (await fetch(WASM)).arrayBuffer();
-  const mod = await WebAssembly.compile(wasmBuf);
+  const mod = wasmModule = await WebAssembly.compile(wasmBuf);
   hb = await HB.load(mod);
   catalog = JSON.parse(new TextDecoder().decode(await fetchVerified(PACKS + 'catalog.json')));
   const packs = catalog.packs.filter((p) => p.kind === 'core' || p.kind === 'deck');
@@ -112,6 +113,10 @@ async function loadAll() {
   for (const p of catalog.packs.filter((p) => p.kind === 'deck')) {
     try { decks[p.deck] = deckInfo(p); } catch (e) { console.warn('deck', p.id, e); }
   }
+  // engine 1.9: the soundtrack (core/music.json), rendered by a second copy of the engine in a worker
+  const mj = jsonFiles.get('core/music.json');
+  soundtrack = createSoundtrack({ score: mj || null, bytes: mj ? new TextEncoder().encode(JSON.stringify(mj)) : null, module: mod, mainHB: hb,
+    out: () => audio.ac ? { ac: audio.ac, dest: audio.out } : null });
   setLoad('Ready.', 1);
   await Promise.all(['20px Silkscreen', '20px VT323', 'bold 20px Teko'].map((f) => document.fonts.load(f).catch(() => {})));
 }
@@ -199,6 +204,7 @@ const audio = {
         case 'music': this.musicTarget = e.v; break;
         case 'ambient': this.ambientLevel = e.v; break;
         case 'muffle': this.low.frequency.setTargetAtTime(e.on ? 600 : 20000, this.ac.currentTime, 0.03); break;
+        case 'track': soundtrack?.play(e.id); break;
       }
     }
     this.levels(dt);
@@ -206,13 +212,20 @@ const audio = {
   levels(dt) {
     this.musicLevel += (this.musicTarget - this.musicLevel) * Math.min(1, dt * 2);
     const duck = this.voice?.playing ? 0.4 : this.log?.playing ? 0.5 : 1;
-    if (this.music) this.music.g.gain.value = this.trailerOn ? 0.4 * lv('music') : this.musicLevel * 0.42 * duck * lv('music');
+    // with a soundtrack (engine 1.9) the old combat loop is only the trailer's music
+    const scored = soundtrack?.active && !this.trailerOn;
+    if (this.music) this.music.g.gain.value = this.trailerOn ? 0.4 * lv('music') : scored ? 0 : this.musicLevel * 0.42 * duck * lv('music');
+    if (scored && mode !== 'page') {
+      // the drive stem follows the combat level; the bed and air duck less under voices than it does
+      const soft = this.voice?.playing ? 0.6 : this.log?.playing ? 0.65 : 1;
+      soundtrack.levels(this.musicLevel * duck / soft, this.ambientLevel / 0.55 * lv('ambience'), soft * lv('music'));
+    }
     if (this.ambient) this.ambient.g.gain.value = this.ambientLevel * lv('ambience');
     for (const w of ['voice', 'log']) { const v = this[w]; if (v) v.g.gain.value = v.base * lv(v.kind); }
   },
   tick() { this.sfx('tick', 0, 1); },
   pause(on) { if (!this.ac) return; on ? this.ac.suspend() : this.ac.resume(); },
-  quiet() { this.stop('voice'); this.stop('log'); this.musicTarget = 0; this.ambientLevel = 0; this.musicLevel = 0; this.levels(0); },
+  quiet() { this.stop('voice'); this.stop('log'); this.musicTarget = 0; this.ambientLevel = 0; this.musicLevel = 0; soundtrack?.play(''); this.levels(0); },
   // the trailer's sounds: core sound effects by id, core files (Buck's trailer lines), and the music loop
   trailerSound(id) { this.sfx(id, 0, 0.9, this.trailerSet); },
   trailerFile(path) { this.play('voice', 'core/' + path, 1); },
@@ -875,6 +888,8 @@ function startDeck(n, diff, resume = null, carry = undefined) {
   hb.open(packId(n), diff, 0, ach ? unb64(ach) : null, resume ? 'none' : currentCarry);
   hb.scheme(scheme);
   info = hb.info();
+  // start rendering the deck's track now, so it is ready when the opening scene hands over
+  soundtrack?.prefetch?.(soundtrack.deckTrack(packId(n), jsonFiles.get(`${packId(n)}/deck.json`)));
   deckChoice = n; difficulty = diff; store.set('difficulty', diff);
   titleSel = 0;
   if (resume && !hb.restore(resume)) console.warn('save did not load');
@@ -1348,6 +1363,8 @@ function frame(t) {
   const dt = prevT ? Math.min(0.05, (t - prevT) / 1000) : 1 / 60; prevT = t;
   const down = [];
   pollPad(down);
+  // the title theme under the title screens and their menus (engine 1.9 soundtrack)
+  if (soundtrack?.active && audio.ac) soundtrack.titleOn(mode === 'page' && !info, lv('ambience'), lv('music'));
   // presses outside the game (title screens, trailer, console) never reach it
   if (mode !== 'play' && mode !== 'menu' && mode !== 'dying') { tapped.clear(); rmbEdge = false; mouseDX = mouseDY = 0; }
   if (mode === 'load') return;

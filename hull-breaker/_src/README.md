@@ -1,6 +1,6 @@
 # Hull Breaker — source and tools
 
-`../index.html` is the game: the Swift engine compiled to WebAssembly (`../hullbreaker.wasm`) with its JavaScript shell (`shell.js`, `hb.js`, `store.js`, `trailer.js`), the fonts, icons, web manifest and service worker. It reads `../packs-1.8/`. Since Dec 2026 it is the one web version; the JavaScript game it replaced is archived in `legacy/js-game/` for the tools below. Jekyll does not publish this `_src` folder; it lives here so future development sessions can rebuild content the same way.
+`../index.html` is the game: the Swift engine compiled to WebAssembly (`../hullbreaker.wasm`) with its JavaScript shell (`shell.js`, `hb.js`, `store.js`, `trailer.js`, and `music.js` for the soundtrack), the fonts, icons, web manifest and service worker. Since Dec 12 it is the engine 1.9 build, which plays `core/music.json`; it is built by the app repo's Web workflow (`Web/build.sh`), and every file but `index.html` (which keeps the site's `hb-packs` folder) is copied here. It reads `../packs-1.8/`. Since Dec 2026 it is the one web version; the JavaScript game it replaced is archived in `legacy/js-game/` for the tools below. Jekyll does not publish this `_src` folder; it lives here so future development sessions can rebuild content the same way.
 
 The series bible (story, characters, lore facts, deck outlines, rules for continuity) is kept in the Claude project for Hull Breaker, not in this repo, so the public site doesn't spoil the story.
 
