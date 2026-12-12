@@ -51,6 +51,12 @@
 
 - role: Session Leader
   activity: M.A.S.T.E.R. Plan
+  year: Fall 2026
+  url: "https://www.wku.edu/masterplan/"
+  description: "Led four 25-minute sessions introducing new students to the ITS services available to them."
+
+- role: Session Leader
+  activity: M.A.S.T.E.R. Plan
   year: 2023 & 2024
   url: "https://www.wku.edu/masterplan/"
   description: "Led multi-day sessions for groups of new college students, helping them adjust to college life as part of an annual orientation event."
