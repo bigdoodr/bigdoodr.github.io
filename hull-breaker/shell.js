@@ -115,7 +115,7 @@ async function loadAll() {
   }
   // engine 1.9: the soundtrack (core/music.json), rendered by a second copy of the engine in a worker
   const mj = jsonFiles.get('core/music.json');
-  soundtrack = createSoundtrack({ score: mj || null, bytes: mj ? new TextEncoder().encode(JSON.stringify(mj)) : null, module: mod, mainHB: hb,
+  soundtrack = createSoundtrack({ score: mj || null, bytes: mj ? new TextEncoder().encode(JSON.stringify(mj)) : null, mainHB: hb,
     out: () => audio.ac ? { ac: audio.ac, dest: audio.out } : null });
   setLoad('Ready.', 1);
   await Promise.all(['20px Silkscreen', '20px VT323', 'bold 20px Teko'].map((f) => document.fonts.load(f).catch(() => {})));

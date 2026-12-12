@@ -2,7 +2,9 @@
 //
 // As a module worker (new Worker('music.js', { type: 'module' })): a second copy of the engine module renders tracks
 // from core/music.json, so a render (a few seconds of work) never stalls a frame of the game.
-//   in:  { init: true, module: WebAssembly.Module, json: Uint8Array }   ->  out: { ready: true|false }
+//   in:  { init: true, json: Uint8Array }   ->  out: { ready: true|false }
+// The worker compiles its own copy of hullbreaker.wasm from the site (the service worker or HTTP cache serves it),
+// so no code ever arrives in a message.
 //   in:  { render: 'deck-02' }                                         ->  out: { id, t: { rate, frames, loop, gain, levels, stems } }
 //
 // On the page: createSoundtrack() plays rendered tracks through Web Audio as three stems (bed, drive, air) started on
@@ -15,7 +17,12 @@ if (inWorker) {
   self.onmessage = async (e) => {
     const m = e.data;
     if (m.init) {
-      try { hb = await HB.load(m.module, () => {}); self.postMessage({ ready: hb.musicLoad(m.json) }); }
+      try {
+        const res = await fetch(new URL('hullbreaker.wasm', import.meta.url));
+        if (!res.ok) throw new Error('wasm ' + res.status);
+        hb = await HB.load(await WebAssembly.compile(await res.arrayBuffer()), () => {});
+        self.postMessage({ ready: hb.musicLoad(m.json) });
+      }
       catch (err) { self.postMessage({ ready: false, error: String(err) }); }
       return;
     }
@@ -29,9 +36,9 @@ if (inWorker) {
 
 const STEMS = ['bed', 'drive', 'air'];
 
-// score: the parsed music.json; bytes: its bytes; module: the compiled engine; mainHB: the page's engine (renders on the
+// score: the parsed music.json; bytes: its bytes; mainHB: the page's engine (renders on the
 // page if workers are not available); out: () => { ac, dest } once audio is unlocked.
-export function createSoundtrack({ score, bytes, module, mainHB, out }) {
+export function createSoundtrack({ score, bytes, mainHB, out }) {
   const st = {
     score, wanted: '', cache: [], queue: [], busy: null, worker: null, workerOK: null, mainLoaded: false,
     slots: [], fade: 1.6, title: score?.cues?.title || null,
@@ -45,7 +52,7 @@ export function createSoundtrack({ score, bytes, module, mainHB, out }) {
       done(d.id, d.t);
     };
     st.worker.onerror = () => { st.worker = null; st.workerOK = false; if (st.busy) { const id = st.busy; st.busy = null; st.queue.unshift(id); } pump(); };
-    st.worker.postMessage({ init: true, module, json: bytes });
+    st.worker.postMessage({ init: true, json: bytes });
   } catch { st.worker = null; st.workerOK = false; }
 
   const cached = (id) => st.cache.find((c) => c.id === id);
