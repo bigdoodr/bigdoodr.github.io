@@ -1058,22 +1058,6 @@
           ]
         },
         {
-          "name": "Hip Flexor Lunge Stretch",
-          "videoPath": "/resources/hipFlexorLungeStretch.mp4",
-          "equipment": [
-            "None"
-          ],
-          "singleSided": true,
-          "additionalCategories": [
-            "Warm-Up: Hips"
-          ],
-          "relatedFocusAreas": [
-            "Legs",
-            "Glutes",
-            "Core"
-          ]
-        },
-        {
           "name": "Thoracic Spine Extension",
           "videoPath": "/resources/thoracicSpineExtension.mp4",
           "equipment": [
@@ -1303,14 +1287,6 @@
           ]
         },
         {
-          "name": "Calf & Hamstring Wall Stretch",
-          "videoPath": "/resources/StandingCalfStretch.mp4",
-          "equipment": [
-            "None"
-          ],
-          "singleSided": true
-        },
-        {
           "name": "Raised Forearms Child's Pose",
           "videoPath": "/resources/RaisedForearmsChildsPose.mp4",
           "equipment": [
@@ -1371,6 +1347,9 @@
             "None"
           ],
           "singleSided": true,
+          "additionalCategories": [
+            "Evening Recovery"
+          ],
           "relatedFocusAreas": [
             "Legs",
             "Legs: Strength",
@@ -1385,7 +1364,8 @@
           ],
           "singleSided": true,
           "additionalCategories": [
-            "Warm-Up: Hips"
+            "Warm-Up: Hips",
+            "Morning Stretches"
           ],
           "relatedFocusAreas": [
             "Legs",
