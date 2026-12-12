@@ -1,14 +1,18 @@
 """Deck 07, Lockdown (Security and Brig). Early playtest build. Engine 1.8 vocabulary.
 
-Progression: download the floor plan at the Security Checkpoint, take the blue card off the guard in the Brig, open
-Cell Block B from the checkpoint and take the yellow card in Interrogation, open the Evidence Lockers from the Brig
-(the Repo Hook prototype is there), throw the three lockdown breakers (Lockdown Control, the Warden's Office and the
-Armory, which is through the vent junction off the Brig) to lift Pruitt's lockdown, then fight the Sergeant on the
-Firing Range and take the down line.
+Casey's design (Dec 11, 2026): Buck's gear is confiscated and he's put in a cell. Once he escapes, the deck is survival
+horror: he hides from the Sergeant, who can't be beaten, while he goes back and forth through the deck solving puzzles,
+until he finds the Repo Hook, which takes the Sergeant down. Before he leaves, he gets his gear back.
 
-Stand-ins (DEV_DECKS.md): riot husks and the Sergeant fight like brutes; the Sergeant doesn't stalk the vents yet; the
-Repo Hook is a flag item that, with the lockdown lifted, opens the range. The bible's gear confiscation at the
-checkpoint isn't in this build (it needs engine work, and it conflicts with "weapons are never taken away").
+Progression here: Buck starts in Holding Cell 4 off the Armory. A bent spoon in the wiring opens the cell. Through the
+vent junction to the Brig (blue card), the checkpoint (floor plan), Cell Block B and Interrogation (yellow card), then
+the Evidence Lockers (the Repo Hook). Three lockdown breakers (the Armory, Lockdown Control, the Warden's Office) lift
+the lockdown, the Sergeant goes down on the Firing Range, the Property Room past the down line has Buck's gear, and
+only then does the departure lever work.
+
+Stand-ins (DEV_DECKS.md): engine 1.8 can't take weapons away, can't hide Buck, and can't keep a boss unbeatable until
+a weapon turns up, so in this build Buck keeps his weapons, the Sergeant waits on the range as an ordinary boss, and
+the Repo Hook and the gear are flag items. Riot husks fight like brutes.
 """
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -39,6 +43,8 @@ def build_level():
     R('lockerroom', "GUARDS' SHOWERS", 1, 3, 6, 5, 'c', 1, WARD, secret=True)
     R('range', 'FIRING RANGE', 2, 3, 16, 11, 'h', 2, [1, .8, .6])
     R('downline', 'TRAM PLATFORM H // DOWN LINE', 3, 3, 14, 5, 'h', 2, COOL)
+    R('cell', 'HOLDING CELL 4', 0, 3, 6, 5, '=', 1, STEEL, dark=True)
+    R('property', 'PROPERTY ROOM', 4, 3, 12, 7, 'k', 1, AMBER)
 
     L = lv.link
     L('platform', 'checkpoint', 'D', name='SECURITY ACCESS')
@@ -50,6 +56,8 @@ def build_level():
     L('evidence', 'lockdown', 'D'); L('lockdown', 'warden', 'D')
     L('lockdown', 'range', '4', name='RANGE DOOR')                   # lockdown lifted, and the Repo Hook in hand
     L('range', 'downline', '5', name='DOWN-LINE STAIRS')             # once the Sergeant is down
+    L('cell', 'armory', '6', at='a', name='CELL CORRIDOR')            # the spoon in the wiring
+    L('downline', 'property', 'D', name='PROPERTY CAGE')
     L('platform', 'smoking', 'X', at='b'); L('surveillance', 'closet', 'X', at='b')
     L('warden', 'holding', 'X', at='b'); L('range', 'lockerroom', 'X', at='b')
 
@@ -74,22 +82,25 @@ def build_level():
     lv.use('interrogation', 'E', 'e', .5)
     for z, side in (('lockdown', 'e'), ('warden', 'n'), ('armory', 'w')): lv.use(z, 'J', side, .5)
     lv.use('brig', 'Q', 'w', .7); lv.use('lockdown', 'Q', 'w', .5); lv.use('range', 'Q', 'w', .5)
-    lv.use('downline', 'L', 'e', .5)
+    lv.use('downline', 'L', 'n', .7)
+    lv.use('cell', 'P', 'w', .5)
     lv.paint('brig', 's', 's', (.5,)); lv.paint('vents', 'b', 'n', (.5,)); lv.paint('range', 'b', 'e', (.3,))
     lv.vents()
 
     F = lv.fill
-    F('platform', '@@.12,.5 h c k $:Lockdown_klaxon l:pruitt_lockdown + e')
+    F('cell', '@@.6,.5 ;@.2,.2 $:Cell_4_tally_marks')
+    F('property', 'G@.5,.5 q h K K $:Confiscated_contraband_bin l:reyes_property + e a i')
+    F('platform', 'h c k $:Lockdown_klaxon l:pruitt_lockdown + e')
     F('smoking', '$:Ashtray_(full) % &')
     F('checkpoint', 'q h C t t $:Body_scanner_arch $:Contraband_bin l:reyes_checkpoint + e a')
     F('surveillance', 'q h c t $:Camera_feed_tape l:moss_cameras + e')
     F('closet', '$:Spare_camera_lens u o')
     F('vents', 'h c C 2 x k k $:Pruitt_dog_tags l:pruitt_vents + * e')
-    F('brig', 'q Q h 2 c k <@.5,.5 $:Cell_key_ring $:Prisoner_tally_marks l:okoro_brig + e a')
+    F('brig', '<@.5,.5 q Q h 2 c k $:Cell_key_ring $:Prisoner_tally_marks l:okoro_brig + e a')
     F('cellblock', 'q Q 2 h H c k $:Bunk_carving_(PRUITT_WAS_RIGHT) l:okoro_cells + e a')
-    F('interrogation', 'q h t >@.5,.5 $:Interrogation_lamp l:pruitt_interview + e')
+    F('interrogation', '>@.5,.5 q h t $:Interrogation_lamp l:pruitt_interview + e')
     F('armory', 'q Q 2 h K K O $:Empty_rifle_rack $:Riot_shield_(dented) l:okoro_armory * e e a i')
-    F('evidence', 'q Q h c K K ?@.5,.5 $:Evidence_bag_(container_9_sample) $:Seized_still l:reyes_evidence + e a')
+    F('evidence', '?@.5,.5 q Q h c K K $:Evidence_bag_(container_9_sample) $:Seized_still l:reyes_evidence + e a')
     F('lockdown', 'q Q 2 h C t $:Lockdown_board l:pruitt_breakers + * e a')
     F('warden', 'q h t K $:Warden_nameplate $:Commendation_(framed) l:sable_security + e')
     F('holding', '$:Holding_cell_bunk_note u &')
@@ -121,25 +132,39 @@ DECK = {
             'C': usewall('screenM', 'cameras', [.5, .8, 1], '#5ab0ff', after='screenM', after_use='camerasAgain'),
             'E': usewall('labintercom', 'prisoner', [1, .85, .6], '#ffd27a', after='labintercomoff'),
             'J': usewall('brk', 'breaker', [1, .5, .3], '#ff8c4a', after='brkon'),
+            'P': usewall('keypad', 'cellWiring', [1, .4, .4], '#ff5a5a', after='keypadon', after_use='cellWiringAgain'),
         }),
-        'doors': {'D': 'none', 'X': 'secret', '1': 'B', '2': 'Y', '3': 'R', '4': 'range', '5': 'rangeDown'},
+        'doors': {'D': 'none', 'X': 'secret', '1': 'B', '2': 'Y', '3': 'R', '4': 'range', '5': 'rangeDown', '6': 'cellDoor'},
         'objects': objects({'q': {'enemy': 'riot', 'min': 0}, 'Q': {'enemy': 'riot', 'min': 2}, '2': {'enemy': 'riot', 'min': 3},
-                            '!': {'enemy': 'sergeant', 'min': 0}, '?': {'item': 'repohook'}, '>': {'item': 'keyY'}}),
+                            '!': {'enemy': 'sergeant', 'min': 0}, '?': {'item': 'repohook'}, '>': {'item': 'keyY'},
+                            ';': {'item': 'spoon'}, 'G': {'item': 'gear'}}),
     },
     'locks': locks({
         'range': {'tex': 'masterdoor', 'needs': {'all': [{'flag': 'lockdown'}, {'flag': 'repohook'}]},
                   'denied': 'FIRING RANGE. SEALED BY ORDER OF SGT. D. PRUITT.', 'map': '#ff8c4a'},
+        'cellDoor': {'tex': 'masterdoor', 'needs': {'flag': 'cellOpen'}, 'denied': 'HOLDING CELL 4. OCCUPANT: HAMMERSMITH, B. (CONTRACTOR).', 'map': '#ff5a5a'},
         'rangeDown': {'tex': 'bulkhead', 'needs': {'flag': 'sergeantDown'}, 'denied': 'DOWN LINE. HELD UNTIL THE RANGE IS CLEAR.', 'map': '#ff8c1a'},
     }),
     'keys': KEYS,
     'state': {'flags': {'floorplan': False, 'idScan': False, 'cameras': False, 'prisoner': False, 'lockdown': False, 'repohook': False,
-                        'sergeantSeen': False, 'sergeantDown': False, 'arenaRed': False},
+                        'sergeantSeen': False, 'sergeantDown': False, 'arenaRed': False,
+                        'spoon': False, 'cellOpen': False, 'gear': False},
               'counters': {'breakers': 0}},
     'carry': [],
     'carryCounts': False,
     'rules': [
-        {'on': {'event': 'start'}, 'do': [say('start', 3), later(3.4, say('moss_lockdown', 5)),
-                                           objective('Get through the Security Checkpoint.', 7)]},
+        {'on': {'event': 'start'}, 'do': [
+            {'msg': 'SECURITY CHECKPOINT: CONTRACTOR DETAINED. PERSONAL PROPERTY CONFISCATED.'}, later(2.4, say('start', 3)),
+            later(6, say('moss_lockdown', 5)), objective('Get out of the cell.', 7)]},
+        r_pickup('spoon', say('spoon', 2.4), objective('There\'s a wiring panel by the cell door.')),
+        {'on': {'event': 'use', 'target': 'cellWiring'}, 'do': [
+            {'if': {'flag': 'spoon'}, 'then': [
+                {'setTile': 'after'}, setf('cellOpen'), {'sfx': 'breaker'}, {'flash': .5, 'color': [1, .7, .3]},
+                {'msg': 'SPOON IN THE WIRING. SPARKS. THE CELL DOOR SLIDES OPEN.'}, later(1.6, say('cell_open', 2.6)),
+                later(4.6, say('moss_stalker', 6)),
+                objective('Lift the lockdown. Stay out of the Sergeant\'s way.'), {'autosave': 'events'}],
+             'else': [{'msg': 'A WIRING PANEL, SCREWED SHUT. YOU\'D NEED SOMETHING THIN AND METAL.'}]}]},
+        {'on': {'event': 'use', 'target': 'cellWiringAgain'}, 'do': [{'msg': 'THE PANEL IS FRIED. SO IS THE SPOON.'}]},
         r_floorplan('floorplan'),
         {'on': {'event': 'use', 'target': 'idScan'}, 'do': [
             {'setTile': 'after'}, setf('idScan'), {'sfx': 'denied'}, {'msg': 'ID SCAN: B. HAMMERSMITH. CONTRACTOR. NOT ON FILE. DETAIN.'},
@@ -170,9 +195,14 @@ DECK = {
                        objective('Put Sergeant Pruitt down.')],
                 kill=[say('payoff_sergeant', 2.4), later(2.6, say('moss_sergeantdown', 5)),
                       objective('The down line is past the range.')]),
-        r_enter('downline', say('downline', 3), objective('Break the glass and pull the departure lever.'), {'ambush': 'downline', 'delay': 2},
+        r_enter('downline', say('downline', 3), objective('Your gear is in the Property Room, off the down line.'), {'ambush': 'downline', 'delay': 2},
                 later(4, say('dispatch_memo', 6))),
-        *r_exit(),
+        r_enter('property', say('property', 3), cond={'not': {'flag': 'gear'}}),
+        r_pickup('gear', say('gear', 3), objective('Back to the down line. Break the glass and pull the lever.'), {'autosave': 'events'}),
+        {'on': {'event': 'use', 'target': 'breakGlass'}, 'do': [
+            {'if': {'flag': 'gear'}, 'then': [{'setTile': 'after'}, {'sfx': 'glass'}, {'shake': .25}, {'msg': 'GLASS BROKEN'}],
+             'else': [say('nogear', 2.6), objective('Your gear is in the Property Room, past the down line.')]}]},
+        {'on': {'event': 'use', 'target': 'lever'}, 'do': [{'sfx': 'breaker'}, {'depart': True}]},
     ],
     'ambushes': {
         'cellblock': {'zones': ['cellblock'], 'spawns': ['riot', 'husk', 'crawler']},
@@ -182,11 +212,14 @@ DECK = {
         'downline': {'zones': ['downline'], 'spawns': ['riot', 'husk', 'crawler']},
     },
     'guide': [
+        {'until': {'flag': 'spoon'}, 'to': {'item': 'spoon'}},
+        {'until': {'flag': 'cellOpen'}, 'to': {'use': 'cellWiring'}},
         {'until': {'key': 'B'}, 'to': {'item': 'keyB'}},
         {'until': {'key': 'Y'}, 'to': {'item': 'keyY'}},
         {'until': {'flag': 'repohook'}, 'to': {'item': 'repohook'}},
         {'until': {'flag': 'lockdown'}, 'to': {'nearestUse': 'breaker'}},
         {'until': {'flag': 'sergeantDown'}, 'to': {'enemy': 'sergeant'}},
+        {'until': {'flag': 'gear'}, 'to': {'item': 'gear'}},
         {'to': {'use': 'breakGlass'}},
     ],
     'par': 1800,
@@ -199,7 +232,12 @@ DECK = {
 }
 
 LINES = {
-    'start': "Security. Everybody's under arrest. Nobody's left to do the arresting.",
+    'start': "Arrested. By a scanner. With nobody left to work it.",
+    'spoon': "A spoon. I've escaped from worse with less.",
+    'cell_open': "Nobody bills me for this cell.",
+    'property': "Property Room. They tagged my stuff.",
+    'gear': "Hello, gorgeous. Miss me?",
+    'nogear': "Not leaving without my gear.",
     'floorplan': "Gorgon's plan calls the brig a wellness suite.",
     'cameras': "Pruitt. Or what's wearing his uniform.",
     'blue': 'Blue card. Cell block.',
@@ -212,7 +250,8 @@ LINES = {
     'downline': "Up to the executives. Finally, people I can bill.",
 }
 MOSS = {
-    'moss_lockdown': "Pruitt locked the whole deck down when nine got loose. Then he went into the vents. He never came out.",
+    'moss_lockdown': "Buck? You're in a cell. Pruitt's lockdown takes every contractor's kit. Then he went into the vents. He never came out.",
+    'moss_stalker': "You can't fight him, Buck. Not with a spoon. If you hear him in the ducts, get behind a door and wait.",
     'moss_scan': "Contractor. Not on file. That's the funniest thing I've heard in a month.",
     'moss_pruitt': "That's him. He's been in the ducts for weeks. Three lockdown breakers lift his seal. Don't go near the vents if you can help it.",
     'moss_hook': "A repo hook. Of course Gorgon kept one in evidence. Pruitt's range is sealed till the lockdown's off.",
@@ -249,6 +288,8 @@ LOGS = [
      "Three breakers, three rooms. Lockdown Control, the Warden's Office, the Armory. If you throw all three, you're letting it walk. Don't. Unless you're the one who's coming to end it."),
     ('sable_security', 'CORWIN SABLE, GORGON LIAISON',
      "Memo to Security. The lockdown is unauthorized and interferes with recovery. Sergeant Pruitt is relieved. Please return the ship to normal operations. Gorgon thanks you for your service."),
+    ('reyes_property', 'CORPORAL T. REYES',
+     "Property log. Contractor kit, one set, tagged and caged. Cutter, scattergun, rivet driver, charges, a torch, and a chainsaw with a disco ball on it. I'm not asking."),
     ('pruitt_range', 'SGT. D. PRUITT',
      "(Heavy breathing. A whistle, then a calm drill-sergeant voice.) Range is hot. Range is always hot. Contractor, step up to the line."),
 ]

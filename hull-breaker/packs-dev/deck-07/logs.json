@@ -100,9 +100,18 @@
    "zone": "warden"
   },
   {
-   "id": "pruitt_range",
+   "id": "reyes_property",
    "order": 12,
    "header": "LOG 12",
+   "speaker": "CORPORAL T. REYES",
+   "text": "Property log. Contractor kit, one set, tagged and caged. Cutter, scattergun, rivet driver, charges, a torch, and a chainsaw with a disco ball on it. I'm not asking.",
+   "file": "logs/reyes_property.mp3",
+   "zone": "property"
+  },
+  {
+   "id": "pruitt_range",
+   "order": 13,
+   "header": "LOG 13",
    "speaker": "SGT. D. PRUITT",
    "text": "(Heavy breathing. A whistle, then a calm drill-sergeant voice.) Range is hot. Range is always hot. Contractor, step up to the line.",
    "file": "logs/pruitt_range.mp3",

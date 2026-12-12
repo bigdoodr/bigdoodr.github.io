@@ -5,7 +5,7 @@
  "version": "1.6.50",
  "minEngine": "1.8",
  "title": "Hull Breaker shared content",
- "bytes": 6854407,
+ "bytes": 6854721,
  "files": [
   {
    "path": "achievements.json",
@@ -2059,8 +2059,8 @@
   },
   {
    "path": "tuning.json",
-   "bytes": 25422,
-   "sha256": "4f733ec598e5c3b5559f8c271700eedc8cf1828fb94c9cbd9334fa74558b8a47"
+   "bytes": 25736,
+   "sha256": "615537bb7c43c7ee9ea67491aeb3f49d192bd41e55e499ea91e6988d849e0067"
   },
   {
    "path": "voice/ach_bad_credit.mp3",

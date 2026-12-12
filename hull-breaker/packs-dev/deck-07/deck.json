@@ -161,6 +161,21 @@
      "tex": "brkon",
      "map": "#40ff80"
     }
+   },
+   "P": {
+    "tex": "keypad",
+    "use": "cellWiring",
+    "light": [
+     1,
+     0.4,
+     0.4
+    ],
+    "map": "#ff5a5a",
+    "after": {
+     "tex": "keypadon",
+     "map": "#40ff80",
+     "use": "cellWiringAgain"
+    }
    }
   },
   "doors": {
@@ -170,7 +185,8 @@
    "2": "Y",
    "3": "R",
    "4": "range",
-   "5": "rangeDown"
+   "5": "rangeDown",
+   "6": "cellDoor"
   },
   "objects": {
    "@": {
@@ -387,6 +403,12 @@
    },
    "?": {
     "item": "repohook"
+   },
+   ";": {
+    "item": "spoon"
+   },
+   "G": {
+    "item": "gear"
    }
   }
  },
@@ -436,6 +458,14 @@
    "denied": "FIRING RANGE. SEALED BY ORDER OF SGT. D. PRUITT.",
    "map": "#ff8c4a"
   },
+  "cellDoor": {
+   "tex": "masterdoor",
+   "needs": {
+    "flag": "cellOpen"
+   },
+   "denied": "HOLDING CELL 4. OCCUPANT: HAMMERSMITH, B. (CONTRACTOR).",
+   "map": "#ff5a5a"
+  },
   "rangeDown": {
    "tex": "bulkhead",
    "needs": {
@@ -466,7 +496,10 @@
    "repohook": false,
    "sergeantSeen": false,
    "sergeantDown": false,
-   "arenaRed": false
+   "arenaRed": false,
+   "spoon": false,
+   "cellOpen": false,
+   "gear": false
   },
   "counters": {
    "breakers": 0
@@ -481,11 +514,19 @@
    },
    "do": [
     {
-     "say": "start",
-     "sub": 3
+     "msg": "SECURITY CHECKPOINT: CONTRACTOR DETAINED. PERSONAL PROPERTY CONFISCATED."
     },
     {
-     "after": 3.4,
+     "after": 2.4,
+     "do": [
+      {
+       "say": "start",
+       "sub": 3
+      }
+     ]
+    },
+    {
+     "after": 6,
      "do": [
       {
        "say": "moss_lockdown",
@@ -494,8 +535,99 @@
      ]
     },
     {
-     "objective": "Get through the Security Checkpoint.",
+     "objective": "Get out of the cell.",
      "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "spoon"
+   },
+   "do": [
+    {
+     "say": "spoon",
+     "sub": 2.4
+    },
+    {
+     "objective": "There's a wiring panel by the cell door."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "cellWiring"
+   },
+   "do": [
+    {
+     "if": {
+      "flag": "spoon"
+     },
+     "then": [
+      {
+       "setTile": "after"
+      },
+      {
+       "set": "cellOpen",
+       "value": true
+      },
+      {
+       "sfx": "breaker"
+      },
+      {
+       "flash": 0.5,
+       "color": [
+        1,
+        0.7,
+        0.3
+       ]
+      },
+      {
+       "msg": "SPOON IN THE WIRING. SPARKS. THE CELL DOOR SLIDES OPEN."
+      },
+      {
+       "after": 1.6,
+       "do": [
+        {
+         "say": "cell_open",
+         "sub": 2.6
+        }
+       ]
+      },
+      {
+       "after": 4.6,
+       "do": [
+        {
+         "say": "moss_stalker",
+         "sub": 6
+        }
+       ]
+      },
+      {
+       "objective": "Lift the lockdown. Stay out of the Sergeant's way."
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "A WIRING PANEL, SCREWED SHUT. YOU'D NEED SOMETHING THIN AND METAL."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "cellWiringAgain"
+   },
+   "do": [
+    {
+     "msg": "THE PANEL IS FRIED. SO IS THE SPOON."
     }
    ]
   },
@@ -954,7 +1086,7 @@
      "sub": 3
     },
     {
-     "objective": "Break the glass and pull the departure lever."
+     "objective": "Your gear is in the Property Room, off the down line."
     },
     {
      "ambush": "downline",
@@ -973,21 +1105,73 @@
   },
   {
    "on": {
+    "event": "enterZone",
+    "zone": "property"
+   },
+   "once": true,
+   "do": [
+    {
+     "say": "property",
+     "sub": 3
+    }
+   ],
+   "if": {
+    "not": {
+     "flag": "gear"
+    }
+   }
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "gear"
+   },
+   "do": [
+    {
+     "say": "gear",
+     "sub": 3
+    },
+    {
+     "objective": "Back to the down line. Break the glass and pull the lever."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
     "event": "use",
     "target": "breakGlass"
    },
    "do": [
     {
-     "setTile": "after"
-    },
-    {
-     "sfx": "glass"
-    },
-    {
-     "shake": 0.25
-    },
-    {
-     "msg": "GLASS BROKEN"
+     "if": {
+      "flag": "gear"
+     },
+     "then": [
+      {
+       "setTile": "after"
+      },
+      {
+       "sfx": "glass"
+      },
+      {
+       "shake": 0.25
+      },
+      {
+       "msg": "GLASS BROKEN"
+      }
+     ],
+     "else": [
+      {
+       "say": "nogear",
+       "sub": 2.6
+      },
+      {
+       "objective": "Your gear is in the Property Room, past the down line."
+      }
+     ]
     }
    ]
   },
@@ -1063,6 +1247,22 @@
  "guide": [
   {
    "until": {
+    "flag": "spoon"
+   },
+   "to": {
+    "item": "spoon"
+   }
+  },
+  {
+   "until": {
+    "flag": "cellOpen"
+   },
+   "to": {
+    "use": "cellWiring"
+   }
+  },
+  {
+   "until": {
     "key": "B"
    },
    "to": {
@@ -1099,6 +1299,14 @@
    },
    "to": {
     "enemy": "sergeant"
+   }
+  },
+  {
+   "until": {
+    "flag": "gear"
+   },
+   "to": {
+    "item": "gear"
    }
   },
   {

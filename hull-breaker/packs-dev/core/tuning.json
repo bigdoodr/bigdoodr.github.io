@@ -1629,6 +1629,21 @@
    "height": 0.5,
    "mapItem": true
   },
+  "spoon": {
+   "flag": "spoon",
+   "msg": "A BENT SPOON. STANDARD ISSUE.",
+   "sprite": "card",
+   "height": 0.2,
+   "mapItem": true
+  },
+  "gear": {
+   "flag": "gear",
+   "msg": "YOUR GEAR. ALL OF IT. THEY DIDN'T EVEN CLEAN IT.",
+   "sprite": "satchel",
+   "height": 0.3,
+   "glow": 0.8,
+   "mapItem": true
+  },
   "snack": {
    "flag": "snack",
    "msg": "ONE CANDY BAR. STILL IN DATE, SOMEHOW.",

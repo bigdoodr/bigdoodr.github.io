@@ -2,8 +2,33 @@
  "lines": [
   {
    "id": "start",
-   "text": "Security. Everybody's under arrest. Nobody's left to do the arresting.",
+   "text": "Arrested. By a scanner. With nobody left to work it.",
    "file": "voice/start.mp3"
+  },
+  {
+   "id": "spoon",
+   "text": "A spoon. I've escaped from worse with less.",
+   "file": "voice/spoon.mp3"
+  },
+  {
+   "id": "cell_open",
+   "text": "Nobody bills me for this cell.",
+   "file": "voice/cell_open.mp3"
+  },
+  {
+   "id": "property",
+   "text": "Property Room. They tagged my stuff.",
+   "file": "voice/property.mp3"
+  },
+  {
+   "id": "gear",
+   "text": "Hello, gorgeous. Miss me?",
+   "file": "voice/gear.mp3"
+  },
+  {
+   "id": "nogear",
+   "text": "Not leaving without my gear.",
+   "file": "voice/nogear.mp3"
   },
   {
    "id": "floorplan",
@@ -57,8 +82,14 @@
   },
   {
    "id": "moss_lockdown",
-   "text": "Pruitt locked the whole deck down when nine got loose. Then he went into the vents. He never came out.",
+   "text": "Buck? You're in a cell. Pruitt's lockdown takes every contractor's kit. Then he went into the vents. He never came out.",
    "file": "voice/moss_lockdown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_stalker",
+   "text": "You can't fight him, Buck. Not with a spoon. If you hear him in the ducts, get behind a door and wait.",
+   "file": "voice/moss_stalker.mp3",
    "speaker": "moss"
   },
   {

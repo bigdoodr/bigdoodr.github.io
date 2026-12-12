@@ -64,6 +64,8 @@ STAND_IN_ITEMS = {
     'foreclosure': gear('foreclosure', 'THE FORECLOSURE CANNON', 'shotgun'),
     'manifest': dict(flag='manifest', msg='CARGO MANIFEST, CONTAINER 09', sprite='book', height=.5, mapItem=True),
     'contract': dict(flag='contract', msg='YOUR CONTRACT. THE FINE PRINT IS SMALL.', sprite='book', height=.5, mapItem=True),
+    'spoon': dict(flag='spoon', msg='A BENT SPOON. STANDARD ISSUE.', sprite='card', height=.2, mapItem=True),
+    'gear': dict(flag='gear', msg="YOUR GEAR. ALL OF IT. THEY DIDN'T EVEN CLEAN IT.", sprite='satchel', height=.3, glow=.8, mapItem=True),
     'snack': dict(flag='snack', msg='ONE CANDY BAR. STILL IN DATE, SOMEHOW.', sprite='med', height=.26, mapItem=False),
 }
 

@@ -8,9 +8,9 @@
    "kind": "core",
    "version": "1.6.50",
    "minEngine": "1.8",
-   "bytes": 6854407,
+   "bytes": 6854721,
    "manifest": "core/manifest.json",
-   "manifestSha256": "1fb165619a367ecce5ce4d8d21fd456500df47964e7e34bae01d4bce046fcaea"
+   "manifestSha256": "22d802c203de431e56494d01c450533d46ad842d479f2d382ccfb9f30e444d2e"
   },
   {
    "id": "deck-01",
@@ -77,9 +77,9 @@
    "kind": "deck",
    "version": "0.1.0",
    "minEngine": "1.8",
-   "bytes": 281081,
+   "bytes": 334409,
    "manifest": "deck-07/manifest.json",
-   "manifestSha256": "c99705ed08585910a82191e67d3f611db67e6f2d240ecbdd8f2628dd8853de76",
+   "manifestSha256": "eb54069c69335148f894fa37ae1ed07787d77f9ed28f2ebfa87837e1fd73d4fa",
    "deck": 7
   },
   {

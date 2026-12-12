@@ -66,8 +66,7 @@ Everything here plays today with stand-ins. Each line is what the deck is meant 
 - Deck 05: thaws (meant to freeze and shatter under the Cryo Lance); **Container Nine** (boss, meant to speak in
   Ibarra's voice and the Choir's).
 - Deck 06: welders (meant to throw sparks at range); **the Foreman** (boss, meant to be a power-loader duel).
-- Deck 07: riot husks (meant to block from the front); **the Sergeant** (boss, meant to stalk through the vents and be
-  unbeatable until the Repo Hook).
+- Deck 07: riot husks (meant to block from the front); **the Sergeant** (boss; see Deck 07 below).
 - Deck 08: managers (meant to rally others); **the Liaison** (boss, half-turned, presenting).
 - Deck 09: burrowers (meant to hunt by sound from under the floor); **the Matriarch** (boss).
 - Deck 10: swarmers, wall mouths (meant to be part of the wall); **the Heart** (boss).
@@ -89,13 +88,45 @@ Everything here plays today with stand-ins. Each line is what the deck is meant 
   that a save code made after Deck 05 keeps her (the story flag list in `SaveCode.swift` doesn't include it).
 - Achievement ids and points here are provisional and not registered with Game Center or the web store.
 
+## Deck 07, the survival deck
+
+Casey's design (bible, Dec 5, and Casey, Dec 11, 2026): Buck's gear is confiscated and he's put in a cell. Once he
+escapes, Pruitt hunts him through the vents and can't be beaten. He chases until Buck reaches a safe room behind
+lockdown doors, and a catch is instant death with a cut scene. Regular enemies have to be avoided or kicked. The deck is
+puzzles with back-and-forth, until the Repo Hook takes Pruitt down. Before leaving, Buck gets his gear back.
+
+What this build has: Buck starts in Holding Cell 4. A bent spoon in the cell's wiring opens the door. The route runs
+back and forth through the Armory, the vents, the Brig, the checkpoint, Cell Block B and Interrogation, the Evidence
+Lockers (the Repo Hook) and the three lockdown breakers. The Sergeant is fought on the Firing Range. The Property Room off
+the down line has Buck's gear, and the departure lever won't work until he has it.
+
+What it needs from the engine (an app update), none of which a pack can do in engine 1.8:
+- **Take the weapons and give them back**: a rule action that stashes Buck's weapons (the Cutter's kick stays) and one
+  that returns them, saved and carried like the rest of the loadout. Until then Buck keeps his weapons in this deck.
+- **The stalker**: an unkillable Pruitt who hunts by sound through the vents, loses Buck behind a safe-room door, and
+  kills on contact with a cut scene. A pack can make an enemy hard to kill, but a deck can't reach 100% while it's alive,
+  and a rule can't make it killable later, so this build keeps the Sergeant as an ordinary boss who waits on the range.
+- **The Repo Hook**: the harpoon that pulls enemies and grabs switches, and the takedown (pulling Pruitt into a hazard is
+  already an achievement idea in the bible).
+
+## Alternate fire
+
+No alternate fire is in the engine yet: there is no second fire button on any platform. Pieces exist: the Purge Torch's
+Backburn is written (`fireTorch(alt: true)` in `Deck03.swift`) but nothing calls it, and the Groovy's Rev has tuning
+(`weapons[].alt` in core `tuning.json`) but no behavior (the bible lists it as a Deck 04 gap). Setting it up is engine
+work for an app update:
+- an alt-fire input everywhere: keyboard and mouse (right click), touch (a second fire button), and game controllers in
+  the web shell and the Apple apps, plus Settings > Controls;
+- wiring the Torch's Backburn and building the Groovy's Rev;
+- an alt fire for each new weapon (Cryo Lance, Arc Welder, Repo Hook, Mining Laser, Foreclosure Cannon), once each
+  weapon exists. The bible says every new weapon gets one but doesn't yet say what each does.
+
 ## Decisions for Casey
 
-- **Deck 07 gear confiscation.** The bible has Buck's gear taken at the checkpoint, but the series rule is that weapons
-  are never taken away. This build leaves it out. Keep the rule, or make an exception (engine work either way)?
+- **What each new weapon's alt fire does.** The bible names the weapons' main fire only.
 - **Deck 05's coolant timer on Hard and Nightmare.** Not in this build; it needs an engine timer.
 - **Story beats written as first drafts**: the dispatch memo that changes with Rhee (05), Moss behind glass (06),
-  the empty interrogation chair (07), Shaw's last log and the "supplementary biomass" contract (08), Moss's reveal (10),
+  the spoon escape and the empty interrogation chair (07), Shaw's last log and the "supplementary biomass" contract (08), Moss's reveal (10),
   Moss opening the Seal and going quiet (11), and Rhee's tram at the end if she was woken (12).
 - **Achievements**: Thawed Relations, Cat Person, Do Not Open (05); Get Away From My Collateral (06); Dishonorable
   Discharge (07); Fine Print, Severance Package (08); Strike It Rich (09); Snack Break, Cardiac Arrest (10); Ship's
