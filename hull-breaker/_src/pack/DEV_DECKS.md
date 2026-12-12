@@ -11,10 +11,25 @@ In the browser build, point the game at this folder:
 
     https://bigdoodr.github.io/hull-breaker/?packs=https://raw.githubusercontent.com/bigdoodr/bigdoodr.github.io/claude/hull-breaker-decks-05-12/hull-breaker/packs-dev/
 
-Deck Select opens a deck once the one before it is cleared. To jump straight in, open the console and type `warp 05`
-(any deck number). That marks the run as audited, which is fine for testing. Starting a later deck directly gives
-Buck the assumed loadout (all six weapons, the boots, half ammo). Achievements earned with these packs are recorded in
-that browser like any others.
+Deck Select opens a deck once the one before it is cleared. To jump straight in, choose **Enter Code** on the title
+screen and type that deck's account number. Each one starts the deck on Normal with the loadout Buck is assumed to
+carry by then (all six weapons, the boots, half ammo), and opens the deck in Deck Select from then on:
+
+| Deck | Account number |
+| --- | --- |
+| 05 | F1P5-D2BK-70T0-YTFP |
+| 06 | F7P5-D2BK-70T0-YT9G |
+| 07 | F5P5-D2BK-70T0-YTCF |
+| 08 | FVP5-D2BK-70T0-YTAR |
+| 09 | FSP5-D2BK-70T0-YTF7 |
+| 10 | FZP5-D2BK-70T0-YT91 |
+| 11 | FXP5-D2BK-70T0-YTCY |
+| 12 | FKP5-D2BK-70T0-YTDA |
+
+These codes start without Rhee, so Deck 12 plays the ending where she wasn't woken. The console's `warp` command
+doesn't help here: engine 1.8 only warps to the deck you're on or to Deck 01 and answers "IS IN PRODUCTION" for any
+other. Letting it warp to any deck in the catalog is a small engine change for a later app update. Achievements
+earned with these packs are recorded in that browser like any others.
 
 ## Building it
 
