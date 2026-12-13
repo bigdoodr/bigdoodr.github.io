@@ -2411,7 +2411,8 @@
       ],
       "replace": [
         "primary",
-        "secondary"
+        "secondary",
+        "cues"
       ],
       "primary": [
         "quads",
@@ -2425,6 +2426,12 @@
       "variations": [
         "No floor touch",
         "Touch your shin instead of the floor"
+      ],
+      "cues": [
+        "Start in an athletic stance with your knees bent, hips back and chest up.",
+        "Take two quick shuffle steps to one side.",
+        "Plant your feet about shoulder width apart, squat down and touch the floor with your chest up.",
+        "Drive up and shuffle two steps back the other way."
       ]
     },
     "Swipers": {
@@ -2492,6 +2499,318 @@
         "name": "Healthline",
         "url": "https://www.healthline.com/health/fitness/overhead-triceps-extension"
       }
+    },
+    "3-Step Core Getup": {
+      "cues": [
+        "Lie on your back holding a kettlebell straight up in one hand, with that knee bent and foot flat. Put your other arm out to the side, palm down.",
+        "Brace your abs and come up onto your free elbow, keeping the weight pointed at the ceiling.",
+        "Press up onto your free hand until that arm is straight.",
+        "Drive your hips up with your glutes until your torso and thigh form a straight line, then reverse each step back down."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Ab Wheel Rollout": {
+      "cues": [
+        "Kneel with your knees apart and both hands on the ab wheel, eyes on the floor just ahead.",
+        "Tighten your abs, glutes and upper back, and keep your back slightly rounded.",
+        "Roll forward as far as you can without letting your lower back sag, and pause.",
+        "Pull the wheel back with your abs before your hips move back."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Ball Slam": {
+      "cues": [
+        "Lift the ball from the floor like a deadlift and raise it overhead, rising onto your toes.",
+        "Sit back into a squat as you swing your arms down and slam the ball into the floor.",
+        "Drive the slam with your whole body, not just your arms."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Bird Dog": {
+      "cues": [
+        "Start on hands and knees with your hands under your shoulders, knees under your hips and your back flat.",
+        "Brace your abs and reach one arm forward and the opposite leg back at the same time.",
+        "Move slowly and keep your hips and shoulders square to the floor, then switch sides.",
+        "If balance is hard, practice one arm or one leg at a time first."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "BW Triceps Extensions": {
+      "cues": [
+        "Face a bench or bar about knee height and put your hands on it with your body straight behind you.",
+        "Bend your elbows to lower your forehead toward the bench or bar.",
+        "Straighten your elbows with your triceps to push back up."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Cable Crunch": {
+      "cues": [
+        "Attach a rope or band high above you and kneel facing it, holding the ends beside your head.",
+        "Crunch down with your abs, bringing your elbows toward your knees, and twist slightly so one elbow goes toward the opposite knee.",
+        "Hold for a count, rise up with your hips still, then twist to the other side on the next rep.",
+        "To progress, add a second to the hold at the bottom each set, up to five seconds."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Crunches": {
+      "cues": [
+        "Lie on your back with your knees bent and feet flat, or with your feet up on a bench.",
+        "Rest your hands lightly beside your head without lacing your fingers.",
+        "Press your lower back into the floor and curl your shoulders a few inches up as you breathe out.",
+        "Squeeze your abs for a second at the top, then lower slowly as you breathe in. Avoid using momentum."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB 30° Incline Bench Press": {
+      "cues": [
+        "Lie on a bench set to about 30 degrees with a dumbbell in each hand.",
+        "Keep your elbows under your wrists and press the dumbbells up over your upper chest.",
+        "Lower slowly, stopping when your elbows are about level with the bench."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Alt. Step Back Curls": {
+      "cues": [
+        "Stand tall holding a dumbbell or kettlebell in front of your hips.",
+        "Step one leg back into a reverse lunge, lowering the back knee toward the floor.",
+        "Curl the weight up to your chest as you lunge.",
+        "Lower the weight as you step back to standing, then switch legs."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Floor Flys": {
+      "cues": [
+        "Lie on the floor holding a dumbbell in each hand straight above your chest, palms facing each other.",
+        "Keep a slight bend in your elbows and open your arms wide, lowering the dumbbells toward the floor.",
+        "Feel a light stretch across your chest without forcing your shoulders.",
+        "Squeeze your chest to bring the dumbbells back together above you."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Overhead Lunges": {
+      "cues": [
+        "Stand with your feet together and dumbbells held straight overhead.",
+        "Step forward and lower your back knee straight down toward the floor.",
+        "Push back to standing and switch legs, keeping the weights locked out overhead."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Pullovers": {
+      "cues": [
+        "Lie across a flat bench with only your upper back on it, feet planted and hips level.",
+        "Hold one dumbbell above your chest with both hands and arms nearly straight.",
+        "Lower it back behind your head until you feel a stretch in your lats and ribs.",
+        "Pull it back over your chest with your lats, not by bending your elbows."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Side Laterals": {
+      "cues": [
+        "Stand tall with a dumbbell at each side, palms facing in.",
+        "Without swinging, raise the dumbbells out to the sides with a slight elbow bend until your arms are level with the floor.",
+        "Pause, then lower slowly."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Split Hang Clean > Split Squats": {
+      "cues": [
+        "Stand holding dumbbells in front of your thighs, then dip until they reach mid-thigh with your chest up.",
+        "Jump and extend your hips hard, shrugging and pulling the dumbbells up.",
+        "Step one foot back into a split stance as you turn your elbows forward and catch the dumbbells at your shoulders.",
+        "Absorb the catch by sinking into a split squat, then stand and lower the dumbbells to start the next rep."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Step Ups": {
+      "cues": [
+        "Stand holding a dumbbell at each side, facing a bench or box.",
+        "Put your right foot on it and push through that heel to step up, bringing the left foot up too.",
+        "Step down with the left foot first, then the right.",
+        "Finish your reps on that side, then switch legs."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Dips": {
+      "cues": [
+        "Hold yourself up on the bars with your arms nearly straight.",
+        "Keeping your torso upright and elbows close, lower until your elbows bend to about 90 degrees.",
+        "Press back up with your triceps."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Dragon Thrusts": {
+      "cues": [
+        "Lie on your back and hold something sturdy behind your head.",
+        "Pull your knees toward your chest as in a reverse crunch.",
+        "Lift your hips off the floor and drive your legs up and out as your hips rise.",
+        "Lower your back to the floor one segment at a time as your knees return to your chest. Legs closer to vertical is easier; closer to the floor is harder."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Floor to Wall Plank Hops": {
+      "cues": [
+        "Start in a plank facing away from a wall, hands on the floor and feet on the wall a foot or two up.",
+        "Tuck your pelvis slightly to keep your abs working.",
+        "Jump your feet down to the floor toward your hands, landing softly on the balls of your feet.",
+        "Jump them back up onto the wall at the same height, pause, and repeat."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Half-Kneeling Kettlebell Windmill": {
+      "cues": [
+        "Kneel on one knee with a slightly wider stance than usual and press a kettlebell overhead.",
+        "Keep your ribs down by squeezing your abs and glutes, and look up at the kettlebell.",
+        "Push your hips back and turn your chest open as you lower your free hand toward the floor.",
+        "Return to upright, keeping the kettlebell overhead the whole time."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Hollow Hold": {
+      "cues": [
+        "Lie on your back and hug your knees in, lifting your shoulders off the floor.",
+        "Press your lower back firmly into the floor.",
+        "Straighten your legs out a few inches above the floor and reach your arms overhead, keeping your shoulders up.",
+        "Squeeze your abs and glutes and hold, without letting your lower back lift."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Inverted Chin Curls": {
+      "cues": [
+        "Lie on your back under a bar set in a squat rack, knees bent.",
+        "Slide your body further toward your feet than you would for an inverted row.",
+        "Grab the bar with an underhand grip and curl your body up toward it until the bar is in line with your forehead.",
+        "Squeeze your biceps, then lower slowly."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Jumping Jacks": {
+      "cues": [
+        "Stand with your feet together and arms at your sides.",
+        "Jump your feet out wide as you raise your arms overhead.",
+        "Jump back to the start, landing softly, and keep a steady rhythm."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Kick Through": {
+      "cues": [
+        "Start on hands and knees with your hands under your shoulders and knees under your hips.",
+        "Lift one hand and the opposite knee, rotate your body and kick that leg through under you to the other side.",
+        "Bring it back to the start and repeat to the other side.",
+        "Once you have the rhythm, move quickly for more of a cardio challenge."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Mountain Climbers": {
+      "cues": [
+        "Start in a high plank with your hands under your shoulders and feet a little wider than your hips.",
+        "Brace your shoulders, abs and glutes, and keep your head neutral.",
+        "Drive one knee toward your chest, then switch legs quickly as if running.",
+        "Keep your hips level and your shoulders over your hands."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Pallof Press": {
+      "cues": [
+        "Set a cable or band at chest height and kneel tall beside it, holding the handle at your chest with both hands.",
+        "Move far enough away that there's tension, and squeeze your glutes and abs.",
+        "Press your hands straight out in front of you without letting the cable twist you.",
+        "Hold for a count, then bring your hands back in."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Plank Pull": {
+      "cues": [
+        "Get in a forearm plank facing a sled, with its rope between your arms.",
+        "Reach forward with one hand, grab the rope and keep your hips steady.",
+        "Pull the rope straight back toward you with your elbow close to your body.",
+        "Keep pulling hand over hand until the sled reaches you, then switch arms."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Russian Twist": {
+      "cues": [
+        "Sit on the floor with your heels down and lean back to about 45 degrees.",
+        "Hold your hands or a weight out in front of you and keep your eyes on them.",
+        "Rotate your torso side to side, pausing briefly in the middle.",
+        "Keep your hips and knees still; stop the twist where they start to move."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "TRX Reach Row to Perfect Row": {
+      "cues": [
+        "Hold one TRX handle and lean back with that arm straight, body in a straight line.",
+        "Reach your free arm back and down behind you, then row yourself up while reaching that free arm high up the strap.",
+        "Lower back down with your free arm pointing forward.",
+        "Then do a regular one-arm row with the same arm. That pair is one rep."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Tubing Tricep Push Aways": {
+      "cues": [
+        "Anchor a band or tube high, such as on a pull-up bar.",
+        "Face away from it, lean forward and hold the band behind your head with both hands.",
+        "Press your hands forward until your arms are straight in front of you.",
+        "Return slowly to behind your head."
+      ],
+      "replace": [
+        "cues"
+      ]
     }
   },
   "noBandAlternative": []
