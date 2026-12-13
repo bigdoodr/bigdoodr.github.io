@@ -130,81 +130,104 @@
   "equipment": [
     {
       "id": "dumbbells",
-      "name": "Dumbbells"
+      "name": "Dumbbells",
+      "kind": "weight"
     },
     {
       "id": "bench",
-      "name": "Weight Bench"
+      "name": "Weight Bench",
+      "kind": "gear"
     },
     {
       "id": "box",
       "name": "Box, Step or Chair",
       "satisfiedBy": [
         "bench"
-      ]
+      ],
+      "kind": "gear"
     },
     {
       "id": "resistance-band",
-      "name": "Resistance Band"
+      "name": "Resistance Band",
+      "kind": "gear"
     },
     {
       "id": "squat-rack",
-      "name": "Squat Rack"
+      "name": "Squat Rack",
+      "kind": "gear"
     },
     {
       "id": "pullup-bar",
       "name": "Pull-Up Bar",
       "satisfiedBy": [
         "squat-rack"
-      ]
+      ],
+      "kind": "gear"
     },
     {
       "id": "cable-machine",
-      "name": "Cable Machine"
+      "name": "Cable Machine",
+      "kind": "cable"
     },
     {
       "id": "kettlebell",
-      "name": "Kettlebell"
+      "name": "Kettlebell",
+      "kind": "weight"
     },
     {
       "id": "physioball",
-      "name": "Exercise Ball"
+      "name": "Exercise Ball",
+      "kind": "gear"
     },
     {
       "id": "medicine-ball",
-      "name": "Medicine Ball"
+      "name": "Medicine Ball",
+      "kind": "weight"
     },
     {
       "id": "ab-wheel",
-      "name": "Ab Wheel"
+      "name": "Ab Wheel",
+      "kind": "gear"
     },
     {
       "id": "trx",
-      "name": "Suspension Trainer"
+      "name": "Suspension Trainer",
+      "kind": "gear"
     },
     {
       "id": "sled",
-      "name": "Sled"
+      "name": "Sled",
+      "kind": "weight"
     },
     {
       "id": "battle-rope",
-      "name": "Battle Rope"
+      "name": "Battle Rope",
+      "kind": "gear"
     },
     {
       "id": "jump-rope",
-      "name": "Jump Rope"
+      "name": "Jump Rope",
+      "kind": "gear"
     },
     {
       "id": "balance-board",
-      "name": "Balance Board"
+      "name": "Balance Board",
+      "kind": "gear"
     },
     {
       "id": "weight-vest",
-      "name": "Weight Vest"
+      "name": "Weight Vest",
+      "kind": "weight"
     },
     {
       "id": "weight-plate",
-      "name": "Weight Plate"
+      "name": "Weight Plate",
+      "kind": "weight"
+    },
+    {
+      "id": "landmine",
+      "name": "Landmine (barbell)",
+      "kind": "weight"
     }
   ],
   "equipmentNames": {
@@ -234,7 +257,9 @@
     "bodyweight": null,
     "none": null,
     "weight-plate": "weight-plate",
-    "weight plate": "weight-plate"
+    "weight plate": "weight-plate",
+    "landmine": "landmine",
+    "barbell": "landmine"
   },
   "patterns": [
     {
@@ -355,5 +380,17 @@
     "Rotation",
     "Anti-Rotation",
     "Endurance"
+  ],
+  "apps": [
+    {
+      "id": "eet",
+      "name": "ExpandableExerciseTimer",
+      "allows": "any equipment"
+    },
+    {
+      "id": "bwwr",
+      "name": "Bodyweight WorkoutRandomizer",
+      "allows": "no weights and no cable machine; bands and other gear are fine"
+    }
   ]
 }

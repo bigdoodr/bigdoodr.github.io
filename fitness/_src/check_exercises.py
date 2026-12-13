@@ -28,6 +28,11 @@ def check(doc):
     muscles = {m["id"] for m in doc["muscles"]}
     patterns = {p["id"] for p in doc["patterns"]}
     equipment = {e["id"] for e in doc["equipment"]}
+    kind = {e["id"]: e.get("kind") for e in doc["equipment"]}
+    for e in doc["equipment"]:
+        if e.get("kind") not in ("weight", "cable", "gear"):
+            errors.append("equipment %s: kind must be weight, cable or gear" % e["id"])
+    app_ids = {a["id"] for a in doc.get("apps", [])}
     for e in doc["equipment"]:
         for s in e.get("satisfiedBy", []):
             if s not in equipment:
@@ -55,6 +60,11 @@ def check(doc):
         for q in ex.get("equipment", []):
             if q not in equipment:
                 errors.append("%s: equipment '%s' isn't defined" % (where, q))
+        apps = ex.get("apps")
+        if not apps or any(a not in app_ids for a in apps):
+            errors.append("%s: apps must list known app ids" % where)
+        elif "bwwr" in apps and any(kind.get(q) in ("weight", "cable") for q in ex.get("equipment", [])):
+            errors.append("%s: uses weights or a cable machine but is marked for bwwr" % where)
         if ex.get("variationOf") and ex["variationOf"] not in ids:
             errors.append("%s: variationOf '%s' doesn't exist" % (where, ex["variationOf"]))
         if ex.get("variationOf") == ex["id"]:

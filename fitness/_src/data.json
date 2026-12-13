@@ -1919,5 +1919,79 @@
         "adductors"
       ]
     }
+  },
+  "exclude": {
+    "Running": "tracked in the Fitness app instead (Casey, Dec 13)",
+    "Jump Rope - Double Unders": "left out for now (Casey, Dec 13)",
+    "Jump Rope - High Knees": "left out for now (Casey, Dec 13)",
+    "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)"
+  },
+  "noteOverrides": {
+    "Slick Floor Bridge Hamstring Curls": {
+      "aliases": [
+        "Bridge and Hamstring Curls"
+      ],
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "cues": [
+        "Lie on your back with knees bent and lift your hips into a bridge.",
+        "Keeping your hips up, slide your heels out until your legs are nearly straight.",
+        "Pull your heels back in with your hamstrings, still holding the bridge.",
+        "Works best in socks on a smooth floor."
+      ]
+    },
+    "Landmine Row": {
+      "primary": [
+        "lats",
+        "mid-back",
+        "traps"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps",
+        "core"
+      ],
+      "equipment": [
+        "landmine"
+      ],
+      "cues": [
+        "Anchor one end of a barbell in a landmine and load the free end.",
+        "Stand facing the bar, feet about shoulder width, and hinge until your torso is close to parallel with the floor.",
+        "Grip the bar just below the plates with both hands and brace your core so your lower back stays neutral.",
+        "Drive your elbows back to pull the bar toward your chest, then squeeze your shoulder blades together.",
+        "Lower slowly to full arm extension without jerking or using momentum."
+      ],
+      "credit": {
+        "name": "REP Fitness",
+        "url": "https://repfitness.com/blogs/training/how-to-do-a-landmine-row-technique-variations-and-benefits"
+      }
+    },
+    "Seated Cable Rows": {
+      "primary": [
+        "lats",
+        "mid-back"
+      ],
+      "secondary": [
+        "biceps"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "cues": [
+        "Attach a close-grip handle, sit with your feet on the footplates and hold the handle with a neutral grip.",
+        "Start with arms straight, sitting tall with your shoulder blades down and slightly back.",
+        "Breathe out and pull the handle toward your navel, elbows close to your sides, without leaning back.",
+        "Squeeze between your shoulder blades, then breathe in and return slowly to a full stretch."
+      ],
+      "credit": {
+        "name": "Sweat",
+        "url": "https://sweat.com/exercises/seated-cable-row"
+      }
+    }
   }
 }

@@ -111,6 +111,7 @@ class Build:
         self.muscle_by_name.update(vocab["muscleNames"])
         self.equipment_by_name = vocab["equipmentNames"]
         self.problems, self.review, self.dropped = [], [], []
+        self.excluded, self.cable_by_name = [], []
 
     def muscles(self, names, where):
         out = []
@@ -177,6 +178,14 @@ class Build:
             "cues": cues, "variations": variations, "variationOf": None,
             "swaps": [], "tags": sorted(set(tags)), "video": None, "source": "casey",
         }
+        override = self.data.get("noteOverrides", {}).get(stem, {})
+        for k in ("primary", "secondary", "equipment", "cues"):
+            if override.get(k) and not ex[k]:
+                ex[k] = list(override[k])
+        if override.get("aliases"):
+            ex["aliases"] = list(override["aliases"])
+        if override.get("credit") and not credit:
+            credit = dict(override["credit"])
         fallback = self.data.get("vaultMuscles", {}).get(stem)
         if fallback and not ex["primary"]:
             ex["primary"], ex["secondary"] = list(fallback["primary"]), list(fallback["secondary"])
@@ -249,6 +258,9 @@ def main():
 
     by_name = {}
     for stem, (props, body, _) in notes.items():
+        if stem in data.get("exclude", {}):
+            b.excluded.append("%s: %s" % (stem, data["exclude"][stem]))
+            continue
         by_name[stem] = b.from_note(stem, props, body)
     same = {v: k for k, v in data["sameExercise"].items()}
     for name, rec in catalog.items():
@@ -282,7 +294,13 @@ def main():
         else:
             b.review.append("swap %s -> %s skipped: one of them isn't in the file" % (frm, to))
 
+    kinds = {e["id"]: e["kind"] for e in vocab["equipment"]}
     for ex in by_name.values():
+        heavy = [e for e in ex["equipment"] if kinds.get(e) in ("weight", "cable")]
+        cable_name = re.search(r"\bcable\b", ex["name"], re.I) and "cable-machine" not in ex["equipment"]
+        ex["apps"] = ["eet"] if heavy or cable_name else ["eet", "bwwr"]
+        if cable_name:
+            b.cable_by_name.append(ex["name"])
         if not ex["pattern"]:
             b.review.append("%s: no movement pattern" % ex["name"])
         if not ex["primary"] and ex["pattern"] != "breathing":
@@ -296,7 +314,7 @@ def main():
     out = {
         "format": 1, "minFormat": 1, "revision": args.revision,
         "credits": [fedb["source"]],
-        "muscles": vocab["muscles"], "equipment": vocab["equipment"], "patterns": vocab["patterns"],
+        "apps": vocab["apps"], "muscles": vocab["muscles"], "equipment": vocab["equipment"], "patterns": vocab["patterns"],
         "exercises": sorted(by_name.values(), key=lambda e: e["name"].lower()),
     }
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
@@ -307,6 +325,8 @@ def main():
         sum(1 for e in out["exercises"] if e["source"].startswith("casey")),
         sum(1 for e in out["exercises"] if e["source"] == "workoutrandomizer")))
     for title, rows in (("Problems", b.problems), ("To review", b.review),
+                        ("Left out on purpose", b.excluded),
+                        ("ExpandableExerciseTimer only because the name says cable", b.cable_by_name),
                         ("Cue lines left out as personal (not written to the file)", b.dropped)):
         if rows:
             print("\n%s (%d):" % (title, len(rows)))
