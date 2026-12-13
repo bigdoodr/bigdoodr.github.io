@@ -687,13 +687,26 @@
   {
    "id": "ab-halos",
    "name": "Ab Halos",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "core-stability",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "hip-flexors",
+    "obliques"
+   ],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lie flat on your back.",
+    "Lift both legs up in the air so your glutes come off the floor.",
+    "Draw a clockwise circle with your feet, then a counterclockwise circle."
+   ],
    "variationOf": null,
+   "aliases": [
+    "Halos"
+   ],
    "video": "/resources/AbHalos.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
@@ -5346,12 +5359,19 @@
     "glutes"
    ],
    "secondary": [
+    "obliques",
     "adductors",
-    "obliques"
+    "core"
    ],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand with your feet shoulder width apart and your hands together in a prayer grip.",
+    "Squat down slowly, squeezing your quads and glutes, with your feet flat.",
+    "At the top, rotate your hips 90 degrees to one side and quickly back to center.",
+    "Squat again, then rotate to the other side. Keep alternating, landing with your feet flat each time."
+   ],
    "variationOf": null,
    "aliases": [
     "Ratchet Squats"
@@ -5366,6 +5386,10 @@
      "intermediate"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
    },
    "apps": [
     "eet",

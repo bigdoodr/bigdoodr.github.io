@@ -2075,13 +2075,23 @@
         "glutes"
       ],
       "secondary": [
+        "obliques",
         "adductors",
-        "obliques"
+        "core"
       ],
       "aliases": [
         "Ratchet Squats"
       ],
-      "check": true
+      "cues": [
+        "Stand with your feet shoulder width apart and your hands together in a prayer grip.",
+        "Squat down slowly, squeezing your quads and glutes, with your feet flat.",
+        "At the top, rotate your hips 90 degrees to one side and quickly back to center.",
+        "Squat again, then rotate to the other side. Keep alternating, landing with your feet flat each time."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
+      }
     },
     "Triple Skyfalls": {
       "pattern": "jump",
@@ -2101,11 +2111,27 @@
         "Do a tuck jump.",
         "Finish with a burpee. That's one rep."
       ]
+    },
+    "Ab Halos": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "obliques"
+      ],
+      "aliases": [
+        "Halos"
+      ],
+      "cues": [
+        "Lie flat on your back.",
+        "Lift both legs up in the air so your glutes come off the floor.",
+        "Draw a clockwise circle with your feet, then a counterclockwise circle."
+      ]
     }
   },
-  "catalogUnplaced": [
-    "Ab Halos"
-  ],
+  "catalogUnplaced": [],
   "sameExercise": {
     "Pushups": "Push-Ups",
     "Bird Dog": "Bird Dogs",
