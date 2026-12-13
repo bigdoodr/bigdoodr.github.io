@@ -404,13 +404,27 @@
   {
    "id": "1-up-1-down",
    "name": "1 Up 1 Down",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "core-stability",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "hip-flexors",
+    "hamstrings"
+   ],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lie flat on your back with both legs straight.",
+    "Raise one leg straight up toward the ceiling while the other stays straight and low, just off the floor.",
+    "Switch legs in a scissor motion, keeping your core tight and your lower back on the floor."
+   ],
    "variationOf": null,
+   "aliases": [
+    "Pilates Scissors",
+    "Single Straight Leg Stretch"
+   ],
    "video": "/resources/1Up1Down.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
@@ -421,6 +435,10 @@
      "intermediate"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "Fit&Well (Pilates scissors)",
+    "url": "https://www.fitandwell.com/how-to/pilates-scissors"
    },
    "apps": [
     "eet",
@@ -800,13 +818,24 @@
   {
    "id": "air-ball-ankle-juggle-run",
    "name": "Air Ball Ankle Juggle Run",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "cardio",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "hip-flexors",
+    "glutes",
+    "core"
+   ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
-   "variationOf": null,
+   "cues": [
+    "Hop from foot to foot as in Ankle Tap Runs.",
+    "Instead of tapping your ankle, lift and turn out the knee as if juggling a soccer ball with the inside of your foot.",
+    "Keep a quick, light rhythm."
+   ],
+   "variationOf": "ankle-tap-runs",
    "video": "/resources/AirBallAnkleJuggleRun.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
@@ -1224,12 +1253,21 @@
   {
    "id": "backward-7s",
    "name": "Backward 7s",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "core-stability",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "shoulders"
+   ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Press firmly into the floor and extend your arms to bring in the serratus.",
+    "Trace a backward 7 with your moving leg, sweeping side to side slowly and under control.",
+    "Keep your core tight and your head neutral."
+   ],
    "variationOf": null,
    "video": "/resources/Backward7s.mp4",
    "source": "workoutrandomizer",
@@ -1241,6 +1279,10 @@
      "advanced"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
    },
    "apps": [
     "eet",
@@ -2314,12 +2356,19 @@
   {
    "id": "corpse-crunch",
    "name": "Corpse Crunch",
-   "pattern": null,
-   "primary": [],
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
    "secondary": [],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your hands by your sides on your legs.",
+    "Slide your hands toward your knees as you lift your shoulder blades off the floor, bending only at the waist.",
+    "Squeeze for 1 to 2 seconds at the top, then lower slowly without using momentum."
+   ],
    "variationOf": null,
    "video": "/resources/CorpseCrunch.mp4",
    "source": "workoutrandomizer",
@@ -2331,6 +2380,10 @@
      "advanced"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
    },
    "apps": [
     "eet",
@@ -5287,13 +5340,22 @@
   {
    "id": "hip-switch-ratchet-squats",
    "name": "Hip Switch Ratchet Squats",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "obliques"
+   ],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
    "variationOf": null,
+   "aliases": [
+    "Ratchet Squats"
+   ],
    "video": "/resources/HipSwitchRatchetSquats.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
@@ -9436,12 +9498,26 @@
   {
    "id": "triple-skyfalls",
    "name": "Triple Skyfalls",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "jump",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "calves",
+    "core",
+    "chest",
+    "shoulders"
+   ],
    "equipment": [],
    "level": "expert",
    "unilateral": false,
+   "cues": [
+    "Do a split squat jump on one side, then on the other side.",
+    "Do a tuck jump.",
+    "Finish with a burpee. That's one rep."
+   ],
    "variationOf": null,
    "video": "/resources/3xskyfalls.mp4",
    "source": "workoutrandomizer",

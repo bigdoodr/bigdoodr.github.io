@@ -1994,16 +1994,117 @@
         "url": "https://fitnessvolt.com/jeff-cavaliere-5-dynamic-morning-stretches/"
       },
       "check": true
+    },
+    "1 Up 1 Down": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "aliases": [
+        "Pilates Scissors",
+        "Single Straight Leg Stretch"
+      ],
+      "cues": [
+        "Lie flat on your back with both legs straight.",
+        "Raise one leg straight up toward the ceiling while the other stays straight and low, just off the floor.",
+        "Switch legs in a scissor motion, keeping your core tight and your lower back on the floor."
+      ],
+      "credit": {
+        "name": "Fit&Well (Pilates scissors)",
+        "url": "https://www.fitandwell.com/how-to/pilates-scissors"
+      }
+    },
+    "Air Ball Ankle Juggle Run": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "glutes",
+        "core"
+      ],
+      "cues": [
+        "Hop from foot to foot as in Ankle Tap Runs.",
+        "Instead of tapping your ankle, lift and turn out the knee as if juggling a soccer ball with the inside of your foot.",
+        "Keep a quick, light rhythm."
+      ]
+    },
+    "Backward 7s": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "shoulders"
+      ],
+      "cues": [
+        "Press firmly into the floor and extend your arms to bring in the serratus.",
+        "Trace a backward 7 with your moving leg, sweeping side to side slowly and under control.",
+        "Keep your core tight and your head neutral."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Corpse Crunch": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [],
+      "cues": [
+        "Lie on your back with your hands by your sides on your legs.",
+        "Slide your hands toward your knees as you lift your shoulder blades off the floor, bending only at the waist.",
+        "Squeeze for 1 to 2 seconds at the top, then lower slowly without using momentum."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Hip Switch Ratchet Squats": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "obliques"
+      ],
+      "aliases": [
+        "Ratchet Squats"
+      ],
+      "check": true
+    },
+    "Triple Skyfalls": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves",
+        "core",
+        "chest",
+        "shoulders"
+      ],
+      "cues": [
+        "Do a split squat jump on one side, then on the other side.",
+        "Do a tuck jump.",
+        "Finish with a burpee. That's one rep."
+      ]
     }
   },
   "catalogUnplaced": [
-    "1 Up 1 Down",
-    "Ab Halos",
-    "Air Ball Ankle Juggle Run",
-    "Backward 7s",
-    "Corpse Crunch",
-    "Hip Switch Ratchet Squats",
-    "Triple Skyfalls"
+    "Ab Halos"
   ],
   "sameExercise": {
     "Pushups": "Push-Ups",
@@ -2033,7 +2134,8 @@
     "Triple Bicycle Crunches": "Bicycle Crunches",
     "Single Leg Hip Bucks": "Hip Bucks",
     "Prisoner Ninja Tuck Jumps": "Ninja Tuck Jumps",
-    "Alternating Rainbow Lunges": "Alternating Lunge Slams to Center Pop"
+    "Alternating Rainbow Lunges": "Alternating Lunge Slams to Center Pop",
+    "Air Ball Ankle Juggle Run": "Ankle Tap Runs"
   },
   "swaps": [
     [
