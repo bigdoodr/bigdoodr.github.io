@@ -1767,15 +1767,20 @@
       ]
     },
     "Swipers": {
-      "pattern": "core-rotation",
+      "pattern": "core-flexion",
       "primary": [
-        "core",
-        "obliques"
+        "core"
       ],
-      "secondary": [
-        "hip-flexors"
+      "secondary": [],
+      "cues": [
+        "Lie on your back and bring your legs up overhead, like a reverse crunch.",
+        "Lift your hips off the floor high enough to sweep your hands underneath them.",
+        "Keep your whole core tight and lower your hips with control."
       ],
-      "check": true
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
     },
     "Thoracic Spine Extension": {
       "pattern": "mobility",
@@ -1941,7 +1946,6 @@
     "Mountain Climbers": "Mountain Climbers",
     "Box Jumps": "Box Jumps",
     "Jumping Jacks": "Jumping Jacks",
-    "Swipers": "Swipers",
     "Starfish Crunches": "Starfish Crunches"
   },
   "variationOf": {
@@ -2229,6 +2233,30 @@
         "No floor touch",
         "Touch your shin instead of the floor"
       ]
+    },
+    "Swipers": {
+      "name": "Crab Swipers",
+      "aliases": [
+        "Swipers (Sworkit)"
+      ],
+      "replace": [
+        "primary",
+        "secondary"
+      ],
+      "primary": [
+        "core",
+        "glutes"
+      ],
+      "secondary": [
+        "shoulders",
+        "triceps",
+        "hamstrings",
+        "obliques"
+      ],
+      "credit": {
+        "name": "Sworkit",
+        "url": "https://sworkit.com/exercise/swipers"
+      }
     }
   },
   "noBandAlternative": []

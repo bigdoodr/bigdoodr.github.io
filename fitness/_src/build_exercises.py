@@ -285,6 +285,13 @@ def main():
             if not ex["pattern"]:
                 ex["pattern"] = cat["pattern"]
             by_name[name] = ex
+        elif name in by_name and by_name[name]["name"] != name:
+            # The note was renamed in noteOverrides because it is a different move
+            # with the same name: keep both, and drop the shared name from its aliases.
+            ex = by_name.pop(name)
+            ex["aliases"] = [a for a in ex["aliases"] if a != name]
+            by_name[ex["name"]] = ex
+            by_name[name] = cat
         elif name in by_name:
             b.problems.append("'%s' is both a note and a catalog entry; add it to sameExercise" % name)
         else:

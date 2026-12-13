@@ -2338,6 +2338,47 @@
    ]
   },
   {
+   "id": "crab-swipers",
+   "name": "Crab Swipers",
+   "aliases": [
+    "Swipers (Sworkit)"
+   ],
+   "pattern": "core-rotation",
+   "primary": [
+    "core",
+    "glutes"
+   ],
+   "secondary": [
+    "shoulders",
+    "triceps",
+    "hamstrings",
+    "obliques"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Start by having your feet flat on the floor and hands behind you on the floor and propping yourself up such that your buttocks is off the floor into a supine table position.",
+    "Reach one arm across your body toward the opposite side while simultaneously kicking through with your opposite leg towards the other side (e.g. right arm toward left side and left leg toward right side).",
+    "The finish position should resemble a ‘superman plank’ (plank on hands with opposite arm reaching in front of you and leg reaching behind you), except the leg whose foot is planted on the ground will have an ‘open hip’ position (hip flexion, hip abduction and hip external rotation).",
+    "After reaching as far as you can with the arm and leg, resume the starting position and repeat on the opposite arm and leg."
+   ],
+   "variationOf": null,
+   "tags": [
+    "Endurance"
+   ],
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "Sworkit",
+    "url": "https://sworkit.com/exercise/swipers"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "crescent-tucks",
    "name": "Crescent Tucks",
    "pattern": "core-stability",
@@ -9101,7 +9142,7 @@
   {
    "id": "swipers",
    "name": "Swipers",
-   "pattern": "core-rotation",
+   "pattern": "core-flexion",
    "primary": [
     "core"
    ],
@@ -9110,17 +9151,13 @@
    "level": "beginner",
    "unilateral": false,
    "cues": [
-    "Start by having your feet flat on the floor and hands behind you on the floor and propping yourself up such that your buttocks is off the floor into a supine table position.",
-    "Reach one arm across your body toward the opposite side while simultaneously kicking through with your opposite leg towards the other side (e.g. right arm toward left side and left leg toward right side).",
-    "The finish position should resemble a ‘superman plank’ (plank on hands with opposite arm reaching in front of you and leg reaching behind you), except the leg whose foot is planted on the ground will have an ‘open hip’ position (hip flexion, hip abduction and hip external rotation).",
-    "After reaching as far as you can with the arm and leg, resume the starting position and repeat on the opposite arm and leg."
+    "Lie on your back and bring your legs up overhead, like a reverse crunch.",
+    "Lift your hips off the floor high enough to sweep your hands underneath them.",
+    "Keep your whole core tight and lower your hips with control."
    ],
    "variationOf": null,
-   "tags": [
-    "Endurance"
-   ],
    "video": "/resources/swipersAngle2.mp4",
-   "source": "casey+workoutrandomizer",
+   "source": "workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Core: Strength"
@@ -9129,6 +9166,10 @@
      "beginner"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
    },
    "apps": [
     "eet",
