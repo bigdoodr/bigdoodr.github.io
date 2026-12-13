@@ -5297,15 +5297,16 @@
     "glutes"
    ],
    "secondary": [
-    "adductors",
-    "obliques"
+    "mid-back"
    ],
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
    "cues": [
     "Sit with one foot crossed over the opposite knee and that knee bent.",
-    "Drop both knees to one side, then the other, like a windshield wiper."
+    "Drop both knees to one side, then the other, like a windshield wiper. The top leg helps deepen the stretch in the bottom hip.",
+    "At the end of each switch, rotate your torso toward that side for a deeper hip stretch.",
+    "Do 5 to 6 reps to each side."
    ],
    "variationOf": null,
    "video": "/resources/HipSwitchAndLean.mp4",
@@ -5320,8 +5321,8 @@
     "mode": "move"
    },
    "credit": {
-    "name": "ATHLEAN-X, via Fitness Volt",
-    "url": "https://fitnessvolt.com/jeff-cavaliere-5-dynamic-morning-stretches/"
+    "name": "ATHLEAN-X",
+    "url": "https://www.youtube.com/watch?v=eU2y-i7mt5Q"
    },
    "apps": [
     "eet",
@@ -6317,8 +6318,8 @@
     "mode": "move"
    },
    "credit": {
-    "name": "ATHLEAN-X, via Fitness Volt",
-    "url": "https://fitnessvolt.com/jeff-cavaliere-5-dynamic-morning-stretches/"
+    "name": "ATHLEAN-X",
+    "url": "https://www.youtube.com/watch?v=eU2y-i7mt5Q"
    },
    "apps": [
     "eet",
@@ -7615,8 +7616,8 @@
     "mode": "move"
    },
    "credit": {
-    "name": "ATHLEAN-X, via Fitness Volt",
-    "url": "https://fitnessvolt.com/jeff-cavaliere-5-dynamic-morning-stretches/"
+    "name": "ATHLEAN-X",
+    "url": "https://www.youtube.com/watch?v=eU2y-i7mt5Q"
    },
    "apps": [
     "eet",
