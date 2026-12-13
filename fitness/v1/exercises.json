@@ -5211,17 +5211,19 @@
   {
    "id": "hip-hinge-and-torso-bend",
    "name": "Hip Hinge and Torso Bend",
-   "pattern": "mobility",
+   "pattern": "stretch",
    "primary": [
-    "hamstrings",
-    "lower-back"
+    "hamstrings"
    ],
-   "secondary": [
-    "obliques"
-   ],
+   "secondary": [],
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall with your feet about hip width apart.",
+    "Push your hips straight back and bend your torso down at the waist, keeping your lower back flat instead of rounding to reach your toes.",
+    "Stop when you feel a strong stretch in your hamstrings, then stand back up."
+   ],
    "variationOf": null,
    "video": "/resources/HipHingeAndTorsoBend.mp4",
    "source": "workoutrandomizer",
@@ -5234,6 +5236,10 @@
     ],
     "mode": "move"
    },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://www.youtube.com/watch?v=2X7LDuBcPMw"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -5242,12 +5248,21 @@
   {
    "id": "hip-switch-and-lean",
    "name": "Hip Switch & Lean",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "mobility",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "obliques"
+   ],
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Sit with one foot crossed over the opposite knee and that knee bent.",
+    "Drop both knees to one side, then the other, like a windshield wiper."
+   ],
    "variationOf": null,
    "video": "/resources/HipSwitchAndLean.mp4",
    "source": "workoutrandomizer",
@@ -5259,6 +5274,10 @@
      "beginner"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X, via Fitness Volt",
+    "url": "https://fitnessvolt.com/jeff-cavaliere-5-dynamic-morning-stretches/"
    },
    "apps": [
     "eet",
@@ -6210,12 +6229,19 @@
   {
    "id": "london-bridge",
    "name": "London Bridge",
-   "pattern": null,
-   "primary": [],
+   "pattern": "bridge",
+   "primary": [
+    "glutes"
+   ],
    "secondary": [],
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Lie on your back and extend one leg out to the side, toes pointing sideways.",
+    "Roll onto the outside of that leg and bend the other knee with that foot flat, like a normal bridge.",
+    "Drive your hips up into a bridge, then lower and repeat. Switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/LondonBridges.mp4",
    "source": "workoutrandomizer",
@@ -6227,6 +6253,10 @@
      "beginner"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X, via Fitness Volt",
+    "url": "https://fitnessvolt.com/jeff-cavaliere-5-dynamic-morning-stretches/"
    },
    "apps": [
     "eet",
@@ -7467,15 +7497,22 @@
   {
    "id": "ql-pull-through",
    "name": "QL Pull Through",
-   "pattern": "core-lateral",
+   "pattern": "mobility",
    "primary": [
-    "obliques",
-    "lower-back"
+    "mid-back",
+    "rear-delts"
    ],
-   "secondary": [],
+   "secondary": [
+    "side-delts"
+   ],
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Cross one leg over the other with the heel at mid-thigh, then lower onto your forearm.",
+    "Turn your free hand over and slide the back of it along the floor, through and under your body.",
+    "Let your upper back rotate as you reach through, then return and repeat."
+   ],
    "variationOf": null,
    "video": "/resources/QLPullThrough.mp4",
    "source": "workoutrandomizer",
@@ -7488,6 +7525,10 @@
     ],
     "mode": "move"
    },
+   "credit": {
+    "name": "ATHLEAN-X, via Fitness Volt",
+    "url": "https://fitnessvolt.com/jeff-cavaliere-5-dynamic-morning-stretches/"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -7496,12 +7537,21 @@
   {
    "id": "ql-slide",
    "name": "QL Slide",
-   "pattern": null,
-   "primary": [],
-   "secondary": [],
+   "pattern": "stretch",
+   "primary": [
+    "lower-back"
+   ],
+   "secondary": [
+    "obliques"
+   ],
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Drop one leg back and prop yourself up on your arms so your body bends to the side.",
+    "Hold for 30 to 45 seconds, feeling the stretch along the outside of your lower back near the waist.",
+    "Switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/QLSlide.mp4",
    "source": "workoutrandomizer",
@@ -7513,6 +7563,10 @@
      "beginner"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://www.youtube.com/watch?v=2X7LDuBcPMw"
    },
    "apps": [
     "eet",
