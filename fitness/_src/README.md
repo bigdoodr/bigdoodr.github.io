@@ -24,7 +24,8 @@ muscle, equipment item, pattern, swap or variation points at something that isn'
   `"check": true` are best guesses from the name, and `catalogUnplaced` lists the ones
   not placed yet. `sameExercise`, `variationOf` and `swaps` link exercises by name.
   `exclude` lists notes left out on purpose, with the reason. `noteOverrides` fills
-  fields a note leaves empty (muscles, equipment, cues with their credit, aliases).
+  fields a note leaves empty (muscles, equipment, cues with their credit, aliases), or
+  replaces the fields named in its `replace` list.
 - `fedb-excerpt.json`: the few free-exercise-db entries used to fill empty cues. That
   dataset is public domain (Unlicense).
 

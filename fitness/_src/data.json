@@ -1992,6 +1992,52 @@
         "name": "Sweat",
         "url": "https://sweat.com/exercises/seated-cable-row"
       }
+    },
+    "1 Arm High Cable Row": {
+      "replace": [
+        "primary",
+        "secondary",
+        "cues"
+      ],
+      "primary": [
+        "lats",
+        "mid-back",
+        "traps",
+        "rear-delts"
+      ],
+      "secondary": [
+        "biceps",
+        "brachialis",
+        "forearms",
+        "rotator-cuff",
+        "obliques"
+      ],
+      "cues": [
+        "Anchor a single handle or band high, about head height or above, and step back.",
+        "Take a staggered stance with knees slightly bent and reach the working arm up and forward.",
+        "Pull the handle down and back toward your waist, letting your torso turn slightly toward the pulling side.",
+        "Pause, then return slowly to the start.",
+        "Finish all reps on one side before switching."
+      ],
+      "credit": {
+        "name": "Fit Life Regime",
+        "url": "https://fitliferegime.com/one-arm-cable-row/"
+      }
+    },
+    "DB Renegade Row": {
+      "replace": [
+        "primary",
+        "secondary"
+      ],
+      "primary": [
+        "lats",
+        "mid-back",
+        "core"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps"
+      ]
     }
   }
 }

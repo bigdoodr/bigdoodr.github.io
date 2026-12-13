@@ -30,7 +30,7 @@ LEVELS = {"Beginner": "beginner", "Medium": "intermediate", "Hard": "advanced",
           "Expert/Advanced": "expert"}
 LEVEL_ORDER = ["beginner", "intermediate", "advanced", "expert"]
 PERSONAL = re.compile(r"\b(I|I'm|I've|my|me|tennis elbow|injur\w*|pain|painful|hurts?|doctor|physio)\b", re.I)
-UNILATERAL = re.compile(r"\b(single|one)[- ](arm|leg)\b|\balt\.|\balternating\b|\bbulgarian\b|"
+UNILATERAL = re.compile(r"\b(single|one|1)[- ](arm|leg)\b|\balt\.|\balternating\b|\bbulgarian\b|"
                         r"\bsplit\b|\blunges?\b|\bstep ups?\b|\bwindmill\b|\bcopenhagen\b|\bside plank\b",
                         re.I)
 
@@ -180,11 +180,13 @@ class Build:
         }
         override = self.data.get("noteOverrides", {}).get(stem, {})
         for k in ("primary", "secondary", "equipment", "cues"):
-            if override.get(k) and not ex[k]:
+            if override.get(k) and (not ex[k] or k in override.get("replace", [])):
                 ex[k] = list(override[k])
+        if "primary" in override.get("replace", []):
+            self.review = [r for r in self.review if not (r.startswith(where + ":") and "too broad" in r)]
         if override.get("aliases"):
             ex["aliases"] = list(override["aliases"])
-        if override.get("credit") and not credit:
+        if override.get("credit") and (not credit or "cues" in override.get("replace", [])):
             credit = dict(override["credit"])
         fallback = self.data.get("vaultMuscles", {}).get(stem)
         if fallback and not ex["primary"]:

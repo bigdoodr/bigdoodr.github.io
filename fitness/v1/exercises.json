@@ -361,20 +361,37 @@
    "name": "1 Arm High Cable Row",
    "pattern": "pull-horizontal",
    "primary": [
-    "shoulders"
+    "lats",
+    "mid-back",
+    "traps",
+    "rear-delts"
    ],
-   "secondary": [],
+   "secondary": [
+    "biceps",
+    "brachialis",
+    "forearms",
+    "rotator-cuff",
+    "obliques"
+   ],
    "equipment": [
     "resistance-band"
    ],
    "level": null,
-   "unilateral": false,
+   "unilateral": true,
    "cues": [
-    "Red band at top of rack"
+    "Anchor a single handle or band high, about head height or above, and step back.",
+    "Take a staggered stance with knees slightly bent and reach the working arm up and forward.",
+    "Pull the handle down and back toward your waist, letting your torso turn slightly toward the pulling side.",
+    "Pause, then return slowly to the start.",
+    "Finish all reps on one side before switching."
    ],
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "Fit Life Regime",
+    "url": "https://fitliferegime.com/one-arm-cable-row/"
+   },
    "apps": [
     "eet"
    ]
@@ -3390,9 +3407,14 @@
    "name": "DB Renegade Row",
    "pattern": "pull-horizontal",
    "primary": [
+    "lats",
+    "mid-back",
     "core"
    ],
-   "secondary": [],
+   "secondary": [
+    "rear-delts",
+    "biceps"
+   ],
    "equipment": [
     "dumbbells"
    ],
