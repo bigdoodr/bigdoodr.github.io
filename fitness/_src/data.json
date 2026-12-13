@@ -219,25 +219,38 @@
       "pattern": "jump",
       "primary": [
         "quads",
-        "glutes"
-      ],
-      "secondary": [
-        "calves",
+        "glutes",
+        "obliques",
         "core"
       ],
-      "check": true
+      "secondary": [
+        "lats",
+        "front-delts",
+        "calves"
+      ],
+      "cues": [
+        "Jump and swing your arms overhead, turning your body toward one side in the air.",
+        "Slam your arms down as you land in a lunge facing that side.",
+        "Return to the center and do a small pop jump.",
+        "Repeat toward the other side."
+      ]
     },
     "Alternating Rainbow Lunges": {
       "pattern": "lunge",
       "primary": [
         "quads",
-        "glutes"
+        "glutes",
+        "obliques"
       ],
       "secondary": [
-        "adductors",
-        "core"
+        "core",
+        "front-delts"
       ],
-      "check": true
+      "cues": [
+        "Like Alternating Lunge Slams, turning into a lunge on one side, then the other.",
+        "Sweep your arms in an arc overhead with less force than a slam.",
+        "Go straight from one side to the other with no pop jump in the center."
+      ]
     },
     "Alternating Reverse Lunge to Chest Opener": {
       "pattern": "lunge",
@@ -930,12 +943,19 @@
       "pattern": "jump",
       "primary": [
         "glutes",
-        "quads"
+        "quads",
+        "obliques"
       ],
       "secondary": [
-        "adductors"
+        "hamstrings",
+        "calves",
+        "core"
       ],
-      "check": true
+      "cues": [
+        "Leap sideways and land softly with knees and hips bent.",
+        "As you land, twist your hips toward the side you leapt to.",
+        "Leap back the other way and twist to that side."
+      ]
     },
     "Lateral Leaps and Tuck Jumps": {
       "pattern": "jump",
@@ -1875,7 +1895,8 @@
     "Bicycle Crunches: Low, Core Focus": "Bicycle Crunches",
     "Triple Bicycle Crunches": "Bicycle Crunches",
     "Single Leg Hip Bucks": "Hip Bucks",
-    "Prisoner Ninja Tuck Jumps": "Ninja Tuck Jumps"
+    "Prisoner Ninja Tuck Jumps": "Ninja Tuck Jumps",
+    "Alternating Rainbow Lunges": "Alternating Lunge Slams to Center Pop"
   },
   "swaps": [
     [

@@ -912,15 +912,24 @@
    "pattern": "jump",
    "primary": [
     "quads",
-    "glutes"
+    "glutes",
+    "obliques",
+    "core"
    ],
    "secondary": [
-    "calves",
-    "core"
+    "lats",
+    "front-delts",
+    "calves"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Jump and swing your arms overhead, turning your body toward one side in the air.",
+    "Slam your arms down as you land in a lunge facing that side.",
+    "Return to the center and do a small pop jump.",
+    "Repeat toward the other side."
+   ],
    "variationOf": null,
    "video": "/resources/AltLungSlams2CenterPop.mp4",
    "source": "workoutrandomizer",
@@ -945,16 +954,22 @@
    "pattern": "lunge",
    "primary": [
     "quads",
-    "glutes"
+    "glutes",
+    "obliques"
    ],
    "secondary": [
-    "adductors",
-    "core"
+    "core",
+    "front-delts"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
-   "variationOf": null,
+   "cues": [
+    "Like Alternating Lunge Slams, turning into a lunge on one side, then the other.",
+    "Sweep your arms in an arc overhead with less force than a slam.",
+    "Go straight from one side to the other with no pop jump in the center."
+   ],
+   "variationOf": "alternating-lunge-slams-to-center-pop",
    "video": "/resources/AltRainbowLunges.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
@@ -5846,14 +5861,22 @@
    "pattern": "jump",
    "primary": [
     "glutes",
-    "quads"
+    "quads",
+    "obliques"
    ],
    "secondary": [
-    "adductors"
+    "hamstrings",
+    "calves",
+    "core"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Leap sideways and land softly with knees and hips bent.",
+    "As you land, twist your hips toward the side you leapt to.",
+    "Leap back the other way and twist to that side."
+   ],
    "variationOf": null,
    "video": "/resources/LateralLeap2HipSwitch.mp4",
    "source": "workoutrandomizer",
