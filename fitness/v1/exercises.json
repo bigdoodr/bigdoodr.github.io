@@ -6283,15 +6283,20 @@
    "name": "Mountain Hip Dips",
    "pattern": "core-rotation",
    "primary": [
+    "core",
     "obliques"
    ],
    "secondary": [
-    "core",
     "front-delts"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a plank on your elbows.",
+    "Rock your hips down toward the floor on the right, then on the left, under control.",
+    "Press down through your elbows the whole time to keep your shoulders working."
+   ],
    "variationOf": null,
    "video": "/resources/MountainHipDips.mp4",
    "source": "workoutrandomizer",
@@ -6304,6 +6309,10 @@
     ],
     "mode": "move"
    },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -6315,15 +6324,21 @@
    "pattern": "cardio",
    "primary": [
     "core",
-    "hip-flexors"
+    "hip-flexors",
+    "glutes"
    ],
    "secondary": [
-    "glutes",
-    "front-delts"
+    "hamstrings",
+    "front-delts",
+    "quads"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Do three mountain climbers, then one mule kick.",
+    "Repeat the sequence for the set time."
+   ],
    "variationOf": "mountain-climbers",
    "video": "/resources/MountainMules.mp4",
    "source": "workoutrandomizer",
