@@ -273,6 +273,11 @@ def main():
             b.excluded.append("%s: %s" % (stem, data["exclude"][stem]))
             continue
         by_name[stem] = b.from_note(stem, props, body)
+    # Notes not copied from the vault yet: build them from noteOverrides alone.
+    # Once the real note is in the vault, it is used instead and the overrides fill its gaps.
+    for stem in data.get("notesNotCopied", []):
+        if stem not in notes and stem not in by_name:
+            by_name[stem] = b.from_note(stem, {}, "")
     same = {v: k for k, v in data["sameExercise"].items()}
     for name, rec in catalog.items():
         cat = b.from_catalog(name, rec["entry"], rec["levels"], rec["areas"])

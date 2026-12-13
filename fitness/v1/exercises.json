@@ -2088,6 +2088,44 @@
    ]
   },
   {
+   "id": "cable-pull-through",
+   "name": "Cable Pull Through",
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ],
+   "equipment": [
+    "cable-machine"
+   ],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Anchor a band low on a squat rack, or attach a rope to a low cable pulley, and stand facing away with no slack.",
+    "Hinge at the hips and hold the band or rope between your legs with straight arms.",
+    "Let the tension pull your hips back, keeping your back flat and knees soft, until you feel a stretch in your hamstrings.",
+    "Squeeze your glutes and drive your hips forward to stand tall, without pulling with your arms."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "alternatives": [
+    [
+     "resistance-band",
+     "squat-rack"
+    ]
+   ],
+   "credit": {
+    "name": "BarBend",
+    "url": "https://barbend.com/cable-pull-through/"
+   },
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "calf-and-hamstring-wall-stretch",
    "name": "Calf & Hamstring Wall Stretch",
    "pattern": "stretch",
@@ -3609,6 +3647,46 @@
    ]
   },
   {
+   "id": "db-romanian-deadlift",
+   "name": "DB Romanian Deadlift",
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "core"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Stand with your feet under your hips, holding a dumbbell in each hand in front of your thighs.",
+    "Keep a slight bend in your knees and push your hips back, sliding the dumbbells down close to your legs with your back flat and chest up.",
+    "Stop when you feel a stretch in your hamstrings.",
+    "Drive your feet into the floor and squeeze your glutes to bring your hips forward and stand up."
+   ],
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "good-mornings",
+     "when": "no dumbbells"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "BarBend",
+    "url": "https://barbend.com/romanian-deadlift/"
+   },
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "db-seal-row",
    "name": "DB Seal Row",
    "pattern": "pull-horizontal",
@@ -5016,6 +5094,35 @@
     ],
     "mode": "move"
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "high-hip-bucks",
+   "name": "High Hip Bucks",
+   "pattern": "bridge",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "box"
+   ],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your heels up on a chair or plyo box and your knees bent.",
+    "Drive through your heels to lift your hips as high as you can, squeezing your glutes at the top.",
+    "Lower with control and repeat."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -6912,6 +7019,39 @@
    ],
    "video": null,
    "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "physioball-glute-and-ham-raises",
+   "name": "Physioball Glute and Ham Raises",
+   "pattern": "leg-curl",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "lower-back"
+   ],
+   "equipment": [
+    "physioball"
+   ],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Kneel with your heels anchored under something sturdy and your hands on a physioball in front of you.",
+    "Keep your body straight from knees to head and lean forward, letting the ball roll out under your hands.",
+    "Pull yourself back up with your hamstrings and glutes as the ball rolls back in."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "BarBend",
+    "url": "https://barbend.com/glute-ham-raises/"
+   },
    "apps": [
     "eet",
     "bwwr"
