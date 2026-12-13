@@ -7545,15 +7545,20 @@
    "name": "Reverse Corkscrews",
    "pattern": "core-flexion",
    "primary": [
-    "core"
+    "core",
+    "obliques"
    ],
    "secondary": [
-    "obliques",
     "hip-flexors"
    ],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Do a reverse crunch, curling your hips up off the floor.",
+    "Twist slightly toward one side as your hips come up.",
+    "Lower under control and twist toward the other side on the next rep."
+   ],
    "variationOf": null,
    "video": "/resources/ReverseCorkscrews.mp4",
    "source": "workoutrandomizer",
@@ -7565,6 +7570,10 @@
      "intermediate"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/the-perfect-home-workout-one-month-plan"
    },
    "apps": [
     "eet",
@@ -7948,7 +7957,8 @@
    "name": "Side Cycles",
    "pattern": "core-lateral",
    "primary": [
-    "obliques"
+    "obliques",
+    "core"
    ],
    "secondary": [
     "hip-flexors"
@@ -7956,6 +7966,11 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": true,
+   "cues": [
+    "Lie on your side and pedal your legs as if riding a bicycle.",
+    "Bring the top knee toward your chest, then the other.",
+    "Meet elbow and knee in the middle without lifting the knee too high."
+   ],
    "variationOf": null,
    "video": "/resources/SideCyclesRight.mp4",
    "source": "workoutrandomizer",
@@ -7967,6 +7982,10 @@
      "advanced"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
    },
    "apps": [
     "eet",
@@ -8067,17 +8086,21 @@
   {
    "id": "side-scissor-crunches",
    "name": "Side Scissor Crunches",
-   "pattern": "core-lateral",
+   "pattern": "core-rotation",
    "primary": [
     "obliques"
    ],
    "secondary": [
-    "adductors",
-    "hip-flexors"
+    "core"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": true,
+   "cues": [
+    "Lying down, bring your right knee toward your chest as you lift your left shoulder off the ground.",
+    "Crunch your elbow to your knee, driving the move with your obliques.",
+    "Lower and switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/ScissorCrunchLeft.mp4",
    "source": "workoutrandomizer",
@@ -8089,6 +8112,10 @@
      "advanced"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
    },
    "apps": [
     "eet",

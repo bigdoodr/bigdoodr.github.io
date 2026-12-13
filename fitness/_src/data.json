@@ -1336,13 +1336,21 @@
     "Reverse Corkscrews": {
       "pattern": "core-flexion",
       "primary": [
-        "core"
+        "core",
+        "obliques"
       ],
       "secondary": [
-        "obliques",
         "hip-flexors"
       ],
-      "check": true
+      "cues": [
+        "Do a reverse crunch, curling your hips up off the floor.",
+        "Twist slightly toward one side as your hips come up.",
+        "Lower under control and twist toward the other side on the next rep."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/the-perfect-home-workout-one-month-plan"
+      }
     },
     "Reverse Lunge to High Knee": {
       "pattern": "lunge",
@@ -1427,12 +1435,21 @@
     "Side Cycles": {
       "pattern": "core-lateral",
       "primary": [
-        "obliques"
+        "obliques",
+        "core"
       ],
       "secondary": [
         "hip-flexors"
       ],
-      "check": true
+      "cues": [
+        "Lie on your side and pedal your legs as if riding a bicycle.",
+        "Bring the top knee toward your chest, then the other.",
+        "Meet elbow and knee in the middle without lifting the knee too high."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
     },
     "Side Kickthroughs": {
       "pattern": "core-rotation",
@@ -1455,15 +1472,22 @@
       ]
     },
     "Side Scissor Crunches": {
-      "pattern": "core-lateral",
+      "pattern": "core-rotation",
       "primary": [
         "obliques"
       ],
       "secondary": [
-        "adductors",
-        "hip-flexors"
+        "core"
       ],
-      "check": true
+      "cues": [
+        "Lying down, bring your right knee toward your chest as you lift your left shoulder off the ground.",
+        "Crunch your elbow to your knee, driving the move with your obliques.",
+        "Lower and switch sides."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
     },
     "Single Leg Hip Bucks": {
       "pattern": "bridge",
