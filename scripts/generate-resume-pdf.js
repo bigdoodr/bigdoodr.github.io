@@ -12,6 +12,8 @@ const puppeteer = require("puppeteer");
 const path = require("path");
 
 const RESUME_URL = "http://localhost:4000/resume.html";
+// Links in the PDF should point at the live site, not the local server used to render it
+const SITE_URL = (process.env.SITE_URL || "https://bigdoodr.github.io").replace(/\/+$/, "");
 const OUTPUT_PATH = path.join(__dirname, "..", "assets", "Casey Scruggs - Resume.pdf");
 
 (async () => {
@@ -30,6 +32,21 @@ const OUTPUT_PATH = path.join(__dirname, "..", "assets", "Casey Scruggs - Resume
 
   // Wait for web fonts (Google Fonts, Font Awesome) to finish loading
   await page.evaluateHandle("document.fonts.ready");
+
+  // Relative links (e.g. /2025/07/18/macpres) resolve against localhost while rendering.
+  // Rewrite every same-origin link to the live site so they work in the PDF.
+  const rewritten = await page.evaluate((siteUrl) => {
+    let count = 0;
+    for (const a of document.querySelectorAll("a[href]")) {
+      const url = new URL(a.href, location.href);
+      if (url.origin === location.origin) {
+        a.href = siteUrl + url.pathname + url.search + url.hash;
+        count++;
+      }
+    }
+    return count;
+  }, SITE_URL);
+  console.log(`Pointed ${rewritten} site link(s) at ${SITE_URL}`);
 
   console.log(`Saving PDF to ${OUTPUT_PATH}…`);
   await page.pdf({
