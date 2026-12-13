@@ -154,15 +154,23 @@
       ]
     },
     "3-Point Alternating Hops": {
-      "pattern": "jump",
+      "pattern": "cardio",
       "primary": [
-        "calves",
-        "quads"
+        "core",
+        "quads",
+        "hip-flexors"
       ],
       "secondary": [
-        "glutes"
+        "front-delts",
+        "glutes",
+        "calves"
       ],
-      "check": true
+      "cues": [
+        "Start in a three-point stance: one hand on the ground, feet back behind you, like a football lineman.",
+        "Jump your feet in toward your hands.",
+        "Jump your feet back out and switch which hand touches the ground.",
+        "Keep alternating hands with each jump back."
+      ]
     },
     "3-Way Lunges": {
       "pattern": "lunge",
@@ -295,13 +303,24 @@
     "Ankle Tap Runs": {
       "pattern": "cardio",
       "primary": [
-        "calves"
+        "calves",
+        "obliques"
       ],
       "secondary": [
-        "quads",
+        "glutes",
+        "core",
         "hip-flexors"
       ],
-      "check": true
+      "cues": [
+        "Stand with your feet a little wider than shoulder width.",
+        "Shift onto your right foot, lift and turn out your left knee, and reach your right hand across to tap your left ankle.",
+        "Put that foot down, shift to it and tap the other side.",
+        "Once comfortable, speed up into a hop from foot to foot."
+      ],
+      "credit": {
+        "name": "Sweat",
+        "url": "https://sweat.com/exercises/ankle-taps"
+      }
     },
     "Arm Circles": {
       "pattern": "mobility",
@@ -464,14 +483,20 @@
     "Butt Kick Jump and Push Out": {
       "pattern": "jump",
       "primary": [
-        "quads",
-        "hamstrings"
+        "hamstrings",
+        "glutes",
+        "quads"
       ],
       "secondary": [
         "calves",
-        "chest"
+        "front-delts",
+        "core"
       ],
-      "check": true
+      "cues": [
+        "Jump up and kick both heels toward your glutes at the same time.",
+        "Land softly into a squat and push your arms straight out in front of you.",
+        "Stand and repeat."
+      ]
     },
     "Butt Kickers": {
       "pattern": "cardio",
@@ -1750,13 +1775,23 @@
     "Toe Taps": {
       "pattern": "cardio",
       "primary": [
-        "calves",
         "hip-flexors"
       ],
       "secondary": [
+        "core",
+        "calves",
         "quads"
       ],
-      "check": true
+      "cues": [
+        "Stand tall; a box or step in front of you is optional.",
+        "Lift one foot and lightly tap your toes forward, on the box if you use one.",
+        "Return it quickly and switch to the other foot.",
+        "Keep alternating in a steady rhythm with an upright posture."
+      ],
+      "credit": {
+        "name": "ExerciseLibrary.com",
+        "url": "https://www.exerciselibrary.com/exercise/box-toe-taps"
+      }
     },
     "Triple Bicycle Crunches": {
       "pattern": "core-rotation",
@@ -1806,7 +1841,16 @@
         "obliques",
         "core"
       ],
-      "check": true
+      "cues": [
+        "Stand tall, hands on hips, feet about hip width, knees slightly bent.",
+        "Spring off the balls of your feet, twisting your hips to one side in the air.",
+        "Land on your forefoot and bounce straight back up, twisting to the other side.",
+        "Keep ground contact short and your torso upright without bending at the hips."
+      ],
+      "credit": {
+        "name": "Runna (pogo jumps)",
+        "url": "https://support.runna.com/en/articles/7978978-pogo-jumps-exercise-tutorial"
+      }
     },
     "V-Sit Cross Punches": {
       "pattern": "core-rotation",

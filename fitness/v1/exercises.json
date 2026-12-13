@@ -496,17 +496,26 @@
   {
    "id": "3-point-alternating-hops",
    "name": "3-Point Alternating Hops",
-   "pattern": "jump",
+   "pattern": "cardio",
    "primary": [
-    "calves",
-    "quads"
+    "core",
+    "quads",
+    "hip-flexors"
    ],
    "secondary": [
-    "glutes"
+    "front-delts",
+    "glutes",
+    "calves"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a three-point stance: one hand on the ground, feet back behind you, like a football lineman.",
+    "Jump your feet in toward your hands.",
+    "Jump your feet back out and switch which hand touches the ground.",
+    "Keep alternating hands with each jump back."
+   ],
    "variationOf": null,
    "video": "/resources/3pointAltHops.mp4",
    "source": "workoutrandomizer",
@@ -1141,15 +1150,23 @@
    "name": "Ankle Tap Runs",
    "pattern": "cardio",
    "primary": [
-    "calves"
+    "calves",
+    "obliques"
    ],
    "secondary": [
-    "quads",
+    "glutes",
+    "core",
     "hip-flexors"
    ],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand with your feet a little wider than shoulder width.",
+    "Shift onto your right foot, lift and turn out your left knee, and reach your right hand across to tap your left ankle.",
+    "Put that foot down, shift to it and tap the other side.",
+    "Once comfortable, speed up into a hop from foot to foot."
+   ],
    "variationOf": null,
    "video": "/resources/AnkleTapRuns.mp4",
    "source": "workoutrandomizer",
@@ -1161,6 +1178,10 @@
      "intermediate"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "Sweat",
+    "url": "https://sweat.com/exercises/ankle-taps"
    },
    "apps": [
     "eet",
@@ -1789,16 +1810,23 @@
    "name": "Butt Kick Jump and Push Out",
    "pattern": "jump",
    "primary": [
-    "quads",
-    "hamstrings"
+    "hamstrings",
+    "glutes",
+    "quads"
    ],
    "secondary": [
     "calves",
-    "chest"
+    "front-delts",
+    "core"
    ],
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Jump up and kick both heels toward your glutes at the same time.",
+    "Land softly into a squat and push your arms straight out in front of you.",
+    "Stand and repeat."
+   ],
    "variationOf": null,
    "video": "/resources/ButtKickJumpAndPushOut.mp4",
    "source": "workoutrandomizer",
@@ -9181,15 +9209,22 @@
    "name": "Toe Taps",
    "pattern": "cardio",
    "primary": [
-    "calves",
     "hip-flexors"
    ],
    "secondary": [
+    "core",
+    "calves",
     "quads"
    ],
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall; a box or step in front of you is optional.",
+    "Lift one foot and lightly tap your toes forward, on the box if you use one.",
+    "Return it quickly and switch to the other foot.",
+    "Keep alternating in a steady rhythm with an upright posture."
+   ],
    "variationOf": null,
    "video": "/resources/toeTaps.mp4",
    "source": "workoutrandomizer",
@@ -9201,6 +9236,10 @@
      "beginner"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ExerciseLibrary.com",
+    "url": "https://www.exerciselibrary.com/exercise/box-toe-taps"
    },
    "apps": [
     "eet",
@@ -9581,6 +9620,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand tall, hands on hips, feet about hip width, knees slightly bent.",
+    "Spring off the balls of your feet, twisting your hips to one side in the air.",
+    "Land on your forefoot and bounce straight back up, twisting to the other side.",
+    "Keep ground contact short and your torso upright without bending at the hips."
+   ],
    "variationOf": null,
    "video": "/resources/TwistingPogos.mp4",
    "source": "workoutrandomizer",
@@ -9592,6 +9637,10 @@
      "intermediate"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "Runna (pogo jumps)",
+    "url": "https://support.runna.com/en/articles/7978978-pogo-jumps-exercise-tutorial"
    },
    "apps": [
     "eet",
