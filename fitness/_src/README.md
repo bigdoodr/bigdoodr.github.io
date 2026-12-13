@@ -25,7 +25,8 @@ muscle, equipment item, pattern, swap or variation points at something that isn'
   not placed yet. `sameExercise`, `variationOf` and `swaps` link exercises by name.
   `exclude` lists notes left out on purpose, with the reason. `noteOverrides` fills
   fields a note leaves empty (muscles, equipment, cues with their credit, aliases), or
-  replaces the fields named in its `replace` list. A `name` in `noteOverrides` renames the
+  replaces the fields named in its `replace` list. Its `alternatives` lists stand-in
+  equipment sets for a note. A `name` in `noteOverrides` renames the
   note; when a catalog entry has the note's old name and they are different moves (like
   Swipers), both are kept as separate exercises.
 - `fedb-excerpt.json`: the few free-exercise-db entries used to fill empty cues. That

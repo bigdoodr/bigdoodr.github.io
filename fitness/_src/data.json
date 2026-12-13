@@ -2450,6 +2450,48 @@
         "name": "Sworkit",
         "url": "https://sworkit.com/exercise/swipers"
       }
+    },
+    "Overhead Tricep Extensions": {
+      "replace": [
+        "equipment",
+        "secondary",
+        "cues"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "alternatives": [
+        [
+          "kettlebell"
+        ],
+        [
+          "resistance-band"
+        ],
+        [
+          "cable-machine"
+        ]
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ],
+      "cues": [
+        "Stand or sit tall holding one dumbbell overhead with both hands under the top plate.",
+        "Keep your elbows close to your head and slowly bend them to lower the weight behind your head as far as is comfortable.",
+        "Keep your core braced and your back from arching.",
+        "Straighten your elbows to press the weight back overhead, pause, and repeat."
+      ],
+      "variations": [
+        "Seated",
+        "Single-arm",
+        "Resistance band: stand on it or anchor it low, such as on a squat rack",
+        "Cable machine with a rope, pulley set about half to three-quarters of your height",
+        "Lying on a bench, lowering until your upper arms are well behind your head"
+      ],
+      "credit": {
+        "name": "Healthline",
+        "url": "https://www.healthline.com/health/fitness/overhead-triceps-extension"
+      }
     }
   },
   "noBandAlternative": []

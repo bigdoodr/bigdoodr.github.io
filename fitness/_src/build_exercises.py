@@ -184,6 +184,8 @@ class Build:
                 ex[k] = list(override[k])
         if "primary" in override.get("replace", []):
             self.review = [r for r in self.review if not (r.startswith(where + ":") and "too broad" in r)]
+        if override.get("alternatives"):
+            ex["alternatives"] = [list(a) for a in override["alternatives"]]
         if override.get("aliases"):
             ex["aliases"] = list(override["aliases"])
         if override.get("name"):
@@ -320,7 +322,7 @@ def main():
                 b.cable_by_name.append(ex["name"])
             ex["equipment"] = ["cable-machine"] + [e for e in ex["equipment"]
                                                    if e not in ("cable-machine", "resistance-band", "squat-rack")]
-            if ex["name"] not in no_band:
+            if ex["name"] not in no_band and not ex.get("alternatives"):
                 ex["alternatives"] = [[e if e != "cable-machine" else "resistance-band" for e in ex["equipment"]]]
         heavy = [e for e in ex["equipment"] if kinds.get(e) in ("weight", "cable")]
         ex["apps"] = ["eet"] if heavy else ["eet", "bwwr"]
