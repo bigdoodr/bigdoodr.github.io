@@ -3,7 +3,7 @@
 // browser's cache), reads input, plays audio, draws the HUD (matching the Apple apps' HUDView) and runs every screen
 // the Apple apps have: the title menu, Deck Select, Settings, Logs, Achievements, Credits, the trailer, the pause
 // menu with Controls and the console, and the DEPART, death and clear screens. What it remembers is in store.js.
-import { HB, W, H, FIRE, RUN, MENU } from './hb.js';
+import { HB, W, H, FIRE, RUN, MENU, ALT } from './hb.js';
 import { store, b64, unb64, packId, deckNo, TURNS, FOVS, LOOKS, loadSettings, saveSettings, engineSettings, rememberHints,
   loadCampaign, saveCampaign, recordClear, best, logsFound, addLogsFound, saveFor, savesFor, writeAutosave, clearSaves, migrateLegacy } from './store.js';
 import { createTrailer } from './trailer.js';
@@ -241,7 +241,7 @@ function noteLog(pack, file) {
 const keys = new Set();
 const tapped = new Set();          // pressed since the last frame, so a quick tap is never lost between frames
 const menuEdges = [];
-let mouseDX = 0, mouseDY = 0, lmb = false, rmbEdge = false, scheme = 'keyboard';
+let mouseDX = 0, mouseDY = 0, lmb = false, rmb = false, rmbEdge = false, scheme = 'keyboard';
 const MENU_KEYS = { ArrowUp: 'up', KeyW: 'up', ArrowDown: 'down', KeyS: 'down', ArrowLeft: 'left', KeyA: 'left', ArrowRight: 'right', KeyD: 'right',
   Enter: 'confirm', Space: 'confirm', KeyE: 'confirm', Escape: 'back', Backspace: 'back', KeyP: 'back' };
 addEventListener('keydown', (e) => {
@@ -255,7 +255,7 @@ addEventListener('keydown', (e) => {
   keys.add(e.code); tapped.add(e.code); setScheme('keyboard');
 });
 addEventListener('keyup', (e) => keys.delete(e.code));
-addEventListener('blur', () => { keys.clear(); lmb = false; if (mode === 'play') openPause(); });
+addEventListener('blur', () => { keys.clear(); lmb = false; rmb = false; if (mode === 'play') openPause(); });
 // a pointer-lock click must not also count as a menu tap or a shot
 document.addEventListener('visibilitychange', () => { if (document.hidden && mode === 'play') openPause(); });
 // Pointer lock can be refused (embedded previews, some browsers): then dragging with the left button looks.
@@ -269,10 +269,11 @@ cv.addEventListener('mousedown', (e) => {
   audio.unlock();
   if (mode !== 'play') return;
   if (document.pointerLockElement !== cv && lockOK) { lockPointer(); return; }
-  if (e.button === 0 && document.pointerLockElement === cv) lmb = true; if (e.button === 2) rmbEdge = true;
+  // engine 1.10: right click is the alt fire (held); the middle button kicks (F still does)
+  if (e.button === 0 && document.pointerLockElement === cv) lmb = true; if (e.button === 2 && document.pointerLockElement === cv) rmb = true; if (e.button === 1) rmbEdge = true;
   setScheme('keyboard');
 });
-addEventListener('mouseup', (e) => { if (e.button === 0) lmb = false; });
+addEventListener('mouseup', (e) => { if (e.button === 0) lmb = false; if (e.button === 2) rmb = false; });
 cv.addEventListener('contextmenu', (e) => e.preventDefault());
 addEventListener('mousemove', (e) => {
   if (document.pointerLockElement === cv || (!lockOK && mode === 'play' && (e.buttons & 1))) { mouseDX += e.movementX; mouseDY += e.movementY; }
@@ -281,7 +282,7 @@ document.addEventListener('pointerlockchange', () => { if (!document.pointerLock
 function setScheme(s) { if (s !== scheme) { scheme = s; hb?.scheme(s); if (s !== 'touch') touchRelease?.(); } }
 
 // gamepad (standard mapping), as the web game's pollPad
-const pad = { prev: [], on: false, ax: [0, 0, 0, 0], rt: false, pay: 0 };
+const pad = { prev: [], on: false, ax: [0, 0, 0, 0], rt: false, lt: false, pay: 0 };
 function pollPad(down) {
   const gp = [...(navigator.getGamepads?.() || [])].find((g) => g && g.connected);
   if (!gp) { pad.on = false; return; }
@@ -290,10 +291,10 @@ function pollPad(down) {
   const edge = (i, n) => { if (b[i] && !pad.prev[i]) { menuEdges.push(n); setScheme('controller'); audio.unlock(); anyPress = true; idleT = 0; } };
   edge(0, 'confirm'); edge(1, 'back'); edge(9, 'back'); edge(12, 'up'); edge(13, 'down'); edge(14, 'left'); edge(15, 'right');
   const held = (i, n) => { if (b[i]) down.push('@' + n); };
-  held(0, 'use'); held(1, 'kick'); held(2, 'kick'); held(4, 'kick'); held(6, 'kick'); held(3, 'swap'); held(5, 'swap');
+  held(0, 'use'); held(1, 'kick'); held(2, 'kick'); held(4, 'kick'); held(3, 'swap'); held(5, 'swap');   // engine 1.10: the left trigger is the alt fire
   held(9, 'pause'); held(8, 'map'); held(10, 'guide'); held(11, 'guide'); held(14, 'prev'); held(15, 'next');
   const dz = (v) => Math.abs(v) < 0.18 ? 0 : (v - Math.sign(v) * 0.18) / 0.82;
-  pad.ax = [0, 1, 2, 3].map((i) => dz(gp.axes[i] || 0)); pad.rt = !!b[7];
+  pad.ax = [0, 1, 2, 3].map((i) => dz(gp.axes[i] || 0)); pad.rt = !!b[7]; pad.lt = !!b[6];
   const ay = gp.axes[1] || 0;
   if (ay < -0.6 && pad.pay >= -0.6) menuEdges.push('up'); if (ay > 0.6 && pad.pay <= 0.6) menuEdges.push('down');
   pad.pay = ay;
@@ -310,12 +311,12 @@ function pollPad(down) {
 // bar, and the thumb cluster tucks toward the right edge. Every touch is tracked on its own.
 const tcv = $('#touch'), tg = tcv.getContext('2d');
 const T = {
-  moveX: 0, moveY: 0, run: false, lookDX: 0, lookDY: 0, fireHeld: false, fireTapped: false,
+  moveX: 0, moveY: 0, run: false, lookDX: 0, lookDY: 0, fireHeld: false, fireTapped: false, altHeld: false, altTapped: false,
   held: new Set(), tapped: new Set(), bars: false,
   roles: new Map(), stick: null, stickOrigin: null, stickPos: null, look: null,
   buttons: [
     { a: 'fire', t: 'FIRE', size: 94, font: 13, fire: true }, { a: 'kick', t: 'KICK', size: 62, font: 11 },
-    { a: 'use', t: 'USE', size: 54, font: 11 }, { a: 'swap', t: 'SWAP', size: 54, font: 11 },
+    { a: 'use', t: 'USE', size: 54, font: 11 }, { a: 'swap', t: 'SWAP', size: 54, font: 11 }, { a: 'alt', t: 'ALT', size: 48, font: 10 },
     { a: 'map', t: 'MAP', size: 42, font: 10 }, { a: 'pause', t: 'II', size: 42, font: 12 }, { a: 'guide', t: 'PATH', size: 42, font: 9 },
   ],
 };
@@ -333,6 +334,7 @@ function touchLayout() {
   place('kick', W - right - 130 - 31, H - bottom - 20 - 31);
   place('use', W - right - 138 - 27, H - bottom - 96 - 27);
   place('swap', W - right - 42 - 27, H - bottom - 132 - 27);
+  place('alt', W - right - 126 - 24, H - bottom - 166 - 24);   // engine 1.10: the alt fire, above USE
   if (T.bars) { const x = Math.max(25, bar / 2); place('map', x, 27); place('guide', x, 69); place('pause', W - x, 27); }
   else { const y = 8 + 21; place('map', W / 2 - 49, y); place('pause', W / 2, y); place('guide', W / 2 + 49, y); }
 }
@@ -341,7 +343,7 @@ function touchLive() { return mode === 'play' && scheme === 'touch'; }
 function touchRelease() {
   for (const b of T.buttons) b.down = false;
   T.roles.clear(); T.stick = T.look = null; T.moveX = T.moveY = 0; T.run = false;
-  T.fireHeld = false; T.fireTapped = false; T.held.clear(); T.tapped.clear(); T.lookDX = T.lookDY = 0;
+  T.fireHeld = false; T.fireTapped = false; T.altHeld = false; T.altTapped = false; T.held.clear(); T.tapped.clear(); T.lookDX = T.lookDY = 0;
 }
 function onTouchStart(e) {
   audio.unlock();
@@ -354,7 +356,7 @@ function onTouchStart(e) {
     const b = T.buttons.find((b) => Math.hypot(x - b.x, y - b.y) <= b.size / 2 + 8);
     if (b) {
       T.roles.set(t.identifier, { r: 'button', a: b.a }); b.down = true;
-      if (b.a === 'fire') { T.fireHeld = true; T.fireTapped = true; } else { T.held.add(b.a); T.tapped.add(b.a); }
+      if (b.a === 'fire') { T.fireHeld = true; T.fireTapped = true; } else if (b.a === 'alt') { T.altHeld = true; T.altTapped = true; } else { T.held.add(b.a); T.tapped.add(b.a); }
       if (b.a === 'kick' && navigator.vibrate) navigator.vibrate(12);
     } else if (x < innerWidth * 0.45 && T.stick == null) {
       T.roles.set(t.identifier, { r: 'stick' }); T.stick = t.identifier; T.stickOrigin = T.stickPos = { x, y };
@@ -385,7 +387,7 @@ function onTouchEnd(e) {
     T.roles.delete(t.identifier);
     if (role.r === 'stick') { T.stick = null; T.moveX = T.moveY = 0; T.run = false; }
     else if (role.r === 'look') T.look = null;
-    else { const b = T.buttons.find((b) => b.a === role.a); if (b) b.down = false; if (role.a === 'fire') T.fireHeld = false; else T.held.delete(role.a); }
+    else { const b = T.buttons.find((b) => b.a === role.a); if (b) b.down = false; if (role.a === 'fire') T.fireHeld = false; else if (role.a === 'alt') T.altHeld = false; else T.held.delete(role.a); }
   }
 }
 tcv.addEventListener('touchstart', onTouchStart, { passive: false });
@@ -401,6 +403,7 @@ function drainTouch(i, down) {
   const ls = LOOKS[settings.lookSpeed]?.[1] ?? 1;
   i.lookX += T.lookDX * 0.0068 * ls; i.lookY += -T.lookDY * 0.5 * ls; T.lookDX = T.lookDY = 0;
   if (T.fireHeld || T.fireTapped) i.flags |= FIRE; T.fireTapped = false;
+  if (T.altHeld || T.altTapped) i.flags |= ALT; T.altTapped = false;
   for (const a of T.held) down.push('@' + a); for (const a of T.tapped) down.push('@' + a); T.tapped.clear();
 }
 
@@ -828,11 +831,11 @@ function openCredits() {
 // ---- Controls (ControlsPanel): the controls in use
 function openControls(back) {
   const rows = scheme === 'touch' ? ['Touch', [['Move', 'Thumb down anywhere on the left side, then slide'], ['Run', 'Push the stick all the way out'], ['Look', 'Drag on the right side'],
-    ['Fire', 'FIRE (hold for the Rivet Driver)'], ['Use', 'USE'], ['Kick', 'KICK'], ['Next weapon', 'SWAP'], ['Map and PATH guide', 'MAP and PATH'], ['Pause', 'II']]]
-    : scheme === 'controller' ? ['Controller', [['Move', 'Left stick'], ['Look', 'Right stick'], ['Run', 'Push the left stick all the way'], ['Fire', 'Right trigger'], ['Use', 'A'],
-      ['Kick', 'B, X, left bumper or left trigger'], ['Next weapon', 'Y or right bumper'], ['Pick a weapon', 'D-pad left and right'], ['Map', 'View (Back)'], ['PATH guide', 'Click a stick'], ['Pause', 'Menu (Start)']]]
-    : ['Keyboard and mouse', [['Move', 'W A S D'], ['Turn', 'Left and right arrows'], ['Look', 'Mouse (click the game to capture it)'], ['Run', 'Shift'], ['Fire', 'Space or left click'],
-      ['Use', 'E'], ['Kick', 'F or right click'], ['Next weapon', 'Q, or 1 to 5'], ['Map', 'M or Tab'], ['PATH guide', 'G'], ['Console', '~ (from the pause menu)'], ['Pause', 'Esc or P']]];
+    ['Fire', 'FIRE (hold for the Rivet Driver)'], ['Alt fire', 'ALT'], ['Use', 'USE'], ['Kick', 'KICK'], ['Next weapon', 'SWAP'], ['Map and PATH guide', 'MAP and PATH'], ['Pause', 'II']]]
+    : scheme === 'controller' ? ['Controller', [['Move', 'Left stick'], ['Look', 'Right stick'], ['Run', 'Push the left stick all the way'], ['Fire', 'Right trigger'], ['Alt fire', 'Left trigger'], ['Use', 'A'],
+      ['Kick', 'B, X or left bumper'], ['Next weapon', 'Y or right bumper'], ['Pick a weapon', 'D-pad left and right'], ['Map', 'View (Back)'], ['PATH guide', 'Click a stick'], ['Pause', 'Menu (Start)']]]
+    : ['Keyboard and mouse', [['Move', 'W A S D'], ['Turn', 'Left and right arrows'], ['Look', 'Mouse (click the game to capture it)'], ['Run', 'Shift'], ['Fire', 'Space or left click'], ['Alt fire', 'R or right click'],
+      ['Use', 'E'], ['Kick', 'F or middle click'], ['Next weapon', 'Q, or 1 to 7'], ['Map', 'M or Tab'], ['PATH guide', 'G'], ['Console', '~ (from the pause menu)'], ['Pause', 'Esc or P']]];
   openPage({
     rows: [{ act: back }], back, inGame: true,
     render: (sel) => `<div style="display:flex;flex-direction:column;gap:calc(var(--h)*.012)"><div class="title" style="font-size:calc(var(--h)*.09)">CONTROLS</div>
@@ -1088,7 +1091,10 @@ function drawFace(g, x, y, size, hp, mood, look) {
 }
 // ---------------------------------------------------------------- HUD (matches Apps/Shared/HUDView.swift)
 const C = { void: '#04060a', steel: '#8b98a5', ink: '#e8edf1', rig: '#3fe0c5', amber: '#ffb627', blood: '#d0142f', term: '#6dff9a', cyan: '#5ff6ff' };
-const WEAPONS = ['CUTTER', 'BOOMSTICK', 'RIVET DRIVER', 'CHARGES', 'PURGE TORCH', 'THE GROOVY'], AMMO = ['cells', 'shells', 'rivets', 'bombs', 'fuel', 'mix'];
+const WEAPONS = ['CUTTER', 'BOOMSTICK', 'RIVET DRIVER', 'CHARGES', 'PURGE TORCH', 'THE GROOVY', 'REPO HOOK'], AMMO = ['cells', 'shells', 'rivets', 'bombs', 'fuel', 'mix', ''];
+// engine 1.10: Deck 07 takes Buck's weapons (UNARMED), and the Repo Hook has no ammo count
+const weaponName = (p) => p.weapons.some(Boolean) ? (WEAPONS[p.wpn] ?? '') : 'UNARMED';
+const ammoCount = (p) => !p.weapons.some(Boolean) || !AMMO[p.wpn] ? '' : String(p.ammo[AMMO[p.wpn]] ?? 0);
 let last = null;
 const face = { mood: 0, look: 0, t: 0 };
 const faceCache = new Map();
@@ -1239,10 +1245,10 @@ function drawStatus(s, w, h, u, dt) {
   const ax = 8 * u + 32 * u + 8 * u;
   hg.font = `${4.4 * u}px Silkscreen`; text(`ARMOR ${Math.floor(p.armor)}`, ax, mid - 1 * u, C.steel, 'left', 'bottom');
   for (let i = 0; i < 10; i++) rect(ax + i * 5 * u, mid + 1 * u, 4 * u, 4 * u, i < pips ? hc : 'rgb(31,38,46)');
-  hg.font = `${8.9 * u}px Silkscreen`; text(String(p.ammo[AMMO[p.wpn]] ?? 0), w - 8 * u, mid, C.amber, 'right', 'middle');
+  hg.font = `${8.9 * u}px Silkscreen`; text(ammoCount(p), w - 8 * u, mid, C.amber, 'right', 'middle');
   const rx = w - 8 * u - 32 * u - 8 * u;
   hg.font = `${4.4 * u}px Silkscreen`;
-  text(WEAPONS[p.wpn], rx, p.weapons[3] && p.wpn !== 3 ? mid - 1 * u : mid, C.steel, 'right', p.weapons[3] && p.wpn !== 3 ? 'bottom' : 'middle');
+  text(weaponName(p), rx, p.weapons[3] && p.wpn !== 3 ? mid - 1 * u : mid, C.steel, 'right', p.weapons[3] && p.wpn !== 3 ? 'bottom' : 'middle');
   if (p.weapons[3] && p.wpn !== 3) text(`CHG ${p.ammo.bombs ?? 0}`, rx, mid + 1 * u, C.steel, 'right', 'top');
   // Buck's face, at true center, with keys and boots to its right
   face.t -= dt;
@@ -1292,8 +1298,8 @@ function drawTouchStatus(s, w, h) {
   t(String(Math.ceil(p.hp)), 8, 6, hc, 16);
   t(`ARM ${Math.floor(p.armor)}`, 50, 6, C.steel, 8);
   for (let i = 0; i < 10; i++) rect((50 + i * 4) * k, 16 * k, 3 * k, 3 * k, i < pips ? hc : 'rgb(31,38,46)');
-  t(String(p.ammo[AMMO[p.wpn]] ?? 0), RW - 8, 20, C.amber, 16, 'right');
-  t(WEAPONS[p.wpn], RW - 8, 36, C.steel, 8, 'right');
+  t(ammoCount(p), RW - 8, 20, C.amber, 16, 'right');
+  t(weaponName(p), RW - 8, 36, C.steel, 8, 'right');
   if (p.weapons[3] && p.wpn !== 3) t(`CHG ${p.ammo.bombs ?? 0}`, RW - 8, 44, C.steel, 8, 'right');
   let kx = RW - 40;
   for (const [id, col] of Object.entries(info.keyColors)) {
@@ -1390,6 +1396,7 @@ function frame(t) {
   if (rmbEdge) { down.push('@kick'); rmbEdge = false; }
   let flags = 0;
   if (lmb || pad.rt) flags |= FIRE;
+  if (rmb || pad.lt) flags |= ALT;
   const look = LOOKS[settings.lookSpeed]?.[1] ?? 1;
   const i = { moveX: 0, moveY: 0, turn: 0, pitch: 0, lookX: mouseDX * 0.0026 * look, lookY: -mouseDY * 0.55 * look, flags };
   mouseDX = mouseDY = 0;
