@@ -59,5 +59,65 @@ Top level: `format`, `minFormat`, `revision`, `credits`, `apps`, `muscles`, `equ
 format it knows. Each exercise has `id`, `name`, `pattern`, `primary`, `secondary`,
 `equipment` (empty means none), `level`, `unilateral`, `variationOf`, `video`,
 `source` and `apps`. It may also have `alternatives`, `aliases`, `cues`, `cuesSource`, `credit`, `variations`
-(names only), `swaps` (`to` and `when`), `tags` and `workoutRandomizer` (focus areas,
-levels and move or hold).
+(names only), `swaps` (`to` and `when`), `tags` and `workoutRandomizer`.
+
+### The `workoutRandomizer` block
+
+WorkoutRandomizer's own catalog fields, kept exactly so the app can rebuild its catalog from
+this file. `focusAreas` and `levels` are a readable summary. The exact fields are
+`listedUnder` (each `[focus area, level]` list the exercise appears in, with the app's own
+level names), `extraCategories`, `relatedFocusAreas`, `mode` (`move` or `hold`; only on
+exercises in a warm-up, cool-down or stretch list, since only those are played that way),
+`singleSided` and `equipment` (the app's own labels, such as `Chair/Box/Bench`). The file's
+top-level `workoutRandomizer` keeps the app's focus-area and level order.
+
+`python3 fitness/_src/wr_catalog.py --check` rebuilds the old `/exercises.json` layout from
+this file and lists any difference; `--out PATH` writes it.
+
+# Routine file
+
+`fitness/v1/routines.json` lists the routines both apps can pick up. It's edited by hand.
+After an edit, change the file's `revision` (any new string, such as today's date and a
+number), raise the edited routine's own `revision`, and run:
+
+```
+python3 fitness/_src/check_routines.py
+```
+
+## Routine fields
+
+- `id`: lower-case words joined by hyphens. Never change it once the file is live: the apps
+  remember routines by it.
+- `revision`: a whole number from 1. Raise it when the steps change, so the apps can tell
+  their copy is out of date.
+- `name`, `description`, `credit` (`name`, `url`, `label`), `accent` (a colour name) and
+  `icon` (an SF Symbol name).
+- `apps`: `bwwr`, `eet` or both. WorkoutRandomizer plays timed routines only.
+- `style`: `timed` (fixed seconds per step, like WorkoutRandomizer's saved routines) or
+  `sets` (sets, reps and supersets, like ExpandableExerciseTimer's).
+- `kind`: `workout`, `stretch`, `core` or `cardio` (how WorkoutRandomizer files it in Apple Health).
+- `series` groups routines in ExpandableExerciseTimer; `category` is a WorkoutRandomizer folder.
+- `builtIn`: for routines an app already has compiled in, that app's id for its own copy,
+  so the app doesn't add a second copy.
+- `steps`: see below.
+
+## Steps
+
+Every step has `name` (what the app shows). `exercise` is optional: the id of the same
+exercise in exercises.json, when there is one.
+
+Timed steps: `seconds`, `rest` (after the step), `sides` (2 runs left then right),
+`restEachSide` (rest after each side, not just after both) and `move` (`hold` or `move`).
+
+Sets steps: `sets`, and either `seconds` (a timed set) or `reps` with an optional `repsMax`
+(no `reps` means to failure). `rest` follows each set. `link: true` joins a step to the one
+before it as a superset. The first step of a linked group can have `rounds` (how many times
+the group repeats), `timeBudget` (seconds for the group) and `timeBudgetScope`
+(`perRound` or `wholeChain`). `notes` is free text.
+
+## Format changes
+
+`format` and `minFormat` work as in exercises.json: an app skips the file when `minFormat`
+is newer than it understands. A new step type or mechanic needs an app update first (App
+Review guideline 2.5.2: the files are data only).
+

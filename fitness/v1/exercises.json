@@ -17,6 +17,30 @@
    "allows": "no weights and no cable machine; bands and other gear are fine"
   }
  ],
+ "workoutRandomizer": {
+  "focusAreas": [
+   "Chest",
+   "Legs",
+   "Legs: Strength",
+   "Shoulders",
+   "Triceps",
+   "Glutes",
+   "Core",
+   "Core: Strength",
+   "Cardio",
+   "Morning Stretches",
+   "Evening Recovery",
+   "Cool Down",
+   "Warm-Up: Hips",
+   "Warm-Up: Full Body"
+  ],
+  "difficulties": [
+   "Beginner",
+   "Medium",
+   "Hard",
+   "Expert/Advanced"
+  ]
+ },
  "muscles": [
   {
    "id": "chest",
@@ -434,7 +458,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "credit": {
     "name": "Fit&Well (Pilates scissors)",
@@ -471,7 +500,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -545,7 +582,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -646,7 +691,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -676,7 +726,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -715,7 +770,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -782,7 +842,15 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Ab Roller"
+    ]
    },
    "apps": [
     "eet",
@@ -855,7 +923,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -887,7 +960,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -920,7 +998,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -989,7 +1075,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -1027,7 +1121,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1059,7 +1158,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1092,7 +1196,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -1124,7 +1236,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1177,6 +1294,16 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Cardio"
+    ],
     "mode": "move"
    },
    "apps": [
@@ -1216,7 +1343,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "credit": {
     "name": "Sweat",
@@ -1253,6 +1385,17 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Shoulders",
+     "Chest",
+     "Triceps"
+    ],
     "mode": "move"
    },
    "apps": [
@@ -1288,7 +1431,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ]
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -1382,7 +1530,15 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -1413,7 +1569,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1446,7 +1607,15 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Triceps",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
    },
    "apps": [
     "eet",
@@ -1477,7 +1646,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1508,7 +1682,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1545,7 +1724,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1621,7 +1805,18 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
    },
    "apps": [
     "eet",
@@ -1655,7 +1850,15 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
    },
    "apps": [
     "eet",
@@ -1686,7 +1889,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -1717,7 +1927,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Glutes",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1750,7 +1965,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -1784,7 +2007,16 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
    },
    "apps": [
     "eet",
@@ -1817,7 +2049,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1850,7 +2087,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1889,7 +2131,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1920,7 +2167,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -1953,7 +2205,22 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Hips",
+     "Cool Down"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes"
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -2147,7 +2414,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -2180,6 +2454,19 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Full Body"
+    ],
+    "relatedFocusAreas": [
+     "Core",
+     "Core: Strength"
     ],
     "mode": "move"
    },
@@ -2245,7 +2532,23 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Cool Down"
+    ],
+    "relatedFocusAreas": [
+     "Core",
+     "Core: Strength",
+     "Shoulders",
+     "Glutes",
+     "Triceps"
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -2274,7 +2577,17 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Glutes"
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -2305,7 +2618,12 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Expert/Advanced"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -2336,7 +2654,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Triceps",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -2425,7 +2748,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ]
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -2506,7 +2834,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ]
    },
    "credit": {
     "name": "Skimble (from an ATHLEAN-X video)",
@@ -2540,6 +2873,12 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
     "mode": "hold"
    },
    "apps": [
@@ -2568,7 +2907,12 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Expert/Advanced"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -2598,7 +2942,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -4238,7 +4587,15 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
    },
    "apps": [
     "eet",
@@ -4264,6 +4621,15 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Evening Recovery"
     ],
     "mode": "hold"
    },
@@ -4300,7 +4666,18 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes"
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -4331,6 +4708,12 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
     ],
     "mode": "move"
    },
@@ -4363,7 +4746,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Triceps",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -4433,6 +4821,16 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Chest",
+     "Shoulders"
     ],
     "mode": "hold"
    },
@@ -4555,7 +4953,15 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
    },
    "apps": [
     "eet",
@@ -4585,7 +4991,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -4617,7 +5028,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -4680,7 +5096,22 @@
     "levels": [
      "beginner"
     ],
-    "mode": "hold"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Cool Down",
+     "Warm-Up: Hips"
+    ],
+    "relatedFocusAreas": [
+     "Glutes",
+     "Legs"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -4712,7 +5143,18 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Glutes",
+     "Legs"
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -4778,7 +5220,25 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Morning Stretches",
+     "Warm-Up: Full Body",
+     "Warm-Up: Hips"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes",
+     "Core",
+     "Cardio"
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -4811,7 +5271,15 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -4840,7 +5308,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -4871,7 +5344,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -4933,7 +5411,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5061,7 +5544,13 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -5092,7 +5581,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5153,7 +5647,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5185,7 +5684,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5219,7 +5723,19 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Glutes",
+     "Legs",
+     "Core"
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -5249,7 +5765,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Glutes",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5283,6 +5804,20 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Full Body"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes"
     ],
     "mode": "move"
    },
@@ -5318,7 +5853,22 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Hips"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Glutes",
+     "Core"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -5352,7 +5902,22 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Hips"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Glutes",
+     "Core"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -5384,6 +5949,12 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
     ],
     "mode": "move"
    },
@@ -5425,7 +5996,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -5471,7 +6049,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -5530,7 +6113,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5601,6 +6189,21 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Morning Stretches"
+    ],
+    "relatedFocusAreas": [
+     "Chest",
+     "Shoulders",
+     "Core",
+     "Core: Strength"
+    ],
     "mode": "move"
    },
    "apps": [
@@ -5636,7 +6239,18 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
    },
    "apps": [
     "eet",
@@ -5721,7 +6335,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5750,7 +6369,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5847,7 +6471,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5889,7 +6518,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5920,7 +6554,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -5979,7 +6618,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -6010,7 +6656,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -6146,7 +6797,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -6179,7 +6838,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -6211,6 +6878,17 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes"
     ],
     "mode": "move"
    },
@@ -6286,7 +6964,15 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Legs"
+    ]
    },
    "apps": [
     "eet",
@@ -6320,6 +7006,20 @@
     ],
     "levels": [
      "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Hips"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes"
     ],
     "mode": "move"
    },
@@ -6356,7 +7056,20 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes",
+     "Cardio"
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -6422,7 +7135,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -6457,7 +7177,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -6487,7 +7212,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -6521,7 +7253,22 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Cool Down",
+     "Warm-Up: Hips"
+    ],
+    "relatedFocusAreas": [
+     "Glutes",
+     "Legs"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -6563,7 +7310,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -6599,7 +7354,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ]
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -6642,7 +7402,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -6671,6 +7439,18 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Full Body"
+    ],
+    "relatedFocusAreas": [
+     "Shoulders"
     ],
     "mode": "move"
    },
@@ -6701,6 +7481,15 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Shoulders"
+    ],
     "mode": "move"
    },
    "apps": [
@@ -6730,6 +7519,12 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
     ],
     "mode": "hold"
    },
@@ -6773,7 +7568,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "credit": {
     "name": "Trainwell",
@@ -6809,7 +7612,12 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Expert/Advanced"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -6891,6 +7699,16 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Triceps",
+     "Shoulders"
     ],
     "mode": "hold"
    },
@@ -7109,7 +7927,22 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Cool Down",
+     "Evening Recovery"
+    ],
+    "relatedFocusAreas": [
+     "Glutes",
+     "Legs"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -7140,7 +7973,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7171,7 +8009,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7202,7 +8045,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7408,7 +8256,15 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Expert/Advanced"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "credit": {
     "name": "Trainwell",
@@ -7444,7 +8300,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -7559,7 +8423,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7591,7 +8460,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7623,7 +8497,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7654,7 +8533,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7717,7 +8601,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7753,7 +8642,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -7792,7 +8688,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -7827,7 +8730,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -7858,7 +8766,13 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -7894,7 +8808,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -7954,7 +8873,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8046,7 +8970,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8114,7 +9043,13 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -8145,7 +9080,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8176,7 +9116,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8207,7 +9152,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8238,7 +9188,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8269,7 +9224,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -8305,7 +9267,13 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -8341,7 +9309,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8400,7 +9373,13 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -8435,7 +9414,13 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -8526,7 +9511,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Glutes",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8558,7 +9548,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8622,6 +9617,16 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Cardio",
+     "Legs"
+    ],
     "mode": "move"
    },
    "apps": [
@@ -8654,7 +9659,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8686,7 +9696,12 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Expert/Advanced"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8719,7 +9734,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -8750,7 +9773,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8780,6 +9808,12 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
     ],
     "mode": "move"
    },
@@ -8817,6 +9851,20 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Hips"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Glutes",
+     "Legs: Strength"
+    ],
     "mode": "move"
    },
    "apps": [
@@ -8849,7 +9897,15 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -8880,7 +9936,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8911,7 +9972,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -8948,6 +10014,22 @@
     "levels": [
      "intermediate"
     ],
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Full Body",
+     "Cardio"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Core",
+     "Shoulders"
+    ],
     "mode": "move"
    },
    "apps": [
@@ -8980,7 +10062,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -9011,7 +10098,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -9043,7 +10135,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -9074,7 +10171,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -9105,7 +10207,19 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Cardio"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -9136,6 +10250,18 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Glutes",
+     "Cardio"
     ],
     "mode": "hold"
    },
@@ -9171,7 +10297,19 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Warm-Up: Hips",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Glutes",
+     "Cardio"
+    ],
+    "mode": "move",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -9204,6 +10342,17 @@
     "levels": [
      "beginner"
     ],
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Legs: Strength",
+     "Cardio"
+    ],
     "mode": "hold"
    },
    "apps": [
@@ -9235,7 +10384,17 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Morning Stretches"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -9266,7 +10425,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -9331,7 +10495,15 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -9375,7 +10547,12 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Chest",
+      "Expert/Advanced"
+     ]
+    ]
    },
    "credit": {
     "name": "Fit Life Regime",
@@ -9415,7 +10592,23 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Evening Recovery",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Cool Down"
+    ],
+    "relatedFocusAreas": [
+     "Core",
+     "Core: Strength",
+     "Glutes",
+     "Chest"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -9448,7 +10641,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Beginner"
+     ]
+    ]
    },
    "credit": {
     "name": "ATHLEAN-X",
@@ -9517,7 +10715,13 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "hold"
    },
    "apps": [
     "eet",
@@ -9548,7 +10752,14 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -9586,7 +10797,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Beginner"
+     ]
+    ]
    },
    "credit": {
     "name": "ExerciseLibrary.com",
@@ -9655,7 +10871,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -9696,7 +10917,15 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Legs",
+      "Expert/Advanced"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
    },
    "apps": [
     "eet",
@@ -9728,6 +10957,19 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Morning Stretches"
+    ],
+    "relatedFocusAreas": [
+     "Core",
+     "Core: Strength"
     ],
     "mode": "move"
    },
@@ -9962,7 +11204,12 @@
     "levels": [
      "expert"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Expert/Advanced"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -9999,7 +11246,12 @@
     "levels": [
      "intermediate"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ]
    },
    "credit": {
     "name": "Runna (pogo jumps)",
@@ -10091,7 +11343,12 @@
     "levels": [
      "advanced"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -10148,7 +11405,12 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Core",
+      "Beginner"
+     ]
+    ]
    },
    "apps": [
     "eet",
@@ -10215,7 +11477,24 @@
     "levels": [
      "beginner"
     ],
-    "mode": "move"
+    "listedUnder": [
+     [
+      "Morning Stretches",
+      "Beginner"
+     ]
+    ],
+    "extraCategories": [
+     "Warm-Up: Full Body"
+    ],
+    "relatedFocusAreas": [
+     "Legs",
+     "Glutes",
+     "Core",
+     "Shoulders",
+     "Chest"
+    ],
+    "mode": "hold",
+    "singleSided": true
    },
    "apps": [
     "eet",
@@ -10245,6 +11524,17 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Warm-Up: Full Body",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Chest",
+     "Triceps",
+     "Shoulders"
     ],
     "mode": "move"
    },
@@ -10277,6 +11567,18 @@
     ],
     "levels": [
      "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Cool Down",
+      "Beginner"
+     ]
+    ],
+    "relatedFocusAreas": [
+     "Chest",
+     "Triceps",
+     "Core",
+     "Core: Strength"
     ],
     "mode": "hold"
    },

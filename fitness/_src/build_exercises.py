@@ -205,7 +205,7 @@ class Build:
             ex["cuesSource"] = "free-exercise-db"
         return ex
 
-    def from_catalog(self, name, entry, levels, areas):
+    def from_catalog(self, name, entry, levels, areas, placements):
         where = "catalog " + name
         info = self.data["catalogMuscles"].get(name)
         if info is None:
@@ -225,15 +225,40 @@ class Build:
             "cues": list(info.get("cues", [])), "variations": [], "variationOf": None,
             "swaps": [], "tags": [], "aliases": list(info.get("aliases", [])),
             "video": entry.get("videoPath"), "source": "workoutrandomizer",
-            "workoutRandomizer": {
-                "focusAreas": areas,
-                "levels": sorted(set(levels), key=LEVEL_ORDER.index),
-                "mode": "move" if entry.get("isMovement", True) else "hold",
-            },
+            "workoutRandomizer": wr_block(entry, levels, areas, placements),
         }
         if info.get("credit"):
             ex["credit"] = dict(info["credit"])
         return ex
+
+
+# WorkoutRandomizer's warm-up, cool-down and stretch lists. Only exercises listed in one of
+# these (directly or as an extra category) are played as Move or Hold, so only they carry `mode`.
+WR_STRETCH_AREAS = {"Morning Stretches", "Evening Recovery", "Cool Down", "Warm-Up: Hips", "Warm-Up: Full Body"}
+
+
+def wr_block(entry, levels, areas, placements):
+    """WorkoutRandomizer's own catalog fields, kept exactly, so the app (or a site build step)
+    can rebuild /exercises.json from this file without losing anything."""
+    extra = list(entry.get("additionalCategories") or [])
+    related = list(entry.get("relatedFocusAreas") or [])
+    block = {
+        "focusAreas": areas,
+        "levels": sorted(set(levels), key=LEVEL_ORDER.index),
+        "listedUnder": placements,
+    }
+    if extra:
+        block["extraCategories"] = extra
+    if related:
+        block["relatedFocusAreas"] = related
+    if ({a for a, _ in placements} | set(extra)) & WR_STRETCH_AREAS:
+        block["mode"] = "move" if entry.get("isMovement") else "hold"
+    if entry.get("singleSided"):
+        block["singleSided"] = True
+    legacy_eq = [e for e in entry.get("equipment", []) if e != "None"]
+    if legacy_eq:
+        block["equipment"] = legacy_eq
+    return block
 
 
 def catalog_entries(catalog):
@@ -241,8 +266,9 @@ def catalog_entries(catalog):
     for area, by_level in catalog["exercises"].items():
         for level, items in by_level.items():
             for e in items:
-                rec = seen.setdefault(e["name"], {"entry": e, "levels": [], "areas": []})
+                rec = seen.setdefault(e["name"], {"entry": e, "levels": [], "areas": [], "placements": []})
                 rec["levels"].append(LEVELS.get(level, "intermediate"))
+                rec["placements"].append([area, level])
                 for a in [area] + e.get("relatedFocusAreas", []) + e.get("additionalCategories", []):
                     if a not in rec["areas"]:
                         rec["areas"].append(a)
@@ -265,7 +291,8 @@ def main():
     notes = read_vault(Path(os.path.expanduser(args.vault)))
     if not notes:
         sys.exit("No exercise notes found in %s" % args.vault)
-    catalog = catalog_entries(json.loads(Path(args.catalog).read_text(encoding="utf-8")))
+    raw_catalog = json.loads(Path(args.catalog).read_text(encoding="utf-8"))
+    catalog = catalog_entries(raw_catalog)
 
     by_name = {}
     for stem, (props, body, _) in notes.items():
@@ -280,7 +307,7 @@ def main():
             by_name[stem] = b.from_note(stem, {}, "")
     same = {v: k for k, v in data["sameExercise"].items()}
     for name, rec in catalog.items():
-        cat = b.from_catalog(name, rec["entry"], rec["levels"], rec["areas"])
+        cat = b.from_catalog(name, rec["entry"], rec["levels"], rec["areas"], rec["placements"])
         if name in same and same[name] in by_name:
             ex = by_name.pop(same[name])
             if ex["name"] != name:
@@ -344,7 +371,9 @@ def main():
     out = {
         "format": 1, "minFormat": 1, "revision": args.revision,
         "credits": [fedb["source"]],
-        "apps": vocab["apps"], "muscles": vocab["muscles"], "equipment": vocab["equipment"], "patterns": vocab["patterns"],
+        "apps": vocab["apps"],
+        "workoutRandomizer": {"focusAreas": raw_catalog["focusAreas"], "difficulties": raw_catalog["difficulties"]},
+        "muscles": vocab["muscles"], "equipment": vocab["equipment"], "patterns": vocab["patterns"],
         "exercises": sorted(by_name.values(), key=lambda e: e["name"].lower()),
     }
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
