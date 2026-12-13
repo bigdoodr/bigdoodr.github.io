@@ -2579,12 +2579,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Lie flat on your back with your feet flat on the ground, or resting on a bench with your knees bent at a 90 degree angle. If you are resting your feet on a bench, place them three to four inches apart and point your toes inward so they touch.",
-    "Now place your hands lightly on either side of your head keeping your elbows in. Tip: Don't lock your fingers behind your head.",
-    "While pushing the small of your back down in the floor to better isolate your abdominal muscles, begin to roll your shoulders off the floor.",
-    "Continue to push down as hard as you can with your lower back as you contract your abdominals and exhale. Your shoulders should come up off the floor only about four inches, and your lower back should remain on the floor. At the top of the movement, contract your abdominals hard and keep the contraction for a second. Tip: Focus on slow, controlled movement - don't cheat yourself by using momentum.",
-    "After the one second contraction, begin to come down slowly again to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Lie on your back with your knees bent and feet flat, or with your feet up on a bench.",
+    "Rest your hands lightly beside your head without lacing your fingers.",
+    "Press your lower back into the floor and curl your shoulders a few inches up as you breathe out.",
+    "Squeeze your abs for a second at the top, then lower slowly as you breathe in. Avoid using momentum."
    ],
    "variations": [
     "Hanging Bat Crunch",
@@ -2597,7 +2595,6 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
-   "cuesSource": "free-exercise-db",
    "apps": [
     "eet",
     "bwwr"
@@ -3696,10 +3693,9 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Pick a couple of dumbbells and stand with a straight torso and the dumbbells by your side at arms length with the palms of the hand facing you. This will be your starting position.",
-    "While maintaining the torso in a stationary position (no swinging), lift the dumbbells to your side with a slight bend on the elbow and the hands slightly tilted forward as if pouring water in a glass. Continue to go up until you arms are parallel to the floor. Exhale as you execute this movement and pause for a second at the top.",
-    "Lower the dumbbells back down slowly to the starting position as you inhale.",
-    "Repeat for the recommended amount of repetitions."
+    "Stand tall with a dumbbell at each side, palms facing in.",
+    "Without swinging, raise the dumbbells out to the sides with a slight elbow bend until your arms are level with the floor.",
+    "Pause, then lower slowly."
    ],
    "variations": [
     "Cheat Laterals",
@@ -3708,7 +3704,6 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
-   "cuesSource": "free-exercise-db",
    "apps": [
     "eet"
    ]
@@ -3954,10 +3949,10 @@
    "level": null,
    "unilateral": true,
    "cues": [
-    "Stand up straight while holding a dumbbell on each hand (palms facing the side of your legs).",
-    "Place the right foot on the elevated platform. Step on the platform by extending the hip and the knee of your right leg. Use the heel mainly to lift the rest of your body up and place the foot of the left leg on the platform as well. Breathe out as you execute the force required to come up.",
-    "Step down with the left leg by flexing the hip and knee of the right leg as you inhale. Return to the original standing position by placing the right foot of to next to the left foot on the initial position.",
-    "Repeat with the right leg for the recommended amount of repetitions and then perform with the left leg."
+    "Stand holding a dumbbell at each side, facing a bench or box.",
+    "Put your right foot on it and push through that heel to step up, bringing the left foot up too.",
+    "Step down with the left foot first, then the right.",
+    "Finish your reps on that side, then switch legs."
    ],
    "variations": [
     "Step Up / Lunge"
@@ -3974,7 +3969,6 @@
    ],
    "video": null,
    "source": "casey",
-   "cuesSource": "free-exercise-db",
    "apps": [
     "eet"
    ]
@@ -4316,10 +4310,9 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "To get into the starting position, hold your body at arm's length with your arms nearly locked above the bars.",
-    "Now, inhale and slowly lower yourself downward. Your torso should remain upright and your elbows should stay close to your body. This helps to better focus on tricep involvement. Lower yourself until there is a 90 degree angle formed between the upper arm and forearm.",
-    "Then, exhale and push your torso back up using your triceps to bring your body back to the starting position.",
-    "Repeat the movement for the prescribed amount of repetitions."
+    "Hold yourself up on the bars with your arms nearly straight.",
+    "Keeping your torso upright and elbows close, lower until your elbows bend to about 90 degrees.",
+    "Press back up with your triceps."
    ],
    "variations": [
     "Planche Modification",
@@ -4334,7 +4327,6 @@
    ],
    "video": null,
    "source": "casey",
-   "cuesSource": "free-exercise-db",
    "apps": [
     "eet"
    ]
@@ -5769,9 +5761,9 @@
    "level": "intermediate",
    "unilateral": false,
    "cues": [
-    "Stand upright with your feet together and arms at your sides. Jump your feet out to the sides while simultaneously raising your arms overhead.",
-    "Jump again to bring your feet back together and your arms back down to your sides, landing softly on the balls of your feet. Repeat at a steady, rhythmic pace.",
-    "Jumping jacks are a simple, equipment-free way to raise your heart rate. A 150 lb person will burn about 300 calories doing jumping jacks continuously for 30 minutes."
+    "Stand with your feet together and arms at your sides.",
+    "Jump your feet out wide as you raise your arms overhead.",
+    "Jump back to the start, landing softly, and keep a steady rhythm."
    ],
    "variations": [
     "Scissor Squat Jacks"
@@ -5782,7 +5774,6 @@
    ],
    "video": "/resources/jumpingjacks.mp4",
    "source": "casey+workoutrandomizer",
-   "cuesSource": "free-exercise-db",
    "workoutRandomizer": {
     "focusAreas": [
      "Cardio"

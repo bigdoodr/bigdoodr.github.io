@@ -199,7 +199,7 @@ class Build:
             self.review.append("%s: no muscles in the note; used a best guess" % where)
         if credit:
             ex["credit"] = credit
-        if not cues and stem in self.data["freeExerciseDb"]:
+        if not ex["cues"] and stem in self.data["freeExerciseDb"]:
             entry = self.fedb["exercises"][self.data["freeExerciseDb"][stem]]
             ex["cues"] = entry["instructions"]
             ex["cuesSource"] = "free-exercise-db"
