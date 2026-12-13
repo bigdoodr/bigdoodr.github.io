@@ -8887,16 +8887,29 @@
    "name": "Superhuman Push-Ups",
    "pattern": "push-horizontal",
    "primary": [
-    "chest"
-   ],
-   "secondary": [
+    "chest",
     "triceps",
     "front-delts"
+   ],
+   "secondary": [
+    "core",
+    "glutes",
+    "lower-back"
    ],
    "equipment": [],
    "level": "expert",
    "unilateral": false,
+   "cues": [
+    "Lie face down with your arms reaching well past your head, hands about shoulder width apart, toes tucked under.",
+    "Squeeze your glutes, brace your abs and grip the floor so your body is one rigid line.",
+    "Breathe out and press through your hands and feet to lift your torso and hips off the floor together.",
+    "Rise as far as good form allows; an inch or two counts. Hold briefly at the top.",
+    "Breathe in and lower slowly to the start."
+   ],
    "variationOf": null,
+   "aliases": [
+    "Superman Push-Ups"
+   ],
    "video": "/resources/SuperhumanPushups.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
@@ -8907,6 +8920,10 @@
      "expert"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "Fit Life Regime",
+    "url": "https://fitliferegime.com/superman-push-up/"
    },
    "apps": [
     "eet",
@@ -9435,18 +9452,26 @@
   {
    "id": "twisting-piston-push-ups",
    "name": "Twisting Piston Push-Ups",
-   "pattern": "push-horizontal",
+   "pattern": "core-rotation",
    "primary": [
-    "chest"
+    "obliques"
    ],
    "secondary": [
-    "triceps",
-    "obliques"
+    "core",
+    "hip-flexors"
    ],
    "equipment": [],
    "level": "expert",
    "unilateral": false,
+   "cues": [
+    "Start in a low plank on your forearms, feet shoulder width apart.",
+    "Hop your feet in and toward the left, then hop back to the plank.",
+    "Hop your feet in and toward the right, then back to the plank."
+   ],
    "variationOf": null,
+   "aliases": [
+    "Twisting Pistons"
+   ],
    "video": "/resources/twistingPistonPushUps.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
@@ -9457,6 +9482,10 @@
      "expert"
     ],
     "mode": "move"
+   },
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
    },
    "apps": [
     "eet",

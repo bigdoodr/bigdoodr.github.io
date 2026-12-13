@@ -213,14 +213,15 @@ class Build:
         if info.get("check"):
             self.review.append("%s: muscles are a best guess from the name" % where)
         eq = [e for e in entry.get("equipment", []) if e != "None"]
-        return {
-            "id": slug(name), "name": name, "aliases": [],
+        ex = {
+            "id": slug(name), "name": name,
             "pattern": info["pattern"], "primary": list(info["primary"]),
             "secondary": list(info["secondary"]),
             "equipment": self.equipment(eq, where),
             "level": min(levels, key=LEVEL_ORDER.index) if levels else None,
             "unilateral": bool(entry.get("singleSided", False)),
-            "cues": [], "variations": [], "variationOf": None, "swaps": [], "tags": [],
+            "cues": list(info.get("cues", [])), "variations": [], "variationOf": None,
+            "swaps": [], "tags": [], "aliases": list(info.get("aliases", [])),
             "video": entry.get("videoPath"), "source": "workoutrandomizer",
             "workoutRandomizer": {
                 "focusAreas": areas,
@@ -228,6 +229,9 @@ class Build:
                 "mode": "move" if entry.get("isMovement", True) else "hold",
             },
         }
+        if info.get("credit"):
+            ex["credit"] = dict(info["credit"])
+        return ex
 
 
 def catalog_entries(catalog):
