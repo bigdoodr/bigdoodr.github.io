@@ -533,13 +533,23 @@
       ]
     },
     "Crescent Tucks": {
-      "pattern": "core-flexion",
+      "pattern": "core-stability",
       "primary": [
         "core",
+        "obliques"
+      ],
+      "secondary": [
         "hip-flexors"
       ],
-      "secondary": [],
-      "check": true
+      "cues": [
+        "Sit in a V-sit, balancing on your hips with your legs and chest lifted.",
+        "Sweep your feet and legs in a wide crescent from one side to the other.",
+        "Keep your core tight and your upper body still while your legs travel the arc."
+      ],
+      "credit": {
+        "name": "Skimble (from an ATHLEAN-X video)",
+        "url": "https://www.skimble.com/exercises/111358-crescent-tucks-how-to-do-exercise"
+      }
     },
     "Cross-Body Shoulder Stretch": {
       "pattern": "stretch",
@@ -1068,13 +1078,25 @@
       "pattern": "jump",
       "primary": [
         "quads",
-        "glutes"
+        "glutes",
+        "hip-flexors"
       ],
       "secondary": [
         "core",
-        "hip-flexors"
+        "calves",
+        "hamstrings"
       ],
-      "check": true
+      "cues": [
+        "Stand tall with your feet close together.",
+        "Kneel down on the ground with your hands at your sides.",
+        "In one quick move, jump from your knees up onto your feet.",
+        "As you land, jump straight up and pull your knees to your chest.",
+        "Land softly, stand tall and repeat."
+      ],
+      "credit": {
+        "name": "Trainwell",
+        "url": "https://www.trainwell.net/exercises/ninja-tuck-jump"
+      }
     },
     "One-Legged Skier Push-Ups": {
       "pattern": "push-horizontal",
@@ -1139,12 +1161,26 @@
       "pattern": "jump",
       "primary": [
         "quads",
-        "glutes"
+        "glutes",
+        "hip-flexors"
       ],
       "secondary": [
-        "core"
+        "core",
+        "calves",
+        "hamstrings"
       ],
-      "check": true
+      "cues": [
+        "Lace your fingers behind your head and keep them there the whole time.",
+        "Stand tall with your feet close together.",
+        "Kneel down on the ground with your hands at your sides.",
+        "In one quick move, jump from your knees up onto your feet.",
+        "As you land, jump straight up and pull your knees to your chest.",
+        "Land softly, stand tall and repeat."
+      ],
+      "credit": {
+        "name": "Trainwell",
+        "url": "https://www.trainwell.net/exercises/ninja-tuck-jump"
+      }
     },
     "Prisoner Squat Jumps": {
       "pattern": "jump",
@@ -1709,26 +1745,24 @@
       ]
     },
     "Twisting Piston Push-Ups": {
-      "pattern": "core-rotation",
+      "pattern": "push-horizontal",
       "primary": [
+        "chest",
         "obliques"
       ],
       "secondary": [
+        "triceps",
+        "front-delts",
         "core",
         "hip-flexors"
       ],
-      "aliases": [
-        "Twisting Pistons"
-      ],
       "cues": [
-        "Start in a low plank on your forearms, feet shoulder width apart.",
+        "Start in a high plank, hands under your shoulders and feet about shoulder width apart.",
+        "Do a push-up.",
         "Hop your feet in and toward the left, then hop back to the plank.",
-        "Hop your feet in and toward the right, then back to the plank."
-      ],
-      "credit": {
-        "name": "ATHLEAN-X",
-        "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
-      }
+        "Do another push-up, then hop your feet in and toward the right and back.",
+        "Keep alternating sides between push-ups."
+      ]
     },
     "Twisting Pogos": {
       "pattern": "jump",
@@ -1827,7 +1861,8 @@
     "Spider-Man Push-Ups": "Push-Ups",
     "Bicycle Crunches: Low, Core Focus": "Bicycle Crunches",
     "Triple Bicycle Crunches": "Bicycle Crunches",
-    "Single Leg Hip Bucks": "Hip Bucks"
+    "Single Leg Hip Bucks": "Hip Bucks",
+    "Prisoner Ninja Tuck Jumps": "Ninja Tuck Jumps"
   },
   "swaps": [
     [
