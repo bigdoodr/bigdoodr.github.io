@@ -1898,28 +1898,7 @@
     "Box Jumps": "Box Jump (Multiple Response)",
     "DB Step Ups": "Dumbbell Step Ups"
   },
-  "vaultMuscles": {
-    "Ice Skaters": {
-      "primary": [
-        "glutes",
-        "quads"
-      ],
-      "secondary": [
-        "adductors",
-        "calves"
-      ]
-    },
-    "Shuffle Shuffle Pickups": {
-      "primary": [
-        "quads",
-        "glutes"
-      ],
-      "secondary": [
-        "calves",
-        "adductors"
-      ]
-    }
-  },
+  "vaultMuscles": {},
   "exclude": {
     "Running": "tracked in the Fitness app instead (Casey, Dec 13)",
     "Jump Rope - Double Unders": "left out for now (Casey, Dec 13)",
@@ -2037,7 +2016,56 @@
       "secondary": [
         "rear-delts",
         "biceps"
+      ],
+      "cues": [
+        "Set up in a push-up position with your hands on the handles of two dumbbells. A wider foot stance makes it easier.",
+        "Brace your core and keep your hips level, then row the right dumbbell up to your waist and lower it.",
+        "Row the left dumbbell the same way; one row on each side is one rep."
+      ],
+      "credit": {
+        "name": "Men's Health",
+        "url": "https://www.menshealth.com/uk/how-tos/a735469/renegade-row/"
+      }
+    },
+    "Ice Skaters": {
+      "replace": [
+        "primary",
+        "secondary"
+      ],
+      "primary": [
+        "quads",
+        "glutes",
+        "hamstrings",
+        "calves"
+      ],
+      "secondary": [
+        "core",
+        "lower-back"
+      ]
+    },
+    "Shuffle Shuffle Pickups": {
+      "name": "Lateral Shuffles",
+      "aliases": [
+        "Lateral Shuffle Floor Tap"
+      ],
+      "replace": [
+        "primary",
+        "secondary"
+      ],
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves",
+        "lower-back"
+      ],
+      "variations": [
+        "No floor touch",
+        "Touch your shin instead of the floor"
       ]
     }
-  }
+  },
+  "noBandAlternative": []
 }

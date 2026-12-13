@@ -60,6 +60,9 @@ def check(doc):
         for q in ex.get("equipment", []):
             if q not in equipment:
                 errors.append("%s: equipment '%s' isn't defined" % (where, q))
+        for alt in ex.get("alternatives", []):
+            if not isinstance(alt, list) or any(q not in equipment for q in alt):
+                errors.append("%s: alternatives must be lists of defined equipment" % where)
         apps = ex.get("apps")
         if not apps or any(a not in app_ids for a in apps):
             errors.append("%s: apps must list known app ids" % where)

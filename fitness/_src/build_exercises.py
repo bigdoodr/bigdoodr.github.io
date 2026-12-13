@@ -179,13 +179,16 @@ class Build:
             "swaps": [], "tags": sorted(set(tags)), "video": None, "source": "casey",
         }
         override = self.data.get("noteOverrides", {}).get(stem, {})
-        for k in ("primary", "secondary", "equipment", "cues"):
+        for k in ("primary", "secondary", "equipment", "cues", "variations"):
             if override.get(k) and (not ex[k] or k in override.get("replace", [])):
                 ex[k] = list(override[k])
         if "primary" in override.get("replace", []):
             self.review = [r for r in self.review if not (r.startswith(where + ":") and "too broad" in r)]
         if override.get("aliases"):
             ex["aliases"] = list(override["aliases"])
+        if override.get("name"):
+            ex["aliases"].insert(0, ex["name"])
+            ex["name"], ex["id"] = override["name"], slug(override["name"])
         if override.get("credit") and (not credit or "cues" in override.get("replace", [])):
             credit = dict(override["credit"])
         fallback = self.data.get("vaultMuscles", {}).get(stem)
@@ -297,12 +300,19 @@ def main():
             b.review.append("swap %s -> %s skipped: one of them isn't in the file" % (frm, to))
 
     kinds = {e["id"]: e["kind"] for e in vocab["equipment"]}
+    no_band = set(data.get("noBandAlternative", []))
     for ex in by_name.values():
+        cable = "cable-machine" in ex["equipment"] or re.search(r"\bcable\b", ex["name"], re.I)
+        if cable:
+            # A cable exercise needs the machine; a band (anchored as needed) can stand in.
+            if "cable-machine" not in ex["equipment"]:
+                b.cable_by_name.append(ex["name"])
+            ex["equipment"] = ["cable-machine"] + [e for e in ex["equipment"]
+                                                   if e not in ("cable-machine", "resistance-band", "squat-rack")]
+            if ex["name"] not in no_band:
+                ex["alternatives"] = [[e if e != "cable-machine" else "resistance-band" for e in ex["equipment"]]]
         heavy = [e for e in ex["equipment"] if kinds.get(e) in ("weight", "cable")]
-        cable_name = re.search(r"\bcable\b", ex["name"], re.I) and "cable-machine" not in ex["equipment"]
-        ex["apps"] = ["eet"] if heavy or cable_name else ["eet", "bwwr"]
-        if cable_name:
-            b.cable_by_name.append(ex["name"])
+        ex["apps"] = ["eet"] if heavy else ["eet", "bwwr"]
         if not ex["pattern"]:
             b.review.append("%s: no movement pattern" % ex["name"])
         if not ex["primary"] and ex["pattern"] != "breathing":
@@ -328,7 +338,7 @@ def main():
         sum(1 for e in out["exercises"] if e["source"] == "workoutrandomizer")))
     for title, rows in (("Problems", b.problems), ("To review", b.review),
                         ("Left out on purpose", b.excluded),
-                        ("ExpandableExerciseTimer only because the name says cable", b.cable_by_name),
+                        ("Set to cable machine because the name says cable", b.cable_by_name),
                         ("Cue lines left out as personal (not written to the file)", b.dropped)):
         if rows:
             print("\n%s (%d):" % (title, len(rows)))

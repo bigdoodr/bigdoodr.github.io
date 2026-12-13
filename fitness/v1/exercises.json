@@ -374,7 +374,7 @@
     "obliques"
    ],
    "equipment": [
-    "resistance-band"
+    "cable-machine"
    ],
    "level": null,
    "unilateral": true,
@@ -392,6 +392,11 @@
     "name": "Fit Life Regime",
     "url": "https://fitliferegime.com/one-arm-cable-row/"
    },
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet"
    ]
@@ -1897,8 +1902,7 @@
     "front-delts"
    ],
    "equipment": [
-    "resistance-band",
-    "squat-rack"
+    "cable-machine"
    ],
    "level": null,
    "unilateral": false,
@@ -1910,6 +1914,11 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet"
    ]
@@ -1923,8 +1932,7 @@
    ],
    "secondary": [],
    "equipment": [
-    "cable-machine",
-    "resistance-band"
+    "cable-machine"
    ],
    "level": null,
    "unilateral": false,
@@ -1939,6 +1947,11 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet"
    ]
@@ -1956,8 +1969,7 @@
     "traps"
    ],
    "equipment": [
-    "squat-rack",
-    "resistance-band"
+    "cable-machine"
    ],
    "level": null,
    "unilateral": false,
@@ -1973,6 +1985,11 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet"
    ]
@@ -3420,9 +3437,18 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Set up in a push-up position with your hands on the handles of two dumbbells. A wider foot stance makes it easier.",
+    "Brace your core and keep your hips level, then row the right dumbbell up to your waist and lower it.",
+    "Row the left dumbbell the same way; one row on each side is one rep."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "Men's Health",
+    "url": "https://www.menshealth.com/uk/how-tos/a735469/renegade-row/"
+   },
    "apps": [
     "eet"
    ]
@@ -5230,12 +5256,14 @@
    "name": "Ice Skaters",
    "pattern": "jump",
    "primary": [
+    "quads",
     "glutes",
-    "quads"
+    "hamstrings",
+    "calves"
    ],
    "secondary": [
-    "adductors",
-    "calves"
+    "core",
+    "lower-back"
    ],
    "equipment": [],
    "level": null,
@@ -5900,6 +5928,47 @@
    ]
   },
   {
+   "id": "lateral-shuffles",
+   "name": "Lateral Shuffles",
+   "aliases": [
+    "Shuffle Shuffle Pickups",
+    "Lateral Shuffle Floor Tap"
+   ],
+   "pattern": "cardio",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "calves",
+    "lower-back"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Stand in an athletic position (with your knees slightly bent, hips dropped back and head/shoulders up).",
+    "Shuffle your feet together twice to propel yourself laterally to one side.",
+    "Once you have completed your second shuffle step, plant your feet about shoulder width apart, drop your hips into a squat and touch the ground (without allowing your head or your back to lean forward).",
+    "Once you have touched the ground from this low squat position power out of the squat and immediately shuffle back two steps in the direction that you originally came from."
+   ],
+   "variations": [
+    "No floor touch",
+    "Touch your shin instead of the floor"
+   ],
+   "variationOf": null,
+   "tags": [
+    "Conditioning"
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "lateral-shuffles-to-squats",
    "name": "Lateral Shuffles to Squats",
    "pattern": "cardio",
@@ -6479,8 +6548,7 @@
    ],
    "secondary": [],
    "equipment": [
-    "cable-machine",
-    "resistance-band"
+    "cable-machine"
    ],
    "level": null,
    "unilateral": false,
@@ -6497,6 +6565,11 @@
    ],
    "video": null,
    "source": "casey",
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet"
    ]
@@ -7571,6 +7644,11 @@
     "name": "Sweat",
     "url": "https://sweat.com/exercises/seated-cable-row"
    },
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet"
    ]
@@ -7724,38 +7802,6 @@
     ],
     "mode": "move"
    },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "shuffle-shuffle-pickups",
-   "name": "Shuffle Shuffle Pickups",
-   "pattern": "cardio",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "calves",
-    "adductors"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Stand in an athletic position (with your knees slightly bent, hips dropped back and head/shoulders up).",
-    "Shuffle your feet together twice to propel yourself laterally to one side.",
-    "Once you have completed your second shuffle step, plant your feet about shoulder width apart, drop your hips into a squat and touch the ground (without allowing your head or your back to lean forward).",
-    "Once you have touched the ground from this low squat position power out of the squat and immediately shuffle back two steps in the direction that you originally came from."
-   ],
-   "variationOf": null,
-   "tags": [
-    "Conditioning"
-   ],
-   "video": null,
-   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -7978,8 +8024,7 @@
    ],
    "secondary": [],
    "equipment": [
-    "resistance-band",
-    "squat-rack"
+    "cable-machine"
    ],
    "level": null,
    "unilateral": true,
@@ -7992,6 +8037,11 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet"
    ]

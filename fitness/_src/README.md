@@ -42,12 +42,19 @@ weight or a cable machine, or whose name says cable, gets `"apps": ["eet"]`
 WorkoutRandomizer never offers weights or cables. Resistance bands are `gear`, so band
 exercises can appear in BWWR once it has a band filter.
 
+A cable exercise (cable machine in its equipment, or a name that says cable) lists
+`"equipment": ["cable-machine"]` and `"alternatives": [["resistance-band"]]`: a band can
+stand in when there's no machine. An app treats an exercise as doable when its
+`equipment` or any one `alternatives` set is available. Add an exercise's name to
+`noBandAlternative` in data.json if a band won't work for it. Cable exercises stay
+ExpandableExerciseTimer only.
+
 ## Format
 
 Top level: `format`, `minFormat`, `revision`, `credits`, `apps`, `muscles`, `equipment`,
 `patterns`, `exercises`. An app reads the file only when `minFormat` is at or below the
 format it knows. Each exercise has `id`, `name`, `pattern`, `primary`, `secondary`,
 `equipment` (empty means none), `level`, `unilateral`, `variationOf`, `video`,
-`source` and `apps`. It may also have `aliases`, `cues`, `cuesSource`, `credit`, `variations`
+`source` and `apps`. It may also have `alternatives`, `aliases`, `cues`, `cuesSource`, `credit`, `variations`
 (names only), `swaps` (`to` and `when`), `tags` and `workoutRandomizer` (focus areas,
 levels and move or hold).
