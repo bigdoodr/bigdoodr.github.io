@@ -1,0 +1,2913 @@
+{
+  "_about": "Hand-kept data for build_exercises.py. catalogMuscles covers WorkoutRandomizer's catalog; entries with check=true are best guesses from the name.",
+  "vaultPatterns": {
+    "DB 30° Incline Bench Press": "push-horizontal",
+    "DB Flat Bench Press": "push-horizontal",
+    "DB Elbows Tucked Bench Press": "push-horizontal",
+    "Pushups": "push-horizontal",
+    "Taps": "push-horizontal",
+    "Dips": "push-vertical",
+    "DB Push Press": "push-vertical",
+    "DB Overhead Press": "push-vertical",
+    "DB Floor Flys": "fly",
+    "DB 30° Incline Bench Fly": "fly",
+    "Cable Crossover": "fly",
+    "DB T's": "shoulder-raise",
+    "DB Side Laterals": "shoulder-raise",
+    "DB Raises": "shoulder-raise",
+    "DB High Pull": "shoulder-raise",
+    "W Raises": "shoulder-raise",
+    "Plate 8's": "shoulder-raise",
+    "Rotator Cuff External Rotations": "shoulder-rotation",
+    "Cable Face Pulls": "pull-horizontal",
+    "Abduction Rows": "pull-horizontal",
+    "DB Seal Row": "pull-horizontal",
+    "DB Single Arm Row": "pull-horizontal",
+    "DB Dead Rows": "pull-horizontal",
+    "DB Gorilla Rows": "pull-horizontal",
+    "TRX Reach Row to Perfect Row": "pull-horizontal",
+    "Inverted Chin Curls": "pull-horizontal",
+    "Pulldowns": "pull-vertical",
+    "Pullups": "pull-vertical",
+    "Straight Arm Pushdowns": "pull-vertical",
+    "DB Pullovers": "pull-vertical",
+    "DB Curls": "curl",
+    "DB Hammer Curls": "curl",
+    "DB Waiter Curls": "curl",
+    "DB 60° Incline Curls": "curl",
+    "DB Alt. Step Back Curls": "curl",
+    "BW Triceps Extensions": "elbow-extension",
+    "Triceps Pushdowns": "elbow-extension",
+    "DB Lying Triceps Extensions": "elbow-extension",
+    "DB Inverted Tricep Kickbacks": "elbow-extension",
+    "DB Banded Skullcrusher Combo": "elbow-extension",
+    "Woodchopper Extensions": "elbow-extension",
+    "Alt. Rev. DB Lunges": "lunge",
+    "3-Way Lunge": "lunge",
+    "DB Overhead Lunges": "lunge",
+    "DB Step Ups": "lunge",
+    "DB Bulgarian Split Squats": "lunge",
+    "DB Split Hang Clean > Split Squats": "lunge",
+    "DB Squats": "squat",
+    "DB Goblet Squats": "squat",
+    "DB Crush Grip Squats": "squat",
+    "DB Deadlifts": "hinge",
+    "DB Romanian Deadlift": "hinge",
+    "DB Swings": "hinge",
+    "DB Hip Thrusts": "bridge",
+    "Physioball Glute and Ham Raises": "leg-curl",
+    "Physioball Around the Worlds": "leg-curl",
+    "DB Calf Raises - Toes Out": "calf",
+    "DB Seated Calf Raises": "calf",
+    "Box Jumps": "jump",
+    "Ice Skaters": "jump",
+    "Jumping Jacks": "cardio",
+    "Shuffle Shuffle Pickups": "cardio",
+    "Jump Rope - Squats": "cardio",
+    "Mountain Climbers": "cardio",
+    "Angels and Devils": "back-extension",
+    "Dragon Flag": "core-flexion",
+    "Cable Crunch": "core-flexion",
+    "Dumbbell Situp to Overhead Reach": "core-flexion",
+    "Hanging Leg Raises": "core-flexion",
+    "Hanging Scissors": "core-flexion",
+    "Physioball Ball Passes": "core-flexion",
+    "Crunches": "core-flexion",
+    "Dragon Thrusts": "core-flexion",
+    "Figure 8's": "core-flexion",
+    "V Sit Rope Climbs": "core-flexion",
+    "Jackknives": "core-flexion",
+    "Upper Crunch": "core-flexion",
+    "Ball Slam": "core-flexion",
+    "L-Sit": "core-stability",
+    "Plank Pull": "core-stability",
+    "Ab Wheel Rollout": "core-stability",
+    "Bird Dog": "core-stability",
+    "Hollow Hold": "core-stability",
+    "Planks": "core-stability",
+    "Sidewalk Planks": "core-stability",
+    "Plank Jax": "core-stability",
+    "Floor to Wall Plank Hops": "core-stability",
+    "Physioball Ab Alphabet": "core-stability",
+    "3-Step Core Getup": "core-stability",
+    "Russian Twist": "core-rotation",
+    "Kick Through": "core-rotation",
+    "Pallof Press": "core-rotation",
+    "Swipers": "core-rotation",
+    "Hanging Clocks": "core-rotation",
+    "Copenhagen Plank": "core-lateral",
+    "Half-Kneeling Kettlebell Windmill": "core-lateral",
+    "Side Plank": "core-lateral",
+    "Overhead Tricep Extensions": "elbow-extension",
+    "Plate Squeezes": "push-horizontal",
+    "Tubing Rotational Chest Press": "push-horizontal",
+    "Tubing Sunrise-Sunset": "fly",
+    "Tubing Woodchopper Pushdowns": "core-rotation",
+    "Dead Arm Hang": "grip",
+    "Jump Rope - Double Unders": "cardio",
+    "Jump Rope - High Knees": "cardio",
+    "Jump Rope - Two Foot Hops": "cardio",
+    "Jump Squats": "jump",
+    "Running": "cardio",
+    "Bear Crawl": "core-stability",
+    "Corkscrews": "core-rotation",
+    "DB Suitcase Carry": "carry",
+    "Physioball Hamstring Circle Curls": "leg-curl",
+    "Plank Walkouts": "core-stability",
+    "Starfish Crunches": "core-flexion",
+    "3-D Curls": "curl",
+    "DB 45° Incline Drag Curls": "curl",
+    "DB Fielder Curls": "curl",
+    "DB No Mo Curls": "curl",
+    "DB Spider Curls": "curl",
+    "Tubing Bicep Curls": "curl",
+    "Slick Floor Bridge Hamstring Curls": "leg-curl",
+    "Single Leg Cable RDLs": "hinge",
+    "DB Sprinter Lunges": "lunge",
+    "1 Arm High Cable Row": "pull-horizontal",
+    "DB Renegade Row": "pull-horizontal",
+    "Landmine Row": "pull-horizontal",
+    "Lip Busters": "curl",
+    "Seated Cable Rows": "pull-horizontal",
+    "Cavaliere Crossover": "fly",
+    "DB Single Arm OHP": "push-vertical",
+    "DB Wide Arc Shoulder Press": "push-vertical",
+    "Landmine Shoulder Press": "push-vertical",
+    "Reverse Iron Cross": "back-extension",
+    "Tubing External Rotation": "shoulder-rotation",
+    "Bodyweight Squats": "squat",
+    "DB Spanish Goblet Squats": "squat",
+    "DB Incline Triceps X-Tensions": "elbow-extension",
+    "Tubing Tricep Kickbacks": "elbow-extension",
+    "Tubing Tricep Push Aways": "elbow-extension",
+    "Cable Pull Through": "hinge",
+    "High Hip Bucks": "bridge"
+  },
+  "catalogMuscles": {
+    "180° Squat Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "core"
+      ]
+    },
+    "3-Point Alternating Hops": {
+      "pattern": "cardio",
+      "primary": [
+        "core",
+        "quads",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "front-delts",
+        "glutes",
+        "calves"
+      ],
+      "cues": [
+        "Start in a three-point stance: one hand on the ground, feet back behind you, like a football lineman.",
+        "Jump your feet in toward your hands.",
+        "Jump your feet back out and switch which hand touches the ground.",
+        "Keep alternating hands with each jump back."
+      ]
+    },
+    "3-Way Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "hamstrings"
+      ]
+    },
+    "90/90 Crunches": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Ab-Roller": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Air Jacks": {
+      "pattern": "jump",
+      "primary": [
+        "calves",
+        "quads"
+      ],
+      "secondary": [
+        "glutes",
+        "shoulders"
+      ]
+    },
+    "Alpine Climbers": {
+      "pattern": "cardio",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "front-delts",
+        "quads"
+      ]
+    },
+    "Alternating Lunge Slams to Center Pop": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes",
+        "obliques",
+        "core"
+      ],
+      "secondary": [
+        "lats",
+        "front-delts",
+        "calves"
+      ],
+      "cues": [
+        "Jump and swing your arms overhead, turning your body toward one side in the air.",
+        "Slam your arms down as you land in a lunge facing that side.",
+        "Return to the center and do a small pop jump.",
+        "Repeat toward the other side."
+      ]
+    },
+    "Alternating Rainbow Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes",
+        "obliques"
+      ],
+      "secondary": [
+        "core",
+        "front-delts"
+      ],
+      "cues": [
+        "Like Alternating Lunge Slams, turning into a lunge on one side, then the other.",
+        "Sweep your arms in an arc overhead with less force than a slam.",
+        "Go straight from one side to the other with no pop jump in the center."
+      ]
+    },
+    "Alternating Reverse Lunge to Chest Opener": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "chest"
+      ]
+    },
+    "Alternating Reverse Lunge to High Knee Pop": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hip-flexors"
+      ]
+    },
+    "Alternating Split Squats": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "adductors"
+      ]
+    },
+    "Ankle Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "Ankle Tap Runs": {
+      "pattern": "cardio",
+      "primary": [
+        "calves",
+        "obliques"
+      ],
+      "secondary": [
+        "glutes",
+        "core",
+        "hip-flexors"
+      ],
+      "cues": [
+        "Stand with your feet a little wider than shoulder width.",
+        "Shift onto your right foot, lift and turn out your left knee, and reach your right hand across to tap your left ankle.",
+        "Put that foot down, shift to it and tap the other side.",
+        "Once comfortable, speed up into a hop from foot to foot."
+      ],
+      "credit": {
+        "name": "Sweat",
+        "url": "https://sweat.com/exercises/ankle-taps"
+      }
+    },
+    "Arm Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "rotator-cuff"
+      ]
+    },
+    "Bear Crawls": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "front-delts"
+      ],
+      "secondary": [
+        "quads",
+        "triceps"
+      ]
+    },
+    "Bear Taps": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "front-delts"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Bench Dips": {
+      "pattern": "elbow-extension",
+      "primary": [
+        "triceps"
+      ],
+      "secondary": [
+        "front-delts",
+        "chest"
+      ]
+    },
+    "Bicycle Crunches": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Bicycle Crunches: Low, Core Focus": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Bird Dogs": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "lower-back"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Box Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hamstrings"
+      ]
+    },
+    "Box Step-Ups": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "Bridge and Reach Over": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "obliques",
+        "hamstrings"
+      ]
+    },
+    "Bridges": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower-back"
+      ]
+    },
+    "Broad Jump to High Knees Back": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hamstrings"
+      ]
+    },
+    "Bulgarian Split Squats": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "hamstrings"
+      ]
+    },
+    "Burpees - Level 1": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts",
+        "triceps",
+        "core"
+      ]
+    },
+    "Burpees - Level 2": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts",
+        "triceps",
+        "core"
+      ]
+    },
+    "Butt Kick Jump and Push Out": {
+      "pattern": "jump",
+      "primary": [
+        "hamstrings",
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "calves",
+        "front-delts",
+        "core"
+      ],
+      "cues": [
+        "Jump up and kick both heels toward your glutes at the same time.",
+        "Land softly into a squat and push your arms straight out in front of you.",
+        "Stand and repeat."
+      ]
+    },
+    "Butt Kickers": {
+      "pattern": "cardio",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "calves",
+        "quads"
+      ]
+    },
+    "Butterfly Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "adductors"
+      ],
+      "secondary": []
+    },
+    "Calf & Hamstring Wall Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "calves",
+        "hamstrings"
+      ],
+      "secondary": []
+    },
+    "Cat-Cow Stretch": {
+      "pattern": "mobility",
+      "primary": [
+        "lower-back"
+      ],
+      "secondary": [
+        "mid-back",
+        "core"
+      ]
+    },
+    "Child's Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "lower-back",
+        "lats"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Clamshells": {
+      "pattern": "hip-abduction",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": []
+    },
+    "Clapping Plyo Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ]
+    },
+    "Close-Grip Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "triceps",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ]
+    },
+    "Crescent Tucks": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ],
+      "cues": [
+        "Sit in a V-sit, balancing on your hips with your legs and chest lifted.",
+        "Sweep your feet and legs in a wide crescent from one side to the other.",
+        "Keep your core tight and your upper body still while your legs travel the arc."
+      ],
+      "credit": {
+        "name": "Skimble (from an ATHLEAN-X video)",
+        "url": "https://www.skimble.com/exercises/111358-crescent-tucks-how-to-do-exercise"
+      }
+    },
+    "Cross-Body Shoulder Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "rear-delts"
+      ],
+      "secondary": [
+        "mid-back"
+      ]
+    },
+    "Crunch and Reach Legs High": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": []
+    },
+    "Crunch and Reach Table Top": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Decline Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest",
+        "front-delts"
+      ],
+      "secondary": [
+        "triceps"
+      ]
+    },
+    "Deep Belly Breathing": {
+      "pattern": "breathing",
+      "primary": [],
+      "secondary": []
+    },
+    "Deep Squat Hold": {
+      "pattern": "mobility",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves"
+      ]
+    },
+    "Diagonal Hip Hinge to Tip Toe Reach": {
+      "pattern": "hinge",
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "lower-back"
+      ]
+    },
+    "Diamond Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "triceps",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ]
+    },
+    "Doorway Chest Opener": {
+      "pattern": "stretch",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ]
+    },
+    "Elevated Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ]
+    },
+    "Fast Feet": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Fast Feet Punches": {
+      "pattern": "cardio",
+      "primary": [
+        "calves",
+        "shoulders"
+      ],
+      "secondary": [
+        "quads",
+        "core"
+      ]
+    },
+    "Figure-4 Hip Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": []
+    },
+    "Fire Hydrants": {
+      "pattern": "hip-abduction",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "Forward Fold": {
+      "pattern": "stretch",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower-back",
+        "calves"
+      ]
+    },
+    "Frog Hops": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves"
+      ]
+    },
+    "Frog V-Ups": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": []
+    },
+    "Good Mornings": {
+      "pattern": "hinge",
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "lower-back"
+      ]
+    },
+    "Hand Release Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts",
+        "mid-back"
+      ]
+    },
+    "Happy Baby": {
+      "pattern": "stretch",
+      "primary": [
+        "adductors",
+        "lower-back"
+      ],
+      "secondary": [
+        "hamstrings",
+        "glutes"
+      ]
+    },
+    "High Alternating Reverse Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "High Knee Skier Hops": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "calves"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "glutes"
+      ]
+    },
+    "High Knees": {
+      "pattern": "cardio",
+      "primary": [
+        "hip-flexors",
+        "quads"
+      ],
+      "secondary": [
+        "calves",
+        "core"
+      ]
+    },
+    "Hip 90/90 Rotations": {
+      "pattern": "mobility",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "adductors"
+      ]
+    },
+    "Hip Bucks": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Hip Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "glutes",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "adductors"
+      ]
+    },
+    "Hip Flexor Lunge Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Hip Flexor Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Hip Hinge and Torso Bend": {
+      "pattern": "stretch",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [],
+      "cues": [
+        "Stand tall with your feet about hip width apart.",
+        "Push your hips straight back and bend your torso down at the waist, keeping your lower back flat instead of rounding to reach your toes.",
+        "Stop when you feel a strong stretch in your hamstrings, then stand back up."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://www.youtube.com/watch?v=2X7LDuBcPMw"
+      }
+    },
+    "Hollow Rocks": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Inchworm Walk-Outs": {
+      "pattern": "mobility",
+      "primary": [
+        "hamstrings",
+        "core"
+      ],
+      "secondary": [
+        "front-delts",
+        "chest"
+      ]
+    },
+    "Incline Push-Up to Mountain Climber": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest",
+        "core"
+      ],
+      "secondary": [
+        "triceps",
+        "hip-flexors"
+      ]
+    },
+    "Jackknives - Level 1": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": []
+    },
+    "Jackknives - Level 2": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": []
+    },
+    "Jump/Air Rope": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "quads",
+        "shoulders"
+      ]
+    },
+    "Jumping Jacks": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "glutes",
+        "shoulders"
+      ]
+    },
+    "Jumping Jacks to Alternating Lunge Slams": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "Kneeling Lunge and Torso Twist": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "obliques"
+      ],
+      "secondary": [
+        "mid-back"
+      ]
+    },
+    "Kneeling Spider-Man Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "obliques"
+      ]
+    },
+    "Lateral Leap to Hip Switch": {
+      "pattern": "jump",
+      "primary": [
+        "glutes",
+        "quads",
+        "obliques"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves",
+        "core"
+      ],
+      "cues": [
+        "Leap sideways and land softly with knees and hips bent.",
+        "As you land, twist your hips toward the side you leapt to.",
+        "Leap back the other way and twist to that side."
+      ]
+    },
+    "Lateral Leaps and Tuck Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "calves",
+        "core"
+      ]
+    },
+    "Lateral Lunge Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "adductors"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Lateral Shuffles to Squats": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves"
+      ]
+    },
+    "Lateral Squats": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes",
+        "adductors"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Leg Swings": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Low Alternating Reverse Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Lying Quad Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Modified Pigeon Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Mountain Climbers": {
+      "pattern": "cardio",
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "front-delts",
+        "quads"
+      ]
+    },
+    "Mountain Hip Dips": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "front-delts"
+      ],
+      "cues": [
+        "Start in a plank on your elbows.",
+        "Rock your hips down toward the floor on the right, then on the left, under control.",
+        "Press down through your elbows the whole time to keep your shoulders working."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Mountain Mules": {
+      "pattern": "cardio",
+      "primary": [
+        "core",
+        "hip-flexors",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "front-delts",
+        "quads"
+      ],
+      "cues": [
+        "Do three mountain climbers, then one mule kick.",
+        "Repeat the sequence for the set time."
+      ]
+    },
+    "Neck Rolls": {
+      "pattern": "mobility",
+      "primary": [
+        "neck"
+      ],
+      "secondary": []
+    },
+    "Neck Rotations": {
+      "pattern": "mobility",
+      "primary": [
+        "neck"
+      ],
+      "secondary": []
+    },
+    "Neck Side Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "neck"
+      ],
+      "secondary": [
+        "traps"
+      ]
+    },
+    "Ninja Tuck Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "core",
+        "calves",
+        "hamstrings"
+      ],
+      "cues": [
+        "Stand tall with your feet close together.",
+        "Kneel down on the ground with your hands at your sides.",
+        "In one quick move, jump from your knees up onto your feet.",
+        "As you land, jump straight up and pull your knees to your chest.",
+        "Land softly, stand tall and repeat."
+      ],
+      "credit": {
+        "name": "Trainwell",
+        "url": "https://www.trainwell.net/exercises/ninja-tuck-jump"
+      }
+    },
+    "One-Legged Skier Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts",
+        "core"
+      ]
+    },
+    "Overhead Tricep Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "triceps"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Pigeon Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Pike Push-Ups": {
+      "pattern": "push-vertical",
+      "primary": [
+        "front-delts"
+      ],
+      "secondary": [
+        "triceps",
+        "traps"
+      ]
+    },
+    "Plank Elbow Ups": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ]
+    },
+    "Plank Elbow to Knee Taps": {
+      "pattern": "core-stability",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Prisoner Ninja Tuck Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "core",
+        "calves",
+        "hamstrings"
+      ],
+      "cues": [
+        "Lace your fingers behind your head and keep them there the whole time.",
+        "Stand tall with your feet close together.",
+        "Kneel down on the ground with your hands at your sides.",
+        "In one quick move, jump from your knees up onto your feet.",
+        "As you land, jump straight up and pull your knees to your chest.",
+        "Land softly, stand tall and repeat."
+      ],
+      "credit": {
+        "name": "Trainwell",
+        "url": "https://www.trainwell.net/exercises/ninja-tuck-jump"
+      }
+    },
+    "Prisoner Squat Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "Punching Skaters: 4 Corners": {
+      "pattern": "cardio",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "Punching Skaters: Punch Across": {
+      "pattern": "cardio",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "Punching Skaters: Punch Up, Punch Down": {
+      "pattern": "cardio",
+      "primary": [
+        "glutes",
+        "quads"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ]
+    },
+    "Push-Up to Row to Side Bend": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "obliques"
+      ]
+    },
+    "Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts",
+        "core"
+      ]
+    },
+    "QL Pull Through": {
+      "pattern": "mobility",
+      "primary": [
+        "mid-back",
+        "rear-delts"
+      ],
+      "secondary": [
+        "side-delts"
+      ],
+      "cues": [
+        "Cross one leg over the other with the heel at mid-thigh, then lower onto your forearm.",
+        "Turn your free hand over and slide the back of it along the floor, through and under your body.",
+        "Let your upper back rotate as you reach through, then return and repeat."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://www.youtube.com/watch?v=eU2y-i7mt5Q"
+      }
+    },
+    "Rainbow Wipers": {
+      "pattern": "core-rotation",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core",
+        "hip-flexors"
+      ]
+    },
+    "Raised Forearms Child's Pose": {
+      "pattern": "stretch",
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "triceps",
+        "lower-back"
+      ]
+    },
+    "Reverse Corkscrews": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ],
+      "cues": [
+        "Do a reverse crunch, curling your hips up off the floor.",
+        "Twist slightly toward one side as your hips come up.",
+        "Lower under control and twist toward the other side on the next rep."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/the-perfect-home-workout-one-month-plan"
+      }
+    },
+    "Reverse Lunge to High Knee": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "calves"
+      ]
+    },
+    "Russian V-Twists": {
+      "pattern": "core-rotation",
+      "primary": [
+        "obliques",
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Seated Forward Fold": {
+      "pattern": "stretch",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower-back"
+      ]
+    },
+    "Shadow Boxing": {
+      "pattern": "cardio",
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "core",
+        "calves"
+      ]
+    },
+    "Shadow Boxing: Jab, Cross, Elbows": {
+      "pattern": "cardio",
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "core",
+        "calves"
+      ]
+    },
+    "Shoulder Tap Pike Push-Ups": {
+      "pattern": "push-vertical",
+      "primary": [
+        "front-delts"
+      ],
+      "secondary": [
+        "triceps",
+        "core"
+      ]
+    },
+    "Shoulder Taps": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "front-delts",
+        "obliques"
+      ]
+    },
+    "Side Bridge & Reach": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core",
+        "glutes"
+      ]
+    },
+    "Side Cycles": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques",
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ],
+      "cues": [
+        "Lie on your side and pedal your legs as if riding a bicycle.",
+        "Bring the top knee toward your chest, then the other.",
+        "Meet elbow and knee in the middle without lifting the knee too high."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Side Kickthroughs": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "front-delts",
+        "hip-flexors"
+      ]
+    },
+    "Side Plank to Side Crunch": {
+      "pattern": "core-lateral",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "Side Scissor Crunches": {
+      "pattern": "core-rotation",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "cues": [
+        "Lying down, bring your right knee toward your chest as you lift your left shoulder off the ground.",
+        "Crunch your elbow to your knee, driving the move with your obliques.",
+        "Lower and switch sides."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Single Leg Hip Bucks": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "core"
+      ]
+    },
+    "Skier Hops": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "adductors"
+      ]
+    },
+    "Slow High Knees": {
+      "pattern": "cardio",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "core",
+        "calves"
+      ]
+    },
+    "Spider-Man Lunges": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "adductors"
+      ],
+      "secondary": [
+        "glutes",
+        "core"
+      ]
+    },
+    "Spider-Man Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "obliques",
+        "hip-flexors"
+      ]
+    },
+    "Sprinter Plyo Lunges": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hamstrings"
+      ]
+    },
+    "Sprinter Sit-Ups": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "obliques"
+      ]
+    },
+    "Squat Fold": {
+      "pattern": "mobility",
+      "primary": [
+        "hamstrings",
+        "adductors"
+      ],
+      "secondary": [
+        "calves",
+        "lower-back"
+      ]
+    },
+    "Squat Jumps": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "Squat and Reach": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "Squat to Curtsy Lunge": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors"
+      ]
+    },
+    "Squat to Hip Opener": {
+      "pattern": "mobility",
+      "primary": [
+        "adductors",
+        "glutes"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "Squat to Inchworms": {
+      "pattern": "mobility",
+      "primary": [
+        "quads",
+        "hamstrings"
+      ],
+      "secondary": [
+        "core",
+        "front-delts"
+      ]
+    },
+    "Squat to Knee Hold": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "core"
+      ]
+    },
+    "Squat to Side Kicks": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "Squats": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "adductors"
+      ]
+    },
+    "Standing Alternating Reverse Lunges": {
+      "pattern": "lunge",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "Standing Calf Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "Standing Hamstring Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": []
+    },
+    "Standing Hip Swings": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors"
+      ]
+    },
+    "Standing Quad Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Standing Side Bend": {
+      "pattern": "stretch",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Starfish Crunches": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Striders to Alternating Lunges": {
+      "pattern": "cardio",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "calves"
+      ]
+    },
+    "Superhuman Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest",
+        "triceps",
+        "front-delts"
+      ],
+      "secondary": [
+        "core",
+        "glutes",
+        "lower-back"
+      ],
+      "aliases": [
+        "Superman Push-Ups"
+      ],
+      "cues": [
+        "Lie face down with your arms reaching well past your head, hands about shoulder width apart, toes tucked under.",
+        "Squeeze your glutes, brace your abs and grip the floor so your body is one rigid line.",
+        "Breathe out and press through your hands and feet to lift your torso and hips off the floor together.",
+        "Rise as far as good form allows; an inch or two counts. Hold briefly at the top.",
+        "Breathe in and lower slowly to the start."
+      ],
+      "credit": {
+        "name": "Fit Life Regime",
+        "url": "https://fitliferegime.com/superman-push-up/"
+      }
+    },
+    "Supine Spinal Twist": {
+      "pattern": "stretch",
+      "primary": [
+        "lower-back",
+        "obliques"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "Swipers": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [],
+      "cues": [
+        "Lie on your back and bring your legs up overhead, like a reverse crunch.",
+        "Lift your hips off the floor high enough to sweep your hands underneath them.",
+        "Keep your whole core tight and lower your hips with control."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Thoracic Spine Extension": {
+      "pattern": "mobility",
+      "primary": [
+        "mid-back"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "Thread the Needle": {
+      "pattern": "mobility",
+      "primary": [
+        "mid-back",
+        "rear-delts"
+      ],
+      "secondary": [
+        "obliques"
+      ]
+    },
+    "Toe Taps": {
+      "pattern": "cardio",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "core",
+        "calves",
+        "quads"
+      ],
+      "cues": [
+        "Stand tall; a box or step in front of you is optional.",
+        "Lift one foot and lightly tap your toes forward, on the box if you use one.",
+        "Return it quickly and switch to the other foot.",
+        "Keep alternating in a steady rhythm with an upright posture."
+      ],
+      "credit": {
+        "name": "ExerciseLibrary.com",
+        "url": "https://www.exerciselibrary.com/exercise/box-toe-taps"
+      }
+    },
+    "Triple Bicycle Crunches": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Trunk Rotations": {
+      "pattern": "mobility",
+      "primary": [
+        "obliques"
+      ],
+      "secondary": [
+        "mid-back"
+      ]
+    },
+    "Twisting Piston Push-Ups": {
+      "pattern": "push-horizontal",
+      "primary": [
+        "chest",
+        "obliques"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts",
+        "core",
+        "hip-flexors"
+      ],
+      "cues": [
+        "Start in a high plank, hands under your shoulders and feet about shoulder width apart.",
+        "Do a push-up.",
+        "Hop your feet in and toward the left, then hop back to the plank.",
+        "Do another push-up, then hop your feet in and toward the right and back.",
+        "Keep alternating sides between push-ups."
+      ]
+    },
+    "Twisting Pogos": {
+      "pattern": "jump",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "obliques",
+        "core"
+      ],
+      "cues": [
+        "Stand tall, hands on hips, feet about hip width, knees slightly bent.",
+        "Spring off the balls of your feet, twisting your hips to one side in the air.",
+        "Land on your forefoot and bounce straight back up, twisting to the other side.",
+        "Keep ground contact short and your torso upright without bending at the hips."
+      ],
+      "credit": {
+        "name": "Runna (pogo jumps)",
+        "url": "https://support.runna.com/en/articles/7978978-pogo-jumps-exercise-tutorial"
+      }
+    },
+    "V-Sit Cross Punches": {
+      "pattern": "core-rotation",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "shoulders"
+      ]
+    },
+    "Walking Marches": {
+      "pattern": "cardio",
+      "primary": [
+        "hip-flexors"
+      ],
+      "secondary": [
+        "glutes",
+        "calves"
+      ]
+    },
+    "World's Greatest Stretch": {
+      "pattern": "mobility",
+      "primary": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "secondary": [
+        "mid-back",
+        "adductors"
+      ]
+    },
+    "Wrist Circles": {
+      "pattern": "mobility",
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "Wrist Flexor Stretch": {
+      "pattern": "stretch",
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "QL Slide": {
+      "pattern": "stretch",
+      "primary": [
+        "lower-back"
+      ],
+      "secondary": [
+        "obliques"
+      ],
+      "cues": [
+        "Drop one leg back and prop yourself up on your arms so your body bends to the side.",
+        "Hold for 30 to 45 seconds, feeling the stretch along the outside of your lower back near the waist.",
+        "Switch sides."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://www.youtube.com/watch?v=2X7LDuBcPMw"
+      }
+    },
+    "London Bridge": {
+      "pattern": "bridge",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [],
+      "cues": [
+        "Lie on your back and extend one leg out to the side, toes pointing sideways.",
+        "Roll onto the outside of that leg and bend the other knee with that foot flat, like a normal bridge.",
+        "Drive your hips up into a bridge, then lower and repeat. Switch sides."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://www.youtube.com/watch?v=eU2y-i7mt5Q"
+      }
+    },
+    "Hip Switch & Lean": {
+      "pattern": "mobility",
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "mid-back"
+      ],
+      "cues": [
+        "Sit with one foot crossed over the opposite knee and that knee bent.",
+        "Drop both knees to one side, then the other, like a windshield wiper. The top leg helps deepen the stretch in the bottom hip.",
+        "At the end of each switch, rotate your torso toward that side for a deeper hip stretch.",
+        "Do 5 to 6 reps to each side."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://www.youtube.com/watch?v=eU2y-i7mt5Q"
+      }
+    },
+    "1 Up 1 Down": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "hamstrings"
+      ],
+      "aliases": [
+        "Pilates Scissors",
+        "Single Straight Leg Stretch"
+      ],
+      "cues": [
+        "Lie flat on your back with both legs straight.",
+        "Raise one leg straight up toward the ceiling while the other stays straight and low, just off the floor.",
+        "Switch legs in a scissor motion, keeping your core tight and your lower back on the floor."
+      ],
+      "credit": {
+        "name": "Fit&Well (Pilates scissors)",
+        "url": "https://www.fitandwell.com/how-to/pilates-scissors"
+      }
+    },
+    "Air Ball Ankle Juggle Run": {
+      "pattern": "cardio",
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "glutes",
+        "core"
+      ],
+      "cues": [
+        "Hop from foot to foot as in Ankle Tap Runs.",
+        "Instead of tapping your ankle, lift and turn out the knee as if juggling a soccer ball with the inside of your foot.",
+        "Keep a quick, light rhythm."
+      ]
+    },
+    "Backward 7s": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "shoulders"
+      ],
+      "cues": [
+        "Press firmly into the floor and extend your arms to bring in the serratus.",
+        "Trace a backward 7 with your moving leg, sweeping side to side slowly and under control.",
+        "Keep your core tight and your head neutral."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Corpse Crunch": {
+      "pattern": "core-flexion",
+      "primary": [
+        "core"
+      ],
+      "secondary": [],
+      "cues": [
+        "Lie on your back with your hands by your sides on your legs.",
+        "Slide your hands toward your knees as you lift your shoulder blades off the floor, bending only at the waist.",
+        "Squeeze for 1 to 2 seconds at the top, then lower slowly without using momentum."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/abs-for-men/10-minute-ab-workout"
+      }
+    },
+    "Hip Switch Ratchet Squats": {
+      "pattern": "squat",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "obliques",
+        "adductors",
+        "core"
+      ],
+      "aliases": [
+        "Ratchet Squats"
+      ],
+      "cues": [
+        "Stand with your feet shoulder width apart and your hands together in a prayer grip.",
+        "Squat down slowly, squeezing your quads and glutes, with your feet flat.",
+        "At the top, rotate your hips 90 degrees to one side and quickly back to center.",
+        "Squat again, then rotate to the other side. Keep alternating, landing with your feet flat each time."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
+      }
+    },
+    "Triple Skyfalls": {
+      "pattern": "jump",
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves",
+        "core",
+        "chest",
+        "shoulders"
+      ],
+      "cues": [
+        "Do a split squat jump on one side, then on the other side.",
+        "Do a tuck jump.",
+        "Finish with a burpee. That's one rep."
+      ]
+    },
+    "Ab Halos": {
+      "pattern": "core-stability",
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "obliques"
+      ],
+      "aliases": [
+        "Halos"
+      ],
+      "cues": [
+        "Lie flat on your back.",
+        "Lift both legs up in the air so your glutes come off the floor.",
+        "Draw a clockwise circle with your feet, then a counterclockwise circle."
+      ]
+    }
+  },
+  "catalogUnplaced": [],
+  "sameExercise": {
+    "Pushups": "Push-Ups",
+    "Bird Dog": "Bird Dogs",
+    "Mountain Climbers": "Mountain Climbers",
+    "Box Jumps": "Box Jumps",
+    "Jumping Jacks": "Jumping Jacks",
+    "Starfish Crunches": "Starfish Crunches"
+  },
+  "variationOf": {
+    "Alpine Climbers": "Mountain Climbers",
+    "Mountain Mules": "Mountain Climbers",
+    "Starfish Crunches": "Crunches",
+    "90/90 Crunches": "Crunches",
+    "Plank Elbow Ups": "Planks",
+    "Jackknives - Level 1": "Jackknives",
+    "Jackknives - Level 2": "Jackknives",
+    "DB Goblet Squats": "DB Squats",
+    "Burpees - Level 2": "Burpees - Level 1",
+    "Close-Grip Push-Ups": "Push-Ups",
+    "Diamond Push-Ups": "Push-Ups",
+    "Decline Push-Ups": "Push-Ups",
+    "Elevated Push-Ups": "Push-Ups",
+    "Hand Release Push-Ups": "Push-Ups",
+    "Spider-Man Push-Ups": "Push-Ups",
+    "Bicycle Crunches: Low, Core Focus": "Bicycle Crunches",
+    "Triple Bicycle Crunches": "Bicycle Crunches",
+    "Single Leg Hip Bucks": "Hip Bucks",
+    "Prisoner Ninja Tuck Jumps": "Ninja Tuck Jumps",
+    "Alternating Rainbow Lunges": "Alternating Lunge Slams to Center Pop",
+    "Air Ball Ankle Juggle Run": "Ankle Tap Runs"
+  },
+  "swaps": [
+    [
+      "DB Seal Row",
+      "DB Single Arm Row",
+      "no incline bench"
+    ],
+    [
+      "DB 30° Incline Bench Press",
+      "Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Flat Bench Press",
+      "Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Elbows Tucked Bench Press",
+      "Close-Grip Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Overhead Press",
+      "Pike Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Bulgarian Split Squats",
+      "Alt. Rev. DB Lunges",
+      "no bench"
+    ],
+    [
+      "DB Goblet Squats",
+      "Squats",
+      "no dumbbells"
+    ],
+    [
+      "DB Squats",
+      "Squats",
+      "no dumbbells"
+    ],
+    [
+      "DB Hip Thrusts",
+      "Bridges",
+      "no dumbbells"
+    ],
+    [
+      "DB Romanian Deadlift",
+      "Good Mornings",
+      "no dumbbells"
+    ],
+    [
+      "Dips",
+      "Bench Dips",
+      "no rack"
+    ],
+    [
+      "Pullups",
+      "Pulldowns",
+      "no pull-up bar"
+    ],
+    [
+      "Pulldowns",
+      "DB Pullovers",
+      "no bands"
+    ],
+    [
+      "Ab Wheel Rollout",
+      "Planks",
+      "no ab wheel"
+    ],
+    [
+      "Hanging Leg Raises",
+      "Jackknives",
+      "no pull-up bar"
+    ],
+    [
+      "DB Floor Flys",
+      "Push-Ups",
+      "no dumbbells"
+    ],
+    [
+      "DB Step Ups",
+      "Box Step-Ups",
+      "no dumbbells"
+    ]
+  ],
+  "freeExerciseDb": {
+    "Pushups": "Pushups",
+    "Dips": "Dips - Triceps Version",
+    "DB Side Laterals": "Side Lateral Raise",
+    "Crunches": "Crunches",
+    "Jumping Jacks": "Jumping Jacks",
+    "Box Jumps": "Box Jump (Multiple Response)",
+    "DB Step Ups": "Dumbbell Step Ups"
+  },
+  "vaultMuscles": {},
+  "exclude": {
+    "Running": "tracked in the Fitness app instead (Casey, Dec 13)",
+    "Jump Rope - Double Unders": "left out for now (Casey, Dec 13)",
+    "Jump Rope - High Knees": "left out for now (Casey, Dec 13)",
+    "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)"
+  },
+  "noteOverrides": {
+    "Slick Floor Bridge Hamstring Curls": {
+      "aliases": [
+        "Bridge and Hamstring Curls"
+      ],
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "cues": [
+        "Lie on your back with knees bent and lift your hips into a bridge.",
+        "Keeping your hips up, slide your heels out until your legs are nearly straight.",
+        "Pull your heels back in with your hamstrings, still holding the bridge.",
+        "Works best in socks on a smooth floor."
+      ]
+    },
+    "Landmine Row": {
+      "primary": [
+        "lats",
+        "mid-back",
+        "traps"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps",
+        "core"
+      ],
+      "equipment": [
+        "landmine"
+      ],
+      "cues": [
+        "Anchor one end of a barbell in a landmine and load the free end.",
+        "Stand facing the bar, feet about shoulder width, and hinge until your torso is close to parallel with the floor.",
+        "Grip the bar just below the plates with both hands and brace your core so your lower back stays neutral.",
+        "Drive your elbows back to pull the bar toward your chest, then squeeze your shoulder blades together.",
+        "Lower slowly to full arm extension without jerking or using momentum."
+      ],
+      "credit": {
+        "name": "REP Fitness",
+        "url": "https://repfitness.com/blogs/training/how-to-do-a-landmine-row-technique-variations-and-benefits"
+      }
+    },
+    "Seated Cable Rows": {
+      "primary": [
+        "lats",
+        "mid-back"
+      ],
+      "secondary": [
+        "biceps"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "cues": [
+        "Attach a close-grip handle, sit with your feet on the footplates and hold the handle with a neutral grip.",
+        "Start with arms straight, sitting tall with your shoulder blades down and slightly back.",
+        "Breathe out and pull the handle toward your navel, elbows close to your sides, without leaning back.",
+        "Squeeze between your shoulder blades, then breathe in and return slowly to a full stretch."
+      ],
+      "credit": {
+        "name": "Sweat",
+        "url": "https://sweat.com/exercises/seated-cable-row"
+      }
+    },
+    "1 Arm High Cable Row": {
+      "replace": [
+        "primary",
+        "secondary",
+        "cues"
+      ],
+      "primary": [
+        "lats",
+        "mid-back",
+        "traps",
+        "rear-delts"
+      ],
+      "secondary": [
+        "biceps",
+        "brachialis",
+        "forearms",
+        "rotator-cuff",
+        "obliques"
+      ],
+      "cues": [
+        "Anchor a single handle or band high, about head height or above, and step back.",
+        "Take a staggered stance with knees slightly bent and reach the working arm up and forward.",
+        "Pull the handle down and back toward your waist, letting your torso turn slightly toward the pulling side.",
+        "Pause, then return slowly to the start.",
+        "Finish all reps on one side before switching."
+      ],
+      "credit": {
+        "name": "Fit Life Regime",
+        "url": "https://fitliferegime.com/one-arm-cable-row/"
+      }
+    },
+    "DB Renegade Row": {
+      "replace": [
+        "primary",
+        "secondary"
+      ],
+      "primary": [
+        "lats",
+        "mid-back",
+        "core"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps"
+      ],
+      "cues": [
+        "Set up in a push-up position with your hands on the handles of two dumbbells. A wider foot stance makes it easier.",
+        "Brace your core and keep your hips level, then row the right dumbbell up to your waist and lower it.",
+        "Row the left dumbbell the same way; one row on each side is one rep."
+      ],
+      "credit": {
+        "name": "Men's Health",
+        "url": "https://www.menshealth.com/uk/how-tos/a735469/renegade-row/"
+      }
+    },
+    "Ice Skaters": {
+      "replace": [
+        "primary",
+        "secondary"
+      ],
+      "primary": [
+        "quads",
+        "glutes",
+        "hamstrings",
+        "calves"
+      ],
+      "secondary": [
+        "core",
+        "lower-back"
+      ]
+    },
+    "Shuffle Shuffle Pickups": {
+      "name": "Lateral Shuffles",
+      "aliases": [
+        "Lateral Shuffle Floor Tap"
+      ],
+      "replace": [
+        "primary",
+        "secondary",
+        "cues"
+      ],
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "calves",
+        "lower-back"
+      ],
+      "variations": [
+        "No floor touch",
+        "Touch your shin instead of the floor"
+      ],
+      "cues": [
+        "Start in an athletic stance with your knees bent, hips back and chest up.",
+        "Take two quick shuffle steps to one side.",
+        "Plant your feet about shoulder width apart, squat down and touch the floor with your chest up.",
+        "Drive up and shuffle two steps back the other way."
+      ]
+    },
+    "Swipers": {
+      "name": "Crab Swipers",
+      "aliases": [
+        "Swipers (Sworkit)"
+      ],
+      "replace": [
+        "primary",
+        "secondary"
+      ],
+      "primary": [
+        "core",
+        "glutes"
+      ],
+      "secondary": [
+        "shoulders",
+        "triceps",
+        "hamstrings",
+        "obliques"
+      ],
+      "credit": {
+        "name": "Sworkit",
+        "url": "https://sworkit.com/exercise/swipers"
+      }
+    },
+    "Overhead Tricep Extensions": {
+      "replace": [
+        "equipment",
+        "secondary",
+        "cues"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "alternatives": [
+        [
+          "kettlebell"
+        ],
+        [
+          "resistance-band"
+        ],
+        [
+          "cable-machine"
+        ]
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ],
+      "cues": [
+        "Stand or sit tall holding one dumbbell overhead with both hands under the top plate.",
+        "Keep your elbows close to your head and slowly bend them to lower the weight behind your head as far as is comfortable.",
+        "Keep your core braced and your back from arching.",
+        "Straighten your elbows to press the weight back overhead, pause, and repeat."
+      ],
+      "variations": [
+        "Seated",
+        "Single-arm",
+        "Resistance band: stand on it or anchor it low, such as on a squat rack",
+        "Cable machine with a rope, pulley set about half to three-quarters of your height",
+        "Lying on a bench, lowering until your upper arms are well behind your head"
+      ],
+      "credit": {
+        "name": "Healthline",
+        "url": "https://www.healthline.com/health/fitness/overhead-triceps-extension"
+      }
+    },
+    "3-Step Core Getup": {
+      "cues": [
+        "Lie on your back holding a kettlebell straight up in one hand, with that knee bent and foot flat. Put your other arm out to the side, palm down.",
+        "Brace your abs and come up onto your free elbow, keeping the weight pointed at the ceiling.",
+        "Press up onto your free hand until that arm is straight.",
+        "Drive your hips up with your glutes until your torso and thigh form a straight line, then reverse each step back down."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Ab Wheel Rollout": {
+      "cues": [
+        "Kneel with your knees apart and both hands on the ab wheel, eyes on the floor just ahead.",
+        "Tighten your abs, glutes and upper back, and keep your back slightly rounded.",
+        "Roll forward as far as you can without letting your lower back sag, and pause.",
+        "Pull the wheel back with your abs before your hips move back."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Ball Slam": {
+      "cues": [
+        "Lift the ball from the floor like a deadlift and raise it overhead, rising onto your toes.",
+        "Sit back into a squat as you swing your arms down and slam the ball into the floor.",
+        "Drive the slam with your whole body, not just your arms."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Bird Dog": {
+      "cues": [
+        "Start on hands and knees with your hands under your shoulders, knees under your hips and your back flat.",
+        "Brace your abs and reach one arm forward and the opposite leg back at the same time.",
+        "Move slowly and keep your hips and shoulders square to the floor, then switch sides.",
+        "If balance is hard, practice one arm or one leg at a time first."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "BW Triceps Extensions": {
+      "cues": [
+        "Face a bench or bar about knee height and put your hands on it with your body straight behind you.",
+        "Bend your elbows to lower your forehead toward the bench or bar.",
+        "Straighten your elbows with your triceps to push back up."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Cable Crunch": {
+      "cues": [
+        "Attach a rope or band high above you and kneel facing it, holding the ends beside your head.",
+        "Crunch down with your abs, bringing your elbows toward your knees, and twist slightly so one elbow goes toward the opposite knee.",
+        "Hold for a count, rise up with your hips still, then twist to the other side on the next rep.",
+        "To progress, add a second to the hold at the bottom each set, up to five seconds."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Crunches": {
+      "cues": [
+        "Lie on your back with your knees bent and feet flat, or with your feet up on a bench.",
+        "Rest your hands lightly beside your head without lacing your fingers.",
+        "Press your lower back into the floor and curl your shoulders a few inches up as you breathe out.",
+        "Squeeze your abs for a second at the top, then lower slowly as you breathe in. Avoid using momentum."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB 30° Incline Bench Press": {
+      "cues": [
+        "Lie on a bench set to about 30 degrees with a dumbbell in each hand.",
+        "Keep your elbows under your wrists and press the dumbbells up over your upper chest.",
+        "Lower slowly, stopping when your elbows are about level with the bench."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Alt. Step Back Curls": {
+      "cues": [
+        "Stand tall holding a dumbbell or kettlebell in front of your hips.",
+        "Step one leg back into a reverse lunge, lowering the back knee toward the floor.",
+        "Curl the weight up to your chest as you lunge.",
+        "Lower the weight as you step back to standing, then switch legs."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Floor Flys": {
+      "cues": [
+        "Lie on the floor holding a dumbbell in each hand straight above your chest, palms facing each other.",
+        "Keep a slight bend in your elbows and open your arms wide, lowering the dumbbells toward the floor.",
+        "Feel a light stretch across your chest without forcing your shoulders.",
+        "Squeeze your chest to bring the dumbbells back together above you."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Overhead Lunges": {
+      "cues": [
+        "Stand with your feet together and dumbbells held straight overhead.",
+        "Step forward and lower your back knee straight down toward the floor.",
+        "Push back to standing and switch legs, keeping the weights locked out overhead."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Pullovers": {
+      "cues": [
+        "Lie across a flat bench with only your upper back on it, feet planted and hips level.",
+        "Hold one dumbbell above your chest with both hands and arms nearly straight.",
+        "Lower it back behind your head until you feel a stretch in your lats and ribs.",
+        "Pull it back over your chest with your lats, not by bending your elbows."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Side Laterals": {
+      "cues": [
+        "Stand tall with a dumbbell at each side, palms facing in.",
+        "Without swinging, raise the dumbbells out to the sides with a slight elbow bend until your arms are level with the floor.",
+        "Pause, then lower slowly."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Split Hang Clean > Split Squats": {
+      "cues": [
+        "Stand holding dumbbells in front of your thighs, then dip until they reach mid-thigh with your chest up.",
+        "Jump and extend your hips hard, shrugging and pulling the dumbbells up.",
+        "Step one foot back into a split stance as you turn your elbows forward and catch the dumbbells at your shoulders.",
+        "Absorb the catch by sinking into a split squat, then stand and lower the dumbbells to start the next rep."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Step Ups": {
+      "cues": [
+        "Stand holding a dumbbell at each side, facing a bench or box.",
+        "Put your right foot on it and push through that heel to step up, bringing the left foot up too.",
+        "Step down with the left foot first, then the right.",
+        "Finish your reps on that side, then switch legs."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Dips": {
+      "cues": [
+        "Hold yourself up on the bars with your arms nearly straight.",
+        "Keeping your torso upright and elbows close, lower until your elbows bend to about 90 degrees.",
+        "Press back up with your triceps."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Dragon Thrusts": {
+      "cues": [
+        "Lie on your back and hold something sturdy behind your head.",
+        "Pull your knees toward your chest as in a reverse crunch.",
+        "Lift your hips off the floor and drive your legs up and out as your hips rise.",
+        "Lower your back to the floor one segment at a time as your knees return to your chest. Legs closer to vertical is easier; closer to the floor is harder."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Floor to Wall Plank Hops": {
+      "cues": [
+        "Start in a plank facing away from a wall, hands on the floor and feet on the wall a foot or two up.",
+        "Tuck your pelvis slightly to keep your abs working.",
+        "Jump your feet down to the floor toward your hands, landing softly on the balls of your feet.",
+        "Jump them back up onto the wall at the same height, pause, and repeat."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Half-Kneeling Kettlebell Windmill": {
+      "cues": [
+        "Kneel on one knee with a slightly wider stance than usual and press a kettlebell overhead.",
+        "Keep your ribs down by squeezing your abs and glutes, and look up at the kettlebell.",
+        "Push your hips back and turn your chest open as you lower your free hand toward the floor.",
+        "Return to upright, keeping the kettlebell overhead the whole time."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Hollow Hold": {
+      "cues": [
+        "Lie on your back and hug your knees in, lifting your shoulders off the floor.",
+        "Press your lower back firmly into the floor.",
+        "Straighten your legs out a few inches above the floor and reach your arms overhead, keeping your shoulders up.",
+        "Squeeze your abs and glutes and hold, without letting your lower back lift."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Inverted Chin Curls": {
+      "cues": [
+        "Lie on your back under a bar set in a squat rack, knees bent.",
+        "Slide your body further toward your feet than you would for an inverted row.",
+        "Grab the bar with an underhand grip and curl your body up toward it until the bar is in line with your forehead.",
+        "Squeeze your biceps, then lower slowly."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Jumping Jacks": {
+      "cues": [
+        "Stand with your feet together and arms at your sides.",
+        "Jump your feet out wide as you raise your arms overhead.",
+        "Jump back to the start, landing softly, and keep a steady rhythm."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Kick Through": {
+      "cues": [
+        "Start on hands and knees with your hands under your shoulders and knees under your hips.",
+        "Lift one hand and the opposite knee, rotate your body and kick that leg through under you to the other side.",
+        "Bring it back to the start and repeat to the other side.",
+        "Once you have the rhythm, move quickly for more of a cardio challenge."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Mountain Climbers": {
+      "cues": [
+        "Start in a high plank with your hands under your shoulders and feet a little wider than your hips.",
+        "Brace your shoulders, abs and glutes, and keep your head neutral.",
+        "Drive one knee toward your chest, then switch legs quickly as if running.",
+        "Keep your hips level and your shoulders over your hands."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Pallof Press": {
+      "cues": [
+        "Set a cable or band at chest height and kneel tall beside it, holding the handle at your chest with both hands.",
+        "Move far enough away that there's tension, and squeeze your glutes and abs.",
+        "Press your hands straight out in front of you without letting the cable twist you.",
+        "Hold for a count, then bring your hands back in."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Plank Pull": {
+      "cues": [
+        "Get in a forearm plank facing a sled, with its rope between your arms.",
+        "Reach forward with one hand, grab the rope and keep your hips steady.",
+        "Pull the rope straight back toward you with your elbow close to your body.",
+        "Keep pulling hand over hand until the sled reaches you, then switch arms."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Russian Twist": {
+      "cues": [
+        "Sit on the floor with your heels down and lean back to about 45 degrees.",
+        "Hold your hands or a weight out in front of you and keep your eyes on them.",
+        "Rotate your torso side to side, pausing briefly in the middle.",
+        "Keep your hips and knees still; stop the twist where they start to move."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "TRX Reach Row to Perfect Row": {
+      "cues": [
+        "Hold one TRX handle and lean back with that arm straight, body in a straight line.",
+        "Reach your free arm back and down behind you, then row yourself up while reaching that free arm high up the strap.",
+        "Lower back down with your free arm pointing forward.",
+        "Then do a regular one-arm row with the same arm. That pair is one rep."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "Tubing Tricep Push Aways": {
+      "cues": [
+        "Anchor a band or tube high, such as on a pull-up bar.",
+        "Face away from it, lean forward and hold the band behind your head with both hands.",
+        "Press your hands forward until your arms are straight in front of you.",
+        "Return slowly to behind your head."
+      ],
+      "replace": [
+        "cues"
+      ]
+    },
+    "DB Romanian Deadlift": {
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "core"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "cues": [
+        "Stand with your feet under your hips, holding a dumbbell in each hand in front of your thighs.",
+        "Keep a slight bend in your knees and push your hips back, sliding the dumbbells down close to your legs with your back flat and chest up.",
+        "Stop when you feel a stretch in your hamstrings.",
+        "Drive your feet into the floor and squeeze your glutes to bring your hips forward and stand up."
+      ],
+      "credit": {
+        "name": "BarBend",
+        "url": "https://barbend.com/romanian-deadlift/"
+      }
+    },
+    "Cable Pull Through": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "alternatives": [
+        [
+          "resistance-band",
+          "squat-rack"
+        ]
+      ],
+      "cues": [
+        "Anchor a band low on a squat rack, or attach a rope to a low cable pulley, and stand facing away with no slack.",
+        "Hinge at the hips and hold the band or rope between your legs with straight arms.",
+        "Let the tension pull your hips back, keeping your back flat and knees soft, until you feel a stretch in your hamstrings.",
+        "Squeeze your glutes and drive your hips forward to stand tall, without pulling with your arms."
+      ],
+      "credit": {
+        "name": "BarBend",
+        "url": "https://barbend.com/cable-pull-through/"
+      }
+    },
+    "High Hip Bucks": {
+      "primary": [
+        "glutes",
+        "hamstrings"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "equipment": [
+        "box"
+      ],
+      "cues": [
+        "Lie on your back with your heels up on a chair or plyo box and your knees bent.",
+        "Drive through your heels to lift your hips as high as you can, squeezing your glutes at the top.",
+        "Lower with control and repeat."
+      ]
+    },
+    "Physioball Glute and Ham Raises": {
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "lower-back"
+      ],
+      "equipment": [
+        "physioball"
+      ],
+      "cues": [
+        "Kneel with your heels anchored under something sturdy and your hands on a physioball in front of you.",
+        "Keep your body straight from knees to head and lean forward, letting the ball roll out under your hands.",
+        "Pull yourself back up with your hamstrings and glutes as the ball rolls back in."
+      ],
+      "credit": {
+        "name": "BarBend",
+        "url": "https://barbend.com/glute-ham-raises/"
+      }
+    }
+  },
+  "noBandAlternative": [],
+  "notesNotCopied": [
+    "DB Romanian Deadlift",
+    "Cable Pull Through",
+    "High Hip Bucks",
+    "Physioball Glute and Ham Raises"
+  ]
+}
