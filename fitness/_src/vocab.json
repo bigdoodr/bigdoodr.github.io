@@ -134,6 +134,11 @@
       "kind": "weight"
     },
     {
+      "id": "barbell",
+      "name": "Barbell",
+      "kind": "weight"
+    },
+    {
       "id": "bench",
       "name": "Weight Bench",
       "kind": "gear"
@@ -259,7 +264,11 @@
     "weight-plate": "weight-plate",
     "weight plate": "weight-plate",
     "landmine": "landmine",
-    "barbell": "landmine"
+    "barbell": "barbell",
+    "barbells": "barbell",
+    "ez bar": "barbell",
+    "ez-bar": "barbell",
+    "ez curl bar": "barbell"
   },
   "patterns": [
     {
