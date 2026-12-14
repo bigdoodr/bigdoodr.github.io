@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-14.1",
+  "revision": "2026-12-14.2",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "routines": [
     {
@@ -1983,6 +1983,768 @@
           "rest": 0,
           "sides": 1,
           "move": "hold"
+        }
+      ]
+    },
+    {
+      "id": "hiit-1-to-1-circuit",
+      "revision": 1,
+      "name": "HIIT: 1-to-1 Circuit",
+      "apps": [
+        "bwwr"
+      ],
+      "style": "timed",
+      "kind": "cardio",
+      "category": "HIIT",
+      "description": "Five moves, 30 seconds on and 30 seconds off, two rounds. About 10 minutes, no equipment.",
+      "credit": {
+        "name": "Set For Set",
+        "url": "https://www.setforset.com/blogs/news/hiit-for-beginners-best-exercises-workouts-tips",
+        "label": "Read the article"
+      },
+      "accent": "red",
+      "icon": "figure.highintensity.intervaltraining",
+      "steps": [
+        {
+          "exercise": "squats",
+          "name": "Squats",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move",
+          "notes": "Lower slowly for a 3-count, then stand up at normal speed."
+        },
+        {
+          "exercise": "elevated-push-ups",
+          "name": "Elevated Push-Ups",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "butt-kickers",
+          "name": "Butt Kickers",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "jumping-jacks",
+          "name": "Jumping Jacks",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squats",
+          "name": "Squats",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move",
+          "notes": "Lower slowly for a 3-count, then stand up at normal speed."
+        },
+        {
+          "exercise": "elevated-push-ups",
+          "name": "Elevated Push-Ups",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "butt-kickers",
+          "name": "Butt Kickers",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 30,
+          "rest": 30,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "jumping-jacks",
+          "name": "Jumping Jacks",
+          "seconds": 30,
+          "rest": 0,
+          "sides": 1,
+          "move": "move"
+        }
+      ]
+    },
+    {
+      "id": "hiit-tabata",
+      "revision": 1,
+      "name": "HIIT: Tabata",
+      "apps": [
+        "bwwr"
+      ],
+      "style": "timed",
+      "kind": "cardio",
+      "category": "HIIT",
+      "description": "One move, 20 seconds on and 10 seconds off, eight times. Four minutes. Swap in whichever move is hardest for you.",
+      "credit": {
+        "name": "Set For Set",
+        "url": "https://www.setforset.com/blogs/news/hiit-for-beginners-best-exercises-workouts-tips",
+        "label": "Read the article"
+      },
+      "accent": "orange",
+      "icon": "figure.highintensity.intervaltraining",
+      "steps": [
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 20,
+          "rest": 0,
+          "sides": 1,
+          "move": "move"
+        }
+      ]
+    },
+    {
+      "id": "hiit-40-20-circuit",
+      "revision": 1,
+      "name": "HIIT: 40/20 Circuit",
+      "apps": [
+        "bwwr"
+      ],
+      "style": "timed",
+      "kind": "cardio",
+      "category": "HIIT",
+      "description": "Five moves, 40 seconds on and 20 seconds off, four rounds. About 20 minutes.",
+      "credit": {
+        "name": "Set For Set",
+        "url": "https://www.setforset.com/blogs/news/hiit-for-beginners-best-exercises-workouts-tips",
+        "label": "Read the article"
+      },
+      "accent": "red",
+      "icon": "figure.highintensity.intervaltraining",
+      "steps": [
+        {
+          "exercise": "butt-kickers",
+          "name": "Butt Kickers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squats",
+          "name": "Squats",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move",
+          "notes": "Lower slowly for a 3-count, then stand up at normal speed."
+        },
+        {
+          "exercise": "lateral-shuffles",
+          "name": "Lateral Shuffles",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "butt-kickers",
+          "name": "Butt Kickers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squats",
+          "name": "Squats",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move",
+          "notes": "Lower slowly for a 3-count, then stand up at normal speed."
+        },
+        {
+          "exercise": "lateral-shuffles",
+          "name": "Lateral Shuffles",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "butt-kickers",
+          "name": "Butt Kickers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squats",
+          "name": "Squats",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move",
+          "notes": "Lower slowly for a 3-count, then stand up at normal speed."
+        },
+        {
+          "exercise": "lateral-shuffles",
+          "name": "Lateral Shuffles",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "butt-kickers",
+          "name": "Butt Kickers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squats",
+          "name": "Squats",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move",
+          "notes": "Lower slowly for a 3-count, then stand up at normal speed."
+        },
+        {
+          "exercise": "lateral-shuffles",
+          "name": "Lateral Shuffles",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "mountain-climbers",
+          "name": "Mountain Climbers",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 40,
+          "rest": 0,
+          "sides": 1,
+          "move": "move"
+        }
+      ]
+    },
+    {
+      "id": "hiit-20-10-circuit",
+      "revision": 1,
+      "name": "HIIT: 20/10 Circuit",
+      "apps": [
+        "bwwr"
+      ],
+      "style": "timed",
+      "kind": "cardio",
+      "category": "HIIT",
+      "description": "Six moves, 20 seconds on and 10 seconds off, five rounds. About 15 minutes.",
+      "credit": {
+        "name": "Set For Set",
+        "url": "https://www.setforset.com/blogs/news/hiit-for-beginners-best-exercises-workouts-tips",
+        "label": "Read the article"
+      },
+      "accent": "orange",
+      "icon": "figure.highintensity.intervaltraining",
+      "steps": [
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Shuffle | Reverse Lunge",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "skier-hops",
+          "name": "Skier Hops",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squat-to-inchworms",
+          "name": "Squat to Inchworms",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Jab | Cross | Shuffle",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Shuffle | Reverse Lunge",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "skier-hops",
+          "name": "Skier Hops",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squat-to-inchworms",
+          "name": "Squat to Inchworms",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Jab | Cross | Shuffle",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Shuffle | Reverse Lunge",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "skier-hops",
+          "name": "Skier Hops",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squat-to-inchworms",
+          "name": "Squat to Inchworms",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Jab | Cross | Shuffle",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Shuffle | Reverse Lunge",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "skier-hops",
+          "name": "Skier Hops",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squat-to-inchworms",
+          "name": "Squat to Inchworms",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Jab | Cross | Shuffle",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Shuffle | Reverse Lunge",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "skier-hops",
+          "name": "Skier Hops",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squat-to-inchworms",
+          "name": "Squat to Inchworms",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 20,
+          "rest": 10,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Jab | Cross | Shuffle",
+          "seconds": 20,
+          "rest": 0,
+          "sides": 1,
+          "move": "move"
+        }
+      ]
+    },
+    {
+      "id": "hiit-run-through",
+      "revision": 1,
+      "name": "HIIT: The Run Through",
+      "apps": [
+        "bwwr"
+      ],
+      "style": "timed",
+      "kind": "cardio",
+      "category": "HIIT",
+      "description": "Fifteen moves in a row, 40 seconds on and 20 seconds off. About 15 minutes. For an easier day, try 30 on and 30 off.",
+      "credit": {
+        "name": "Set For Set",
+        "url": "https://www.setforset.com/blogs/news/hiit-for-beginners-best-exercises-workouts-tips",
+        "label": "Read the article"
+      },
+      "accent": "red",
+      "icon": "figure.highintensity.intervaltraining",
+      "steps": [
+        {
+          "exercise": "squats",
+          "name": "Squats",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move",
+          "notes": "Lower slowly for a 3-count, then stand up at normal speed."
+        },
+        {
+          "exercise": "fast-feet",
+          "name": "Fast Feet",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Up Downs",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "lateral-squats",
+          "name": "Lateral Squats",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "lateral-shuffles",
+          "name": "Lateral Shuffles",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "incline-push-up-to-mountain-climber",
+          "name": "Incline Push-Up to Mountain Climber",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "bear-crawls",
+          "name": "Bear Crawls",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "skier-hops",
+          "name": "Skier Hops",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "high-knees",
+          "name": "High Knees",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squat-to-inchworms",
+          "name": "Squat to Inchworms",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Shuffle | Reverse Lunge",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Power Lunge",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "squat-to-side-kicks",
+          "name": "Squat to Side Kicks",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "name": "Jab | Cross | Shuffle",
+          "seconds": 40,
+          "rest": 20,
+          "sides": 1,
+          "move": "move"
+        },
+        {
+          "exercise": "jumping-jacks",
+          "name": "Jumping Jacks",
+          "seconds": 40,
+          "rest": 0,
+          "sides": 1,
+          "move": "move"
         }
       ]
     },
