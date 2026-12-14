@@ -20,6 +20,7 @@ on:
       - "_includes/head.html"
       - "_layouts/default.html"
       - "resume.html"
+      - "scripts/generate-resume-pdf.js"
   workflow_dispatch:
 
 permissions:
