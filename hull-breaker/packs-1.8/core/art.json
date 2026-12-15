@@ -544,6 +544,96 @@
   },
   "crack_morgue": {
    "file": "textures/crack_morgue.png"
+  },
+  "screenW1": {
+   "file": "textures/screenW1.png",
+   "emissive": "textures/screenW1.em.png"
+  },
+  "screenW2": {
+   "file": "textures/screenW2.png",
+   "emissive": "textures/screenW2.em.png"
+  },
+  "screenW3": {
+   "file": "textures/screenW3.png",
+   "emissive": "textures/screenW3.em.png"
+  },
+  "screenW4": {
+   "file": "textures/screenW4.png",
+   "emissive": "textures/screenW4.em.png"
+  },
+  "screenW5": {
+   "file": "textures/screenW5.png",
+   "emissive": "textures/screenW5.em.png"
+  },
+  "screenW6": {
+   "file": "textures/screenW6.png",
+   "emissive": "textures/screenW6.em.png"
+  },
+  "screenW7": {
+   "file": "textures/screenW7.png",
+   "emissive": "textures/screenW7.em.png"
+  },
+  "screenW8": {
+   "file": "textures/screenW8.png",
+   "emissive": "textures/screenW8.em.png"
+  },
+  "screenW9": {
+   "file": "textures/screenW9.png",
+   "emissive": "textures/screenW9.em.png"
+  },
+  "gantry": {
+   "file": "textures/gantry.png"
+  },
+  "trunk1": {
+   "file": "textures/trunk1.png"
+  },
+  "trunk2": {
+   "file": "textures/trunk2.png"
+  },
+  "oldtree1": {
+   "file": "textures/oldtree1.png"
+  },
+  "oldtree2": {
+   "file": "textures/oldtree2.png"
+  },
+  "oldtree3": {
+   "file": "textures/oldtree3.png"
+  },
+  "seedrack2": {
+   "file": "textures/seedrack2.png",
+   "emissive": "textures/seedrack2.em.png"
+  },
+  "seedrack3": {
+   "file": "textures/seedrack3.png",
+   "emissive": "textures/seedrack3.em.png"
+  },
+  "seedrack4": {
+   "file": "textures/seedrack4.png",
+   "emissive": "textures/seedrack4.em.png"
+  },
+  "caverock2": {
+   "file": "textures/caverock2.png",
+   "emissive": "textures/caverock2.em.png"
+  },
+  "caverock3": {
+   "file": "textures/caverock3.png",
+   "emissive": "textures/caverock3.em.png"
+  },
+  "caverock4": {
+   "file": "textures/caverock4.png",
+   "emissive": "textures/caverock4.em.png"
+  },
+  "domeglass2": {
+   "file": "textures/domeglass2.png",
+   "emissive": "textures/domeglass2.em.png"
+  },
+  "domeglass3": {
+   "file": "textures/domeglass3.png",
+   "emissive": "textures/domeglass3.em.png"
+  },
+  "domeglass4": {
+   "file": "textures/domeglass4.png",
+   "emissive": "textures/domeglass4.em.png"
   }
  },
  "floors": {
@@ -927,6 +1017,21 @@
    "w": 22,
    "h": 8,
    "emissive": "sprites/inhibitor.em.png"
+  },
+  "seats1": {
+   "file": "sprites/seats1.png",
+   "w": 76,
+   "h": 26
+  },
+  "seats2": {
+   "file": "sprites/seats2.png",
+   "w": 76,
+   "h": 34
+  },
+  "seats3": {
+   "file": "sprites/seats3.png",
+   "w": 76,
+   "h": 42
   }
  },
  "procedural": {

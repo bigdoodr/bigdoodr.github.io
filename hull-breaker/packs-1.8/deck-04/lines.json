@@ -47,12 +47,12 @@
   },
   {
    "id": "book1",
-   "text": "Says do not read aloud. First sensible paperwork on this ship.",
+   "text": "Says do not read aloud.",
    "file": "voice/book1.mp3"
   },
   {
    "id": "book2",
-   "text": "Lorem... ipsum... something. Close enough.",
+   "text": "Lorem... ipsum... dolor sit... amet? Close enough.",
    "file": "voice/book2.mp3"
   },
   {
@@ -94,7 +94,7 @@
   },
   {
    "id": "moss_stitched",
-   "text": "Somebody sewed that door shut. You'll need something with teeth.",
+   "text": "Somebody sewed that door shut. You'll need something that can cut through it.",
    "file": "voice/moss_stitched.mp3",
    "speaker": "moss"
   },
@@ -229,6 +229,17 @@
    "text": "Agent Hammersmith. The client notes your contact with medical personnel, and your possession of an unregistered biological asset. Do not administer it. Retain it intact for collection. Commission revised.",
    "file": "voice/dispatch_final.mp3",
    "speaker": "dispatch"
+  },
+  {
+   "id": "buck_flesh",
+   "text": "Is that covered in flesh?",
+   "file": "voice/buck_flesh.mp3"
+  },
+  {
+   "id": "moss_crewcount",
+   "text": "Four one two zero. That's the drill crew's head count. Somebody upstairs thought that was funny.",
+   "file": "voice/moss_crewcount.mp3",
+   "speaker": "moss"
   }
  ]
 }
