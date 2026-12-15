@@ -180,7 +180,8 @@ class Build:
         }
         override = self.data.get("noteOverrides", {}).get(stem, {})
         for k in ("primary", "secondary", "equipment", "cues", "variations"):
-            if override.get(k) and (not ex[k] or k in override.get("replace", [])):
+            if (override.get(k) or (k in override and k in override.get("replace", []))) \
+                    and (not ex[k] or k in override.get("replace", [])):
                 ex[k] = list(override[k])
         if "primary" in override.get("replace", []):
             self.review = [r for r in self.review if not (r.startswith(where + ":") and "too broad" in r)]

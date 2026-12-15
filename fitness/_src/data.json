@@ -191,7 +191,8 @@
     "1½ Bottomed Out Squats": "squat",
     "Single Leg Box Squats": "squat",
     "Single Leg Heel Touch Squats": "squat",
-    "Kickstand Heel Touch Squats": "squat"
+    "Kickstand Heel Touch Squats": "squat",
+    "DB Shrugs": "shoulder-raise"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -2196,7 +2197,11 @@
     "Mountain Climbers": "Mountain Climbers",
     "Box Jumps": "Box Jumps",
     "Jumping Jacks": "Jumping Jacks",
-    "Starfish Crunches": "Starfish Crunches"
+    "Starfish Crunches": "Starfish Crunches",
+    "Bear Crawl": "Bear Crawls",
+    "Jump Squats": "Squat Jumps",
+    "3-Way Lunge": "3-Way Lunges",
+    "Bodyweight Squats": "Squats"
   },
   "variationOf": {
     "Alpine Climbers": "Mountain Climbers",
@@ -2238,7 +2243,8 @@
     "Variable Wall Pushups": "Push-Ups",
     "Pushup Plus": "Push-Ups",
     "Handstand Pushups": "Pike Push-Ups",
-    "Kickstand Heel Touch Squats": "Single Leg Heel Touch Squats"
+    "Kickstand Heel Touch Squats": "Single Leg Heel Touch Squats",
+    "DB Shrugs": "Barbell Shrugs"
   },
   "swaps": [
     [
@@ -2325,6 +2331,71 @@
       "DB Step Ups",
       "Box Step-Ups",
       "no dumbbells"
+    ],
+    [
+      "Barbell Back Squats",
+      "DB Squats",
+      "no barbell"
+    ],
+    [
+      "Barbell Bench Press",
+      "DB Flat Bench Press",
+      "no barbell"
+    ],
+    [
+      "Close-Grip Bench Press",
+      "DB Elbows Tucked Bench Press",
+      "no barbell"
+    ],
+    [
+      "Barbell Deadlifts",
+      "DB Deadlifts",
+      "no barbell"
+    ],
+    [
+      "Snatch Grip Deadlifts",
+      "DB Deadlifts",
+      "no barbell"
+    ],
+    [
+      "Barbell Overhead Press",
+      "DB Overhead Press",
+      "no barbell"
+    ],
+    [
+      "Barbell Rows",
+      "DB Single Arm Row",
+      "no barbell"
+    ],
+    [
+      "Barbell Dead Rows",
+      "DB Dead Rows",
+      "no barbell"
+    ],
+    [
+      "Barbell Hip Thrusts",
+      "DB Hip Thrusts",
+      "no barbell"
+    ],
+    [
+      "Barbell Curls",
+      "DB Curls",
+      "no barbell"
+    ],
+    [
+      "Barbell Cheat Curls",
+      "DB Curls",
+      "no barbell"
+    ],
+    [
+      "Barbell Drag Curls",
+      "DB 45° Incline Drag Curls",
+      "no barbell"
+    ],
+    [
+      "Barbell Shrugs",
+      "DB Shrugs",
+      "no barbell"
     ]
   ],
   "freeExerciseDb": {
@@ -3690,6 +3761,31 @@
       "aliases": [
         "Flat Pushups"
       ]
+    },
+    "3-Way Lunge": {
+      "replace": [
+        "equipment"
+      ],
+      "equipment": [],
+      "alternatives": [
+        [
+          "dumbbells"
+        ]
+      ]
+    },
+    "DB Shrugs": {
+      "primary": [
+        "traps"
+      ],
+      "secondary": [
+        "forearms"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "aliases": [
+        "Dumbbell Shrugs"
+      ]
     }
   },
   "noBandAlternative": [],
@@ -3747,6 +3843,7 @@
     "1½ Bottomed Out Squats",
     "Single Leg Box Squats",
     "Single Leg Heel Touch Squats",
-    "Kickstand Heel Touch Squats"
+    "Kickstand Heel Touch Squats",
+    "DB Shrugs"
   ]
 }
