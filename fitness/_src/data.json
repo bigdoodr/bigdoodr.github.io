@@ -161,7 +161,7 @@
     "DB Single Leg RDLs": "hinge",
     "DB Standing Calf Raises": "calf",
     "DB Underhand Bench Press": "push-horizontal",
-    "DB TKE Drop Lunges": "lunge",
+    "DB Drop Lunges": "lunge",
     "DB Adductor Goblet Squats": "squat",
     "Hyper Y-W Combo": "shoulder-raise",
     "Reverse Hyperextensions": "back-extension",
@@ -172,11 +172,11 @@
     "Seated Chinups": "pull-vertical",
     "Bodyweight Sliding Pulldowns": "pull-vertical",
     "Human Pullovers": "pull-vertical",
-    "Back Widows": "pull-horizontal",
-    "Black Widow Knee Slides": "core-stability",
-    "Levitation Crunches": "core-flexion",
+    "Supine Elbow Press": "pull-horizontal",
+    "Plank Cross-Body Knee Slides": "core-stability",
+    "Hovering Crunches": "core-flexion",
     "V-Up Tucks": "core-flexion",
-    "Sit Up Elbow Thrusts": "core-flexion",
+    "Elbow Strike Sit-Ups": "core-flexion",
     "Long Leg Marches": "bridge",
     "Power Pushaways": "push-horizontal",
     "Rotational Pushups": "push-horizontal",
@@ -3360,7 +3360,7 @@
         "Underhand DB Bench Press"
       ]
     },
-    "DB TKE Drop Lunges": {
+    "DB Drop Lunges": {
       "primary": [
         "quads",
         "glutes"
@@ -3491,7 +3491,7 @@
         "triceps"
       ]
     },
-    "Back Widows": {
+    "Supine Elbow Press": {
       "primary": [
         "mid-back",
         "rear-delts"
@@ -3500,7 +3500,7 @@
         "traps"
       ]
     },
-    "Black Widow Knee Slides": {
+    "Plank Cross-Body Knee Slides": {
       "primary": [
         "core",
         "obliques"
@@ -3510,7 +3510,7 @@
         "shoulders"
       ]
     },
-    "Levitation Crunches": {
+    "Hovering Crunches": {
       "primary": [
         "core"
       ],
@@ -3526,7 +3526,7 @@
         "hip-flexors"
       ]
     },
-    "Sit Up Elbow Thrusts": {
+    "Elbow Strike Sit-Ups": {
       "primary": [
         "core"
       ],
@@ -3813,7 +3813,7 @@
     "DB Single Leg RDLs",
     "DB Standing Calf Raises",
     "DB Underhand Bench Press",
-    "DB TKE Drop Lunges",
+    "DB Drop Lunges",
     "DB Adductor Goblet Squats",
     "Hyper Y-W Combo",
     "Reverse Hyperextensions",
@@ -3824,11 +3824,11 @@
     "Seated Chinups",
     "Bodyweight Sliding Pulldowns",
     "Human Pullovers",
-    "Back Widows",
-    "Black Widow Knee Slides",
-    "Levitation Crunches",
+    "Supine Elbow Press",
+    "Plank Cross-Body Knee Slides",
+    "Hovering Crunches",
     "V-Up Tucks",
-    "Sit Up Elbow Thrusts",
+    "Elbow Strike Sit-Ups",
     "Long Leg Marches",
     "Power Pushaways",
     "Rotational Pushups",
