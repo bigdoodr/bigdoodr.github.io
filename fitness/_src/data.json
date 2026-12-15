@@ -141,7 +141,58 @@
     "Tubing Tricep Kickbacks": "elbow-extension",
     "Tubing Tricep Push Aways": "elbow-extension",
     "Cable Pull Through": "hinge",
-    "High Hip Bucks": "bridge"
+    "High Hip Bucks": "bridge",
+    "Barbell Back Squats": "squat",
+    "Barbell Bench Press": "push-horizontal",
+    "Close-Grip Bench Press": "push-horizontal",
+    "Barbell Deadlifts": "hinge",
+    "Snatch Grip Deadlifts": "hinge",
+    "Barbell Overhead Press": "push-vertical",
+    "Barbell Rows": "pull-horizontal",
+    "Barbell Dead Rows": "pull-horizontal",
+    "Barbell Hip Thrusts": "bridge",
+    "Barbell Curls": "curl",
+    "Barbell Cheat Curls": "curl",
+    "Barbell Drag Curls": "curl",
+    "Barbell Shrugs": "shoulder-raise",
+    "Chest-Supported Rows": "pull-horizontal",
+    "Chin-Ups": "pull-vertical",
+    "Chin Curls": "curl",
+    "DB Single Leg RDLs": "hinge",
+    "DB Standing Calf Raises": "calf",
+    "DB Underhand Bench Press": "push-horizontal",
+    "DB Drop Lunges": "lunge",
+    "DB Adductor Goblet Squats": "squat",
+    "Hyper Y-W Combo": "shoulder-raise",
+    "Reverse Hyperextensions": "back-extension",
+    "Band Overhead Press": "push-vertical",
+    "Band Crossover Pushups": "push-horizontal",
+    "Inverted Rows": "pull-horizontal",
+    "Seated Pullups": "pull-vertical",
+    "Seated Chinups": "pull-vertical",
+    "Bodyweight Sliding Pulldowns": "pull-vertical",
+    "Human Pullovers": "pull-vertical",
+    "Supine Elbow Press": "pull-horizontal",
+    "Plank Cross-Body Knee Slides": "core-stability",
+    "Hovering Crunches": "core-flexion",
+    "V-Up Tucks": "core-flexion",
+    "Elbow Strike Sit-Ups": "core-flexion",
+    "Long Leg Marches": "bridge",
+    "Power Pushaways": "push-horizontal",
+    "Rotational Pushups": "push-horizontal",
+    "Cobra Pushups": "push-horizontal",
+    "Variable Wall Pushups": "push-horizontal",
+    "Pushup Plus": "push-horizontal",
+    "Handstand Pushups": "push-vertical",
+    "Bodyweight Side Lateral Raises": "shoulder-raise",
+    "Split Squat Jumps": "jump",
+    "Sprinter Lunges": "lunge",
+    "Crossover Step Ups": "lunge",
+    "1½ Bottomed Out Squats": "squat",
+    "Single Leg Box Squats": "squat",
+    "Single Leg Heel Touch Squats": "squat",
+    "Kickstand Heel Touch Squats": "squat",
+    "DB Shrugs": "shoulder-raise"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -624,6 +675,9 @@
       ],
       "secondary": [
         "triceps"
+      ],
+      "aliases": [
+        "Decline Pushups"
       ]
     },
     "Deep Belly Breathing": {
@@ -1682,6 +1736,9 @@
       ],
       "secondary": [
         "hamstrings"
+      ],
+      "aliases": [
+        "Alt. Reverse Lunges"
       ]
     },
     "Standing Calf Stretch": {
@@ -2140,7 +2197,11 @@
     "Mountain Climbers": "Mountain Climbers",
     "Box Jumps": "Box Jumps",
     "Jumping Jacks": "Jumping Jacks",
-    "Starfish Crunches": "Starfish Crunches"
+    "Starfish Crunches": "Starfish Crunches",
+    "Bear Crawl": "Bear Crawls",
+    "Jump Squats": "Squat Jumps",
+    "3-Way Lunge": "3-Way Lunges",
+    "Bodyweight Squats": "Squats"
   },
   "variationOf": {
     "Alpine Climbers": "Mountain Climbers",
@@ -2163,7 +2224,27 @@
     "Single Leg Hip Bucks": "Hip Bucks",
     "Prisoner Ninja Tuck Jumps": "Ninja Tuck Jumps",
     "Alternating Rainbow Lunges": "Alternating Lunge Slams to Center Pop",
-    "Air Ball Ankle Juggle Run": "Ankle Tap Runs"
+    "Air Ball Ankle Juggle Run": "Ankle Tap Runs",
+    "Close-Grip Bench Press": "Barbell Bench Press",
+    "Snatch Grip Deadlifts": "Barbell Deadlifts",
+    "Barbell Dead Rows": "Barbell Rows",
+    "Barbell Cheat Curls": "Barbell Curls",
+    "Barbell Drag Curls": "Barbell Curls",
+    "Chin Curls": "Chin-Ups",
+    "DB Single Leg RDLs": "DB Romanian Deadlift",
+    "DB Underhand Bench Press": "DB Flat Bench Press",
+    "DB Adductor Goblet Squats": "DB Goblet Squats",
+    "Band Crossover Pushups": "Push-Ups",
+    "Seated Pullups": "Pullups",
+    "Seated Chinups": "Chin-Ups",
+    "Power Pushaways": "Push-Ups",
+    "Rotational Pushups": "Push-Ups",
+    "Cobra Pushups": "Push-Ups",
+    "Variable Wall Pushups": "Push-Ups",
+    "Pushup Plus": "Push-Ups",
+    "Handstand Pushups": "Pike Push-Ups",
+    "Kickstand Heel Touch Squats": "Single Leg Heel Touch Squats",
+    "DB Shrugs": "Barbell Shrugs"
   },
   "swaps": [
     [
@@ -2250,6 +2331,71 @@
       "DB Step Ups",
       "Box Step-Ups",
       "no dumbbells"
+    ],
+    [
+      "Barbell Back Squats",
+      "DB Squats",
+      "no barbell"
+    ],
+    [
+      "Barbell Bench Press",
+      "DB Flat Bench Press",
+      "no barbell"
+    ],
+    [
+      "Close-Grip Bench Press",
+      "DB Elbows Tucked Bench Press",
+      "no barbell"
+    ],
+    [
+      "Barbell Deadlifts",
+      "DB Deadlifts",
+      "no barbell"
+    ],
+    [
+      "Snatch Grip Deadlifts",
+      "DB Deadlifts",
+      "no barbell"
+    ],
+    [
+      "Barbell Overhead Press",
+      "DB Overhead Press",
+      "no barbell"
+    ],
+    [
+      "Barbell Rows",
+      "DB Single Arm Row",
+      "no barbell"
+    ],
+    [
+      "Barbell Dead Rows",
+      "DB Dead Rows",
+      "no barbell"
+    ],
+    [
+      "Barbell Hip Thrusts",
+      "DB Hip Thrusts",
+      "no barbell"
+    ],
+    [
+      "Barbell Curls",
+      "DB Curls",
+      "no barbell"
+    ],
+    [
+      "Barbell Cheat Curls",
+      "DB Curls",
+      "no barbell"
+    ],
+    [
+      "Barbell Drag Curls",
+      "DB 45° Incline Drag Curls",
+      "no barbell"
+    ],
+    [
+      "Barbell Shrugs",
+      "DB Shrugs",
+      "no barbell"
     ]
   ],
   "freeExerciseDb": {
@@ -2271,7 +2417,8 @@
   "noteOverrides": {
     "Slick Floor Bridge Hamstring Curls": {
       "aliases": [
-        "Bridge and Hamstring Curls"
+        "Bridge and Hamstring Curls",
+        "Slick Floor Bridge Curls"
       ],
       "primary": [
         "hamstrings",
@@ -2500,7 +2647,10 @@
       "credit": {
         "name": "Healthline",
         "url": "https://www.healthline.com/health/fitness/overhead-triceps-extension"
-      }
+      },
+      "aliases": [
+        "Overhead Triceps Extensions"
+      ]
     },
     "3-Step Core Getup": {
       "cues": [
@@ -2553,6 +2703,9 @@
       ],
       "replace": [
         "cues"
+      ],
+      "aliases": [
+        "Bodyweight Triceps Extensions"
       ]
     },
     "Cable Crunch": {
@@ -2628,6 +2781,9 @@
       ],
       "replace": [
         "cues"
+      ],
+      "aliases": [
+        "DB Lat Pullovers"
       ]
     },
     "DB Side Laterals": {
@@ -2901,6 +3057,735 @@
         "name": "BarBend",
         "url": "https://barbend.com/glute-ham-raises/"
       }
+    },
+    "Barbell Back Squats": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "core",
+        "lower-back"
+      ],
+      "equipment": [
+        "barbell",
+        "squat-rack"
+      ],
+      "aliases": [
+        "Barbell Squats",
+        "Barbell Squat",
+        "Back Squats"
+      ]
+    },
+    "Barbell Bench Press": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "front-delts",
+        "triceps"
+      ],
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "aliases": [
+        "Bench Press"
+      ]
+    },
+    "Close-Grip Bench Press": {
+      "primary": [
+        "triceps",
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ],
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "aliases": [
+        "Close Grip Bench Press"
+      ]
+    },
+    "Barbell Deadlifts": {
+      "primary": [
+        "hamstrings",
+        "glutes",
+        "lower-back"
+      ],
+      "secondary": [
+        "traps",
+        "forearms",
+        "quads",
+        "core"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "aliases": [
+        "Barbell Deadlift",
+        "Deadlifts",
+        "Deadlift"
+      ]
+    },
+    "Snatch Grip Deadlifts": {
+      "primary": [
+        "hamstrings",
+        "glutes",
+        "lower-back"
+      ],
+      "secondary": [
+        "traps",
+        "mid-back",
+        "forearms"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "aliases": [
+        "Snatch-Grip Deadlifts"
+      ]
+    },
+    "Barbell Overhead Press": {
+      "primary": [
+        "front-delts",
+        "side-delts"
+      ],
+      "secondary": [
+        "triceps",
+        "traps",
+        "core"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "aliases": [
+        "Barbell OHP",
+        "Overhead Press"
+      ]
+    },
+    "Barbell Rows": {
+      "primary": [
+        "lats",
+        "mid-back"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps",
+        "lower-back"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "aliases": [
+        "Barbell Row",
+        "Bent-Over Rows"
+      ]
+    },
+    "Barbell Dead Rows": {
+      "primary": [
+        "lats",
+        "mid-back"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps",
+        "lower-back"
+      ],
+      "equipment": [
+        "barbell"
+      ]
+    },
+    "Barbell Hip Thrusts": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "core"
+      ],
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "aliases": [
+        "Hip Thrusts"
+      ]
+    },
+    "Barbell Curls": {
+      "primary": [
+        "biceps"
+      ],
+      "secondary": [
+        "brachialis",
+        "forearms"
+      ],
+      "equipment": [
+        "barbell"
+      ],
+      "aliases": [
+        "Barbell/EZ Curls",
+        "EZ Bar Curls"
+      ]
+    },
+    "Barbell Cheat Curls": {
+      "primary": [
+        "biceps"
+      ],
+      "secondary": [
+        "brachialis",
+        "forearms",
+        "lower-back"
+      ],
+      "equipment": [
+        "barbell"
+      ]
+    },
+    "Barbell Drag Curls": {
+      "primary": [
+        "biceps"
+      ],
+      "secondary": [
+        "brachialis"
+      ],
+      "equipment": [
+        "barbell"
+      ]
+    },
+    "Barbell Shrugs": {
+      "primary": [
+        "traps"
+      ],
+      "secondary": [
+        "forearms"
+      ],
+      "equipment": [
+        "barbell"
+      ]
+    },
+    "Chest-Supported Rows": {
+      "primary": [
+        "mid-back",
+        "lats"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps"
+      ],
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "aliases": [
+        "Chest Supported Rows"
+      ]
+    },
+    "Chin-Ups": {
+      "primary": [
+        "lats",
+        "biceps"
+      ],
+      "secondary": [
+        "mid-back",
+        "forearms",
+        "core"
+      ],
+      "equipment": [
+        "pullup-bar"
+      ],
+      "aliases": [
+        "Chinups",
+        "Chin Ups"
+      ]
+    },
+    "Chin Curls": {
+      "primary": [
+        "biceps"
+      ],
+      "secondary": [
+        "brachialis",
+        "lats"
+      ],
+      "equipment": [
+        "pullup-bar"
+      ],
+      "aliases": [
+        "Biceps Chin Curls"
+      ]
+    },
+    "DB Single Leg RDLs": {
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "core",
+        "lower-back"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "aliases": [
+        "DB Single Leg Romanian Deadlifts"
+      ]
+    },
+    "DB Standing Calf Raises": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": [],
+      "equipment": [
+        "dumbbells"
+      ],
+      "aliases": [
+        "Standing DB Calf Raises"
+      ]
+    },
+    "DB Underhand Bench Press": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "front-delts",
+        "triceps"
+      ],
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "aliases": [
+        "Underhand DB Bench Press"
+      ]
+    },
+    "DB Drop Lunges": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors",
+        "core"
+      ],
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    "DB Adductor Goblet Squats": {
+      "primary": [
+        "adductors",
+        "quads"
+      ],
+      "secondary": [
+        "glutes",
+        "core"
+      ],
+      "equipment": [
+        "dumbbells"
+      ]
+    },
+    "Hyper Y-W Combo": {
+      "primary": [
+        "rear-delts",
+        "mid-back"
+      ],
+      "secondary": [
+        "lower-back",
+        "rotator-cuff"
+      ],
+      "equipment": [
+        "bench"
+      ]
+    },
+    "Reverse Hyperextensions": {
+      "primary": [
+        "glutes",
+        "lower-back"
+      ],
+      "secondary": [
+        "hamstrings"
+      ],
+      "equipment": [
+        "bench"
+      ],
+      "aliases": [
+        "Reverse Hypers"
+      ]
+    },
+    "Band Overhead Press": {
+      "primary": [
+        "front-delts",
+        "side-delts"
+      ],
+      "secondary": [
+        "triceps"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "aliases": [
+        "Overhead Band Press"
+      ]
+    },
+    "Band Crossover Pushups": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ],
+      "equipment": [
+        "resistance-band"
+      ]
+    },
+    "Inverted Rows": {
+      "primary": [
+        "mid-back",
+        "lats"
+      ],
+      "secondary": [
+        "biceps",
+        "rear-delts",
+        "core"
+      ],
+      "aliases": [
+        "Bodyweight Rows"
+      ]
+    },
+    "Seated Pullups": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "biceps",
+        "mid-back"
+      ]
+    },
+    "Seated Chinups": {
+      "primary": [
+        "lats",
+        "biceps"
+      ],
+      "secondary": [
+        "mid-back"
+      ]
+    },
+    "Bodyweight Sliding Pulldowns": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "biceps",
+        "core"
+      ]
+    },
+    "Human Pullovers": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "core",
+        "triceps"
+      ]
+    },
+    "Supine Elbow Press": {
+      "primary": [
+        "mid-back",
+        "rear-delts"
+      ],
+      "secondary": [
+        "traps"
+      ]
+    },
+    "Plank Cross-Body Knee Slides": {
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "shoulders"
+      ]
+    },
+    "Hovering Crunches": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "V-Up Tucks": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hip-flexors"
+      ]
+    },
+    "Elbow Strike Sit-Ups": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "obliques",
+        "front-delts"
+      ]
+    },
+    "Long Leg Marches": {
+      "primary": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "Power Pushaways": {
+      "primary": [
+        "chest",
+        "triceps"
+      ],
+      "secondary": [
+        "front-delts",
+        "core"
+      ]
+    },
+    "Rotational Pushups": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "obliques",
+        "front-delts",
+        "triceps"
+      ],
+      "aliases": [
+        "Knee Rotational Pushups"
+      ]
+    },
+    "Cobra Pushups": {
+      "primary": [
+        "chest",
+        "triceps"
+      ],
+      "secondary": [
+        "front-delts",
+        "lower-back"
+      ],
+      "aliases": [
+        "Knee Cobra Pushups"
+      ]
+    },
+    "Variable Wall Pushups": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "triceps",
+        "front-delts"
+      ]
+    },
+    "Pushup Plus": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "front-delts",
+        "core"
+      ],
+      "aliases": [
+        "Push-Up Plus"
+      ]
+    },
+    "Handstand Pushups": {
+      "primary": [
+        "front-delts",
+        "side-delts",
+        "triceps"
+      ],
+      "secondary": [
+        "traps",
+        "core"
+      ],
+      "aliases": [
+        "Handstand Push-Ups"
+      ]
+    },
+    "Bodyweight Side Lateral Raises": {
+      "primary": [
+        "side-delts"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "aliases": [
+        "Alt. Bodyweight Side Lateral Raises",
+        "Knee Bodyweight Side Lateral Raises"
+      ]
+    },
+    "Split Squat Jumps": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "calves",
+        "hamstrings"
+      ],
+      "aliases": [
+        "Jumping Lunges"
+      ]
+    },
+    "Sprinter Lunges": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "hip-flexors"
+      ],
+      "aliases": [
+        "Alt. Sprinter Lunges"
+      ]
+    },
+    "Crossover Step Ups": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors"
+      ],
+      "equipment": [
+        "box"
+      ],
+      "aliases": [
+        "Alt. Crossover Step Ups"
+      ]
+    },
+    "1½ Bottomed Out Squats": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "adductors"
+      ]
+    },
+    "Single Leg Box Squats": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "equipment": [
+        "box"
+      ],
+      "aliases": [
+        "Alt. Single Leg High Box Squats",
+        "Alt. Single Leg Low Box Squats"
+      ]
+    },
+    "Single Leg Heel Touch Squats": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "aliases": [
+        "Alt. Single Leg Heel Touch Squats"
+      ]
+    },
+    "Kickstand Heel Touch Squats": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "core"
+      ],
+      "aliases": [
+        "Alt. Kickstand Heel Touch Squats"
+      ]
+    },
+    "Cable Face Pulls": {
+      "aliases": [
+        "Face Pulls"
+      ]
+    },
+    "Abduction Rows": {
+      "aliases": [
+        "DB Abduction Rows"
+      ]
+    },
+    "DB High Pull": {
+      "aliases": [
+        "DB High Pulls"
+      ]
+    },
+    "DB Overhead Press": {
+      "aliases": [
+        "DB Shoulder Press"
+      ]
+    },
+    "DB Waiter Curls": {
+      "aliases": [
+        "DB Waiter's Curls"
+      ]
+    },
+    "Rotator Cuff External Rotations": {
+      "aliases": [
+        "Rotator Cuff External Rotation"
+      ]
+    },
+    "DB Seated Calf Raises": {
+      "aliases": [
+        "Seated DB Calf Raises"
+      ]
+    },
+    "DB 60° Incline Curls": {
+      "aliases": [
+        "DB Incline Curls"
+      ]
+    },
+    "Pushups": {
+      "aliases": [
+        "Flat Pushups"
+      ]
+    },
+    "3-Way Lunge": {
+      "replace": [
+        "equipment"
+      ],
+      "equipment": [],
+      "alternatives": [
+        [
+          "dumbbells"
+        ]
+      ]
+    },
+    "DB Shrugs": {
+      "primary": [
+        "traps"
+      ],
+      "secondary": [
+        "forearms"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "aliases": [
+        "Dumbbell Shrugs"
+      ]
     }
   },
   "noBandAlternative": [],
@@ -2908,6 +3793,57 @@
     "DB Romanian Deadlift",
     "Cable Pull Through",
     "High Hip Bucks",
-    "Physioball Glute and Ham Raises"
+    "Physioball Glute and Ham Raises",
+    "Barbell Back Squats",
+    "Barbell Bench Press",
+    "Close-Grip Bench Press",
+    "Barbell Deadlifts",
+    "Snatch Grip Deadlifts",
+    "Barbell Overhead Press",
+    "Barbell Rows",
+    "Barbell Dead Rows",
+    "Barbell Hip Thrusts",
+    "Barbell Curls",
+    "Barbell Cheat Curls",
+    "Barbell Drag Curls",
+    "Barbell Shrugs",
+    "Chest-Supported Rows",
+    "Chin-Ups",
+    "Chin Curls",
+    "DB Single Leg RDLs",
+    "DB Standing Calf Raises",
+    "DB Underhand Bench Press",
+    "DB Drop Lunges",
+    "DB Adductor Goblet Squats",
+    "Hyper Y-W Combo",
+    "Reverse Hyperextensions",
+    "Band Overhead Press",
+    "Band Crossover Pushups",
+    "Inverted Rows",
+    "Seated Pullups",
+    "Seated Chinups",
+    "Bodyweight Sliding Pulldowns",
+    "Human Pullovers",
+    "Supine Elbow Press",
+    "Plank Cross-Body Knee Slides",
+    "Hovering Crunches",
+    "V-Up Tucks",
+    "Elbow Strike Sit-Ups",
+    "Long Leg Marches",
+    "Power Pushaways",
+    "Rotational Pushups",
+    "Cobra Pushups",
+    "Variable Wall Pushups",
+    "Pushup Plus",
+    "Handstand Pushups",
+    "Bodyweight Side Lateral Raises",
+    "Split Squat Jumps",
+    "Sprinter Lunges",
+    "Crossover Step Ups",
+    "1½ Bottomed Out Squats",
+    "Single Leg Box Squats",
+    "Single Leg Heel Touch Squats",
+    "Kickstand Heel Touch Squats",
+    "DB Shrugs"
   ]
 }

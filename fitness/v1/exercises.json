@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-13",
+ "revision": "2026-12-15",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -166,6 +166,11 @@
   {
    "id": "dumbbells",
    "name": "Dumbbells",
+   "kind": "weight"
+  },
+  {
+   "id": "barbell",
+   "name": "Barbell",
    "kind": "weight"
   },
   {
@@ -516,6 +521,28 @@
    ]
   },
   {
+   "id": "1-bottomed-out-squats",
+   "name": "1½ Bottomed Out Squats",
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "3-d-curls",
    "name": "3-D Curls",
    "pattern": "curl",
@@ -630,8 +657,11 @@
    ]
   },
   {
-   "id": "3-way-lunge",
-   "name": "3-Way Lunge",
+   "id": "3-way-lunges",
+   "name": "3-Way Lunges",
+   "aliases": [
+    "3-Way Lunge"
+   ],
    "pattern": "lunge",
    "primary": [
     "quads",
@@ -642,10 +672,8 @@
     "hamstrings",
     "calves"
    ],
-   "equipment": [
-    "dumbbells"
-   ],
-   "level": null,
+   "equipment": [],
+   "level": "beginner",
    "unilateral": true,
    "cues": [
     "Start in a standing position",
@@ -660,30 +688,13 @@
     "Speed Lunge"
    ],
    "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet"
-   ]
-  },
-  {
-   "id": "3-way-lunges",
-   "name": "3-Way Lunges",
-   "pattern": "lunge",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "adductors",
-    "hamstrings"
-   ],
-   "equipment": [],
-   "level": "beginner",
-   "unilateral": false,
-   "variationOf": null,
    "video": "/resources/3wayLungesAngle2.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
+   "alternatives": [
+    [
+     "dumbbells"
+    ]
+   ],
    "workoutRandomizer": {
     "focusAreas": [
      "Legs"
@@ -860,6 +871,9 @@
   {
    "id": "abduction-rows",
    "name": "Abduction Rows",
+   "aliases": [
+    "DB Abduction Rows"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "rear-delts",
@@ -1479,23 +1493,48 @@
    ]
   },
   {
-   "id": "bear-crawl",
-   "name": "Bear Crawl",
-   "pattern": "core-stability",
+   "id": "band-crossover-pushups",
+   "name": "Band Crossover Pushups",
+   "pattern": "push-horizontal",
    "primary": [
-    "core",
-    "shoulders"
+    "chest"
    ],
-   "secondary": [],
-   "equipment": [],
+   "secondary": [
+    "triceps",
+    "front-delts"
+   ],
+   "equipment": [
+    "resistance-band"
+   ],
    "level": null,
    "unilateral": false,
-   "cues": [
-    "Start on all fours",
-    "knees just off the ground",
-    "move opposite hand and foot forward",
-    "Keep hips low and torso steady"
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "band-overhead-press",
+   "name": "Band Overhead Press",
+   "aliases": [
+    "Overhead Band Press"
    ],
+   "pattern": "push-vertical",
+   "primary": [
+    "front-delts",
+    "side-delts"
+   ],
+   "secondary": [
+    "triceps"
+   ],
+   "equipment": [
+    "resistance-band"
+   ],
+   "level": null,
+   "unilateral": false,
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -1505,23 +1544,390 @@
    ]
   },
   {
+   "id": "barbell-back-squats",
+   "name": "Barbell Back Squats",
+   "aliases": [
+    "Barbell Squats",
+    "Barbell Squat",
+    "Back Squats"
+   ],
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "core",
+    "lower-back"
+   ],
+   "equipment": [
+    "barbell",
+    "squat-rack"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-squats",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-bench-press",
+   "name": "Barbell Bench Press",
+   "aliases": [
+    "Bench Press"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "front-delts",
+    "triceps"
+   ],
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-flat-bench-press",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-cheat-curls",
+   "name": "Barbell Cheat Curls",
+   "pattern": "curl",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "brachialis",
+    "forearms",
+    "lower-back"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "barbell-curls",
+   "swaps": [
+    {
+     "to": "db-curls",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-curls",
+   "name": "Barbell Curls",
+   "aliases": [
+    "Barbell/EZ Curls",
+    "EZ Bar Curls"
+   ],
+   "pattern": "curl",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "brachialis",
+    "forearms"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-curls",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-dead-rows",
+   "name": "Barbell Dead Rows",
+   "pattern": "pull-horizontal",
+   "primary": [
+    "lats",
+    "mid-back"
+   ],
+   "secondary": [
+    "rear-delts",
+    "biceps",
+    "lower-back"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "barbell-rows",
+   "swaps": [
+    {
+     "to": "db-dead-rows",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-deadlifts",
+   "name": "Barbell Deadlifts",
+   "aliases": [
+    "Barbell Deadlift",
+    "Deadlifts",
+    "Deadlift"
+   ],
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes",
+    "lower-back"
+   ],
+   "secondary": [
+    "traps",
+    "forearms",
+    "quads",
+    "core"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-deadlifts",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-drag-curls",
+   "name": "Barbell Drag Curls",
+   "pattern": "curl",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "brachialis"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "barbell-curls",
+   "swaps": [
+    {
+     "to": "db-45-incline-drag-curls",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-hip-thrusts",
+   "name": "Barbell Hip Thrusts",
+   "aliases": [
+    "Hip Thrusts"
+   ],
+   "pattern": "bridge",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "core"
+   ],
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-hip-thrusts",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-overhead-press",
+   "name": "Barbell Overhead Press",
+   "aliases": [
+    "Barbell OHP",
+    "Overhead Press"
+   ],
+   "pattern": "push-vertical",
+   "primary": [
+    "front-delts",
+    "side-delts"
+   ],
+   "secondary": [
+    "triceps",
+    "traps",
+    "core"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-overhead-press",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-rows",
+   "name": "Barbell Rows",
+   "aliases": [
+    "Barbell Row",
+    "Bent-Over Rows"
+   ],
+   "pattern": "pull-horizontal",
+   "primary": [
+    "lats",
+    "mid-back"
+   ],
+   "secondary": [
+    "rear-delts",
+    "biceps",
+    "lower-back"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-single-arm-row",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "barbell-shrugs",
+   "name": "Barbell Shrugs",
+   "pattern": "shoulder-raise",
+   "primary": [
+    "traps"
+   ],
+   "secondary": [
+    "forearms"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "swaps": [
+    {
+     "to": "db-shrugs",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "bear-crawls",
    "name": "Bear Crawls",
+   "aliases": [
+    "Bear Crawl"
+   ],
    "pattern": "core-stability",
    "primary": [
     "core",
-    "front-delts"
+    "shoulders"
    ],
-   "secondary": [
-    "quads",
-    "triceps"
-   ],
+   "secondary": [],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start on all fours",
+    "knees just off the ground",
+    "move opposite hand and foot forward",
+    "Keep hips low and torso steady"
+   ],
    "variationOf": null,
    "video": "/resources/BearCrawls.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Core",
@@ -1737,27 +2143,44 @@
    ]
   },
   {
-   "id": "bodyweight-squats",
-   "name": "Bodyweight Squats",
-   "pattern": "squat",
-   "primary": [
-    "hamstrings",
-    "glutes",
-    "quads",
-    "calves"
+   "id": "bodyweight-side-lateral-raises",
+   "name": "Bodyweight Side Lateral Raises",
+   "aliases": [
+    "Alt. Bodyweight Side Lateral Raises",
+    "Knee Bodyweight Side Lateral Raises"
    ],
-   "secondary": [],
+   "pattern": "shoulder-raise",
+   "primary": [
+    "side-delts"
+   ],
+   "secondary": [
+    "core"
+   ],
    "equipment": [],
    "level": null,
    "unilateral": false,
-   "cues": [
-    "Start in a standing position",
-    "Squat down so that your upper legs are parallel with the ground.",
-    "Push up through your legs back up to standing."
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "bodyweight-sliding-pulldowns",
+   "name": "Bodyweight Sliding Pulldowns",
+   "pattern": "pull-vertical",
+   "primary": [
+    "lats"
    ],
-   "variations": [
-    "Prisoner Squats"
+   "secondary": [
+    "biceps",
+    "core"
    ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -2230,6 +2653,9 @@
   {
    "id": "bw-triceps-extensions",
    "name": "BW Triceps Extensions",
+   "aliases": [
+    "Bodyweight Triceps Extensions"
+   ],
    "pattern": "elbow-extension",
    "primary": [
     "triceps"
@@ -2319,6 +2745,9 @@
   {
    "id": "cable-face-pulls",
    "name": "Cable Face Pulls",
+   "aliases": [
+    "Face Pulls"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "rear-delts",
@@ -2503,6 +2932,34 @@
    ]
   },
   {
+   "id": "chest-supported-rows",
+   "name": "Chest-Supported Rows",
+   "aliases": [
+    "Chest Supported Rows"
+   ],
+   "pattern": "pull-horizontal",
+   "primary": [
+    "mid-back",
+    "lats"
+   ],
+   "secondary": [
+    "rear-delts",
+    "biceps"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "childs-pose",
    "name": "Child's Pose",
    "pattern": "stretch",
@@ -2550,6 +3007,63 @@
     ],
     "mode": "hold"
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "chin-curls",
+   "name": "Chin Curls",
+   "aliases": [
+    "Biceps Chin Curls"
+   ],
+   "pattern": "curl",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "brachialis",
+    "lats"
+   ],
+   "equipment": [
+    "pullup-bar"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "chin-ups",
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "chin-ups",
+   "name": "Chin-Ups",
+   "aliases": [
+    "Chinups",
+    "Chin Ups"
+   ],
+   "pattern": "pull-vertical",
+   "primary": [
+    "lats",
+    "biceps"
+   ],
+   "secondary": [
+    "mid-back",
+    "forearms",
+    "core"
+   ],
+   "equipment": [
+    "pullup-bar"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -2631,6 +3145,39 @@
    ]
   },
   {
+   "id": "close-grip-bench-press",
+   "name": "Close-Grip Bench Press",
+   "aliases": [
+    "Close Grip Bench Press"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "triceps",
+    "chest"
+   ],
+   "secondary": [
+    "front-delts"
+   ],
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "barbell-bench-press",
+   "swaps": [
+    {
+     "to": "db-elbows-tucked-bench-press",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "close-grip-push-ups",
    "name": "Close-Grip Push-Ups",
    "pattern": "push-horizontal",
@@ -2661,6 +3208,32 @@
      ]
     ]
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "cobra-pushups",
+   "name": "Cobra Pushups",
+   "aliases": [
+    "Knee Cobra Pushups"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front-delts",
+    "lower-back"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -2887,6 +3460,33 @@
    ]
   },
   {
+   "id": "crossover-step-ups",
+   "name": "Crossover Step Ups",
+   "aliases": [
+    "Alt. Crossover Step Ups"
+   ],
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors"
+   ],
+   "equipment": [
+    "box"
+   ],
+   "level": null,
+   "unilateral": true,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "crunch-and-reach-legs-high",
    "name": "Crunch and Reach Legs High",
    "pattern": "core-flexion",
@@ -3081,6 +3681,9 @@
   {
    "id": "db-60-incline-curls",
    "name": "DB 60° Incline Curls",
+   "aliases": [
+    "DB Incline Curls"
+   ],
    "pattern": "curl",
    "primary": [
     "biceps"
@@ -3104,6 +3707,30 @@
     "21 Curls"
    ],
    "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "db-adductor-goblet-squats",
+   "name": "DB Adductor Goblet Squats",
+   "pattern": "squat",
+   "primary": [
+    "adductors",
+    "quads"
+   ],
+   "secondary": [
+    "glutes",
+    "core"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "db-goblet-squats",
    "video": null,
    "source": "casey",
    "apps": [
@@ -3372,6 +3999,30 @@
    ]
   },
   {
+   "id": "db-drop-lunges",
+   "name": "DB Drop Lunges",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "core"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": true,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "db-elbows-tucked-bench-press",
    "name": "DB Elbows Tucked Bench Press",
    "pattern": "push-horizontal",
@@ -3608,6 +4259,9 @@
   {
    "id": "db-high-pull",
    "name": "DB High Pull",
+   "aliases": [
+    "DB High Pulls"
+   ],
    "pattern": "shoulder-raise",
    "primary": [
     "traps",
@@ -3826,6 +4480,9 @@
   {
    "id": "db-overhead-press",
    "name": "DB Overhead Press",
+   "aliases": [
+    "DB Shoulder Press"
+   ],
    "pattern": "push-vertical",
    "primary": [
     "front-delts",
@@ -3865,6 +4522,9 @@
   {
    "id": "db-pullovers",
    "name": "DB Pullovers",
+   "aliases": [
+    "DB Lat Pullovers"
+   ],
    "pattern": "pull-vertical",
    "primary": [
     "lats",
@@ -4078,6 +4738,9 @@
   {
    "id": "db-seated-calf-raises",
    "name": "DB Seated Calf Raises",
+   "aliases": [
+    "Seated DB Calf Raises"
+   ],
    "pattern": "calf",
    "primary": [
     "calves"
@@ -4098,6 +4761,31 @@
     "squeeze calfs and raise legs to full extension"
    ],
    "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "db-shrugs",
+   "name": "DB Shrugs",
+   "aliases": [
+    "Dumbbell Shrugs"
+   ],
+   "pattern": "shoulder-raise",
+   "primary": [
+    "traps"
+   ],
+   "secondary": [
+    "forearms"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "barbell-shrugs",
    "video": null,
    "source": "casey",
    "apps": [
@@ -4191,6 +4879,33 @@
     "Alternating Pronated/Supinated Grip"
    ],
    "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "db-single-leg-rdls",
+   "name": "DB Single Leg RDLs",
+   "aliases": [
+    "DB Single Leg Romanian Deadlifts"
+   ],
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "lower-back"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": true,
+   "variationOf": "db-romanian-deadlift",
    "video": null,
    "source": "casey",
    "apps": [
@@ -4359,6 +5074,29 @@
    ]
   },
   {
+   "id": "db-standing-calf-raises",
+   "name": "DB Standing Calf Raises",
+   "aliases": [
+    "Standing DB Calf Raises"
+   ],
+   "pattern": "calf",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "db-step-ups",
    "name": "DB Step Ups",
    "pattern": "lunge",
@@ -4487,8 +5225,38 @@
    ]
   },
   {
+   "id": "db-underhand-bench-press",
+   "name": "DB Underhand Bench Press",
+   "aliases": [
+    "Underhand DB Bench Press"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "front-delts",
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "db-flat-bench-press",
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "db-waiter-curls",
    "name": "DB Waiter Curls",
+   "aliases": [
+    "DB Waiter's Curls"
+   ],
    "pattern": "curl",
    "primary": [
     "biceps"
@@ -4564,6 +5332,9 @@
   {
    "id": "decline-push-ups",
    "name": "Decline Push-Ups",
+   "aliases": [
+    "Decline Pushups"
+   ],
    "pattern": "push-horizontal",
    "primary": [
     "chest",
@@ -4925,6 +5696,28 @@
    "source": "casey",
    "apps": [
     "eet"
+   ]
+  },
+  {
+   "id": "elbow-strike-sit-ups",
+   "name": "Elbow Strike Sit-Ups",
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "obliques",
+    "front-delts"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
    ]
   },
   {
@@ -5418,6 +6211,33 @@
      ]
     ]
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "handstand-pushups",
+   "name": "Handstand Pushups",
+   "aliases": [
+    "Handstand Push-Ups"
+   ],
+   "pattern": "push-vertical",
+   "primary": [
+    "front-delts",
+    "side-delts",
+    "triceps"
+   ],
+   "secondary": [
+    "traps",
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "pike-push-ups",
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -6126,6 +6946,74 @@
    ]
   },
   {
+   "id": "hovering-crunches",
+   "name": "Hovering Crunches",
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "hip-flexors"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "human-pullovers",
+   "name": "Human Pullovers",
+   "pattern": "pull-vertical",
+   "primary": [
+    "lats"
+   ],
+   "secondary": [
+    "core",
+    "triceps"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "hyper-y-w-combo",
+   "name": "Hyper Y-W Combo",
+   "pattern": "shoulder-raise",
+   "primary": [
+    "rear-delts",
+    "mid-back"
+   ],
+   "secondary": [
+    "lower-back",
+    "rotator-cuff"
+   ],
+   "equipment": [
+    "bench"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "ice-skaters",
    "name": "Ice Skaters",
    "pattern": "jump",
@@ -6289,6 +7177,33 @@
    ]
   },
   {
+   "id": "inverted-rows",
+   "name": "Inverted Rows",
+   "aliases": [
+    "Bodyweight Rows"
+   ],
+   "pattern": "pull-horizontal",
+   "primary": [
+    "mid-back",
+    "lats"
+   ],
+   "secondary": [
+    "biceps",
+    "rear-delts",
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "jackknives",
    "name": "Jackknives",
    "pattern": "core-flexion",
@@ -6406,35 +7321,6 @@
     "Perform two reverse rope jumps",
     "Let the rope stop behind you",
     "Perform a bodyweight squat"
-   ],
-   "variationOf": null,
-   "tags": [
-    "Conditioning"
-   ],
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "jump-squats",
-   "name": "Jump Squats",
-   "pattern": "jump",
-   "primary": [
-    "hamstrings",
-    "quads",
-    "glutes",
-    "calves"
-   ],
-   "secondary": [],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "variations": [
-    "Split Squat Jumps",
-    "Prisoner Jump Squats"
    ],
    "variationOf": null,
    "tags": [
@@ -6587,6 +7473,31 @@
    "tags": [
     "Rotation"
    ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "kickstand-heel-touch-squats",
+   "name": "Kickstand Heel Touch Squats",
+   "aliases": [
+    "Alt. Kickstand Heel Touch Squats"
+   ],
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "single-leg-heel-touch-squats",
    "video": null,
    "source": "casey",
    "apps": [
@@ -7154,6 +8065,28 @@
    ]
   },
   {
+   "id": "long-leg-marches",
+   "name": "Long Leg Marches",
+   "pattern": "bridge",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "low-alternating-reverse-lunges",
    "name": "Low Alternating Reverse Lunges",
    "pattern": "lunge",
@@ -7627,6 +8560,9 @@
   {
    "id": "overhead-tricep-extensions",
    "name": "Overhead Tricep Extensions",
+   "aliases": [
+    "Overhead Triceps Extensions"
+   ],
    "pattern": "elbow-extension",
    "primary": [
     "triceps"
@@ -7986,6 +8922,29 @@
    ]
   },
   {
+   "id": "plank-cross-body-knee-slides",
+   "name": "Plank Cross-Body Knee Slides",
+   "pattern": "core-stability",
+   "primary": [
+    "core",
+    "obliques"
+   ],
+   "secondary": [
+    "hip-flexors",
+    "shoulders"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "plank-elbow-to-knee-taps",
    "name": "Plank Elbow to Knee Taps",
    "pattern": "core-stability",
@@ -8218,6 +9177,29 @@
    "source": "casey",
    "apps": [
     "eet"
+   ]
+  },
+  {
+   "id": "power-pushaways",
+   "name": "Power Pushaways",
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front-delts",
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
    ]
   },
   {
@@ -8549,7 +9531,8 @@
    "id": "push-ups",
    "name": "Push-Ups",
    "aliases": [
-    "Pushups"
+    "Pushups",
+    "Flat Pushups"
    ],
    "pattern": "push-horizontal",
    "primary": [
@@ -8608,6 +9591,31 @@
      ]
     ]
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "pushup-plus",
+   "name": "Pushup Plus",
+   "aliases": [
+    "Push-Up Plus"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "front-delts",
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -8825,6 +9833,33 @@
    ]
   },
   {
+   "id": "reverse-hyperextensions",
+   "name": "Reverse Hyperextensions",
+   "aliases": [
+    "Reverse Hypers"
+   ],
+   "pattern": "back-extension",
+   "primary": [
+    "glutes",
+    "lower-back"
+   ],
+   "secondary": [
+    "hamstrings"
+   ],
+   "equipment": [
+    "bench"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "reverse-iron-cross",
    "name": "Reverse Iron Cross",
    "pattern": "back-extension",
@@ -8886,8 +9921,37 @@
    ]
   },
   {
+   "id": "rotational-pushups",
+   "name": "Rotational Pushups",
+   "aliases": [
+    "Knee Rotational Pushups"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "obliques",
+    "front-delts",
+    "triceps"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "rotator-cuff-external-rotations",
    "name": "Rotator Cuff External Rotations",
+   "aliases": [
+    "Rotator Cuff External Rotation"
+   ],
    "pattern": "shoulder-rotation",
    "primary": [
     "rotator-cuff"
@@ -9021,6 +10085,28 @@
    ]
   },
   {
+   "id": "seated-chinups",
+   "name": "Seated Chinups",
+   "pattern": "pull-vertical",
+   "primary": [
+    "lats",
+    "biceps"
+   ],
+   "secondary": [
+    "mid-back"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "chin-ups",
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "seated-forward-fold",
    "name": "Seated Forward Fold",
    "pattern": "stretch",
@@ -9051,6 +10137,28 @@
     ],
     "mode": "hold"
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "seated-pullups",
+   "name": "Seated Pullups",
+   "pattern": "pull-vertical",
+   "primary": [
+    "lats"
+   ],
+   "secondary": [
+    "biceps",
+    "mid-back"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "pullups",
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -9456,6 +10564,34 @@
    ]
   },
   {
+   "id": "single-leg-box-squats",
+   "name": "Single Leg Box Squats",
+   "aliases": [
+    "Alt. Single Leg High Box Squats",
+    "Alt. Single Leg Low Box Squats"
+   ],
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "box"
+   ],
+   "level": null,
+   "unilateral": true,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "single-leg-cable-rdls",
    "name": "Single Leg Cable RDLs",
    "pattern": "hinge",
@@ -9485,6 +10621,31 @@
    ],
    "apps": [
     "eet"
+   ]
+  },
+  {
+   "id": "single-leg-heel-touch-squats",
+   "name": "Single Leg Heel Touch Squats",
+   "aliases": [
+    "Alt. Single Leg Heel Touch Squats"
+   ],
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": true,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
    ]
   },
   {
@@ -9564,7 +10725,8 @@
    "id": "slick-floor-bridge-hamstring-curls",
    "name": "Slick Floor Bridge Hamstring Curls",
    "aliases": [
-    "Bridge and Hamstring Curls"
+    "Bridge and Hamstring Curls",
+    "Slick Floor Bridge Curls"
    ],
    "pattern": "leg-curl",
    "primary": [
@@ -9632,6 +10794,41 @@
    "apps": [
     "eet",
     "bwwr"
+   ]
+  },
+  {
+   "id": "snatch-grip-deadlifts",
+   "name": "Snatch Grip Deadlifts",
+   "aliases": [
+    "Snatch-Grip Deadlifts"
+   ],
+   "pattern": "hinge",
+   "primary": [
+    "hamstrings",
+    "glutes",
+    "lower-back"
+   ],
+   "secondary": [
+    "traps",
+    "mid-back",
+    "forearms"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "barbell-deadlifts",
+   "swaps": [
+    {
+     "to": "db-deadlifts",
+     "when": "no barbell"
+    }
+   ],
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet"
    ]
   },
   {
@@ -9703,6 +10900,58 @@
      ]
     ]
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "split-squat-jumps",
+   "name": "Split Squat Jumps",
+   "aliases": [
+    "Jumping Lunges"
+   ],
+   "pattern": "jump",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "calves",
+    "hamstrings"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": true,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "sprinter-lunges",
+   "name": "Sprinter Lunges",
+   "aliases": [
+    "Alt. Sprinter Lunges"
+   ],
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "hip-flexors"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": true,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -9875,20 +11124,30 @@
   {
    "id": "squat-jumps",
    "name": "Squat Jumps",
+   "aliases": [
+    "Jump Squats"
+   ],
    "pattern": "jump",
    "primary": [
+    "hamstrings",
     "quads",
-    "glutes"
-   ],
-   "secondary": [
+    "glutes",
     "calves"
    ],
+   "secondary": [],
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "variations": [
+    "Split Squat Jumps",
+    "Prisoner Jump Squats"
+   ],
    "variationOf": null,
+   "tags": [
+    "Conditioning"
+   ],
    "video": "/resources/squatJumps.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Legs",
@@ -10113,21 +11372,31 @@
   {
    "id": "squats",
    "name": "Squats",
+   "aliases": [
+    "Bodyweight Squats"
+   ],
    "pattern": "squat",
    "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
     "hamstrings",
-    "adductors"
+    "glutes",
+    "quads",
+    "calves"
    ],
+   "secondary": [],
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Start in a standing position",
+    "Squat down so that your upper legs are parallel with the ground.",
+    "Push up through your legs back up to standing."
+   ],
+   "variations": [
+    "Prisoner Squats"
+   ],
    "variationOf": null,
    "video": "/resources/squats.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Legs"
@@ -10150,6 +11419,9 @@
   {
    "id": "standing-alternating-reverse-lunges",
    "name": "Standing Alternating Reverse Lunges",
+   "aliases": [
+    "Alt. Reverse Lunges"
+   ],
    "pattern": "lunge",
    "primary": [
     "quads",
@@ -10558,6 +11830,28 @@
     "name": "Fit Life Regime",
     "url": "https://fitliferegime.com/superman-push-up/"
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "supine-elbow-press",
+   "name": "Supine Elbow Press",
+   "pattern": "pull-horizontal",
+   "primary": [
+    "mid-back",
+    "rear-delts"
+   ],
+   "secondary": [
+    "traps"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -11350,6 +12644,49 @@
      ]
     ]
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "v-up-tucks",
+   "name": "V-Up Tucks",
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "hip-flexors"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "variable-wall-pushups",
+   "name": "Variable Wall Pushups",
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "triceps",
+    "front-delts"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
