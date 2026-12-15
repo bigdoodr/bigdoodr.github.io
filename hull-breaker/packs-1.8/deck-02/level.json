@@ -44,7 +44,7 @@
   "#q.........q...q.............y#############p.....p#################ggggggggggggggq...q.........q",
   "#q.........D...q.............y#############p.....p#################llllllllllllllv...q.........b",
   "#q.........q...qyyyyyyyyyyyyyy###spQppppppppppDpppppvppppppp#######l.............q...D.........q",
-  "#q.........q...vmmrttttuttttzmmm#p.........................p#######l.............q...q.........q",
+  "#q.........q...vmmradjxHIKMNzmmm#p.........................p#######l.............q...q.........q",
   "#q.........q...q...............m#p.........................p======#l.............b...q.........q",
   "#qqqqqqqqqqQ...q...............o#p...UUUUUUUUUUUUUUUUUUU...p.....=#l...,,,,,,,...q...q.........q",
   "#qqqqqqqqqqq...q...............m#p.........................X.....=#l...,,,,,,,...q...q.........q",
@@ -135,13 +135,13 @@
   "                  h          l                                  *                 y       D l   ",
   "            k           r                                     $                       i       * ",
   "  i       $                       +           x             e                  k   k            ",
-  "             y     P  P  P  P       h             H       e                                     ",
+  "             y     q  q  q  q       h             H       e                                     ",
   "     h                 x                                             s                          ",
   "                              e                                                                 ",
-  "      t            P  P  P  P                                                       Y           ",
+  "      t            v  v  v  v                                                       Y           ",
   "                          Y               y         Y                    y                      ",
   "        y    c                     c    H    i           l                     y                ",
-  "   D               P  P  P  P     $                                                R            ",
+  "   D               w  w  w  w     $                                                R            ",
   "                                                                      x     Y X                 ",
   "             R   s  7       H                       $               $           +               ",
   "                $                        l         l                                            ",
@@ -897,6 +897,32 @@
    "x": 53,
    "y": 58,
    "tex": "crack_hull2"
+  }
+ ],
+ "fronts": [
+  {
+   "x": 42,
+   "y": 62,
+   "sides": "N",
+   "back": "pipe"
+  },
+  {
+   "x": 44,
+   "y": 62,
+   "sides": "N",
+   "back": "pipe"
+  },
+  {
+   "x": 50,
+   "y": 62,
+   "sides": "N",
+   "back": "pipe"
+  },
+  {
+   "x": 39,
+   "y": 58,
+   "sides": "E",
+   "back": "hull"
   }
  ]
 }
