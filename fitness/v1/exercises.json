@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-15",
+ "revision": "2026-12-16",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -494,6 +494,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Stand with feet shoulder width apart and sink into a squat.",
+    "Jump up and turn 180° in the air.",
+    "Land softly back in a squat, facing the other way.",
+    "Jump and turn back the same way, or alternate directions."
+   ],
    "variationOf": null,
    "video": "/resources/180JumpSquats.mp4",
    "source": "workoutrandomizer",
@@ -534,6 +540,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Squat all the way down as deep as you can with good form.",
+    "Come halfway up, then sink back to the bottom.",
+    "Stand all the way up. That's one rep.",
+    "Keep your chest up and your heels down the whole time."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -727,6 +739,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lie on your back and press your lower back flat to the floor.",
+    "Lift your legs so your hips and knees are both bent to 90°.",
+    "Hands by your head, elbows out, breathe out and curl your elbows toward your thighs.",
+    "Lift until your shoulder blades clear the floor, keeping your legs still, then lower slowly."
+   ],
    "variationOf": "crunches",
    "video": "/resources/9090Crunches.mp4",
    "source": "workoutrandomizer",
@@ -843,6 +861,12 @@
    ],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Kneel with your hands on the ab wheel under your shoulders.",
+    "Brace your abs and roll forward slowly, keeping your back from sagging.",
+    "Go only as far as you can keep your hips in line.",
+    "Pull the wheel back toward your knees with your abs, not your hips."
+   ],
    "variationOf": null,
    "video": "/resources/abRollerAngle1.mp4",
    "source": "workoutrandomizer",
@@ -964,6 +988,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand tall with your feet together.",
+    "Jump straight up and spread your arms and legs out wide in the air.",
+    "Bring them back together before you land.",
+    "Land softly with bent knees and go straight into the next jump."
+   ],
    "variationOf": null,
    "video": "/resources/AirJacks.mp4",
    "source": "workoutrandomizer",
@@ -1001,6 +1031,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a high plank with your hips raised a little higher than usual.",
+    "Drive one knee forward toward the outside of the same-side hand.",
+    "Step it back and switch legs.",
+    "Keep a steady rhythm and your hands planted under your shoulders."
+   ],
    "variationOf": "mountain-climbers",
    "video": "/resources/AlpineClimbers.mp4",
    "source": "workoutrandomizer",
@@ -1162,6 +1198,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand tall and step one foot back into a reverse lunge.",
+    "Push through your front heel to stand back up.",
+    "As you stand, open your arms wide and squeeze your shoulder blades together.",
+    "Alternate legs each rep."
+   ],
    "variationOf": null,
    "video": "/resources/AltRevLunge2ChestOpener.mp4",
    "source": "workoutrandomizer",
@@ -1199,6 +1241,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Step one foot back into a reverse lunge.",
+    "Drive up through your front foot and bring the back knee up high.",
+    "Pop up onto the toes of your standing foot, or hop for more power.",
+    "Land softly and step back with the other leg."
+   ],
    "variationOf": null,
    "video": "/resources/AltRevLunge2HighKneePop.mp4",
    "source": "workoutrandomizer",
@@ -1240,6 +1288,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand in a long split stance, one foot forward and one back.",
+    "Lower straight down until your back knee nearly touches the floor.",
+    "Push back up through your front foot.",
+    "Switch legs each rep, or hop to switch for more intensity."
+   ],
    "variationOf": null,
    "video": "/resources/splitSquats.mp4",
    "source": "workoutrandomizer",
@@ -1277,6 +1331,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie face down with your arms stretched overhead and your body in a straight line.",
+    "Lift your chest, arms and legs a little off the floor.",
+    "Sweep your arms out and down in a wide arc until your hands reach your hips, turning palms up.",
+    "Sweep them back overhead and repeat without touching down."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -1296,6 +1356,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand on one leg, holding something for balance if needed, or sit with one leg lifted.",
+    "Draw slow, full circles with your foot.",
+    "Do several in one direction, then reverse.",
+    "Switch feet."
+   ],
    "variationOf": null,
    "video": "/resources/AnkleCircles.mp4",
    "source": "workoutrandomizer",
@@ -1386,6 +1452,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall with your arms straight out to your sides.",
+    "Make small circles, gradually getting bigger.",
+    "After several, reverse direction.",
+    "Keep your shoulders down and away from your ears."
+   ],
    "variationOf": null,
    "video": "/resources/ArmCircles.mp4",
    "source": "workoutrandomizer",
@@ -1508,6 +1580,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Wrap a band across your upper back and hold an end in each hand.",
+    "Set up in a push-up position with hands slightly wider than your shoulders.",
+    "Do a push-up, pressing against the band's resistance.",
+    "At the top, walk or reach one hand across the other, then return and repeat the other way."
+   ],
    "variationOf": "push-ups",
    "video": null,
    "source": "casey",
@@ -1535,6 +1613,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand on the middle of a band with feet about shoulder width apart.",
+    "Hold the ends at shoulder height, palms forward.",
+    "Brace your core and press straight overhead until your arms are straight.",
+    "Lower back to your shoulders with control."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -1567,6 +1651,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Set the bar on your upper back, not your neck, with hands just outside your shoulders.",
+    "Unrack, step back and set your feet about shoulder width, toes slightly out.",
+    "Brace your core and sit down and back until your thighs reach parallel or a little below.",
+    "Drive up through your whole foot, keeping your chest up and knees tracking over your toes."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1600,6 +1690,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on the bench with your eyes under the bar and feet flat on the floor.",
+    "Grip just wider than your shoulders and squeeze your shoulder blades together.",
+    "Lower the bar to your mid chest with elbows about 45° from your sides.",
+    "Press back up over your shoulders until your arms are straight."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1630,6 +1726,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand holding a barbell with an underhand grip, shoulder width.",
+    "Use a small hip drive to swing the bar up past the hard part of the curl.",
+    "Squeeze your biceps at the top.",
+    "Lower slowly with no swing. The slow lowering is the point."
+   ],
    "variationOf": "barbell-curls",
    "swaps": [
     {
@@ -1663,6 +1765,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand tall holding the bar with an underhand grip, shoulder width.",
+    "Keep your elbows pinned to your sides.",
+    "Curl the bar up toward your shoulders without leaning back.",
+    "Squeeze at the top, then lower slowly to full extension."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1694,6 +1802,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Set the bar on the floor and hinge over it with a flat back, chest nearly parallel to the floor.",
+    "Grip just outside your knees.",
+    "Row the bar to your lower chest, squeezing your shoulder blades together.",
+    "Lower it all the way back to the floor and reset before each rep."
+   ],
    "variationOf": "barbell-rows",
    "swaps": [
     {
@@ -1732,6 +1846,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand with the bar over your mid foot, feet about hip width.",
+    "Hinge down and grip just outside your legs, shins touching the bar.",
+    "Flatten your back, brace your core and pull the slack out of the bar.",
+    "Push the floor away and stand up tall, keeping the bar close. Lower it the same way."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1760,6 +1880,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand holding the bar with an underhand grip, shoulder width.",
+    "Pull your elbows back as you curl, dragging the bar up along your body.",
+    "Bring it up to your lower chest, elbows behind you.",
+    "Lower it back down the same path."
+   ],
    "variationOf": "barbell-curls",
    "swaps": [
     {
@@ -1793,6 +1919,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Sit with your upper back against a bench and a padded bar across your hips.",
+    "Plant your feet flat, about hip width, knees bent.",
+    "Drive through your heels and lift your hips until your body is flat from shoulders to knees.",
+    "Squeeze your glutes at the top, then lower with control."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1828,6 +1960,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand with the bar at your collarbones, hands just outside your shoulders.",
+    "Brace your core and squeeze your glutes.",
+    "Press the bar straight up, moving your head back slightly to let it pass.",
+    "Lock out overhead with the bar over your mid foot, then lower to your collarbones."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1863,6 +2001,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Hold the bar with an overhand grip just wider than your shoulders.",
+    "Hinge forward with a flat back until your torso is about 45° or lower.",
+    "Row the bar to your lower chest or upper stomach, elbows back.",
+    "Squeeze your shoulder blades, then lower slowly."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1891,6 +2035,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand holding the bar in front of your thighs, arms straight.",
+    "Lift your shoulders straight up toward your ears.",
+    "Pause and squeeze at the top.",
+    "Lower slowly without rolling your shoulders."
+   ],
    "variationOf": null,
    "swaps": [
     {
@@ -1965,6 +2115,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Start on hands and knees, then lift your knees an inch off the floor.",
+    "Keep your back flat and hips level.",
+    "Lift one hand and tap the opposite shoulder, then set it down.",
+    "Alternate hands without letting your hips rock."
+   ],
    "variationOf": null,
    "video": "/resources/bearTapsAngle2.mp4",
    "source": "workoutrandomizer",
@@ -2003,6 +2159,12 @@
    ],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Sit on the edge of a bench, box or chair with your hands beside your hips.",
+    "Slide your hips off the edge with your legs out in front of you.",
+    "Bend your elbows straight back to lower your hips toward the floor.",
+    "Press back up until your arms are straight. Bend your knees to make it easier."
+   ],
    "variationOf": null,
    "video": "/resources/benchDipsAngle1.mp4",
    "source": "workoutrandomizer",
@@ -2042,6 +2204,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your hands behind your head and your legs lifted.",
+    "Bring one knee in as you turn the opposite elbow toward it.",
+    "Straighten that leg as you switch sides.",
+    "Keep your lower back pressed down and move with control."
+   ],
    "variationOf": null,
    "video": "/resources/BicycleCrunchUprightLegFocusMedium.mp4",
    "source": "workoutrandomizer",
@@ -2078,6 +2246,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your hands behind your head.",
+    "Keep your legs low, just off the floor, as you pedal them.",
+    "Turn your shoulder toward the knee coming in with a small, controlled crunch.",
+    "Keep your lower back pressed into the floor the whole time."
+   ],
    "variationOf": "bicycle-crunches",
    "video": "/resources/BicycleCrunchLowCoreFocusHard.mp4",
    "source": "workoutrandomizer",
@@ -2159,6 +2333,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your side propped on your bottom elbow, or kneel side-on to a wall.",
+    "Press through your forearm to lift your hips and body up.",
+    "Lower with control.",
+    "Do all reps on one side, then switch."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -2181,6 +2361,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Kneel with your knees on a towel on a smooth floor and your hands flat in front of you.",
+    "Slide your knees back until your body is long and low.",
+    "Press your hands into the floor and pull your body forward, as if pulling down on a bar.",
+    "Keep your arms fairly straight and feel it in your lats."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -2263,6 +2449,12 @@
    ],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand facing a box or step and place one whole foot on it.",
+    "Push through that heel to stand up on the box.",
+    "Step back down with control.",
+    "Do all reps on one leg, or alternate."
+   ],
    "variationOf": null,
    "video": "/resources/altstepups.mp4",
    "source": "workoutrandomizer",
@@ -2302,6 +2494,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Lie on your back with knees bent and feet flat.",
+    "Lift your hips into a bridge.",
+    "Reach one arm up and over your body toward the opposite side, rotating through your upper back.",
+    "Return and repeat with the other arm."
+   ],
    "variationOf": null,
    "video": "/resources/BridgeAndReachOver.mp4",
    "source": "workoutrandomizer",
@@ -2340,6 +2538,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with knees bent and feet flat, hip width apart.",
+    "Press through your heels and lift your hips until your body is straight from shoulders to knees.",
+    "Squeeze your glutes at the top.",
+    "Lower slowly."
+   ],
    "variationOf": null,
    "video": "/resources/bridgesAngle2.mp4",
    "source": "workoutrandomizer",
@@ -2377,6 +2581,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Swing your arms and jump forward as far as you can.",
+    "Land softly in a quarter squat.",
+    "Run backward to your start spot with quick high knees.",
+    "Repeat."
+   ],
    "variationOf": null,
    "video": "/resources/BroadJump2HighKneesBack.mp4",
    "source": "workoutrandomizer",
@@ -2420,6 +2630,12 @@
    ],
    "level": "intermediate",
    "unilateral": true,
+   "cues": [
+    "Stand a stride in front of a bench and rest the top of your back foot on it.",
+    "Lower straight down until your front thigh is about parallel.",
+    "Keep your front knee over your foot and your chest up.",
+    "Drive up through your front heel. Do all reps, then switch legs."
+   ],
    "variationOf": null,
    "video": "/resources/bulgsplitsquat.mp4",
    "source": "workoutrandomizer",
@@ -2462,6 +2678,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Squat down and put your hands on the floor.",
+    "Step or jump your feet back to a plank.",
+    "Step or jump them back in toward your hands.",
+    "Stand up tall. No push-up or jump at this level."
+   ],
    "variationOf": null,
    "video": "/resources/UpDownOut.mp4",
    "source": "workoutrandomizer",
@@ -2500,6 +2722,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Squat down and put your hands on the floor.",
+    "Jump your feet back to a plank.",
+    "Jump them back in toward your hands.",
+    "Explode up into a jump with your arms overhead, and land softly."
+   ],
    "variationOf": "burpees-level-1",
    "video": "/resources/BurpeeLvl2-UpDownOutJumps.mp4",
    "source": "workoutrandomizer",
@@ -2580,6 +2808,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Jog in place.",
+    "Kick each heel up toward your glutes.",
+    "Stay on the balls of your feet and keep your knees pointing down.",
+    "Pump your arms and keep a quick pace."
+   ],
    "variationOf": null,
    "video": "/resources/ButtKickers.mp4",
    "source": "workoutrandomizer",
@@ -2613,6 +2847,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Sit tall with the soles of your feet together and knees out to the sides.",
+    "Hold your feet and pull them in as close as is comfortable.",
+    "Gently press your knees toward the floor with your elbows.",
+    "Lean forward from your hips to deepen the stretch."
+   ],
    "variationOf": null,
    "video": "/resources/Butterfly.mp4",
    "source": "workoutrandomizer",
@@ -2833,6 +3073,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Face a wall and place the ball of one foot up on it, heel on the floor.",
+    "Keep that leg straight and lean in until you feel the calf stretch.",
+    "Hinge forward a little at the hips to feel it in the hamstring too.",
+    "Hold, then switch legs."
+   ],
    "variationOf": null,
    "video": "/resources/StandingCalfStretch.mp4",
    "source": "workoutrandomizer",
@@ -2871,6 +3117,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Start on hands and knees, hands under shoulders and knees under hips.",
+    "Breathe in, drop your belly and lift your chest and tailbone (cow).",
+    "Breathe out, round your back toward the ceiling and tuck your chin (cat).",
+    "Move slowly between the two with your breath."
+   ],
    "variationOf": null,
    "video": "/resources/cat-cow.mp4",
    "source": "workoutrandomizer",
@@ -2952,6 +3204,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Set a bench to an incline and lie chest down on it with a dumbbell in each hand.",
+    "Let your arms hang straight down.",
+    "Row the dumbbells up toward your hips, squeezing your shoulder blades together.",
+    "Lower slowly. Keep your chest on the pad the whole time."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -2973,6 +3231,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Kneel and sit back on your heels with your knees apart.",
+    "Fold forward and rest your forehead on the floor.",
+    "Reach your arms long in front of you or rest them by your sides.",
+    "Breathe slowly and let your hips sink back."
+   ],
    "variationOf": null,
    "video": "/resources/ChildsPose.mp4",
    "source": "workoutrandomizer",
@@ -3031,6 +3295,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Hang from a bar with an underhand grip, shoulder width.",
+    "Pull up as in a chin-up.",
+    "Near the top, drive your elbows down and forward, curling your body to the bar like a biceps curl.",
+    "Lower slowly to a full hang."
+   ],
    "variationOf": "chin-ups",
    "video": null,
    "source": "casey",
@@ -3061,6 +3331,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Hang from a bar with an underhand grip, about shoulder width.",
+    "Pull your shoulder blades down, then pull your chest toward the bar.",
+    "Get your chin over the bar without swinging.",
+    "Lower slowly to a full hang."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -3080,6 +3356,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Lie on your side with your knees bent and your heels together.",
+    "Keep your feet together and lift your top knee as high as you can without rolling your hips back.",
+    "Pause, then lower slowly.",
+    "Do all reps, then switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/Clamshells.mp4",
    "source": "workoutrandomizer",
@@ -3122,6 +3404,12 @@
    "equipment": [],
    "level": "expert",
    "unilateral": false,
+   "cues": [
+    "Start in a push-up position.",
+    "Lower your chest toward the floor.",
+    "Push up hard enough for your hands to leave the floor and clap.",
+    "Land with soft elbows and go straight into the next rep."
+   ],
    "variationOf": null,
    "video": "/resources/ClappingPlyoPushups.mp4",
    "source": "workoutrandomizer",
@@ -3164,6 +3452,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on the bench and grip the bar about shoulder width apart.",
+    "Keep your elbows tucked close to your sides.",
+    "Lower the bar to your lower chest.",
+    "Press back up, focusing on your triceps."
+   ],
    "variationOf": "barbell-bench-press",
    "swaps": [
     {
@@ -3191,6 +3485,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start in a push-up position with your hands just inside shoulder width.",
+    "Keep your elbows close to your body as you lower.",
+    "Lower until your chest is near your hands.",
+    "Press back up to straight arms."
+   ],
    "variationOf": "push-ups",
    "video": "/resources/CloseGripPushup.mp4",
    "source": "workoutrandomizer",
@@ -3231,6 +3531,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Start at the bottom of a push-up, elbows at 90° and body parallel to the floor.",
+    "Push up and forward until your arms are straight, letting your hips sink and your back arch slightly.",
+    "Reverse the movement, rocking down and back slightly past the start.",
+    "Fiber blast option: pulse three times at the top before coming down."
+   ],
    "variationOf": "push-ups",
    "video": null,
    "source": "casey",
@@ -3283,6 +3589,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie flat on your back with your arms by your sides.",
+    "Pull your knees in toward your chest, angled to one side, lifting your hips off the floor.",
+    "Lower back to the start.",
+    "Pull them in toward the other side. Harder: keep your legs straight."
+   ],
    "variations": [
     "Moderate Corkscrew",
     "Advanced Corckscrew"
@@ -3436,6 +3748,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Bring one arm straight across your chest.",
+    "Hold it just above the elbow with your other hand.",
+    "Gently pull it closer until you feel the back of the shoulder stretch.",
+    "Keep your shoulder down. Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/crossBodyShoulderStretch.mp4",
    "source": "workoutrandomizer",
@@ -3478,6 +3796,12 @@
    ],
    "level": null,
    "unilateral": true,
+   "cues": [
+    "Stand to the side of a box.",
+    "Step your far foot across your body onto the box.",
+    "Drive up through that foot to stand on the box.",
+    "Step down and repeat. Do both sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -3497,6 +3821,12 @@
    "equipment": [],
    "level": "expert",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your legs straight up toward the ceiling.",
+    "Reach your arms toward your feet.",
+    "Crunch up and reach toward your toes, lifting your shoulder blades off the floor.",
+    "Lower slowly without dropping your legs."
+   ],
    "variationOf": null,
    "video": "/resources/CrunchAndReachLegsHigh(Adv).mp4",
    "source": "workoutrandomizer",
@@ -3532,6 +3862,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent to 90° above your hips (table top).",
+    "Reach your arms toward your knees.",
+    "Crunch up and reach past your knees.",
+    "Lower slowly, keeping your legs in table top."
+   ],
    "variationOf": null,
    "video": "/resources/CrunchAndReachTableTop.mp4",
    "source": "workoutrandomizer",
@@ -3671,6 +4007,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Set a bench to 45° and sit back against it with a dumbbell in each hand.",
+    "Let your arms hang straight down.",
+    "Curl the dumbbells up while pulling your elbows back, keeping the weights close to your body.",
+    "Lower slowly to a full stretch."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -3730,6 +4072,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Hold a dumbbell at your chest and stand with a wide stance, toes turned out.",
+    "Squat down, pushing your knees out over your toes.",
+    "Go as deep as you can while keeping your chest up.",
+    "Drive back up, squeezing your inner thighs."
+   ],
    "variationOf": "db-goblet-squats",
    "video": null,
    "source": "casey",
@@ -4015,6 +4363,12 @@
    ],
    "level": null,
    "unilateral": true,
+   "cues": [
+    "Hold dumbbells at your sides.",
+    "Step one leg back and behind the other, crossing into a curtsy-style lunge.",
+    "Lower until your front thigh is about parallel.",
+    "Drive back to standing. Do both sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -4072,6 +4426,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand holding dumbbells at your sides.",
+    "Curl both dumbbells up together.",
+    "Lower slowly with control.",
+    "Keep your elbows still and avoid swinging."
+   ],
    "variationOf": null,
    "tags": [
     "Conditioning"
@@ -4785,6 +5145,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand tall holding dumbbells at your sides.",
+    "Lift your shoulders straight up toward your ears.",
+    "Pause and squeeze at the top.",
+    "Lower slowly. Don't roll your shoulders."
+   ],
    "variationOf": "barbell-shrugs",
    "video": null,
    "source": "casey",
@@ -4905,6 +5271,12 @@
    ],
    "level": null,
    "unilateral": true,
+   "cues": [
+    "Stand on one leg holding a dumbbell in the opposite hand.",
+    "Hinge at the hip, lowering the weight while your free leg reaches back.",
+    "Keep your back flat and hips square to the floor.",
+    "Squeeze your glute to stand back up. Do all reps, then switch."
+   ],
    "variationOf": "db-romanian-deadlift",
    "video": null,
    "source": "casey",
@@ -5089,6 +5461,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand holding dumbbells at your sides, the balls of your feet on a step if you have one.",
+    "Rise up onto your toes as high as you can.",
+    "Pause at the top.",
+    "Lower slowly until your heels drop below the step."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -5244,6 +5622,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on a bench holding dumbbells with an underhand grip, palms facing your head.",
+    "Keep your elbows tucked close to your sides.",
+    "Lower the dumbbells to your lower chest.",
+    "Press up, squeezing your upper chest."
+   ],
    "variationOf": "db-flat-bench-press",
    "video": null,
    "source": "casey",
@@ -5348,6 +5732,12 @@
    ],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Put your feet up on a box or bench and your hands on the floor, a little wider than your shoulders.",
+    "Keep your body straight from head to heels.",
+    "Lower your chest toward the floor.",
+    "Press back up."
+   ],
    "variationOf": "push-ups",
    "video": "/resources/declinepushups.mp4",
    "source": "workoutrandomizer",
@@ -5382,6 +5772,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Sit or lie comfortably with one hand on your belly.",
+    "Breathe in slowly through your nose, letting your belly rise.",
+    "Keep your chest and shoulders still.",
+    "Breathe out slowly and fully through your mouth."
+   ],
    "variationOf": null,
    "video": "/resources/DeepBellyBreathing.mp4",
    "source": "workoutrandomizer",
@@ -5424,6 +5820,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand with feet a little wider than shoulder width, toes slightly out.",
+    "Sink into the deepest squat you can with your heels down.",
+    "Press your elbows against your knees and keep your chest up.",
+    "Hold and breathe."
+   ],
    "variationOf": null,
    "video": "/resources/DeepSquatHold.mp4",
    "source": "workoutrandomizer",
@@ -5470,6 +5872,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall with your feet about hip width.",
+    "Hinge at the hips and reach both hands diagonally down toward the outside of one foot.",
+    "Stand up and reach both arms overhead, rising onto your toes.",
+    "Alternate sides."
+   ],
    "variationOf": null,
    "video": "/resources/AltDiagHinge2TipToeReach.mp4",
    "source": "workoutrandomizer",
@@ -5507,6 +5915,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a push-up position with your hands together under your chest, thumbs and index fingers making a diamond.",
+    "Keep your elbows close to your body as you lower.",
+    "Lower until your chest nearly touches your hands.",
+    "Press back up."
+   ],
    "variationOf": "push-ups",
    "video": "/resources/DiamondPushups.mp4",
    "source": "workoutrandomizer",
@@ -5581,6 +5995,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand in a doorway with your forearms on the frame, elbows at shoulder height.",
+    "Step one foot forward through the doorway.",
+    "Lean forward until you feel the stretch across your chest.",
+    "Hold and breathe."
+   ],
    "variationOf": null,
    "video": "/resources/DoorwayCactus.mp4",
    "source": "workoutrandomizer",
@@ -5712,6 +6132,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent and your fists by your shoulders.",
+    "Sit up all the way.",
+    "At the top, drive your elbows back and down as if striking behind you.",
+    "Lower back down with control."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -5736,6 +6162,12 @@
    ],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Put your hands on a box, bench or step, a little wider than your shoulders.",
+    "Walk your feet back so your body is straight.",
+    "Lower your chest to the edge.",
+    "Press back up. Higher surfaces are easier."
+   ],
    "variationOf": "push-ups",
    "video": "/resources/inclinepushups.mp4",
    "source": "workoutrandomizer",
@@ -5774,6 +6206,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand in a low athletic stance with your knees bent.",
+    "Run in place as fast as you can on the balls of your feet.",
+    "Keep your steps small and quick.",
+    "Pump your arms."
+   ],
    "variationOf": null,
    "video": "/resources/FastFeet.mp4",
    "source": "workoutrandomizer",
@@ -5811,6 +6249,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand in an athletic stance with your hands up by your face.",
+    "Run in place with quick, small steps.",
+    "Throw fast alternating punches straight out in front of you.",
+    "Keep your core tight and keep moving."
+   ],
    "variationOf": null,
    "video": "/resources/FastFeetPunches.mp4",
    "source": "workoutrandomizer",
@@ -5875,6 +6319,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Lie on your back with your knees bent.",
+    "Cross one ankle over the opposite knee.",
+    "Pull the bottom leg toward your chest until you feel the stretch in the crossed leg's hip.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/Figure4.mp4",
    "source": "workoutrandomizer",
@@ -5924,6 +6374,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Start on hands and knees.",
+    "Keeping your knee bent, lift one leg out to the side.",
+    "Raise it until your thigh is about level with your hip, without tilting your body.",
+    "Lower slowly. Do all reps, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/FireHydrant.mp4",
    "source": "workoutrandomizer",
@@ -5995,6 +6451,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand with your feet hip width apart.",
+    "Hinge at the hips and let your upper body hang toward the floor.",
+    "Bend your knees as much as you need to.",
+    "Let your head and arms relax and breathe."
+   ],
    "variationOf": null,
    "video": "/resources/ForwardFold.mp4",
    "source": "workoutrandomizer",
@@ -6053,6 +6515,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Squat down with your feet wide and your hands near the floor.",
+    "Jump forward, swinging your arms.",
+    "Land softly back in a deep squat.",
+    "Keep going, or turn and hop back."
+   ],
    "variationOf": null,
    "video": "/resources/frogHops.mp4",
    "source": "workoutrandomizer",
@@ -6091,6 +6559,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your legs straight and just off the floor.",
+    "Sit up as you pull your knees into your chest, letting them open out to the sides.",
+    "Meet in the middle, balancing on your tailbone.",
+    "Lower your back and straighten your legs, keeping your feet off the floor."
+   ],
    "variationOf": null,
    "video": "/resources/FrogVUps.mp4",
    "source": "workoutrandomizer",
@@ -6127,6 +6601,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand with your feet hip width apart and your hands behind your head.",
+    "Keep a slight bend in your knees and your back flat.",
+    "Hinge at the hips, pushing your hips back until your torso is close to parallel.",
+    "Squeeze your glutes to stand back up."
+   ],
    "variationOf": null,
    "video": "/resources/goodMorningsAngle2.mp4",
    "source": "workoutrandomizer",
@@ -6194,6 +6674,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lower all the way down until your chest is on the floor.",
+    "Lift your hands off the floor for a moment.",
+    "Put your hands back down and press up to straight arms.",
+    "Keep your body in one straight line."
+   ],
    "variationOf": "push-ups",
    "video": "/resources/HandReleasePushups.mp4",
    "source": "workoutrandomizer",
@@ -6235,6 +6721,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Kick up into a handstand with your back to a wall, hands just wider than your shoulders.",
+    "Lower your head slowly toward the floor.",
+    "Press back up until your arms are straight.",
+    "Pike push-ups are the step before these."
+   ],
    "variationOf": "pike-push-ups",
    "video": null,
    "source": "casey",
@@ -6354,6 +6846,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Lie on your back and pull your knees toward your armpits.",
+    "Hold the outsides of your feet, soles facing the ceiling.",
+    "Gently pull your knees down toward the floor.",
+    "Rock side to side if it feels good."
+   ],
    "variationOf": null,
    "video": "/resources/HappyBaby.mp4",
    "source": "workoutrandomizer",
@@ -6391,6 +6889,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand tall with your feet hip width apart.",
+    "Step one foot back and lower into a reverse lunge, touching the floor in front of you.",
+    "Drive back up and stand all the way up between reps.",
+    "Alternate legs."
+   ],
    "variationOf": null,
    "video": "/resources/AltRevLungesHigh.mp4",
    "source": "workoutrandomizer",
@@ -6457,6 +6961,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Stand on one foot.",
+    "Hop sideways to land on the other foot.",
+    "Drive the free knee up high as you land.",
+    "Keep hopping side to side."
+   ],
    "variationOf": null,
    "video": "/resources/HighKneeSkierHops.mp4",
    "source": "workoutrandomizer",
@@ -6494,6 +7004,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Run in place.",
+    "Drive your knees up to hip height.",
+    "Stay on the balls of your feet.",
+    "Pump your arms and keep a quick pace."
+   ],
    "variationOf": null,
    "video": "/resources/highknees.mp4",
    "source": "workoutrandomizer",
@@ -6530,6 +7046,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Sit with both knees bent to 90°, one leg in front and one out to the side.",
+    "Keep your chest tall and your hands behind you if you need them.",
+    "Rotate both knees over to the other side.",
+    "Lean forward over your front shin for a deeper stretch, then switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/Hip9090Rotations.mp4",
    "source": "workoutrandomizer",
@@ -6575,6 +7097,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your heels up on a box or bench.",
+    "Drive your heels down and lift your hips as high as you can.",
+    "Squeeze your glutes at the top.",
+    "Lower slowly."
+   ],
    "variationOf": null,
    "video": "/resources/hipBucks.mp4",
    "source": "workoutrandomizer",
@@ -6611,6 +7139,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand with your hands on your hips and your feet about shoulder width apart.",
+    "Draw slow, big circles with your hips.",
+    "Do several in one direction.",
+    "Reverse."
+   ],
    "variationOf": null,
    "video": "/resources/HipCirclesAngle1.mp4",
    "source": "workoutrandomizer",
@@ -6659,6 +7193,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Step into a lunge with your back knee on the floor.",
+    "Tuck your hips under and squeeze your back glute.",
+    "Shift forward until you feel the stretch at the front of the back hip.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/hipFlexorLungeStretch.mp4",
    "source": "workoutrandomizer",
@@ -6708,6 +7248,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Kneel on one knee with your other foot flat in front of you.",
+    "Tuck your pelvis and squeeze the glute of the kneeling leg.",
+    "Shift your hips forward gently.",
+    "Reach the same-side arm overhead to deepen it. Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/hipFlexorLungeStretch.mp4",
    "source": "workoutrandomizer",
@@ -6923,6 +7469,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your arms overhead and legs straight.",
+    "Lift your shoulders and legs off the floor, pressing your lower back down.",
+    "Hold that banana shape and rock back and forth.",
+    "Keep the shape rigid. Bend your knees to make it easier."
+   ],
    "variationOf": null,
    "video": "/resources/HollowRocks.mp4",
    "source": "workoutrandomizer",
@@ -6958,6 +7510,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your legs lifted and your knees bent.",
+    "Crunch up and hold your shoulders off the floor.",
+    "Pulse in small crunches without letting your shoulders touch down.",
+    "Keep your lower back pressed down."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -6980,6 +7538,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent and your arms overhead on the floor.",
+    "Press your hands and forearms into the floor.",
+    "Pull your arms over your body toward your hips, keeping them nearly straight.",
+    "Reach back overhead slowly."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -7005,6 +7569,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie face down on a bench or the floor with your arms overhead.",
+    "Lift your arms into a Y, thumbs up.",
+    "Pull your elbows down and back into a W, squeezing your shoulder blades.",
+    "Return to the Y and lower with control."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -7062,6 +7632,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall and hinge forward to put your hands on the floor.",
+    "Walk your hands out to a plank.",
+    "Walk your hands back toward your feet, keeping your legs as straight as you can.",
+    "Stand up and repeat."
+   ],
    "variationOf": null,
    "video": "/resources/Inchworms.mp4",
    "source": "workoutrandomizer",
@@ -7116,6 +7692,12 @@
    ],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Put your hands on a bench or box and your feet back in a plank.",
+    "Do one push-up.",
+    "Drive your knees toward the bench in quick alternating mountain climbers.",
+    "Repeat the sequence."
+   ],
    "variationOf": null,
    "video": "/resources/InclinePushup2MountainClimber.mp4",
    "source": "workoutrandomizer",
@@ -7195,6 +7777,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie under a bar set about waist height, holding it with hands just wider than your shoulders.",
+    "Keep your body straight from head to heels.",
+    "Pull your chest to the bar, squeezing your shoulder blades.",
+    "Lower slowly. Bend your knees to make it easier."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -7240,6 +7828,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your arms overhead, one leg straight just off the floor and the other bent.",
+    "Sit up into a V and reach your hands past your knee.",
+    "Lower back down with control.",
+    "Alternate which leg is straight."
+   ],
    "variationOf": "jackknives",
    "video": "/resources/jackknivesLevel1.mp4",
    "source": "workoutrandomizer",
@@ -7274,6 +7868,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your arms overhead and both legs straight.",
+    "Lift your arms and legs at the same time, folding into a V.",
+    "Reach your hands toward your feet.",
+    "Lower slowly without your feet touching down."
+   ],
    "variationOf": "jackknives",
    "video": "/resources/jackknivesLevel2.mp4",
    "source": "workoutrandomizer",
@@ -7347,6 +7947,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall and hold your hands at your hips as if holding a rope.",
+    "Turn your wrists in small circles.",
+    "Hop lightly on the balls of your feet with each turn.",
+    "Stay relaxed and keep a steady rhythm."
+   ],
    "variationOf": null,
    "video": "/resources/jumprope.mp4",
    "source": "workoutrandomizer",
@@ -7430,6 +8036,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Do a jumping jack.",
+    "Step back into a lunge and slam one hand down to the floor.",
+    "Return and do another jumping jack.",
+    "Alternate legs on each lunge."
+   ],
    "variationOf": null,
    "video": "/resources/JumpJacks2AltLungeSlams.mp4",
    "source": "workoutrandomizer",
@@ -7497,6 +8109,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand with most of your weight on one leg and the other foot just behind, on its toes (the kickstand).",
+    "Squat down on the front leg.",
+    "Tap the back heel down at the bottom.",
+    "Drive up through the front leg. Do both sides."
+   ],
    "variationOf": "single-leg-heel-touch-squats",
    "video": null,
    "source": "casey",
@@ -7519,6 +8137,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Kneel in a lunge with one knee down and the other foot forward.",
+    "Put your hands behind your head.",
+    "Rotate your upper body toward the front knee.",
+    "Return to center. Do both sides."
+   ],
    "variationOf": null,
    "video": "/resources/KneelingLungeAndTorsoTwist.mp4",
    "source": "workoutrandomizer",
@@ -7557,6 +8181,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a kneeling push-up position.",
+    "As you lower, bring one knee out to the side toward the same-side elbow.",
+    "Press back up and return the leg.",
+    "Alternate sides."
+   ],
    "variationOf": null,
    "video": "/resources/kneelingSpidermanPushups.mp4",
    "source": "workoutrandomizer",
@@ -7738,6 +8368,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Leap sideways off one foot, landing softly on the other.",
+    "Leap back the other way.",
+    "Then do a tuck jump, pulling your knees up toward your chest.",
+    "Land softly and repeat the sequence."
+   ],
    "variationOf": null,
    "video": "/resources/LateralLeapsAndTuckJumps.mp4",
    "source": "workoutrandomizer",
@@ -7777,6 +8413,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand with a very wide stance.",
+    "Shift your weight to one side, bending that knee and keeping the other leg straight.",
+    "Sit your hips back until you feel the inner thigh stretch.",
+    "Hold, then shift to the other side."
+   ],
    "variationOf": null,
    "video": "/resources/LateralLunges.mp4",
    "source": "workoutrandomizer",
@@ -7864,6 +8506,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start in an athletic stance.",
+    "Shuffle quickly a few steps to one side.",
+    "Stop and drop into a squat.",
+    "Shuffle back the other way and squat again."
+   ],
    "variationOf": null,
    "video": "/resources/LateralShuffles2Squats.mp4",
    "source": "workoutrandomizer",
@@ -7905,6 +8553,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand with your feet together.",
+    "Step out wide to one side and sit into a squat.",
+    "Push back up and bring your feet together.",
+    "Step out to the other side."
+   ],
    "variationOf": null,
    "video": "/resources/LateralSquats.mp4",
    "source": "workoutrandomizer",
@@ -7953,6 +8607,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Hold a wall or rack for balance.",
+    "Swing one leg forward and back, letting it get higher gradually.",
+    "Keep your upper body tall.",
+    "Switch legs. You can also swing side to side across your body."
+   ],
    "variationOf": null,
    "video": "/resources/LegSwings.mp4",
    "source": "workoutrandomizer",
@@ -8078,6 +8738,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your back and lift your hips into a bridge.",
+    "Walk your feet out until your legs are nearly straight.",
+    "Lift one heel at a time, keeping your hips up.",
+    "Walk your feet back in and lower."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -8100,6 +8766,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start low in a lunge with your hands near the floor.",
+    "Step one foot back, then bring it forward as the other steps back.",
+    "Stay low the whole time.",
+    "Keep a steady rhythm."
+   ],
    "variationOf": null,
    "video": "/resources/AltRevLungesLow.mp4",
    "source": "workoutrandomizer",
@@ -8135,6 +8807,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Lie on your side.",
+    "Bend your top knee and hold that ankle.",
+    "Pull your heel toward your glutes and push your hip forward.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/LyingQuadStretch.mp4",
    "source": "workoutrandomizer",
@@ -8172,6 +8850,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Lie on your back or sit tall.",
+    "Cross one ankle over the opposite knee.",
+    "Lean forward or pull the bottom leg in until you feel the stretch in the outer hip.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/ModifiedPigeonPose.mp4",
    "source": "workoutrandomizer",
@@ -8361,6 +9045,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Sit or stand tall with your shoulders relaxed.",
+    "Drop your chin to your chest.",
+    "Roll your head slowly toward one shoulder, then back to center.",
+    "Roll toward the other shoulder. Avoid tipping your head far back."
+   ],
    "variationOf": null,
    "video": "/resources/NeckRolls.mp4",
    "source": "workoutrandomizer",
@@ -8403,6 +9093,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Sit or stand tall.",
+    "Turn your head slowly to look over one shoulder.",
+    "Return to center.",
+    "Turn to the other side."
+   ],
    "variationOf": null,
    "video": "/resources/NeckRotations.mp4",
    "source": "workoutrandomizer",
@@ -8443,6 +9139,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Sit or stand tall.",
+    "Tilt one ear toward its shoulder.",
+    "Rest the same-side hand on your head for a gentle pull.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/neckSideStretch.mp4",
    "source": "workoutrandomizer",
@@ -8535,6 +9237,12 @@
    "equipment": [],
    "level": "expert",
    "unilateral": false,
+   "cues": [
+    "Start in a push-up position with one foot lifted.",
+    "Do a push-up.",
+    "Jump your feet in toward one side of your hands, skier style.",
+    "Jump back to a plank and repeat on the other side, switching the lifted foot."
+   ],
    "variationOf": null,
    "video": "/resources/onelegskierpushups.mp4",
    "source": "workoutrandomizer",
@@ -8624,6 +9332,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Raise one arm overhead and bend the elbow so your hand drops behind your head.",
+    "Use your other hand to gently push the elbow back.",
+    "Keep your chest tall.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/OverheadTricepStretch.mp4",
    "source": "workoutrandomizer",
@@ -8828,6 +9542,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your heels on an exercise ball.",
+    "Lift your hips into a bridge.",
+    "Roll the ball in a circle with your feet, curling it in and pushing it out.",
+    "Keep your hips up. Reverse the direction halfway."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -8849,6 +9569,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "From hands and knees, bring one knee forward behind the same-side wrist.",
+    "Slide the other leg straight back.",
+    "Lower your hips toward the floor and fold forward over the front leg.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/PigeonPose.mp4",
    "source": "workoutrandomizer",
@@ -8899,6 +9625,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start in a downward-dog position with your hips high and hands shoulder width apart.",
+    "Bend your elbows to lower your head toward the floor in front of your hands.",
+    "Press back up.",
+    "Elevate your feet to make it harder."
+   ],
    "variationOf": null,
    "video": "/resources/pikePushups.mp4",
    "source": "workoutrandomizer",
@@ -8936,6 +9668,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Start in a plank, on your hands or forearms.",
+    "Drive one knee across your body toward the opposite elbow, sliding the foot along the floor.",
+    "Return to the plank.",
+    "Alternate sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -8958,6 +9696,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a high plank.",
+    "Bring one knee in to tap the elbow on the same side.",
+    "Return the foot to the plank.",
+    "Alternate sides, keeping your hips low."
+   ],
    "variationOf": null,
    "video": "/resources/plankElbowToKneeTaps.mp4",
    "source": "workoutrandomizer",
@@ -8994,6 +9738,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start in a forearm plank.",
+    "Press up onto one hand, then the other, to a high plank.",
+    "Lower back down to your forearms one arm at a time.",
+    "Switch which arm leads each rep."
+   ],
    "variationOf": "planks",
    "video": "/resources/plankElbowUps.mp4",
    "source": "workoutrandomizer",
@@ -9083,6 +9833,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand tall and bend forward to put your hands on the floor.",
+    "Walk your hands out into a plank.",
+    "Hold for a moment, then walk your hands back.",
+    "Stand up and repeat."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -9172,6 +9928,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand or lie holding a weight plate between your palms at chest height.",
+    "Squeeze the plate hard with both hands.",
+    "Press it straight out in front of you, still squeezing.",
+    "Bring it back to your chest."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -9194,6 +9956,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Start in a child's pose position with hands and toes on the floor, but with your thighs vertical and chest high.",
+    "Press your chest forward and swoop low to the floor, keeping hips and belly off the ground.",
+    "When your shoulders are over your hands, reverse the movement.",
+    "Return to vertical thighs."
+   ],
    "variationOf": "push-ups",
    "video": null,
    "source": "casey",
@@ -9271,6 +10039,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Stand with your feet shoulder width apart and your hands behind your head.",
+    "Squat down.",
+    "Jump up explosively, keeping your hands behind your head.",
+    "Land softly back in the squat."
+   ],
    "variationOf": null,
    "video": "/resources/prisonerSquatJumps.mp4",
    "source": "workoutrandomizer",
@@ -9355,6 +10129,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Hang from a bar with an overhand grip, a little wider than your shoulders.",
+    "Pull your shoulder blades down and back.",
+    "Pull your chest toward the bar until your chin clears it.",
+    "Lower slowly to a full hang."
+   ],
    "variations": [
     "Overhand Grip",
     "Knees-Up",
@@ -9395,6 +10175,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Skate side to side, leaping from one foot to the other.",
+    "Punch toward a different corner on each landing: up high and down low on each side.",
+    "Land softly on the outside foot.",
+    "Keep a quick rhythm."
+   ],
    "variationOf": null,
    "video": "/resources/PunchingSkaters4Corners.mp4",
    "source": "workoutrandomizer",
@@ -9432,6 +10218,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Skate side to side, leaping from one foot to the other.",
+    "On each landing, throw a punch across your body.",
+    "Land softly with a slight squat.",
+    "Keep a quick rhythm."
+   ],
    "variationOf": null,
    "video": "/resources/PunchingSkatersPunchAcross.mp4",
    "source": "workoutrandomizer",
@@ -9469,6 +10261,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Skate side to side, leaping from one foot to the other.",
+    "Alternate punching up high and down low with each landing.",
+    "Land softly with a slight squat.",
+    "Keep a quick rhythm."
+   ],
    "variationOf": null,
    "video": "/resources/PunchingSkatersAltPunchUpPunchDown.mp4",
    "source": "workoutrandomizer",
@@ -9505,6 +10303,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a high plank.",
+    "Do a push-up.",
+    "Row one hand up to your ribs.",
+    "Rotate into a side plank, reaching that arm toward the ceiling. Return and repeat on the other side."
+   ],
    "variationOf": null,
    "video": "/resources/Pushup2Row2SideBend.mp4",
    "source": "workoutrandomizer",
@@ -9613,6 +10417,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Do a regular push-up.",
+    "At the top, keep pushing the floor away so your upper back rounds slightly.",
+    "Feel your shoulder blades wrap forward around your ribs.",
+    "Return to a flat back and repeat."
+   ],
    "variationOf": "push-ups",
    "video": null,
    "source": "casey",
@@ -9728,6 +10538,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your arms out wide and your legs straight up.",
+    "Lower both legs to one side in an arc, keeping your shoulders down.",
+    "Bring them back up through the middle.",
+    "Lower to the other side."
+   ],
    "variationOf": null,
    "video": "/resources/RainbowWipers.mp4",
    "source": "workoutrandomizer",
@@ -9764,6 +10580,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Kneel and sit back on your heels.",
+    "Fold forward with your arms reaching long in front of you.",
+    "Raise your forearms off the floor, keeping your palms down, to deepen the stretch along your sides.",
+    "Hold and breathe."
+   ],
    "variationOf": null,
    "video": "/resources/RaisedForearmsChildsPose.mp4",
    "source": "workoutrandomizer",
@@ -9851,6 +10673,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie face down on a bench with your hips at the edge and legs hanging off.",
+    "Hold the bench to keep your upper body still.",
+    "Lift your legs until they're in line with your body.",
+    "Squeeze your glutes at the top and lower slowly."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -9898,6 +10726,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Step one foot back into a reverse lunge.",
+    "Drive up through your front foot.",
+    "Bring the back knee up high in front of you.",
+    "Step that same leg back into the next lunge."
+   ],
    "variationOf": null,
    "video": "/resources/reverseLungeHighKneeAngle2.mp4",
    "source": "workoutrandomizer",
@@ -9938,6 +10772,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Do a push-up.",
+    "At the top, rotate your body to one side into a side plank, reaching your arm to the ceiling.",
+    "Return to the plank.",
+    "Do the next push-up and rotate to the other side."
+   ],
    "variationOf": "push-ups",
    "video": null,
    "source": "casey",
@@ -10024,6 +10864,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Sit with your knees bent and lean back to about 45°, feet off the floor if you can.",
+    "Clasp your hands in front of your chest.",
+    "Rotate your torso to tap your hands down beside one hip.",
+    "Rotate to the other side."
+   ],
    "variationOf": null,
    "video": "/resources/russianVTwistsAngle1.mp4",
    "source": "workoutrandomizer",
@@ -10098,6 +10944,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Sit on the floor under a bar set at arm's reach, with an underhand grip.",
+    "Keep your legs out in front of you.",
+    "Pull your chest up toward the bar.",
+    "Lower slowly."
+   ],
    "variationOf": "chin-ups",
    "video": null,
    "source": "casey",
@@ -10119,6 +10971,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Sit with your legs straight out in front of you.",
+    "Sit tall, then hinge forward from your hips.",
+    "Reach toward your feet.",
+    "Bend your knees if you need to and hold."
+   ],
    "variationOf": null,
    "video": "/resources/seatedForwardFold.mp4",
    "source": "workoutrandomizer",
@@ -10156,6 +11014,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Sit on the floor under a bar set at arm's reach, with an overhand grip.",
+    "Keep your legs out in front of you.",
+    "Pull your chest up toward the bar.",
+    "Lower slowly."
+   ],
    "variationOf": "pullups",
    "video": null,
    "source": "casey",
@@ -10178,6 +11042,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand in a staggered stance with your hands up by your face.",
+    "Throw a mix of punches: jabs, crosses and hooks.",
+    "Stay light on your feet and keep moving.",
+    "Bring your hands back to your face after each punch."
+   ],
    "variationOf": null,
    "video": "/resources/shadowboxing.mp4",
    "source": "workoutrandomizer",
@@ -10214,6 +11084,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand in a staggered stance with your hands up.",
+    "Throw a jab with the front hand, then a cross with the back.",
+    "Follow with an elbow strike on each side.",
+    "Stay light on your feet and repeat."
+   ],
    "variationOf": null,
    "video": "/resources/ShadowBoxingV2-JabCrossElbows.mp4",
    "source": "workoutrandomizer",
@@ -10250,6 +11126,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start in a pike position with your hips high.",
+    "Do a pike push-up.",
+    "At the top, tap one shoulder with the opposite hand.",
+    "Repeat, alternating the shoulder you tap."
+   ],
    "variationOf": null,
    "video": "/resources/ShoulderTapPikePushups.mp4",
    "source": "workoutrandomizer",
@@ -10286,6 +11168,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start in a high plank with your feet a little wider than usual.",
+    "Lift one hand to tap the opposite shoulder.",
+    "Put it down and tap with the other hand.",
+    "Keep your hips still."
+   ],
    "variationOf": null,
    "video": "/resources/shoulderTapsAngle1.mp4",
    "source": "workoutrandomizer",
@@ -10322,6 +11210,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Sit with your knees bent and your hands on the floor behind you.",
+    "Shift onto one hand and lift your hips.",
+    "Swing your top leg through and reach your free arm overhead.",
+    "Return and repeat on the other side."
+   ],
    "variationOf": null,
    "video": "/resources/SideBridgeAndReach.mp4",
    "source": "workoutrandomizer",
@@ -10407,6 +11301,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Start on hands and feet with your knees just off the floor.",
+    "Lift one hand and swing the opposite leg through under your body.",
+    "Rotate your hips and reach that hand up or forward.",
+    "Return and switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/sideKickthroughs.mp4",
    "source": "workoutrandomizer",
@@ -10471,6 +11371,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": true,
+   "cues": [
+    "Hold a side plank on your forearm.",
+    "Bring your top elbow and top knee together in a side crunch.",
+    "Extend back out.",
+    "Do all reps on one side, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/SidePlank2SideCrunch.mp4",
    "source": "workoutrandomizer",
@@ -10583,6 +11489,12 @@
    ],
    "level": null,
    "unilateral": true,
+   "cues": [
+    "Stand on one leg in front of a box or bench.",
+    "Sit back slowly until you lightly touch the box.",
+    "Drive up through the standing foot without bouncing.",
+    "Do all reps, then switch."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -10640,6 +11552,12 @@
    "equipment": [],
    "level": null,
    "unilateral": true,
+   "cues": [
+    "Stand on one leg on a low step or the floor.",
+    "Squat down on the standing leg.",
+    "Reach the other leg forward and lightly tap the heel down.",
+    "Drive back up. Do both sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -10662,6 +11580,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with one heel on a box and the other leg raised.",
+    "Drive the heel down and lift your hips.",
+    "Squeeze your glutes at the top.",
+    "Lower slowly. Do both sides."
+   ],
    "variationOf": "hip-bucks",
    "video": "/resources/singleLegHipBucks.mp4",
    "source": "workoutrandomizer",
@@ -10699,6 +11623,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand on one foot.",
+    "Hop sideways and land on the other foot.",
+    "Swing your arms like a skier.",
+    "Keep hopping side to side with soft landings."
+   ],
    "variationOf": null,
    "video": "/resources/skierhops.mp4",
    "source": "workoutrandomizer",
@@ -10767,6 +11697,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall with your hands up by your ears.",
+    "Slowly lift one knee as high as you can.",
+    "Lower it with control.",
+    "Alternate legs."
+   ],
    "variationOf": null,
    "video": "/resources/SlowHighKnees.mp4",
    "source": "workoutrandomizer",
@@ -10818,6 +11754,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Take a very wide overhand grip on the bar.",
+    "Hinge down with a flat back and your hips lower than in a regular deadlift.",
+    "Brace and stand up tall, keeping the bar close.",
+    "Lower slowly."
+   ],
    "variationOf": "barbell-deadlifts",
    "swaps": [
     {
@@ -10846,6 +11788,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Start in a high plank.",
+    "Step one foot up outside the same-side hand.",
+    "Sink your hips to stretch, and drop that elbow toward the floor if you can.",
+    "Step back and switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/spidermanLungesAngle2.mp4",
    "source": "workoutrandomizer",
@@ -10883,6 +11831,12 @@
    "equipment": [],
    "level": "expert",
    "unilateral": false,
+   "cues": [
+    "Start in a push-up position.",
+    "As you lower, bring one knee out to the side toward the same-side elbow.",
+    "Press up and return the leg.",
+    "Alternate sides."
+   ],
    "variationOf": "push-ups",
    "video": "/resources/spidermanPushups.mp4",
    "source": "workoutrandomizer",
@@ -10923,6 +11877,12 @@
    "equipment": [],
    "level": null,
    "unilateral": true,
+   "cues": [
+    "Stand in a split stance and lower into a lunge.",
+    "Jump up explosively.",
+    "Switch your legs in the air.",
+    "Land softly in a lunge with the other foot forward."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -10949,6 +11909,12 @@
    "equipment": [],
    "level": null,
    "unilateral": true,
+   "cues": [
+    "Step back into a lunge.",
+    "Lean forward from your hips until your chest is close to your front knee.",
+    "Touch the floor beside your front foot.",
+    "Drive back to standing. Do both sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -10972,6 +11938,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lunge low with your chest forward and your hands near the floor.",
+    "Jump up explosively.",
+    "Switch your legs in the air.",
+    "Land softly back in the low lunge."
+   ],
    "variationOf": null,
    "video": "/resources/SprinterPlyoLunges.mp4",
    "source": "workoutrandomizer",
@@ -11012,6 +11984,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your legs straight and your arms by your sides.",
+    "Sit up while driving one knee in toward your chest.",
+    "Pump your arms like a sprinter.",
+    "Lower back down and switch legs."
+   ],
    "variationOf": null,
    "video": "/resources/SprinterSitUps.mp4",
    "source": "workoutrandomizer",
@@ -11048,6 +12026,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Squat deep and put one hand on the floor.",
+    "Rotate your chest and reach your other arm up to the ceiling.",
+    "Bring it back down.",
+    "Switch arms."
+   ],
    "variationOf": null,
    "video": "/resources/SquatAndReach.mp4",
    "source": "workoutrandomizer",
@@ -11086,6 +12070,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Squat down with your hands on the floor or your toes.",
+    "Keep your hands down and straighten your legs into a forward fold.",
+    "Sink back into the squat.",
+    "Repeat slowly."
+   ],
    "variationOf": null,
    "video": "/resources/SquatFold.mp4",
    "source": "workoutrandomizer",
@@ -11138,6 +12128,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Stand with your feet shoulder width apart.",
+    "Squat down.",
+    "Jump up explosively, swinging your arms.",
+    "Land softly back in the squat."
+   ],
    "variations": [
     "Split Squat Jumps",
     "Prisoner Jump Squats"
@@ -11185,6 +12181,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Do a squat.",
+    "Stand up and step one leg back and across into a curtsy lunge.",
+    "Return to standing.",
+    "Squat again and curtsy with the other leg."
+   ],
    "variationOf": null,
    "video": "/resources/Squat2CurtsyLunge.mp4",
    "source": "workoutrandomizer",
@@ -11221,6 +12223,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Do a squat.",
+    "Stand up and lift one knee, then circle it out to the side.",
+    "Step it down.",
+    "Squat again and open the other hip."
+   ],
    "variationOf": null,
    "video": "/resources/Squat2HipOpener.mp4",
    "source": "workoutrandomizer",
@@ -11258,6 +12266,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Squat down and put your hands on the floor.",
+    "Walk your hands out to a plank.",
+    "Walk them back to your feet.",
+    "Stand up and repeat."
+   ],
    "variationOf": null,
    "video": "/resources/Squat2Inchworms.mp4",
    "source": "workoutrandomizer",
@@ -11311,6 +12325,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Do a squat.",
+    "Stand up and lift one knee to your chest.",
+    "Hold it for a moment, balancing on the other leg.",
+    "Squat again and switch legs."
+   ],
    "variationOf": null,
    "video": "/resources/Squat2KneeHold.mp4",
    "source": "workoutrandomizer",
@@ -11347,6 +12367,12 @@
    "equipment": [],
    "level": "intermediate",
    "unilateral": false,
+   "cues": [
+    "Do a squat.",
+    "Stand up and kick one leg out to the side.",
+    "Bring it back down.",
+    "Squat again and kick with the other leg."
+   ],
    "variationOf": null,
    "video": "/resources/Squat2SideKicks.mp4",
    "source": "workoutrandomizer",
@@ -11433,6 +12459,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall with your feet hip width apart.",
+    "Step one foot back and lower until both knees are about 90°.",
+    "Push back up through your front foot.",
+    "Alternate legs."
+   ],
    "variationOf": null,
    "video": "/resources/AltRevLungesStanding.mp4",
    "source": "workoutrandomizer",
@@ -11466,6 +12498,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Face a wall with your hands on it.",
+    "Step one foot back, keeping that leg straight and the heel down.",
+    "Lean into the wall until you feel the calf stretch.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/StandingCalfStretch.mp4",
    "source": "workoutrandomizer",
@@ -11509,6 +12547,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall and put one heel forward, toes up.",
+    "Hinge forward from your hips with a flat back.",
+    "Rest your hands on your thigh.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/StandingHamstringStretch.mp4",
    "source": "workoutrandomizer",
@@ -11556,6 +12600,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Hold a wall for balance.",
+    "Swing one leg side to side in front of your body.",
+    "Keep your upper body still.",
+    "Switch legs."
+   ],
    "variationOf": null,
    "video": "/resources/StandingHipSwings.mp4",
    "source": "workoutrandomizer",
@@ -11601,6 +12651,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Stand tall and hold a wall for balance if needed.",
+    "Bend one knee and hold that ankle behind you.",
+    "Pull your heel toward your glutes, keeping your knees together.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/StandingQuadStretch.mp4",
    "source": "workoutrandomizer",
@@ -11645,6 +12701,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Stand tall with your feet hip width apart.",
+    "Reach one arm overhead.",
+    "Lean to the opposite side until you feel the stretch along your side.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/SideBends.mp4",
    "source": "workoutrandomizer",
@@ -11684,6 +12746,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back in an X with your arms and legs spread wide.",
+    "Crunch up, reaching one hand toward the opposite foot as that leg lifts.",
+    "Lower back to the X.",
+    "Alternate sides."
+   ],
    "variationOf": "crunches",
    "tags": [
     "Conditioning"
@@ -11756,6 +12824,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Take a few quick running strides in place.",
+    "Step back into a lunge.",
+    "Come back up into the strides.",
+    "Lunge on the other leg next."
+   ],
    "variationOf": null,
    "video": "/resources/Striders2AltLunges.mp4",
    "source": "workoutrandomizer",
@@ -11849,6 +12923,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent and your elbows bent at your sides.",
+    "Drive your elbows into the floor to lift your upper back and chest.",
+    "Squeeze your shoulder blades together at the top.",
+    "Lower slowly."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -11871,6 +12951,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Lie on your back with your arms out wide.",
+    "Bring one knee across your body toward the floor.",
+    "Turn your head the other way.",
+    "Hold, then switch."
+   ],
    "variationOf": null,
    "video": "/resources/SupineSpinalTwist.mp4",
    "source": "workoutrandomizer",
@@ -11999,6 +13085,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Kneel facing a bench or box with your elbows on it.",
+    "Hold your hands behind your head.",
+    "Sit your hips back and let your chest sink toward the floor.",
+    "Breathe and hold."
+   ],
    "variationOf": null,
    "video": "/resources/thoracicSpineExtension.mp4",
    "source": "workoutrandomizer",
@@ -12036,6 +13128,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Start on hands and knees.",
+    "Slide one arm under your body, palm up, until your shoulder and head rest on the floor.",
+    "Hold, then return and reach that arm up to the ceiling.",
+    "Switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/ThreadTheNeedle.mp4",
    "source": "workoutrandomizer",
@@ -12155,6 +13253,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your hands behind your head and legs lifted.",
+    "Do three quick bicycle twists: right, left, right.",
+    "Pause, then do three starting from the other side.",
+    "Keep your lower back pressed down."
+   ],
    "variationOf": "bicycle-crunches",
    "video": "/resources/BicycleCrunchTriple.mp4",
    "source": "workoutrandomizer",
@@ -12239,6 +13343,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Kneel or stand tall with your arms straight out in front of you.",
+    "Rotate your upper body to one side, keeping your hips still.",
+    "Return to center.",
+    "Rotate to the other side."
+   ],
    "variationOf": null,
    "video": "/resources/TrunkRotations.mp4",
    "source": "workoutrandomizer",
@@ -12319,6 +13429,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand on the middle of the tubing, holding the handles at your sides.",
+    "Keep your elbows pinned to your sides.",
+    "Curl the handles up to your shoulders.",
+    "Lower slowly."
+   ],
    "variationOf": null,
    "tags": [
     "Conditioning"
@@ -12343,6 +13459,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Anchor the tubing at elbow height and stand side-on to it.",
+    "Hold the handle in the hand farther from the anchor, elbow bent 90° and tucked to your side.",
+    "Rotate your forearm out away from your body.",
+    "Return slowly. Do all reps, then switch sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -12364,6 +13486,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Anchor the tubing at chest height and stand facing away from it.",
+    "Hold the handle at your chest.",
+    "Press it forward and across your body, rotating your hips and torso.",
+    "Return slowly. Do both sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -12385,6 +13513,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Hold the tubing with your arms out wide to your sides.",
+    "Bring your arms together in front of your chest.",
+    "Raise them overhead.",
+    "Reverse the movement back to wide arms."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -12406,6 +13540,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand in a staggered stance on the tubing, hinged forward with a flat back.",
+    "Tuck your elbow to your side, bent 90°.",
+    "Straighten your arm behind you.",
+    "Return slowly. Do both sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -12456,6 +13596,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Anchor the tubing high and stand side-on to it.",
+    "Hold the handle with both hands up by the anchor.",
+    "Pull it down and across your body, rotating your torso.",
+    "Return slowly. Do both sides."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -12627,6 +13773,12 @@
    "equipment": [],
    "level": "advanced",
    "unilateral": false,
+   "cues": [
+    "Sit leaning back with your knees bent and feet off the floor.",
+    "Hold your hands up by your face.",
+    "Punch across your body, alternating arms.",
+    "Keep your core tight and your balance."
+   ],
    "variationOf": null,
    "video": "/resources/vSitCrossPunches.mp4",
    "source": "workoutrandomizer",
@@ -12662,6 +13814,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Lie on your back with your legs straight and your arms overhead.",
+    "Sit up and pull your knees into your chest.",
+    "Balance on your tailbone and hug your knees briefly.",
+    "Lower slowly."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
@@ -12684,6 +13842,12 @@
    "equipment": [],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Stand facing a wall with your hands on it at chest height.",
+    "Walk your feet back.",
+    "Do a push-up against the wall.",
+    "Change your hand position (wide, narrow, staggered) each set."
+   ],
    "variationOf": "push-ups",
    "video": null,
    "source": "casey",
@@ -12732,6 +13896,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Lie on your back and lift your hips a little off the floor.",
+    "Lift one straight leg up, then lower it.",
+    "Alternate legs.",
+    "Keep your hips up."
+   ],
    "variationOf": null,
    "video": "/resources/walkingMarches.mp4",
    "source": "workoutrandomizer",
@@ -12770,6 +13940,12 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Anchor the band low and stand facing away from it with a staggered stance.",
+    "Hold the band behind your head.",
+    "Drive your hands forward and up, straightening your elbows.",
+    "Return slowly."
+   ],
    "variations": [
     "Reverse Woodchopper Extensions",
     "Iso Rev",
@@ -12798,6 +13974,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": true,
+   "cues": [
+    "Step forward into a deep lunge.",
+    "Put the same-side hand on the floor inside your front foot.",
+    "Rotate your chest and reach the other arm to the ceiling.",
+    "Return and switch sides."
+   ],
    "variationOf": null,
    "video": "/resources/spidermanLungesAngle2.mp4",
    "source": "workoutrandomizer",
@@ -12849,6 +14031,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Hold your arms out in front of you.",
+    "Make slow circles with your wrists.",
+    "Do several in one direction.",
+    "Reverse."
+   ],
    "variationOf": null,
    "video": "/resources/WristCircles.mp4",
    "source": "workoutrandomizer",
@@ -12891,6 +14079,12 @@
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
+   "cues": [
+    "Hold one arm straight out, palm up.",
+    "With your other hand, gently pull your fingers down and back.",
+    "Hold the stretch.",
+    "Switch arms."
+   ],
    "variationOf": null,
    "video": "/resources/WristFlexor.mp4",
    "source": "workoutrandomizer",
