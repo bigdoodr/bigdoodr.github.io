@@ -1,0 +1,56 @@
+{
+ "deck-04/voice/buck_flesh.mp3": {
+  "wer": 0.0,
+  "seconds": 1.87,
+  "text": "Is that covered in flesh?",
+  "heard": "Is that covered in flesh?"
+ },
+ "deck-04/voice/book1.mp3": {
+  "wer": 0.0,
+  "seconds": 1.56,
+  "text": "Says do not read aloud.",
+  "heard": "says do not read aloud."
+ },
+ "deck-04/voice/book2.mp3": {
+  "wer": 0.714,
+  "seconds": 5.78,
+  "text": "Lorem... ipsum... dolor sit... amet? Close enough.",
+  "heard": "Lorem, if some dollar sit, a meat close enough."
+ },
+ "deck-04/voice/moss_stitched.mp3": {
+  "wer": 0.0,
+  "seconds": 4.08,
+  "text": "Somebody sewed that door shut. You'll need something that can cut through it.",
+  "heard": "Somebody sewed that door shut. You'll need something that can cut through it."
+ },
+ "deck-04/voice/moss_crewcount.mp3": {
+  "wer": 0.25,
+  "seconds": 5.59,
+  "text": "Four one two zero. That's the drill crew's head count. Somebody upstairs thought that was funny.",
+  "heard": "4120, that's the drill crew's head count. Somebody upstairs thought that was funny."
+ },
+ "deck-04/logs/adeyemi_triage.mp3": {
+  "wer": 0.107,
+  "seconds": 21.37,
+  "text": "Triage, night shift. Eleven from the drill crew since oh four hundred, all the same: fever, then a hum they say they can hear through the bunk frames. Doctor Okafor wants every one of them restrained, even the ones asking for water. I don't like strapping down people who ask for water. I'm doing it anyway.",
+  "heard": "triage night shift 11 from the drill crew since 0400 all the same fever then a hum they say they can hear through the bunk frames dr. Ockeffer wants every one of them restrained even the ones asking for water I don't like strapping down people who ask for water I'm doing it anyway"
+ },
+ "deck-04/logs/adeyemi_ward1.mp3": {
+  "wer": 0.077,
+  "seconds": 18.57,
+  "text": "Ward 1. The liaison's office changed the dispensary code again and only told the charge nurse. I'm leaving it for the night shift in two halves, because I don't trust the boards anymore. The first two numbers are four and one. The other half is on the isolation board in Ward 2.",
+  "heard": "Board 1, Liaison's office, changed the dispensary code again and only told the charge nurse. I'm leaving it for the night shift in two halves because I don't trust the boards anymore. The first two numbers are 4 and 1. The other half is on the isolation board in Ward 2."
+ },
+ "deck-04/logs/adeyemi_ward2.mp3": {
+  "wer": 0.059,
+  "seconds": 18.18,
+  "text": "Isolation. The second half of the dispensary code is two and zero. If you came here first, the first half is on the board in Ward 1. They're sending me up to the docking ring tonight with the overflow. Forty patients. I asked how many beds the ring has. Nobody answered.",
+  "heard": "Isolation, the second half of the dispensary code is two and zero. If you came here first, the first half is on the board in ward one. They're sending me up to the docking ring tonight with the overflow. 40 patients. I asked how many beds the ring had. Nobody answered."
+ },
+ "deck-04/logs/whitcombe_last.mp3": {
+  "wer": 0.044,
+  "seconds": 24.74,
+  "text": "This is Doctor Whitcombe, main theater. The orderlies sealed the doors with us inside, and they keep bringing parts. I've had them hang me in the gantry rig so I can keep operating. My hands are faster than they have ever been. There are more of them than this morning. I am still the senior surgeon on this deck. Someone write down that I am still in charge.",
+  "heard": "This is Dr. Whitcomb main theater the orderlies sealed the doors with us inside and they keep bringing part I've had them hang me in the gantry rig so I can keep operating My hands are faster than they have ever been there are more of them than this morning I am still the senior surgeon on this deck Someone write down that I am still in charge"
+ }
+}

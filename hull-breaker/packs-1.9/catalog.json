@@ -1,0 +1,142 @@
+{
+ "format": 1,
+ "game": "hull-breaker",
+ "baseUrl": "https://bigdoodr.github.io/hull-breaker/packs-1.9/",
+ "packs": [
+  {
+   "id": "core",
+   "kind": "core",
+   "version": "1.7.1",
+   "minEngine": "1.8",
+   "bytes": 6976691,
+   "manifest": "core/manifest.json",
+   "manifestSha256": "013295e9cef43fa9da91d8571f669f95c9394bd0ded64b5c2a95c4ddd5f2a4be"
+  },
+  {
+   "id": "deck-01",
+   "kind": "deck",
+   "version": "1.3.3",
+   "minEngine": "1.5",
+   "bytes": 1307224,
+   "manifest": "deck-01/manifest.json",
+   "manifestSha256": "ec48fcf88e335b732bb196f5c331e51fdcb3b86bd1774ab28e6e89271d2e3da1",
+   "deck": 1
+  },
+  {
+   "id": "deck-02",
+   "kind": "deck",
+   "version": "1.2.5",
+   "minEngine": "1.6",
+   "bytes": 1991329,
+   "manifest": "deck-02/manifest.json",
+   "manifestSha256": "def8dbf686ba0b5d3480be6f57e2533336e33ecd6b96e1c41a4417cf438bc3c0",
+   "deck": 2
+  },
+  {
+   "id": "deck-03",
+   "kind": "deck",
+   "version": "1.0.10",
+   "minEngine": "1.7",
+   "bytes": 1444257,
+   "manifest": "deck-03/manifest.json",
+   "manifestSha256": "6b0b45a10cb0d1a08585418db32ef44abfb3b35061e3731a43c2a7f06422f5a8",
+   "deck": 3
+  },
+  {
+   "id": "deck-04",
+   "kind": "deck",
+   "version": "1.1.0",
+   "minEngine": "1.11",
+   "bytes": 1928331,
+   "manifest": "deck-04/manifest.json",
+   "manifestSha256": "3b18a0debebc699ea1a471fa7dac7af81ed19b3a71f6cbeab5171681547df15a",
+   "deck": 4
+  }
+ ],
+ "decks": [
+  {
+   "deck": 1,
+   "title": "Repo Day",
+   "place": "Docking Ring",
+   "blurb": "Get aboard, restore power, collect three keycards, and trigger the tram override.",
+   "pack": "deck-01"
+  },
+  {
+   "deck": 2,
+   "title": "Hostile Tenancy",
+   "place": "Habitation Spine",
+   "blurb": "Crew quarters, chapel, and rec decks, where the dead still keep house.",
+   "pack": "deck-02"
+  },
+  {
+   "deck": 3,
+   "title": "Root Cause",
+   "place": "Hydroponics and Life Support",
+   "blurb": "The farms have gone feral and the air is turning against you.",
+   "pack": "deck-03"
+  },
+  {
+   "deck": 4,
+   "title": "Bedside Manner",
+   "place": "Medical and Research",
+   "blurb": "Dr. Okafor's labs, and the specs Gorgon sent before anyone reached Ruin.",
+   "pack": "deck-04"
+  },
+  {
+   "deck": 5,
+   "title": "Cold Storage",
+   "place": "Cryo Vaults",
+   "blurb": "Twenty-eight hundred relief miners were sleeping here. Were.",
+   "pack": null
+  },
+  {
+   "deck": 6,
+   "title": "Overtime",
+   "place": "Engineering Core",
+   "blurb": "Something has clocked in at the reactor and it is not on the payroll.",
+   "pack": null
+  },
+  {
+   "deck": 7,
+   "title": "Lockdown",
+   "place": "Security and Brig",
+   "blurb": "Sergeant Pruitt locked the ship down. Then he went into the vents.",
+   "pack": null
+  },
+  {
+   "deck": 8,
+   "title": "Hostile Takeover",
+   "place": "Executive Deck",
+   "blurb": "Gorgon's liaison office, where the real contract is kept.",
+   "pack": null
+  },
+  {
+   "deck": 9,
+   "title": "Deep Pockets",
+   "place": "Mining Operations",
+   "blurb": "The drill platform and the tunnels it cut into Ruin.",
+   "pack": null
+  },
+  {
+   "deck": 10,
+   "title": "Gut Check",
+   "place": "The Biomass Decks",
+   "blurb": "The ship is becoming a body. You are inside it.",
+   "pack": null
+  },
+  {
+   "deck": 11,
+   "title": "Breach of Contract",
+   "place": "The Cavity Shaft",
+   "blurb": "Down the drill shaft, into whatever was waiting under Ruin.",
+   "pack": null
+  },
+  {
+   "deck": 12,
+   "title": "Final Notice",
+   "place": "The Choir",
+   "blurb": "Every account comes due.",
+   "pack": null
+  }
+ ]
+}

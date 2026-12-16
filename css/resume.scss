@@ -425,3 +425,146 @@ ul, ol {
   margin-bottom: 0.25rem; /* Adds spacing between list items */
   line-height: 1.5; /* Improves readability */
 }
+/* --------------------------------------------------------------------------
+   Compact print layout (used for the generated PDF)
+   theme.css styles every li as a padded card and every h2 as a banner.
+   Reset those for print so the resume reads like a two-page document.
+   -------------------------------------------------------------------------- */
+@media print {
+    html, body {
+        font-size: 12px;
+        line-height: 1.35;
+        color: #1d1d1f;
+    }
+
+    .page-content {
+        padding-bottom: 0;
+
+        p { color: #1d1d1f; margin: 0; }
+
+        ul, ol {
+            margin: 0.15rem 0 0.25rem 1.2rem;
+            padding: 0;
+            list-style: disc outside;
+        }
+
+        li, li:hover {
+            margin: 0 0 0.1rem;
+            padding: 0;
+            background: none;
+            border: 0;
+            border-radius: 0;
+            box-shadow: none;
+            transform: none;
+            backdrop-filter: none;
+            line-height: 1.35;
+            break-inside: avoid;
+        }
+
+        h2, h3, h4, h5 { break-after: avoid; }
+
+        .page-header {
+            .header-title .header-name { font-size: 2.6rem; }
+
+            .header-contact-info {
+                margin: 0.25rem 0 0.5rem;
+                font-size: 1rem;
+            }
+
+            .executive-summary {
+                font-size: 1rem;
+                line-height: 1.4;
+                margin-bottom: 0.5rem;
+            }
+        }
+
+        .content-section {
+            .section-header {
+                border-top: 0;
+                border-bottom: 1.5px solid #1f3a5f;
+                padding: 0;
+                margin: 0.5rem 0 0.3rem;
+                break-after: avoid;
+
+                h2 {
+                    font-size: 1.25rem;
+                    font-weight: 800;
+                    text-transform: uppercase;
+                    letter-spacing: 0.04rem;
+                    color: #1f3a5f !important;
+                    margin: 0;
+                    padding: 0;
+                    border: 0;
+                    border-radius: 0;
+                }
+            }
+
+            .resume-item {
+                margin-bottom: 0.35rem;
+                break-inside: avoid;
+
+                .resume-item-title {
+                    font-size: 1.05rem;
+                    margin-bottom: 0.1rem;
+
+                    &.company-name { font-size: 1.3rem; }
+                }
+
+                .resume-item-details { margin-bottom: 0.1rem; }
+
+                .resume-item-copy { line-height: 1.35; }
+
+                .company-logo { width: 1.8rem; border-radius: 0.4rem; vertical-align: middle; }
+
+                .company-duration, .job-summary, .position-title { margin-bottom: 0.15rem; }
+                .resume-job-position { margin: 0.4rem 0 0; }
+                .award-title:empty { display: none; }
+
+                .resume-job-position .resume-item-copy .position-summary { margin-bottom: 0.3rem; }
+            }
+
+            /* The whole WKU job spans pages; only keep its parts together */
+            .resume-item[itemprop="worksFor"] { break-inside: auto; }
+            .resume-job-position .position-title { break-after: avoid; }
+
+            /* Acknowledgments: put the year on the same line as the title */
+            h3.resume-item-title + h4.resume-item-details {
+                display: inline;
+                font-weight: 400;
+            }
+            .section-content > .resume-item > h3.resume-item-title:not(.company-name) {
+                display: inline;
+                &::after { content: " · "; font-weight: 400; }
+            }
+
+            /* Skills: group name and its items on one run of text */
+            .section-content > .resume-item > h4.resume-item-details:first-child {
+                display: inline;
+                font-style: normal;
+                &::after { content: ": "; }
+                & + .resume-item-copy,
+                & + .resume-item-copy .skill-description { display: inline; }
+            }
+
+            /* Skills: one compact line per group, no level bars */
+            .skill-level, .skill-bar { display: none; }
+
+            .skill-list {
+                display: inline;
+                margin: 0;
+                padding: 0;
+                font-size: 1rem;
+                color: #333333;
+                list-style: none;
+
+                li, li:hover {
+                    display: inline;
+                    margin: 0;
+                    line-height: 1.35;
+                }
+
+                li + li::before { content: " · "; }
+            }
+        }
+    }
+}

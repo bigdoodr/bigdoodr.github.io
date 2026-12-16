@@ -1,0 +1,405 @@
+{
+  "muscles": [
+    {
+      "id": "chest",
+      "name": "Chest",
+      "region": "chest"
+    },
+    {
+      "id": "front-delts",
+      "name": "Front Delts",
+      "region": "shoulders"
+    },
+    {
+      "id": "side-delts",
+      "name": "Side Delts",
+      "region": "shoulders"
+    },
+    {
+      "id": "rear-delts",
+      "name": "Rear Delts",
+      "region": "shoulders"
+    },
+    {
+      "id": "rotator-cuff",
+      "name": "Rotator Cuff",
+      "region": "shoulders"
+    },
+    {
+      "id": "shoulders",
+      "name": "Shoulders",
+      "region": "shoulders",
+      "note": "the whole shoulder, when no one part leads"
+    },
+    {
+      "id": "lats",
+      "name": "Lats",
+      "region": "back"
+    },
+    {
+      "id": "mid-back",
+      "name": "Mid Back",
+      "region": "back",
+      "note": "rhomboids, middle and lower traps"
+    },
+    {
+      "id": "traps",
+      "name": "Traps",
+      "region": "back",
+      "note": "upper traps"
+    },
+    {
+      "id": "lower-back",
+      "name": "Lower Back",
+      "region": "back"
+    },
+    {
+      "id": "biceps",
+      "name": "Biceps",
+      "region": "arms"
+    },
+    {
+      "id": "brachialis",
+      "name": "Brachialis",
+      "region": "arms"
+    },
+    {
+      "id": "triceps",
+      "name": "Triceps",
+      "region": "arms"
+    },
+    {
+      "id": "forearms",
+      "name": "Forearms",
+      "region": "arms"
+    },
+    {
+      "id": "core",
+      "name": "Core",
+      "region": "core",
+      "note": "abs and deep core"
+    },
+    {
+      "id": "obliques",
+      "name": "Obliques",
+      "region": "core"
+    },
+    {
+      "id": "hip-flexors",
+      "name": "Hip Flexors",
+      "region": "core"
+    },
+    {
+      "id": "glutes",
+      "name": "Glutes",
+      "region": "glutes"
+    },
+    {
+      "id": "quads",
+      "name": "Quads",
+      "region": "legs"
+    },
+    {
+      "id": "hamstrings",
+      "name": "Hamstrings",
+      "region": "legs"
+    },
+    {
+      "id": "adductors",
+      "name": "Adductors",
+      "region": "legs"
+    },
+    {
+      "id": "calves",
+      "name": "Calves",
+      "region": "legs"
+    },
+    {
+      "id": "neck",
+      "name": "Neck",
+      "region": "neck"
+    }
+  ],
+  "muscleNames": {
+    "biceps - long head": "biceps",
+    "abs": "core",
+    "upper back": null,
+    "back": null,
+    "hips": null
+  },
+  "equipment": [
+    {
+      "id": "dumbbells",
+      "name": "Dumbbells",
+      "kind": "weight"
+    },
+    {
+      "id": "barbell",
+      "name": "Barbell",
+      "kind": "weight"
+    },
+    {
+      "id": "bench",
+      "name": "Weight Bench",
+      "kind": "gear"
+    },
+    {
+      "id": "box",
+      "name": "Box, Step or Chair",
+      "satisfiedBy": [
+        "bench"
+      ],
+      "kind": "gear"
+    },
+    {
+      "id": "resistance-band",
+      "name": "Resistance Band",
+      "kind": "gear"
+    },
+    {
+      "id": "squat-rack",
+      "name": "Squat Rack",
+      "kind": "gear"
+    },
+    {
+      "id": "pullup-bar",
+      "name": "Pull-Up Bar",
+      "satisfiedBy": [
+        "squat-rack"
+      ],
+      "kind": "gear"
+    },
+    {
+      "id": "cable-machine",
+      "name": "Cable Machine",
+      "kind": "cable"
+    },
+    {
+      "id": "kettlebell",
+      "name": "Kettlebell",
+      "kind": "weight"
+    },
+    {
+      "id": "physioball",
+      "name": "Exercise Ball",
+      "kind": "gear"
+    },
+    {
+      "id": "medicine-ball",
+      "name": "Medicine Ball",
+      "kind": "weight"
+    },
+    {
+      "id": "ab-wheel",
+      "name": "Ab Wheel",
+      "kind": "gear"
+    },
+    {
+      "id": "trx",
+      "name": "Suspension Trainer",
+      "kind": "gear"
+    },
+    {
+      "id": "sled",
+      "name": "Sled",
+      "kind": "weight"
+    },
+    {
+      "id": "battle-rope",
+      "name": "Battle Rope",
+      "kind": "gear"
+    },
+    {
+      "id": "jump-rope",
+      "name": "Jump Rope",
+      "kind": "gear"
+    },
+    {
+      "id": "balance-board",
+      "name": "Balance Board",
+      "kind": "gear"
+    },
+    {
+      "id": "weight-vest",
+      "name": "Weight Vest",
+      "kind": "weight"
+    },
+    {
+      "id": "weight-plate",
+      "name": "Weight Plate",
+      "kind": "weight"
+    },
+    {
+      "id": "landmine",
+      "name": "Landmine (barbell)",
+      "kind": "weight"
+    }
+  ],
+  "equipmentNames": {
+    "dbs": "dumbbells",
+    "db": "dumbbells",
+    "dumbbell": "dumbbells",
+    "dumbbells": "dumbbells",
+    "bench": "bench",
+    "box": "box",
+    "chair/box/bench": "box",
+    "resistance band": "resistance-band",
+    "bands": "resistance-band",
+    "squat rack": "squat-rack",
+    "cable machine": "cable-machine",
+    "cable": "cable-machine",
+    "kettlebell": "kettlebell",
+    "physioball": "physioball",
+    "medicine ball": "medicine-ball",
+    "ab wheel": "ab-wheel",
+    "ab roller": "ab-wheel",
+    "trx": "trx",
+    "sled": "sled",
+    "battle rope": "battle-rope",
+    "jump rope": "jump-rope",
+    "balance board": "balance-board",
+    "weight vest": "weight-vest",
+    "bodyweight": null,
+    "none": null,
+    "weight-plate": "weight-plate",
+    "weight plate": "weight-plate",
+    "landmine": "landmine",
+    "barbell": "barbell",
+    "barbells": "barbell",
+    "ez bar": "barbell",
+    "ez-bar": "barbell",
+    "ez curl bar": "barbell"
+  },
+  "patterns": [
+    {
+      "id": "push-horizontal",
+      "name": "Horizontal push"
+    },
+    {
+      "id": "push-vertical",
+      "name": "Vertical push"
+    },
+    {
+      "id": "pull-horizontal",
+      "name": "Horizontal pull"
+    },
+    {
+      "id": "pull-vertical",
+      "name": "Vertical pull"
+    },
+    {
+      "id": "fly",
+      "name": "Chest fly"
+    },
+    {
+      "id": "shoulder-raise",
+      "name": "Shoulder raise"
+    },
+    {
+      "id": "shoulder-rotation",
+      "name": "Shoulder rotation"
+    },
+    {
+      "id": "curl",
+      "name": "Curl"
+    },
+    {
+      "id": "elbow-extension",
+      "name": "Triceps extension"
+    },
+    {
+      "id": "squat",
+      "name": "Squat"
+    },
+    {
+      "id": "lunge",
+      "name": "Lunge and split squat"
+    },
+    {
+      "id": "hinge",
+      "name": "Hip hinge"
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge and hip thrust"
+    },
+    {
+      "id": "leg-curl",
+      "name": "Leg curl"
+    },
+    {
+      "id": "hip-abduction",
+      "name": "Hip abduction"
+    },
+    {
+      "id": "back-extension",
+      "name": "Back extension"
+    },
+    {
+      "id": "calf",
+      "name": "Calf raise"
+    },
+    {
+      "id": "grip",
+      "name": "Grip and hang"
+    },
+    {
+      "id": "carry",
+      "name": "Loaded carry"
+    },
+    {
+      "id": "jump",
+      "name": "Jump"
+    },
+    {
+      "id": "cardio",
+      "name": "Cardio"
+    },
+    {
+      "id": "core-flexion",
+      "name": "Crunch and leg raise"
+    },
+    {
+      "id": "core-stability",
+      "name": "Plank and hold"
+    },
+    {
+      "id": "core-rotation",
+      "name": "Rotation"
+    },
+    {
+      "id": "core-lateral",
+      "name": "Side bend and side plank"
+    },
+    {
+      "id": "stretch",
+      "name": "Stretch"
+    },
+    {
+      "id": "mobility",
+      "name": "Mobility"
+    },
+    {
+      "id": "breathing",
+      "name": "Breathing"
+    }
+  ],
+  "tags": [
+    "Conditioning",
+    "Rotation",
+    "Anti-Rotation",
+    "Endurance"
+  ],
+  "apps": [
+    {
+      "id": "eet",
+      "name": "ExpandableExerciseTimer",
+      "allows": "any equipment"
+    },
+    {
+      "id": "bwwr",
+      "name": "Bodyweight WorkoutRandomizer",
+      "allows": "no weights and no cable machine; bands and other gear are fine"
+    }
+  ]
+}

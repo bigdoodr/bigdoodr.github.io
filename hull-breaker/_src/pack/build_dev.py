@@ -82,6 +82,15 @@ def build_deck(n):
     os.makedirs(d)
     lv = mod.lv
     level = lv.write(os.path.join(d, 'level.json'), devkit.SECRET_TEX)
+    if getattr(mod, 'FRONTS', None):   # engine 1.11 `fronts` (older engines ignore them): a panel shows only on the side it's used from
+        walls = mod.DECK['legend']['walls']
+        def plain(x, y):
+            for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1)):
+                w = walls.get(level['geo'][y + dy][x + dx])
+                if w and not (w.get('use') or w.get('role') or w.get('light') or w.get('after')): return w['tex']
+            return 'hull2'
+        level['fronts'] = [dict(x=x, y=y, sides=sides, back=plain(x, y)) for x, y, sides in mod.FRONTS]
+        jsave(os.path.join(d, 'level.json'), level)
 
     deck = dict(format=1, id=pid, **mod.DECK)
     deck['achievements'] = [dict(a) for a in deck['achievements']]

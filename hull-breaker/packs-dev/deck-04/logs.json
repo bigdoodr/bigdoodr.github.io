@@ -41,7 +41,7 @@
    "order": 5,
    "header": "AUDIO LOG // NURSE T. ADEYEMI",
    "speaker": "NURSE T. ADEYEMI",
-   "text": "Isolation. The last two numbers are two and zero. Four one two zero. The crew count. Somebody upstairs thinks that's funny. They're sending me up to the docking ring tonight with the overflow. Forty patients. I asked how many beds the ring has. Nobody answered.",
+   "text": "Isolation. The second half of the dispensary code is two and zero. If you came here first, the first half is on the board in Ward 1. They're sending me up to the docking ring tonight with the overflow. Forty patients. I asked how many beds the ring has. Nobody answered.",
    "file": "logs/adeyemi_ward2.mp3",
    "zone": "ward2"
   },
@@ -95,9 +95,9 @@
    "order": 11,
    "header": "AUDIO LOG // CHIEF SURGEON DR. H. WHITCOMBE",
    "speaker": "CHIEF SURGEON DR. H. WHITCOMBE",
-   "text": "This is Doctor Whitcombe, main theater. The orderlies sealed the doors with us inside. They keep bringing us parts. The gantry restraints are closing on my wrists. I am still the senior surgeon on this deck. Someone write down that I am still",
+   "text": "This is Doctor Whitcombe, main theater. The orderlies sealed the doors with us inside, and they keep bringing parts. I've had them hang me in the gantry rig so I can keep operating. My hands are faster than they have ever been. There are more of them than this morning. I am still the senior surgeon on this deck. Someone write down that I am still in charge.",
    "file": "logs/whitcombe_last.mp3",
-   "zone": "theater1"
+   "zone": "theater"
   },
   {
    "id": "okafor_specs",

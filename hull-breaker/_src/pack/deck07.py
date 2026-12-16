@@ -24,6 +24,7 @@ from devkit import *       # noqa: E402,F401,F403
 
 N = 7
 MIN_ENGINE = '1.10'   # stashWeapons, returnWeapons, safe zones, the stalker and the Repo Hook
+FRONTS = [(39, 11, 'W')]   # the ID scanner by the tram platform shows on the platform side only (Part 1 playtest fixes, Dec 15)
 SAFE = ('checkpoint', 'surveillance', 'interrogation', 'warden')
 
 

@@ -1,4 +1,4 @@
-# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.10 are marked)
+# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.11 are marked)
 
 A deck pack is everything one deck needs, as data and media files, with no code. The native apps download packs from GitHub Pages and the web game will read the same files. App Review guideline 2.5.2 forbids downloading code that changes features, so packs only describe a deck in a fixed vocabulary that the engine already understands. New mechanics (an enemy behavior, a weapon, a boss, a new rule verb) need an engine update, and a pack that uses them raises its `minEngine`.
 
@@ -341,6 +341,34 @@ an older engine ignores it.
   numbers); `groovy` a whirlwind, a full turn that hits everything within `radius` 1.7 (`perShot` 8, `spin` .45
   seconds, `damage` 9, `cooldown` 1.2; this replaces the never-wired `rev`). The Repo Hook has no alt fire yet.
 
+## Engine 1.11 additions (the Dec 15 playtest fixes: packs-1.9)
+
+All of these are optional. Engines before 1.11 ignore `fronts`, `slices` and `call` and draw and play the deck as before, so
+packs-1.8 carries them with `minEngine` unchanged. `actors` changes what a scene shows, so a deck that uses it (Deck 04's
+`okafor_meet` in packs-1.9) needs `minEngine` 1.11.
+
+- **level.json `fronts`**: `[{"x": 44, "y": 45, "sides": "N", "back": "hull2"}]`. The wall at that cell shows its picture
+  (and its light) only on the listed faces (`N`, `S`, `W`, `E`); every other face shows `back` (default `hull2`), and it can be
+  used only from a front. For a panel set in a wall between two rooms, such as a save station, a keypad or the Deck 02 boiler
+  valves, so it shows on the side where it's used and the other room sees a plain wall. `after` keeps the same fronts.
+- **Wall `slices`** (legend): `{"tex": "trunk", "slices": ["trunk1", "trunk2"]}`. Cells of that wall take turns through the
+  list along a run, read left to right as Buck faces the wall (cell `x` on north and south faces, `y` on east and west),
+  so a 2x2 trunk shows both halves of one wide picture and a long rack doesn't repeat one picture cell after cell. Draw a
+  wide picture that wraps round its ends, cut into 64-pixel slices, so any cell can start the run. `tex` stays the
+  wall's texture for older engines, the automap and `after`.
+- **Wall `call`** (legend): a core sound the wall plays from where it stands, every `callEvery` seconds (default 4), while
+  Buck is within 9 cells and the wall still shows its own picture (until its `after` is set). Deck 03's relay chimes
+  `intercom` until Buck plays it.
+- **Cut scene `actors`**: another character drawn by the engine, keyed like Buck:
+  `{"t": 3.1, "x": 4.06, "y": 64.5, "id": "okafor", "pose": "turn", "talk": true, "hide": false}`. Positions move
+  smoothly between keys; `pose`, `talk` and `hide` hold until the next key. Okafor's poses are `turn`, `glass`, `hand` and
+  `away`; `talk` moves her mouth (set it while her line plays). New characters need an app update (`OkaforArt` in
+  HullBreakerCore draws her).
+- **Quips once a campaign**: lines flagged by the engine as first-time quips (the first head off, the Brute's "co-signer")
+  play once per campaign, not once per deck. No pack change.
+- **Say queue**: a line queued by a `doorDenied` rule is dropped if the lock is open by the time it would play (Deck 03's
+  "not until the air's vented" no longer plays after the vent). No pack change.
+
 ## Tools
 
 | Script | Use |
@@ -349,6 +377,7 @@ an older engine ignores it.
 | `extract.py raw ../../packs` | Builds `core`, `deck-01` and `catalog.json` from the dump plus `deck01.py` (the deck's rules as data). |
 | `validate_pack.py` | Checks hashes, every cross-reference, the map layout, and runs the deck's rules to prove the deck can be won and 100% reached on every difficulty. |
 | `music.py <packs>/core/music.json` | Writes the soundtrack score (engine 1.9). |
+| `playtest_dec15.py ../../packs-1.8 ../../packs-1.9` | The Dec 15 playtest fixes, then packs-1.9 (engine 1.11) made from packs-1.8. Its lines come from `voice/playtest_dec15_vo.py`. |
 | `parity.py` | Starts the real game on every difficulty and checks it spawns exactly what the pack describes. |
 
 Later decks are authored as packs directly: a `build_level.py` for the map, a `deckNN.py` for the rules, recorded lines and logs, then `validate_pack.py` before anything ships.

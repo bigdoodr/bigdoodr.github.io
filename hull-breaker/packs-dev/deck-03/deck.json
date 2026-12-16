@@ -71,20 +71,47 @@
     "tex": "glasshouse"
    },
    "d": {
-    "tex": "domeglass"
+    "tex": "domeglass",
+    "slices": [
+     "domeglass",
+     "domeglass2",
+     "domeglass3",
+     "domeglass4"
+    ]
    },
    "k": {
-    "tex": "seedrack"
+    "tex": "seedrack",
+    "slices": [
+     "seedrack",
+     "seedrack2",
+     "seedrack3",
+     "seedrack4"
+    ]
    },
    "o": {
-    "tex": "trunk"
+    "tex": "trunk",
+    "slices": [
+     "trunk1",
+     "trunk2"
+    ]
    },
    "Y": {
     "tex": "oldtree",
-    "map": "#6a4a2a"
+    "map": "#6a4a2a",
+    "slices": [
+     "oldtree1",
+     "oldtree2",
+     "oldtree3"
+    ]
    },
    "m": {
-    "tex": "caverock"
+    "tex": "caverock",
+    "slices": [
+     "caverock",
+     "caverock2",
+     "caverock3",
+     "caverock4"
+    ]
    },
    "t": {
     "tex": "terrace"
@@ -125,7 +152,9 @@
      "tex": "relayon",
      "map": "#ff9090",
      "use": "relayAgain"
-    }
+    },
+    "call": "intercom",
+    "callEvery": 4
    },
    "V": {
     "tex": "scrubvalve",

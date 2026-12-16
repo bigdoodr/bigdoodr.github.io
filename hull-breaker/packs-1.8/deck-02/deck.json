@@ -260,6 +260,38 @@
      0.7
     ],
     "map": "#e8dcb0"
+   },
+   "a": {
+    "tex": "screenW1"
+   },
+   "d": {
+    "tex": "screenW2"
+   },
+   "j": {
+    "tex": "screenW3"
+   },
+   "x": {
+    "tex": "screenW4"
+   },
+   "H": {
+    "tex": "screenW5",
+    "light": [
+     0.45,
+     0.8,
+     1
+    ]
+   },
+   "I": {
+    "tex": "screenW6"
+   },
+   "K": {
+    "tex": "screenW7"
+   },
+   "M": {
+    "tex": "screenW8"
+   },
+   "N": {
+    "tex": "screenW9"
    }
   },
   "doors": {
@@ -448,6 +480,21 @@
     "decor": "tap",
     "solid": true,
     "r": 0.3
+   },
+   "q": {
+    "decor": "seats1",
+    "solid": true,
+    "r": 0.4
+   },
+   "v": {
+    "decor": "seats2",
+    "solid": true,
+    "r": 0.4
+   },
+   "w": {
+    "decor": "seats3",
+    "solid": true,
+    "r": 0.4
    }
   }
  },

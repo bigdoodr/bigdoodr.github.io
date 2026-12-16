@@ -1243,6 +1243,18 @@
   "scanner": {
    "sprite": "scanner",
    "height": 0.95
+  },
+  "seats1": {
+   "sprite": "seats1",
+   "height": 0.55
+  },
+  "seats2": {
+   "sprite": "seats2",
+   "height": 0.72
+  },
+  "seats3": {
+   "sprite": "seats3",
+   "height": 0.89
   }
  },
  "barrel": {

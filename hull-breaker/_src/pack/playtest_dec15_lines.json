@@ -1,0 +1,18 @@
+{
+ "_note": "Text for the Dec 15, 2026 playtest fixes: the lines and logs that are new or rewritten. playtest_dec15.py writes them into the packs and voice/playtest_dec15_vo.py records them.",
+ "buck": {
+  "buck_flesh": "Is that covered in flesh?",
+  "book1": "Says do not read aloud.",
+  "book2": "Lorem... ipsum... dolor sit... amet? Close enough."
+ },
+ "moss": {
+  "moss_stitched": "Somebody sewed that door shut. You'll need something that can cut through it.",
+  "moss_crewcount": "Four one two zero. That's the drill crew's head count. Somebody upstairs thought that was funny."
+ },
+ "logs": {
+  "adeyemi_triage": {"speaker": "NURSE T. ADEYEMI", "text": "Triage, night shift. Eleven from the drill crew since oh four hundred, all the same: fever, then a hum they say they can hear through the bunk frames. Doctor Okafor wants every one of them restrained, even the ones asking for water. I don't like strapping down people who ask for water. I'm doing it anyway."},
+  "adeyemi_ward1": {"speaker": "NURSE T. ADEYEMI", "text": "Ward 1. The liaison's office changed the dispensary code again and only told the charge nurse. I'm leaving it for the night shift in two halves, because I don't trust the boards anymore. The first two numbers are four and one. The other half is on the isolation board in Ward 2."},
+  "adeyemi_ward2": {"speaker": "NURSE T. ADEYEMI", "text": "Isolation. The second half of the dispensary code is two and zero. If you came here first, the first half is on the board in Ward 1. They're sending me up to the docking ring tonight with the overflow. Forty patients. I asked how many beds the ring has. Nobody answered."},
+  "whitcombe_last": {"speaker": "CHIEF SURGEON DR. H. WHITCOMBE", "text": "This is Doctor Whitcombe, main theater. The orderlies sealed the doors with us inside, and they keep bringing parts. I've had them hang me in the gantry rig so I can keep operating. My hands are faster than they have ever been. There are more of them than this morning. I am still the senior surgeon on this deck. Someone write down that I am still in charge."}
+ }
+}

@@ -150,6 +150,10 @@
      "map": "#ffb627",
      "use": "lever"
     }
+   },
+   "G": {
+    "tex": "gantry",
+    "map": "#8a929c"
    }
   },
   "doors": {
@@ -367,7 +371,7 @@
    "needs": {
     "flag": "groovy"
    },
-   "denied": "SEWN SHUT. YOU NEED SOMETHING WITH TEETH.",
+   "denied": "SEWN SHUT. YOU NEED SOMETHING THAT CAN CUT THROUGH IT.",
    "map": "#d04060"
   },
   "pharmacy": {
@@ -631,6 +635,10 @@
      "then": [
       {
        "objective": "You have the whole code. The Pharmacy keypad is south of the lobby."
+      },
+      {
+       "say": "moss_crewcount",
+       "sub": 5.89
       }
      ],
      "else": [
@@ -665,6 +673,10 @@
      "then": [
       {
        "objective": "You have the whole code. The Pharmacy keypad is south of the lobby."
+      },
+      {
+       "say": "moss_crewcount",
+       "sub": 5.89
       }
      ],
      "else": [
@@ -808,8 +820,17 @@
    "once": true,
    "do": [
     {
-     "say": "moss_stitched",
-     "sub": 3.4
+     "say": "buck_flesh",
+     "sub": 2.17
+    },
+    {
+     "after": 2.22,
+     "do": [
+      {
+       "say": "moss_stitched",
+       "sub": 4.38
+      }
+     ]
     }
    ]
   },
@@ -1266,23 +1287,28 @@
      "value": true
     },
     {
-     "msg": "A BOOK IN A GLASS CASE. THE LABEL SAYS DO NOT READ ALOUD."
+     "msg": "DO NOT READ ALOUD."
     },
     {
      "say": "book1",
-     "sub": 3.4
+     "sub": 1.86
     },
     {
-     "after": 3.8,
+     "after": 2.06,
      "do": [
       {
        "say": "book2",
-       "sub": 3.2
+       "sub": 6.18
       }
      ]
     },
     {
-     "achieve": "hb.overdue"
+     "after": 8.74,
+     "do": [
+      {
+       "achieve": "hb.overdue"
+      }
+     ]
     }
    ]
   },
@@ -1632,7 +1658,7 @@
  ],
  "cutscenes": {
   "okafor_meet": {
-   "duration": 66.0,
+   "duration": 76.41,
    "cam": [
     {
      "t": 0.0,
@@ -1655,59 +1681,59 @@
      "cut": true
     },
     {
-     "t": 15.0,
+     "t": 14.4,
      "x": 5.0,
      "y": 64.4,
      "ang": 3.141592653589793
     },
     {
-     "t": 15.1,
+     "t": 14.5,
      "x": 6.2,
      "y": 63.0,
      "ang": 2.5915926535897933,
      "cut": true
     },
     {
-     "t": 31.0,
+     "t": 36.54,
      "x": 6.0,
      "y": 63.1,
      "ang": 2.641592653589793
     },
     {
-     "t": 31.1,
+     "t": 36.64,
      "x": 6.6,
      "y": 66.3,
      "ang": 2.921592653589793,
      "cut": true
     },
     {
-     "t": 47.0,
+     "t": 58.57,
      "x": 6.4,
      "y": 66.3,
      "ang": 2.941592653589793
     },
     {
-     "t": 47.1,
+     "t": 58.67,
      "x": 5.0,
      "y": 64.4,
      "ang": 3.141592653589793,
      "cut": true
     },
     {
-     "t": 58.0,
+     "t": 68.41,
      "x": 5.1,
      "y": 64.5,
      "ang": 3.141592653589793
     },
     {
-     "t": 58.1,
+     "t": 68.51,
      "x": 8.5,
      "y": 65.5,
      "ang": 3.141592653589793,
      "cut": true
     },
     {
-     "t": 66.0,
+     "t": 76.41,
      "x": 8.6,
      "y": 65.5,
      "ang": 3.141592653589793
@@ -1744,7 +1770,7 @@
      "hide": true
     },
     {
-     "t": 15.1,
+     "t": 14.5,
      "x": 4.6,
      "y": 65.5,
      "view": "side",
@@ -1752,7 +1778,7 @@
      "flip": true
     },
     {
-     "t": 31.1,
+     "t": 36.64,
      "x": 4.6,
      "y": 66.8,
      "view": "side",
@@ -1760,14 +1786,14 @@
      "flip": true
     },
     {
-     "t": 40.0,
+     "t": 47.64,
      "x": 4.6,
      "y": 66.8,
      "view": "front",
      "pose": "hold"
     },
     {
-     "t": 47.1,
+     "t": 58.67,
      "x": 4.6,
      "y": 65.5,
      "view": "back",
@@ -1775,28 +1801,28 @@
      "hide": true
     },
     {
-     "t": 58.1,
+     "t": 68.51,
      "x": 4.6,
      "y": 65.5,
      "view": "back",
      "pose": "idle"
     },
     {
-     "t": 61.5,
+     "t": 71.91,
      "x": 4.6,
      "y": 65.5,
      "view": "front",
      "pose": "walk"
     },
     {
-     "t": 62.9,
+     "t": 73.31,
      "x": 7.4,
      "y": 65.6,
      "view": "front",
      "pose": "walk"
     },
     {
-     "t": 63.0,
+     "t": 73.41,
      "x": 7.4,
      "y": 65.6,
      "view": "front",
@@ -1820,15 +1846,15 @@
     {
      "t": 3.6,
      "say": "okafor_hello",
-     "sub": 3
+     "sub": 4.04
     },
     {
-     "t": 7.0,
+     "t": 7.79,
      "say": "buck_name",
-     "sub": 2.4
+     "sub": 2.99
     },
     {
-     "t": 9.6,
+     "t": 10.57,
      "tile": [
       3,
       64,
@@ -1836,17 +1862,17 @@
      ]
     },
     {
-     "t": 9.8,
+     "t": 10.77,
      "say": "okafor_gorgon",
-     "sub": 2.6
+     "sub": 3.33
     },
     {
-     "t": 15.4,
+     "t": 14.8,
      "say": "okafor_specs",
-     "sub": 11
+     "sub": 11.98
     },
     {
-     "t": 23.0,
+     "t": 22.4,
      "tile": [
       3,
       64,
@@ -1854,12 +1880,12 @@
      ]
     },
     {
-     "t": 26.8,
+     "t": 26.88,
      "say": "okafor_choir",
-     "sub": 9
+     "sub": 9.86
     },
     {
-     "t": 31.4,
+     "t": 36.94,
      "sfx": "hatch",
      "tile": [
       3,
@@ -1868,16 +1894,16 @@
      ]
     },
     {
-     "t": 32.2,
+     "t": 37.74,
      "if": {
       "counter": "samples",
       "eq": 0
      },
      "say": "okafor_samples0",
-     "sub": 4
+     "sub": 5.58
     },
     {
-     "t": 32.2,
+     "t": 37.74,
      "if": {
       "all": [
        {
@@ -1891,23 +1917,23 @@
       ]
      },
      "say": "okafor_samples1",
-     "sub": 4
+     "sub": 5.37
     },
     {
-     "t": 32.2,
+     "t": 37.74,
      "if": {
       "counter": "samples",
       "gte": 3
      },
      "say": "okafor_samples3",
-     "sub": 5.4
+     "sub": 7.8
     },
     {
-     "t": 37.8,
+     "t": 45.44,
      "sfx": "hatch"
     },
     {
-     "t": 38.4,
+     "t": 46.04,
      "sfx": "key",
      "tile": [
       3,
@@ -1916,12 +1942,12 @@
      ]
     },
     {
-     "t": 39.0,
+     "t": 46.64,
      "say": "okafor_inhibitor",
-     "sub": 9
+     "sub": 12.03
     },
     {
-     "t": 40.0,
+     "t": 47.64,
      "tile": [
       3,
       67,
@@ -1929,7 +1955,7 @@
      ]
     },
     {
-     "t": 47.1,
+     "t": 58.67,
      "tile": [
       3,
       64,
@@ -1937,12 +1963,12 @@
      ]
     },
     {
-     "t": 47.4,
+     "t": 58.97,
      "say": "buck_come",
-     "sub": 1.6
+     "sub": 1.33
     },
     {
-     "t": 49.4,
+     "t": 60.2,
      "tile": [
       3,
       64,
@@ -1950,12 +1976,12 @@
      ]
     },
     {
-     "t": 49.6,
+     "t": 60.4,
      "say": "okafor_stay",
-     "sub": 7.6
+     "sub": 8.01
     },
     {
-     "t": 58.1,
+     "t": 68.51,
      "tile": [
       3,
       64,
@@ -1963,9 +1989,9 @@
      ]
     },
     {
-     "t": 58.6,
+     "t": 69.01,
      "say": "buck_leave",
-     "sub": 2.4
+     "sub": 2.44
     }
    ],
    "handoff": {

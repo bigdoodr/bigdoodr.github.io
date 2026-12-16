@@ -11,7 +11,7 @@
 
 const ENOSYS = 52, EBADF = 8, SUCCESS = 0;
 export const W = 320, H = 180;
-export const FIRE = 1, RUN = 2, MENU = 4;
+export const FIRE = 1, RUN = 2, MENU = 4, ALT = 8;   // ALT: engine 1.10's alt fire (an older module ignores it)
 
 class ExitError extends Error { constructor(code) { super('exit ' + code); this.code = code; } }
 
