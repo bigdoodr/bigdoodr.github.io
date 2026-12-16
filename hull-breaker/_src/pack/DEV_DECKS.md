@@ -107,7 +107,9 @@ it plays only on that engine; every other dev deck stays on 1.8:
 - **The stalker**: Pruitt starts hunting from the vents once the cell is open. He hears gunfire, kicks and running,
   can't be hurt by anything but the Repo Hook, never enters a safe room (the checkpoint, the surveillance hub,
   interrogation, the warden's office) and goes back into the vents when he loses Buck. Contact is death. The deck's
-  `caught` rule shows a line; the cut scene for the catch isn't made yet.
+  `caught` rule plays the `caught` cut scene (about 5 seconds: a shake, Pruitt's two lines as cards, a DETAINED
+  stamp), then the death screen. It has no camera keys, so it holds on Buck's own view wherever the catch happens.
+  Turning the camera to face Pruitt would need engine support (a cut scene anchored on the catching enemy).
 - **The Repo Hook** (weapon 7): drags enemies toward Buck, stuns Pruitt, throws switches it hits, and a barrel or a
   `hazard` wall it drags him through hurts him (Reel Estate). The Sergeant can be taken down anywhere, not only on the
   range.

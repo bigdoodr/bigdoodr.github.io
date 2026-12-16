@@ -910,7 +910,7 @@
    },
    "do": [
     {
-     "msg": "A HAND ON YOUR COLLAR. \"CONTRACTOR. YOU ARE DETAINED.\""
+     "scene": "caught"
     }
    ]
   },
@@ -1347,6 +1347,42 @@
   }
  ],
  "par": 1800,
+ "cutscenes": {
+  "caught": {
+   "duration": 5.2,
+   "steps": [
+    {
+     "t": 0.0,
+     "sfx": "clang",
+     "shake": 0.7
+    },
+    {
+     "t": 0.5,
+     "card": "CONTRACTOR. YOU ARE DETAINED.",
+     "speaker": "SGT. D. PRUITT"
+    },
+    {
+     "t": 2.3,
+     "sfx": "stamp",
+     "stamp": "DETAINED"
+    },
+    {
+     "t": 2.9,
+     "cardOff": true
+    },
+    {
+     "t": 3.0,
+     "card": "HOLD STILL. THIS GOES ON YOUR RECORD.",
+     "speaker": "SGT. D. PRUITT"
+    },
+    {
+     "t": 4.5,
+     "sfx": "thud",
+     "shake": 0.4
+    }
+   ]
+  }
+ },
  "achievements": [
   {
    "id": "hb.paid_in_full.07",

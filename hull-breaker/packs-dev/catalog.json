@@ -77,9 +77,9 @@
    "kind": "deck",
    "version": "0.1.0",
    "minEngine": "1.10",
-   "bytes": 337966,
+   "bytes": 338472,
    "manifest": "deck-07/manifest.json",
-   "manifestSha256": "0e5ce7fe2585677e46217f6d92e24b0bf087d9a47aafee982bcb6c1ec638f6d3",
+   "manifestSha256": "7fde3c111e43845a7a077b1d8403fdaeee7b61ecdf861d585af063d1bed3b3ec",
    "deck": 7
   },
   {

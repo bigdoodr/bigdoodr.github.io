@@ -192,8 +192,9 @@ DECK = {
         r_pickup('keyY', say('yellow', 2), objective('The Evidence Lockers are through the cage in the Brig.')),
         r_pickup('repohook', say('hook', 3), later(3.2, say('moss_hook', 4)),
                  objective('The Repo Hook can hurt Pruitt. Drag him through a barrel if you can.'), {'autosave': 'events'}),
-        # engine 1.10: the Sergeant caught Buck (the catch itself is the engine's; a cut scene can go here later)
-        {'on': {'event': 'caught'}, 'do': [{'msg': 'A HAND ON YOUR COLLAR. "CONTRACTOR. YOU ARE DETAINED."'}]},
+        # engine 1.10: the Sergeant caught Buck. The engine signals `caught` just before Buck dies, so the scene plays first
+        # and the death screen follows it.
+        {'on': {'event': 'caught'}, 'do': [{'scene': 'caught'}]},
         r_counted_use('breaker', 'breakers', 3, 'lockdown',
                       each=[{'msg': 'LOCKDOWN BREAKER THROWN: {breakers} OF 3'}],
                       done=[{'msg': 'LOCKDOWN LIFTED. RANGE DOOR RELEASED.'}, {'sfx': 'powerup'}, {'sfx': 'klaxon'},
@@ -235,6 +236,18 @@ DECK = {
         {'to': {'use': 'breakGlass'}},
     ],
     'par': 1800,
+    # The catch can happen anywhere, so the scene has no camera or Buck keys: it holds on Buck's own view, Pruitt in his face,
+    # and the deck's own coordinates never come into it. It fades out by itself and the death screen comes up after it.
+    'cutscenes': {
+        'caught': {'duration': 5.2, 'steps': [
+            {'t': 0.0, 'sfx': 'clang', 'shake': 0.7},
+            {'t': 0.5, 'card': 'CONTRACTOR. YOU ARE DETAINED.', 'speaker': 'SGT. D. PRUITT'},
+            {'t': 2.3, 'sfx': 'stamp', 'stamp': 'DETAINED'},
+            {'t': 2.9, 'cardOff': True},
+            {'t': 3.0, 'card': 'HOLD STILL. THIS GOES ON YOUR RECORD.', 'speaker': 'SGT. D. PRUITT'},
+            {'t': 4.5, 'sfx': 'thud', 'shake': 0.4},
+        ]},
+    },
     'achievements': [
         paid_in_full(N),
         dict(id='hb.dishonorable_discharge', name='Dishonorable Discharge', points=10, desc='Beat the Sergeant.',
