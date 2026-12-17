@@ -1032,10 +1032,10 @@
    "level": "advanced",
    "unilateral": false,
    "cues": [
-    "Start in a high plank with your hips raised a little higher than usual.",
-    "Drive one knee forward toward the outside of the same-side hand.",
-    "Step it back and switch legs.",
-    "Keep a steady rhythm and your hands planted under your shoulders."
+    "Start in a high plank with your hands under your shoulders.",
+    "Drive one foot forward and step it down outside the same-side hand.",
+    "Step it back to the plank and switch legs.",
+    "Keep your hips low and your shoulders over your hands."
    ],
    "variationOf": "mountain-climbers",
    "video": "/resources/AlpineClimbers.mp4",
@@ -2180,14 +2180,18 @@
    "level": "beginner",
    "unilateral": false,
    "cues": [
-    "Start on hands and knees, then lift your knees an inch off the floor.",
-    "Keep your back flat and hips level.",
-    "Lift one hand and tap the opposite shoulder, then set it down.",
-    "Alternate hands without letting your hips rock."
+    "Start on all fours with your shoulders over your wrists and hips over your knees.",
+    "Lift your knees an inch or two off the floor.",
+    "Keep your back flat, lift one hand and tap the opposite shoulder, then set it down.",
+    "Alternate hands without letting your hips rock or rise."
    ],
    "variationOf": null,
    "video": "/resources/bearTapsAngle2.mp4",
    "source": "workoutrandomizer",
+   "credit": {
+    "name": "Tom's Guide",
+    "url": "https://www.tomsguide.com/wellness/workouts/better-than-a-plank-why-bear-taps-are-the-ultimate-test-of-core-stability"
+   },
    "workoutRandomizer": {
     "focusAreas": [
      "Core"
@@ -4482,6 +4486,10 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "Muscle & Strength",
+    "url": "https://www.muscleandstrength.com/exercises/curtsy-lunge"
+   },
    "apps": [
     "eet"
    ]
@@ -6281,14 +6289,18 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Lie on your back with your knees bent and your fists by your shoulders.",
-    "Sit up all the way.",
-    "At the top, drive your elbows back and down as if striking behind you.",
-    "Lower back down with control."
+    "Lie on your back with your knees bent, feet flat, and your hands up in a guard by your head.",
+    "Sit up quickly.",
+    "At the top, rotate your torso and drive one elbow across your body in a strike.",
+    "Lower slowly, then sit up and strike with the other elbow."
    ],
    "variationOf": null,
    "video": "/resources/ElbowStrikeSitUps.mp4",
    "source": "casey",
+   "credit": {
+    "name": "DAREBEE",
+    "url": "https://darebee.com/exercises/elbow-strike-sit-ups.html"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -7819,14 +7831,18 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Lie on your back with your knees bent and your arms overhead on the floor.",
-    "Press your hands and forearms into the floor.",
-    "Pull your arms over your body toward your hips, keeping them nearly straight.",
-    "Reach back overhead slowly."
+    "Lie on your back and reach overhead to grip something sturdy and low, like a banister post or heavy furniture.",
+    "Press your hands hard into it to lift your hips and back off the floor, bringing your hips up toward your shoulders.",
+    "Lower slowly with control.",
+    "Easier: keep your knees bent. Harder: keep your legs straight, like a dragon flag."
    ],
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://www.youtube.com/watch?v=mIzG-bPG0zA"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -8390,14 +8406,18 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Stand with most of your weight on one leg and the other foot just behind, on its toes (the kickstand).",
-    "Squat down on the front leg.",
-    "Tap the back heel down at the bottom.",
-    "Drive up through the front leg. Do both sides."
+    "Stand with most of your weight on one leg and the other foot just behind you, toes on the floor (the kickstand).",
+    "Push your hips back and bend the front knee, leaning your torso forward.",
+    "Reach both hands down toward the heel of your front foot, letting the back toes graze the floor only for balance.",
+    "Press through the front foot to rise. Finish one side, then switch."
    ],
    "variationOf": "single-leg-heel-touch-squats",
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "Maniac Muscle",
+    "url": "https://maniacmuscle.com/single-leg-heel-touch-squat/"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -8678,9 +8698,9 @@
    "unilateral": false,
    "cues": [
     "Leap sideways off one foot, landing softly on the other.",
-    "Leap back the other way.",
-    "Then do a tuck jump, pulling your knees up toward your chest.",
-    "Land softly and repeat the sequence."
+    "Do a tuck jump, pulling your knees up toward your chest.",
+    "Leap back the other way, then do another tuck jump.",
+    "Land softly every time and keep alternating directions."
    ],
    "variationOf": null,
    "video": "/resources/LateralLeapsAndTuckJumps.mp4",
@@ -9027,34 +9047,6 @@
     "name": "ATHLEAN-X",
     "url": "https://www.youtube.com/watch?v=eU2y-i7mt5Q"
    },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "long-leg-marches",
-   "name": "Long Leg Marches",
-   "pattern": "bridge",
-   "primary": [
-    "hamstrings",
-    "glutes"
-   ],
-   "secondary": [
-    "core"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back and lift your hips into a bridge.",
-    "Walk your feet out until your legs are nearly straight.",
-    "Lift one heel at a time, keeping your hips up.",
-    "Walk your feet back in and lower."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -9579,10 +9571,10 @@
    "level": "expert",
    "unilateral": false,
    "cues": [
-    "Start in a push-up position with one foot lifted.",
-    "Do a push-up.",
-    "Jump your feet in toward one side of your hands, skier style.",
-    "Jump back to a plank and repeat on the other side, switching the lifted foot."
+    "Do a skater hop: leap sideways off one foot and land softly on the other.",
+    "On landing, bend down and put your hands on the floor.",
+    "Do a push-up with only the landing foot on the floor, the other leg lifted.",
+    "Stand, then skate back the other way and repeat."
    ],
    "variationOf": null,
    "video": "/resources/onelegskierpushups.mp4",
@@ -11211,6 +11203,10 @@
    "variationOf": "chin-ups",
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/the-perfect-home-arm-workout-sets-and-reps-included"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -11811,14 +11807,18 @@
    "level": null,
    "unilateral": true,
    "cues": [
-    "Stand on one leg on a low step or the floor.",
-    "Squat down on the standing leg.",
-    "Reach the other leg forward and lightly tap the heel down.",
-    "Drive back up. Do both sides."
+    "Stand on one leg with the other knee bent and that foot lifted behind you.",
+    "Push your hips back and bend the standing knee, leaning your torso forward.",
+    "Reach both hands down toward the heel of your standing foot, only as far as you can stay balanced.",
+    "Press through the standing foot to rise. Finish one side, then switch."
    ],
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "Maniac Muscle",
+    "url": "https://maniacmuscle.com/single-leg-heel-touch-squat/"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -13110,10 +13110,10 @@
    "level": "advanced",
    "unilateral": false,
    "cues": [
-    "Take a few quick running strides in place.",
-    "Step back into a lunge.",
-    "Come back up into the strides.",
-    "Lunge on the other leg next."
+    "Do three quick striders in place: left, right, left.",
+    "Step into a lunge with your right foot forward.",
+    "Do three more striders: right, left, right.",
+    "Step into a lunge with your left foot forward, and keep alternating."
    ],
    "variationOf": null,
    "video": "/resources/Striders2AltLunges.mp4",
@@ -13539,10 +13539,10 @@
    "level": "advanced",
    "unilateral": false,
    "cues": [
-    "Lie on your back with your hands behind your head and legs lifted.",
-    "Do three quick bicycle twists: right, left, right.",
-    "Pause, then do three starting from the other side.",
-    "Keep your lower back pressed down."
+    "Lie on your back with your hands behind your head and your legs lifted.",
+    "Do three quick bicycle crunches: left, right, left.",
+    "Hold the third crunch for a moment.",
+    "Do the next three starting from the other side, and keep your lower back pressed down."
    ],
    "variationOf": "bicycle-crunches",
    "video": "/resources/BicycleCrunchTriple.mp4",
@@ -14170,26 +14170,33 @@
   {
    "id": "walking-marches",
    "name": "Walking Marches",
-   "pattern": "cardio",
+   "aliases": [
+    "Long Leg Marches"
+   ],
+   "pattern": "bridge",
    "primary": [
-    "hip-flexors"
+    "hamstrings",
+    "glutes"
    ],
    "secondary": [
-    "glutes",
-    "calves"
+    "core"
    ],
    "equipment": [],
    "level": "beginner",
    "unilateral": false,
    "cues": [
-    "Lie on your back and lift your hips a little off the floor.",
-    "Lift one straight leg up, then lower it.",
-    "Alternate legs.",
-    "Keep your hips up."
+    "Lie on your back and lift your hips into a bridge.",
+    "Walk your feet out until your legs are nearly straight.",
+    "Lift one heel at a time, keeping your hips up.",
+    "Walk your feet back in and lower."
    ],
    "variationOf": null,
    "video": "/resources/walkingMarches.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/the-perfect-home-workout-one-month-plan"
+   },
    "workoutRandomizer": {
     "focusAreas": [
      "Core"

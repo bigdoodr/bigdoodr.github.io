@@ -309,10 +309,10 @@
         "quads"
       ],
       "cues": [
-        "Start in a high plank with your hips raised a little higher than usual.",
-        "Drive one knee forward toward the outside of the same-side hand.",
-        "Step it back and switch legs.",
-        "Keep a steady rhythm and your hands planted under your shoulders."
+        "Start in a high plank with your hands under your shoulders.",
+        "Drive one foot forward and step it down outside the same-side hand.",
+        "Step it back to the plank and switch legs.",
+        "Keep your hips low and your shoulders over your hands."
       ]
     },
     "Alternating Lunge Slams to Center Pop": {
@@ -474,11 +474,15 @@
         "quads"
       ],
       "cues": [
-        "Start on hands and knees, then lift your knees an inch off the floor.",
-        "Keep your back flat and hips level.",
-        "Lift one hand and tap the opposite shoulder, then set it down.",
-        "Alternate hands without letting your hips rock."
-      ]
+        "Start on all fours with your shoulders over your wrists and hips over your knees.",
+        "Lift your knees an inch or two off the floor.",
+        "Keep your back flat, lift one hand and tap the opposite shoulder, then set it down.",
+        "Alternate hands without letting your hips rock or rise."
+      ],
+      "credit": {
+        "name": "Tom's Guide",
+        "url": "https://www.tomsguide.com/wellness/workouts/better-than-a-plank-why-bear-taps-are-the-ultimate-test-of-core-stability"
+      }
     },
     "Bench Dips": {
       "pattern": "elbow-extension",
@@ -1460,9 +1464,9 @@
       ],
       "cues": [
         "Leap sideways off one foot, landing softly on the other.",
-        "Leap back the other way.",
-        "Then do a tuck jump, pulling your knees up toward your chest.",
-        "Land softly and repeat the sequence."
+        "Do a tuck jump, pulling your knees up toward your chest.",
+        "Leap back the other way, then do another tuck jump.",
+        "Land softly every time and keep alternating directions."
       ]
     },
     "Lateral Lunge Stretch": {
@@ -1699,10 +1703,10 @@
         "core"
       ],
       "cues": [
-        "Start in a push-up position with one foot lifted.",
-        "Do a push-up.",
-        "Jump your feet in toward one side of your hands, skier style.",
-        "Jump back to a plank and repeat on the other side, switching the lifted foot."
+        "Do a skater hop: leap sideways off one foot and land softly on the other.",
+        "On landing, bend down and put your hands on the floor.",
+        "Do a push-up with only the landing foot on the floor, the other leg lifted.",
+        "Stand, then skate back the other way and repeat."
       ]
     },
     "Overhead Tricep Stretch": {
@@ -2532,10 +2536,10 @@
         "calves"
       ],
       "cues": [
-        "Take a few quick running strides in place.",
-        "Step back into a lunge.",
-        "Come back up into the strides.",
-        "Lunge on the other leg next."
+        "Do three quick striders in place: left, right, left.",
+        "Step into a lunge with your right foot forward.",
+        "Do three more striders: right, left, right.",
+        "Step into a lunge with your left foot forward, and keep alternating."
       ]
     },
     "Superhuman Push-Ups": {
@@ -2659,10 +2663,10 @@
         "hip-flexors"
       ],
       "cues": [
-        "Lie on your back with your hands behind your head and legs lifted.",
-        "Do three quick bicycle twists: right, left, right.",
-        "Pause, then do three starting from the other side.",
-        "Keep your lower back pressed down."
+        "Lie on your back with your hands behind your head and your legs lifted.",
+        "Do three quick bicycle crunches: left, right, left.",
+        "Hold the third crunch for a moment.",
+        "Do the next three starting from the other side, and keep your lower back pressed down."
       ]
     },
     "Trunk Rotations": {
@@ -2996,7 +3000,8 @@
     "Bear Crawl": "Bear Crawls",
     "Jump Squats": "Squat Jumps",
     "3-Way Lunge": "3-Way Lunges",
-    "Bodyweight Squats": "Squats"
+    "Bodyweight Squats": "Squats",
+    "Long Leg Marches": "Walking Marches"
   },
   "variationOf": {
     "Alpine Climbers": "Mountain Climbers",
@@ -4253,7 +4258,11 @@
         "Step one leg back and behind the other, crossing into a curtsy-style lunge.",
         "Lower until your front thigh is about parallel.",
         "Drive back to standing. Do both sides."
-      ]
+      ],
+      "credit": {
+        "name": "Muscle & Strength",
+        "url": "https://www.muscleandstrength.com/exercises/curtsy-lunge"
+      }
     },
     "DB Adductor Goblet Squats": {
       "primary": [
@@ -4402,7 +4411,11 @@
         "Keep your legs out in front of you.",
         "Pull your chest up toward the bar.",
         "Lower slowly."
-      ]
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/the-perfect-home-arm-workout-sets-and-reps-included"
+      }
     },
     "Bodyweight Sliding Pulldowns": {
       "primary": [
@@ -4429,11 +4442,15 @@
         "triceps"
       ],
       "cues": [
-        "Lie on your back with your knees bent and your arms overhead on the floor.",
-        "Press your hands and forearms into the floor.",
-        "Pull your arms over your body toward your hips, keeping them nearly straight.",
-        "Reach back overhead slowly."
-      ]
+        "Lie on your back and reach overhead to grip something sturdy and low, like a banister post or heavy furniture.",
+        "Press your hands hard into it to lift your hips and back off the floor, bringing your hips up toward your shoulders.",
+        "Lower slowly with control.",
+        "Easier: keep your knees bent. Harder: keep your legs straight, like a dragon flag."
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://www.youtube.com/watch?v=mIzG-bPG0zA"
+      }
     },
     "Supine Elbow Press": {
       "primary": [
@@ -4507,12 +4524,16 @@
         "front-delts"
       ],
       "cues": [
-        "Lie on your back with your knees bent and your fists by your shoulders.",
-        "Sit up all the way.",
-        "At the top, drive your elbows back and down as if striking behind you.",
-        "Lower back down with control."
+        "Lie on your back with your knees bent, feet flat, and your hands up in a guard by your head.",
+        "Sit up quickly.",
+        "At the top, rotate your torso and drive one elbow across your body in a strike.",
+        "Lower slowly, then sit up and strike with the other elbow."
       ],
-      "video": "/resources/ElbowStrikeSitUps.mp4"
+      "video": "/resources/ElbowStrikeSitUps.mp4",
+      "credit": {
+        "name": "DAREBEE",
+        "url": "https://darebee.com/exercises/elbow-strike-sit-ups.html"
+      }
     },
     "Long Leg Marches": {
       "primary": [
@@ -4527,7 +4548,11 @@
         "Walk your feet out until your legs are nearly straight.",
         "Lift one heel at a time, keeping your hips up.",
         "Walk your feet back in and lower."
-      ]
+      ],
+      "credit": {
+        "name": "ATHLEAN-X",
+        "url": "https://learn.athleanx.com/articles/the-perfect-home-workout-one-month-plan"
+      }
     },
     "Power Pushaways": {
       "primary": [
@@ -4764,11 +4789,15 @@
         "Alt. Single Leg Heel Touch Squats"
       ],
       "cues": [
-        "Stand on one leg on a low step or the floor.",
-        "Squat down on the standing leg.",
-        "Reach the other leg forward and lightly tap the heel down.",
-        "Drive back up. Do both sides."
-      ]
+        "Stand on one leg with the other knee bent and that foot lifted behind you.",
+        "Push your hips back and bend the standing knee, leaning your torso forward.",
+        "Reach both hands down toward the heel of your standing foot, only as far as you can stay balanced.",
+        "Press through the standing foot to rise. Finish one side, then switch."
+      ],
+      "credit": {
+        "name": "Maniac Muscle",
+        "url": "https://maniacmuscle.com/single-leg-heel-touch-squat/"
+      }
     },
     "Kickstand Heel Touch Squats": {
       "primary": [
@@ -4782,11 +4811,15 @@
         "Alt. Kickstand Heel Touch Squats"
       ],
       "cues": [
-        "Stand with most of your weight on one leg and the other foot just behind, on its toes (the kickstand).",
-        "Squat down on the front leg.",
-        "Tap the back heel down at the bottom.",
-        "Drive up through the front leg. Do both sides."
-      ]
+        "Stand with most of your weight on one leg and the other foot just behind you, toes on the floor (the kickstand).",
+        "Push your hips back and bend the front knee, leaning your torso forward.",
+        "Reach both hands down toward the heel of your front foot, letting the back toes graze the floor only for balance.",
+        "Press through the front foot to rise. Finish one side, then switch."
+      ],
+      "credit": {
+        "name": "Maniac Muscle",
+        "url": "https://maniacmuscle.com/single-leg-heel-touch-squat/"
+      }
     },
     "Cable Face Pulls": {
       "aliases": [

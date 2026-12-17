@@ -1261,7 +1261,7 @@
     },
     {
       "id": "home-workout-b-beginner",
-      "revision": 3,
+      "revision": 4,
       "name": "Home Workout B · Beginner",
       "apps": [
         "eet"
@@ -1291,7 +1291,7 @@
           "notes": "One minute per exercise, no rest — rest/pause inside the minute if you need to."
         },
         {
-          "exercise": "long-leg-marches",
+          "exercise": "walking-marches",
           "name": "Long Leg Marches",
           "sets": 1,
           "seconds": 60,
@@ -1567,7 +1567,7 @@
     },
     {
       "id": "home-workout-b-advanced",
-      "revision": 3,
+      "revision": 4,
       "name": "Home Workout B · Advanced",
       "apps": [
         "eet"
@@ -1597,7 +1597,7 @@
           "notes": "One minute per exercise, no rest — rest/pause inside the minute if you need to."
         },
         {
-          "exercise": "long-leg-marches",
+          "exercise": "walking-marches",
           "name": "Long Leg Marches",
           "sets": 1,
           "seconds": 60,
@@ -3939,7 +3939,7 @@
     },
     {
       "id": "video-recording-day-9",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 9: Legs",
       "apps": [
         "eet"
@@ -3947,7 +3947,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
-      "description": "Week 3, day 1 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
+      "description": "Week 3, day 1 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 14 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
       "steps": [
@@ -4004,13 +4004,6 @@
           "reps": 12,
           "rest": 90,
           "notes": "Each side."
-        },
-        {
-          "exercise": "long-leg-marches",
-          "name": "Long Leg Marches",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
         },
         {
           "exercise": "slick-floor-bridge-hamstring-curls",
