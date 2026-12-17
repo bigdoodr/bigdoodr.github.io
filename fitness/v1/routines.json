@@ -694,7 +694,7 @@
     },
     {
       "id": "perfect-chest-workout",
-      "revision": 2,
+      "revision": 3,
       "name": "Perfect Chest Workout",
       "apps": [
         "eet"
@@ -725,7 +725,7 @@
           "notes": "4 sets: 6, 8, 10, then 12 reps. Drop straight into the crossovers."
         },
         {
-          "exercise": "cable-crossover",
+          "exercise": "horizontal-cable-crossover",
           "name": "Horizontal Cable or Band Crossovers",
           "sets": 1,
           "reps": 15,
@@ -743,7 +743,7 @@
           "notes": "4 sets: 6, 8, 10, then 12 reps."
         },
         {
-          "exercise": "cable-crossover",
+          "exercise": "low-to-high-cable-crossover",
           "name": "Low-to-High Cable or Band Crossovers",
           "sets": 1,
           "reps": 15,
@@ -2926,7 +2926,7 @@
     },
     {
       "id": "video-recording-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 1: Push",
       "apps": [
         "eet"
@@ -2984,7 +2984,7 @@
         },
         {
           "exercise": "cable-crossover",
-          "name": "Cable Crossover",
+          "name": "High-to-Low Cable Crossover",
           "sets": 1,
           "reps": 12,
           "rest": 90,
@@ -3034,7 +3034,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "Plank Cross-Body Knee Slides",
+          "name": "High Plank Cross-Body Knee Slides",
           "sets": 1,
           "reps": 12,
           "rest": 90
@@ -3050,7 +3050,7 @@
     },
     {
       "id": "video-recording-day-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 2: Pull",
       "apps": [
         "eet"
@@ -3077,8 +3077,8 @@
           "rest": 90
         },
         {
-          "exercise": "straight-arm-pushdowns",
-          "name": "Straight Arm Pushdowns",
+          "exercise": "triceps-pushdowns",
+          "name": "Triceps Pushdowns",
           "sets": 1,
           "reps": 12,
           "rest": 90
@@ -3686,7 +3686,7 @@
     },
     {
       "id": "video-recording-day-7",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 7: Push",
       "apps": [
         "eet"
@@ -3694,7 +3694,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
-      "description": "Week 2, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 14 exercises, about an hour with rest.",
+      "description": "Week 2, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 16 exercises, about an hour with rest.",
       "accent": "red",
       "icon": "video.fill",
       "steps": [
@@ -3757,7 +3757,21 @@
         },
         {
           "exercise": "overhead-tricep-extensions",
-          "name": "Overhead Tricep Extensions",
+          "name": "Cable Overhead Tricep Extensions",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "db-overhead-tricep-extensions",
+          "name": "DB Overhead Tricep Extensions",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "banded-overhead-tricep-extensions",
+          "name": "Banded Overhead Tricep Extensions",
           "sets": 1,
           "reps": 12,
           "rest": 90
@@ -4045,7 +4059,7 @@
     },
     {
       "id": "video-recording-day-10",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 10: Push",
       "apps": [
         "eet"
@@ -4122,8 +4136,8 @@
           "rest": 90
         },
         {
-          "exercise": "triceps-pushdowns",
-          "name": "Triceps Pushdowns",
+          "exercise": "straight-arm-pushdowns",
+          "name": "Straight Arm Pushdowns",
           "sets": 1,
           "reps": 12,
           "rest": 90

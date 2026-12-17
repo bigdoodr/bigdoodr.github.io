@@ -191,7 +191,11 @@ class Build:
             ex["aliases"] = list(override["aliases"])
         if override.get("name"):
             ex["aliases"].insert(0, ex["name"])
-            ex["name"], ex["id"] = override["name"], slug(override["name"])
+            # "id" keeps the old id when a rename only makes the name more precise, so
+            # routines and saved links that store the id still find the exercise.
+            ex["name"], ex["id"] = override["name"], override.get("id") or slug(override["name"])
+        if override.get("video"):
+            ex["video"] = override["video"]
         if override.get("credit") and (not credit or "cues" in override.get("replace", [])):
             credit = dict(override["credit"])
         fallback = self.data.get("vaultMuscles", {}).get(stem)

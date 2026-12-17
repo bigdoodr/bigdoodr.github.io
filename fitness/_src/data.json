@@ -192,7 +192,16 @@
     "Single Leg Box Squats": "squat",
     "Single Leg Heel Touch Squats": "squat",
     "Kickstand Heel Touch Squats": "squat",
-    "DB Shrugs": "shoulder-raise"
+    "DB Shrugs": "shoulder-raise",
+    "DB Overhead Tricep Extensions": "elbow-extension",
+    "Banded Overhead Tricep Extensions": "elbow-extension",
+    "Low-to-High Cable Crossover": "fly",
+    "Horizontal Cable Crossover": "fly",
+    "Forearm Plank Cross-Body Knee Slides": "core-stability",
+    "L-Sit Crunch": "core-stability",
+    "Single-Leg L-Sit": "core-stability",
+    "Alternating DB Hammer Curls": "curl",
+    "DB Bent-Over Rows": "pull-horizontal"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -3035,7 +3044,15 @@
     "Pushup Plus": "Push-Ups",
     "Handstand Pushups": "Pike Push-Ups",
     "Kickstand Heel Touch Squats": "Single Leg Heel Touch Squats",
-    "DB Shrugs": "Barbell Shrugs"
+    "DB Shrugs": "Barbell Shrugs",
+    "DB Overhead Tricep Extensions": "Overhead Tricep Extensions",
+    "Banded Overhead Tricep Extensions": "Overhead Tricep Extensions",
+    "Low-to-High Cable Crossover": "Cable Crossover",
+    "Horizontal Cable Crossover": "Cable Crossover",
+    "Forearm Plank Cross-Body Knee Slides": "Plank Cross-Body Knee Slides",
+    "L-Sit Crunch": "L-Sit",
+    "Single-Leg L-Sit": "L-Sit",
+    "Alternating DB Hammer Curls": "DB Hammer Curls"
   },
   "swaps": [
     [
@@ -3398,51 +3415,6 @@
         "url": "https://sworkit.com/exercise/swipers"
       }
     },
-    "Overhead Tricep Extensions": {
-      "replace": [
-        "equipment",
-        "secondary",
-        "cues"
-      ],
-      "equipment": [
-        "dumbbells"
-      ],
-      "alternatives": [
-        [
-          "kettlebell"
-        ],
-        [
-          "resistance-band"
-        ],
-        [
-          "cable-machine"
-        ]
-      ],
-      "secondary": [
-        "shoulders",
-        "core"
-      ],
-      "cues": [
-        "Stand or sit tall holding one dumbbell overhead with both hands under the top plate.",
-        "Keep your elbows close to your head and slowly bend them to lower the weight behind your head as far as is comfortable.",
-        "Keep your core braced and your back from arching.",
-        "Straighten your elbows to press the weight back overhead, pause, and repeat."
-      ],
-      "variations": [
-        "Seated",
-        "Single-arm",
-        "Resistance band: stand on it or anchor it low, such as on a squat rack",
-        "Cable machine with a rope, pulley set about half to three-quarters of your height",
-        "Lying on a bench, lowering until your upper arms are well behind your head"
-      ],
-      "credit": {
-        "name": "Healthline",
-        "url": "https://www.healthline.com/health/fitness/overhead-triceps-extension"
-      },
-      "aliases": [
-        "Overhead Triceps Extensions"
-      ]
-    },
     "3-Step Core Getup": {
       "cues": [
         "Lie on your back holding a kettlebell straight up in one hand, with that knee bent and foot flat. Put your other arm out to the side, palm down.",
@@ -3672,7 +3644,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/InvertedChinCurls.mp4"
     },
     "Jumping Jacks": {
       "cues": [
@@ -4016,7 +3989,8 @@
         "Hinge forward with a flat back until your torso is about 45° or lower.",
         "Row the bar to your lower chest or upper stomach, elbows back.",
         "Squeeze your shoulder blades, then lower slowly."
-      ]
+      ],
+      "video": "/resources/BarbellRows.mp4"
     },
     "Barbell Dead Rows": {
       "primary": [
@@ -4080,7 +4054,8 @@
         "Keep your elbows pinned to your sides.",
         "Curl the bar up toward your shoulders without leaning back.",
         "Squeeze at the top, then lower slowly to full extension."
-      ]
+      ],
+      "video": "/resources/BarbellCurls.mp4"
     },
     "Barbell Cheat Curls": {
       "primary": [
@@ -4263,7 +4238,8 @@
         "Keep your elbows tucked close to your sides.",
         "Lower the dumbbells to your lower chest.",
         "Press up, squeezing your upper chest."
-      ]
+      ],
+      "video": "/resources/DBUnderhandBenchPress.mp4"
     },
     "DB Drop Lunges": {
       "primary": [
@@ -4366,7 +4342,8 @@
         "Hold the ends at shoulder height, palms forward.",
         "Brace your core and press straight overhead until your arms are straight.",
         "Lower back to your shoulders with control."
-      ]
+      ],
+      "video": "/resources/BandOverheadPress.mp4"
     },
     "Band Crossover Pushups": {
       "primary": [
@@ -4453,7 +4430,8 @@
         "Slide your knees back until your body is long and low.",
         "Press your hands into the floor and pull your body forward, as if pulling down on a bar.",
         "Keep your arms fairly straight and feel it in your lats."
-      ]
+      ],
+      "video": "/resources/BodyweightSlidingPulldowns.mp4"
     },
     "Human Pullovers": {
       "primary": [
@@ -4487,7 +4465,8 @@
         "Drive your elbows into the floor to lift your upper back and chest.",
         "Squeeze your shoulder blades together at the top.",
         "Lower slowly."
-      ]
+      ],
+      "video": "/resources/SupineElbowPress.mp4"
     },
     "Plank Cross-Body Knee Slides": {
       "primary": [
@@ -4499,11 +4478,14 @@
         "shoulders"
       ],
       "cues": [
-        "Start in a plank, on your hands or forearms.",
+        "Start in a high plank, on your hands, with your body in a straight line.",
         "Drive one knee across your body toward the opposite elbow, sliding the foot along the floor.",
-        "Return to the plank.",
-        "Alternate sides."
-      ]
+        "Keep your hips low and your shoulders over your hands.",
+        "Return to the plank. Alternate sides."
+      ],
+      "name": "High Plank Cross-Body Knee Slides",
+      "id": "plank-cross-body-knee-slides",
+      "video": "/resources/HighPlankKneeSlides.mp4"
     },
     "Hovering Crunches": {
       "primary": [
@@ -4547,6 +4529,7 @@
         "At the top, rotate your torso and drive one elbow across your body in a strike.",
         "Lower slowly, then sit up and strike with the other elbow."
       ],
+      "video": "/resources/ElbowStrikeSitUps.mp4",
       "credit": {
         "name": "DAREBEE",
         "url": "https://darebee.com/exercises/elbow-strike-sit-ups.html"
@@ -4604,7 +4587,8 @@
         "At the top, rotate your body to one side into a side plank, reaching your arm to the ceiling.",
         "Return to the plank.",
         "Do the next push-up and rotate to the other side."
-      ]
+      ],
+      "video": "/resources/RotationalPushups.mp4"
     },
     "Cobra Pushups": {
       "primary": [
@@ -4623,7 +4607,8 @@
         "Push up and forward until your arms are straight, letting your hips sink and your back arch slightly.",
         "Reverse the movement, rocking down and back slightly past the start.",
         "Fiber blast option: pulse three times at the top before coming down."
-      ]
+      ],
+      "video": "/resources/CobraPushups.mp4"
     },
     "Variable Wall Pushups": {
       "primary": [
@@ -4874,7 +4859,8 @@
     "DB 60° Incline Curls": {
       "aliases": [
         "DB Incline Curls"
-      ]
+      ],
+      "video": "/resources/DB60InclineCurls.mp4"
     },
     "Pushups": {
       "aliases": [
@@ -4918,7 +4904,8 @@
         "Lift your chest, arms and legs a little off the floor.",
         "Sweep your arms out and down in a wide arc until your hands reach your hips, turning palms up.",
         "Sweep them back overhead and repeat without touching down."
-      ]
+      ],
+      "video": "/resources/AngelsAndDevils.mp4"
     },
     "Corkscrews": {
       "cues": [
@@ -5006,7 +4993,8 @@
         "Hold the handle in the hand farther from the anchor, elbow bent 90° and tucked to your side.",
         "Rotate your forearm out away from your body.",
         "Return slowly. Do all reps, then switch sides."
-      ]
+      ],
+      "video": "/resources/TubingExternalRotation.mp4"
     },
     "Tubing Rotational Chest Press": {
       "cues": [
@@ -5022,7 +5010,8 @@
         "Bring your arms together in front of your chest.",
         "Raise them overhead.",
         "Reverse the movement back to wide arms."
-      ]
+      ],
+      "video": "/resources/TubingSunriseSunset.mp4"
     },
     "Tubing Tricep Kickbacks": {
       "cues": [
@@ -5030,7 +5019,8 @@
         "Tuck your elbow to your side, bent 90°.",
         "Straighten your arm behind you.",
         "Return slowly. Do both sides."
-      ]
+      ],
+      "video": "/resources/TubingTricepKickbacks.mp4"
     },
     "Tubing Woodchopper Pushdowns": {
       "cues": [
@@ -5047,6 +5037,254 @@
         "Drive your hands forward and up, straightening your elbows.",
         "Return slowly."
       ]
+    },
+    "Cable Crossover": {
+      "name": "High-to-Low Cable Crossover",
+      "id": "cable-crossover",
+      "video": "/resources/CableCrossoverHighToLow.mp4"
+    },
+    "Overhead Tricep Extensions": {
+      "name": "Cable Overhead Tricep Extensions",
+      "id": "overhead-tricep-extensions",
+      "aliases": [
+        "Overhead Triceps Extensions"
+      ],
+      "replace": [
+        "equipment",
+        "secondary",
+        "variations"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ],
+      "cues": [
+        "Set a rope on a low pulley, face away from the stack and step forward until the cable is taut.",
+        "Hold the rope just behind your head, elbows close to your ears.",
+        "Stand tall with your core braced; don't lean forward.",
+        "Straighten your arms overhead, pause and squeeze the triceps.",
+        "Lower slowly behind your head, keeping your elbows still."
+      ],
+      "variations": [
+        "Single-arm, with a single handle",
+        "Kneeling"
+      ]
+    },
+    "DB Overhead Tricep Extensions": {
+      "primary": [
+        "triceps"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "cues": [
+        "Stand or sit tall holding one dumbbell overhead with both hands under the top plate.",
+        "Keep your elbows close to your head and slowly bend them to lower the weight behind your head as far as is comfortable.",
+        "Keep your core braced and your back from arching.",
+        "Straighten your elbows to press the weight back overhead, pause, and repeat."
+      ],
+      "credit": {
+        "name": "Healthline",
+        "url": "https://www.healthline.com/health/fitness/overhead-triceps-extension"
+      },
+      "variations": [
+        "Seated",
+        "Single-arm",
+        "Lying on a bench, lowering until your upper arms are well behind your head"
+      ]
+    },
+    "Banded Overhead Tricep Extensions": {
+      "primary": [
+        "triceps"
+      ],
+      "secondary": [
+        "shoulders",
+        "core"
+      ],
+      "equipment": [
+        "resistance-band"
+      ],
+      "cues": [
+        "Anchor the band low (under your back foot or low on the squat rack) and face away from it.",
+        "Hold the band behind your head, elbows close to your ears and pointing forward.",
+        "Brace your core and stand tall in a staggered stance.",
+        "Straighten your arms overhead and squeeze the triceps.",
+        "Lower slowly behind your head, keeping your elbows still."
+      ]
+    },
+    "Low-to-High Cable Crossover": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "video": "/resources/CableCrossoverLowToHigh.mp4",
+      "cues": [
+        "Anchor the cables or bands low on each side and face away from the anchors.",
+        "Start with your arms low and slightly behind you, palms facing forward, elbows softly bent.",
+        "Squeeze your upper chest to sweep your hands up and together to about chin height.",
+        "Return slowly to a stretch at the bottom."
+      ]
+    },
+    "Horizontal Cable Crossover": {
+      "aliases": [
+        "Mid Cable Crossover"
+      ],
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "front-delts"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "video": "/resources/CableCrossoverHorizontal.mp4",
+      "cues": [
+        "Anchor the cables or bands at chest height on each side and face away from the anchors.",
+        "Start with your arms out wide, elbows softly bent, chest up.",
+        "Squeeze your chest to bring your hands together straight in front of you, crossing them slightly.",
+        "Return slowly until you feel a stretch across the chest."
+      ]
+    },
+    "Forearm Plank Cross-Body Knee Slides": {
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "hip-flexors",
+        "shoulders"
+      ],
+      "video": "/resources/ForearmPlankKneeSlides.mp4",
+      "cues": [
+        "Start in a forearm plank, elbows under your shoulders.",
+        "Drive one knee across your body toward the opposite elbow, sliding the foot along the floor.",
+        "Keep your hips level and low.",
+        "Return to the plank. Alternate sides."
+      ]
+    },
+    "L-Sit Crunch": {
+      "primary": [
+        "core",
+        "hip-flexors"
+      ],
+      "secondary": [
+        "triceps"
+      ],
+      "video": "/resources/LSitCrunch.mp4",
+      "cues": [
+        "Press up on parallettes, dip bars or the floor with straight arms and shoulders pushed down.",
+        "Tuck your knees in toward your chest.",
+        "Extend your legs straight out into an L, then pull your knees back in.",
+        "Keep your hips off the floor throughout."
+      ]
+    },
+    "Single-Leg L-Sit": {
+      "primary": [
+        "core",
+        "hip-flexors",
+        "triceps"
+      ],
+      "video": "/resources/SingleLegLSit.mp4",
+      "cues": [
+        "Press up on parallettes, dip bars or the floor with straight arms and shoulders pushed down.",
+        "Keep one knee tucked and extend the other leg straight out, parallel to the floor.",
+        "Hold, then switch legs.",
+        "Squeeze your quads and abs to keep the straight leg up."
+      ]
+    },
+    "Alternating DB Hammer Curls": {
+      "aliases": [
+        "Alt Hammer Curls",
+        "Alt. DB Hammer Curls"
+      ],
+      "primary": [
+        "biceps",
+        "brachialis"
+      ],
+      "secondary": [
+        "forearms"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "video": "/resources/AltDBHammerCurls.mp4",
+      "cues": [
+        "Hold DBs at your sides, palms facing in.",
+        "Curl one DB up, keeping your thumb pointed up and elbow at your side.",
+        "Lower it slowly, then curl the other arm.",
+        "Don't swing your body to lift the weight."
+      ]
+    },
+    "DB Bent-Over Rows": {
+      "aliases": [
+        "DB Rows",
+        "Dumbbell Bent-Over Rows"
+      ],
+      "primary": [
+        "lats",
+        "mid-back"
+      ],
+      "secondary": [
+        "rear-delts",
+        "biceps",
+        "lower-back"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "video": "/resources/DBBentOverRows.mp4",
+      "cues": [
+        "Hold a DB in each hand, palms facing in, and hinge forward with a flat back until your torso is about 45° or lower.",
+        "Let the DBs hang under your shoulders with your knees softly bent.",
+        "Row both DBs to your hips, elbows back.",
+        "Squeeze your shoulder blades together, then lower slowly."
+      ]
+    },
+    "DB Single Arm OHP": {
+      "video": "/resources/DBSingleArmOHP.mp4"
+    },
+    "Landmine Shoulder Press": {
+      "video": "/resources/LandmineShoulderPress.mp4"
+    },
+    "Plate 8's": {
+      "video": "/resources/Plate8s.mp4"
+    },
+    "DB Inverted Tricep Kickbacks": {
+      "video": "/resources/DBInvertedTricepKickbacks.mp4"
+    },
+    "DB Gorilla Rows": {
+      "video": "/resources/DBGorillaRows.mp4"
+    },
+    "DB Hammer Curls": {
+      "video": "/resources/DBHammerCurls.mp4"
+    },
+    "Lip Busters": {
+      "video": "/resources/LipBusters.mp4"
+    },
+    "Hanging Clocks": {
+      "video": "/resources/HangingClocks.mp4"
+    },
+    "L-Sit": {
+      "video": "/resources/LSit.mp4"
+    },
+    "V Sit Rope Climbs": {
+      "video": "/resources/VSitRopeClimbs.mp4"
+    },
+    "Triceps Pushdowns": {
+      "video": "/resources/TricepsPushdowns.mp4"
     }
   },
   "noBandAlternative": [],
@@ -5105,6 +5343,15 @@
     "Single Leg Box Squats",
     "Single Leg Heel Touch Squats",
     "Kickstand Heel Touch Squats",
-    "DB Shrugs"
+    "DB Shrugs",
+    "DB Overhead Tricep Extensions",
+    "Banded Overhead Tricep Extensions",
+    "Low-to-High Cable Crossover",
+    "Horizontal Cable Crossover",
+    "Forearm Plank Cross-Body Knee Slides",
+    "L-Sit Crunch",
+    "Single-Leg L-Sit",
+    "Alternating DB Hammer Curls",
+    "DB Bent-Over Rows"
   ]
 }
