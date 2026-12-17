@@ -234,6 +234,12 @@ class Build:
         }
         if info.get("credit"):
             ex["credit"] = dict(info["credit"])
+        if info.get("name"):
+            # A clearer name for the shared library only. The id and WorkoutRandomizer's
+            # catalog keep the old name, which installed copies of that app look videos up by.
+            ex["aliases"].insert(0, name)
+            ex["name"] = info["name"]
+            ex["workoutRandomizer"]["name"] = name
         return ex
 
 

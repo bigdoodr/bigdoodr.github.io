@@ -465,6 +465,7 @@
       ]
     },
     "Bear Taps": {
+      "name": "Bear Plank Cross Taps",
       "pattern": "core-stability",
       "primary": [
         "core",
@@ -474,15 +475,11 @@
         "quads"
       ],
       "cues": [
-        "Start on all fours with your shoulders over your wrists and hips over your knees.",
-        "Lift your knees an inch or two off the floor.",
-        "Keep your back flat, lift one hand and tap the opposite shoulder, then set it down.",
-        "Alternate hands without letting your hips rock or rise."
-      ],
-      "credit": {
-        "name": "Tom's Guide",
-        "url": "https://www.tomsguide.com/wellness/workouts/better-than-a-plank-why-bear-taps-are-the-ultimate-test-of-core-stability"
-      }
+        "Start in a bear plank: on all fours with your knees hovering an inch or two off the floor, back flat.",
+        "Reach one hand back under your body while the opposite foot reaches forward.",
+        "Tap them together in the middle, then return to the bear plank.",
+        "Alternate sides, keeping your hips low and level."
+      ]
     },
     "Bench Dips": {
       "pattern": "elbow-extension",
