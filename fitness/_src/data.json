@@ -5287,6 +5287,15 @@
       "video": "/resources/TricepsPushdowns.mp4"
     }
   },
+  "cueFixes": {
+    "fron tleg": "front leg",
+    "starting positin": "starting position",
+    "squeeze calfs": "squeeze calves",
+    "pushup,lightly": "pushup, lightly",
+    "90°  and": "90° and",
+    "fully extending arms)": "fully extending arms",
+    "lay on your back": "lie on your back"
+  },
   "noBandAlternative": [],
   "notesNotCopied": [
     "DB Romanian Deadlift",
