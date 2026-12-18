@@ -81,6 +81,13 @@ def clean(v):
     return m.group(1).strip() if m else v
 
 
+def fix_cue(text, fixes):
+    """Typo fixes from data.json's cueFixes (exact text to replacement), then a capital first letter."""
+    for wrong, right in fixes.items():
+        text = text.replace(wrong, right)
+    return text[:1].upper() + text[1:]
+
+
 def section(body, heading):
     m = re.search(r"(?m)^## %s[ \t]*\n(.*?)(?=^## |^---[ \t]*$|\Z)" % re.escape(heading), body, re.S)
     return m.group(1) if m else ""
@@ -161,8 +168,9 @@ class Build:
             elif PERSONAL.search(text) or re.search(r"\d+\s*(lb|lbs|kg)\b|\b\d+rm\b", text, re.I):
                 self.dropped.append("%s: %s" % (stem, text))
             else:
-                cues.append(re.sub(r"\[\[([^\]|]+)(\|([^\]]*))?\]\]",
-                                   lambda m: m.group(3) or m.group(1), text))
+                cues.append(fix_cue(re.sub(r"\[\[([^\]|]+)(\|([^\]]*))?\]\]",
+                                           lambda m: m.group(3) or m.group(1), text),
+                                    self.data.get("cueFixes", {})))
         variations = []
         for h in re.findall(r"(?m)^### (.+)$", section(body, "Variations")):
             h = re.sub(r"\s*\([^)]*\d[^)]*\)\s*$", "", clean(h)).strip()

@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-17.2",
+ "revision": "2026-12-18.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -571,8 +571,8 @@
    "cues": [
     "Anchor two bands to a pull up bar or high anchor point",
     "Underhand grip",
-    "sit on one knee",
-    "be far enough away that the bands provide tension with your arms extended out in front of you.",
+    "Sit on one knee",
+    "Be far enough away that the bands provide tension with your arms extended out in front of you.",
     "Contract your biceps and bring your hands backwards towards your shoulders.",
     "When your elbows reach a 45 degree angle, (you should stop the movement right before your ears,) pause for a moment."
    ],
@@ -917,8 +917,8 @@
     "Row and pull the DB out away from your body in one move, up to about shoulder height.",
     "Lower it under control and keep your core tight the whole time.",
     "This one takes heavy weight well: aim for 6 to 8 reps.",
-    "lean forward, supported by unused hand on wall",
-    "row DB up and back, out wide"
+    "Lean forward, supported by unused hand on wall",
+    "Row DB up and back, out wide"
    ],
    "variationOf": null,
    "video": null,
@@ -1081,7 +1081,7 @@
    "level": null,
    "unilateral": true,
    "cues": [
-    "keep back straight and tall, slight tilt forward okay, but minimal"
+    "Keep back straight and tall, slight tilt forward okay, but minimal"
    ],
    "variationOf": null,
    "video": null,
@@ -2135,8 +2135,8 @@
    "unilateral": false,
    "cues": [
     "Start on all fours",
-    "knees just off the ground",
-    "move opposite hand and foot forward",
+    "Knees just off the ground",
+    "Move opposite hand and foot forward",
     "Keep hips low and torso steady"
    ],
    "variationOf": null,
@@ -3040,12 +3040,12 @@
    "unilateral": false,
    "cues": [
     "Wrap band around pullup bar",
-    "grasp overhand with both hands at shoulder width",
+    "Grasp overhand with both hands at shoulder width",
     "Lean back so that your legs are straight and your toes are off of the floor.",
     "Begin by pulling the resistance band back, leading with the elbows",
-    "focus on squeezing shoulder blades together",
-    "once band is in front of face, lift arms straight up above head",
-    "return straight down, then back to starting position"
+    "Focus on squeezing shoulder blades together",
+    "Once band is in front of face, lift arms straight up above head",
+    "Return straight down, then back to starting position"
    ],
    "variationOf": null,
    "video": null,
@@ -4281,9 +4281,9 @@
    "unilateral": true,
    "cues": [
     "One foot on bench behind you, either flat or on toes--whichever is more stable",
-    "hop out, so front leg thigh can go parallel to ground",
-    "return straight up",
-    "stay upright, hips will hinge back naturally"
+    "Hop out, so front leg thigh can go parallel to ground",
+    "Return straight up",
+    "Stay upright, hips will hinge back naturally"
    ],
    "variationOf": null,
    "swaps": [
@@ -4404,12 +4404,12 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "position your feet close together",
+    "Position your feet close together",
     "Squat down",
-    "hinge hips back and lower DBs close to the ground",
+    "Hinge hips back and lower DBs close to the ground",
     "Do not excessively bend your back or lean your head down",
-    "begin by standing as you would in the first half of a deadlift",
-    "stop as soon as DBs are about knee level",
+    "Begin by standing as you would in the first half of a deadlift",
+    "Stop as soon as DBs are about knee level",
     "Row up DBs to chest",
     "Squeeze shoulder blades together, keep elbows tight to your side",
     "Slowly lower DBs back down, bending knees to return to starting position"
@@ -4884,7 +4884,7 @@
    "unilateral": false,
    "cues": [
     "Lie on your back on a flat bench with DBs in hand.",
-    "Start with your elbows bent approximately 90°  and tucked close to your head/ears.",
+    "Start with your elbows bent approximately 90° and tucked close to your head/ears.",
     "Extend elbows straight, positioning arms at 45°",
     "DBs should be behind your head at this point and the tension felt in the triceps.",
     "Slowly lower DBs back to the starting position"
@@ -5093,7 +5093,7 @@
    "cues": [
     "Clean two dumbbells to your shoulders",
     "Dip slightly at the knees",
-    "use your legs and arms to press the weights overhead",
+    "Use your legs and arms to press the weights overhead",
     "Lower with control"
    ],
    "variations": [
@@ -5230,7 +5230,7 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "lie face down on bench and row up DBs"
+    "Lie face down on bench and row up DBs"
    ],
    "variations": [
     "Flat Bench",
@@ -5271,10 +5271,10 @@
    "unilateral": false,
    "cues": [
     "Place balance board close to bench",
-    "sit on bench and place toes/balls of feet on board, so that knees are forward and heels are hanging off back of board",
+    "Sit on bench and place toes/balls of feet on board, so that knees are forward and heels are hanging off back of board",
     "Place DBs on top of thighs, just behind knees",
-    "sit far back and slightly lean back on bench to extend range of motion",
-    "squeeze calfs and raise legs to full extension"
+    "Sit far back and slightly lean back on bench to extend range of motion",
+    "Squeeze calves and raise legs to full extension"
    ],
    "variationOf": null,
    "video": null,
@@ -5392,9 +5392,9 @@
     "Feet shoulder width apart",
     "Set bench at 60° Place one hand on a bench",
     "Hinge at your hips with a flat back",
-    "grab DB with pronated grip (overhand)",
-    "drift DB out in front of you",
-    "row DB toward back pocket",
+    "Grab DB with pronated grip (overhand)",
+    "Drift DB out in front of you",
+    "Row DB toward back pocket",
     "Squeeze at the top, then lower with control"
    ],
    "variations": [
@@ -5456,11 +5456,11 @@
    "unilateral": false,
    "cues": [
     "Step back until band has enough tension on knees to start to pull them forward",
-    "lock knees in place",
-    "stay upright and sit down",
-    "elbows touch thighs",
-    "return up, keeping tension against band",
-    "squeeze knees back against band"
+    "Lock knees in place",
+    "Stay upright and sit down",
+    "Elbows touch thighs",
+    "Return up, keeping tension against band",
+    "Squeeze knees back against band"
    ],
    "variationOf": null,
    "video": null,
@@ -5551,8 +5551,8 @@
    "cues": [
     "Stand upright",
     "Reverse lunge one leg behind and lean forward at the waist--until your chest touches your knee",
-    "Keep back straight and neutral and effort centered on the fron tleg",
-    "touch DBs to the ground",
+    "Keep back straight and neutral and effort centered on the front leg",
+    "Touch DBs to the ground",
     "Contract quads and glutes to power back up to standing",
     "Perform next rep with other leg"
    ],
@@ -5834,7 +5834,7 @@
    "cues": [
     "Hold DBs a little above shoulder height and elbows wide",
     "Press up in half circle arc, so DBs meet overhead",
-    "Return to starting positin"
+    "Return to starting position"
    ],
    "variationOf": null,
    "video": null,
@@ -8624,7 +8624,7 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "crush grip heavy DB, start at center of chest, and press up and out, fully extending arms)"
+    "Crush grip heavy DB, start at center of chest, and press up and out, fully extending arms"
    ],
    "variationOf": null,
    "video": "/resources/LandmineShoulderPress.mp4",
@@ -10949,9 +10949,9 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "lay on your back with your arms flat out to your sides (palms down) and your knees bent (feet flat on the floor)",
-    "pressing your palms down into the floor as you aim to lift your chest, backs of your arms, and upper back off the ground",
-    "hold this top position for a brief pause at the top before lowering yourself back down"
+    "Lie on your back with your arms flat out to your sides (palms down) and your knees bent (feet flat on the floor)",
+    "Pressing your palms down into the floor as you aim to lift your chest, backs of your arms, and upper back off the ground",
+    "Hold this top position for a brief pause at the top before lowering yourself back down"
    ],
    "variationOf": null,
    "video": null,
@@ -13342,7 +13342,7 @@
    "unilateral": false,
    "cues": [
     "Position yourself between two plyo boxes, low benches, suitcases, etc",
-    "Perform a plyo pushup,lightly tapping the top of the boxes/benches with your hands.",
+    "Perform a plyo pushup, lightly tapping the top of the boxes/benches with your hands.",
     "As soon as your hands touch back to the floor, immediately hop your feet in (as if completing a burpee)",
     "Stand and perform a light box jump by gently tapping the edges of the boxes/benches with your feet."
    ],
@@ -13506,7 +13506,7 @@
    "cues": [
     "Stand close to rack",
     "Grab band with pals facing inward at about eye level",
-    "pull down to where no bicep movement is needed",
+    "Pull down to where no bicep movement is needed",
     "Engage triceps to pull band down and out to sides of thighs",
     "Return up to top of exercise where only triceps are used"
    ],
