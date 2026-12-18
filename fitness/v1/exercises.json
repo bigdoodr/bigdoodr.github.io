@@ -5308,7 +5308,7 @@
     "Lower slowly. Don't roll your shoulders."
    ],
    "variationOf": "barbell-shrugs",
-   "video": null,
+   "video": "/resources/DBShrugs.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6181,6 +6181,34 @@
     ],
     "mode": "hold"
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "double-elbow-strike-sit-ups",
+   "name": "Double Elbow Strike Sit-Ups",
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "obliques",
+    "front-delts"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent, feet flat, and your hands up in a guard by your head.",
+    "Sit up quickly.",
+    "At the top, rotate and drive one elbow across your body, then rotate the other way and strike with the other elbow.",
+    "Lower slowly and repeat."
+   ],
+   "variationOf": "elbow-strike-sit-ups",
+   "video": "/resources/DoubleElbowStrikeSitUps.mp4",
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -10355,7 +10383,7 @@
      "when": "no bands"
     }
    ],
-   "video": null,
+   "video": "/resources/Pulldowns.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -11716,7 +11744,7 @@
     "Reverse the direction, using the same side leg and arm stepping pattern."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SidewalkPlanks.mp4",
    "source": "casey",
    "apps": [
     "eet",

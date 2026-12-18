@@ -201,7 +201,8 @@
     "L-Sit Crunch": "core-stability",
     "Single-Leg L-Sit": "core-stability",
     "Alternating DB Hammer Curls": "curl",
-    "DB Bent-Over Rows": "pull-horizontal"
+    "DB Bent-Over Rows": "pull-horizontal",
+    "Double Elbow Strike Sit-Ups": "core-flexion"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -3052,7 +3053,8 @@
     "Forearm Plank Cross-Body Knee Slides": "Plank Cross-Body Knee Slides",
     "L-Sit Crunch": "L-Sit",
     "Single-Leg L-Sit": "L-Sit",
-    "Alternating DB Hammer Curls": "DB Hammer Curls"
+    "Alternating DB Hammer Curls": "DB Hammer Curls",
+    "Double Elbow Strike Sit-Ups": "Elbow Strike Sit-Ups"
   },
   "swaps": [
     [
@@ -4896,7 +4898,8 @@
         "Lift your shoulders straight up toward your ears.",
         "Pause and squeeze at the top.",
         "Lower slowly. Don't roll your shoulders."
-      ]
+      ],
+      "video": "/resources/DBShrugs.mp4"
     },
     "Angels and Devils": {
       "cues": [
@@ -5285,6 +5288,28 @@
     },
     "Triceps Pushdowns": {
       "video": "/resources/TricepsPushdowns.mp4"
+    },
+    "Pulldowns": {
+      "video": "/resources/Pulldowns.mp4"
+    },
+    "Sidewalk Planks": {
+      "video": "/resources/SidewalkPlanks.mp4"
+    },
+    "Double Elbow Strike Sit-Ups": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "obliques",
+        "front-delts"
+      ],
+      "cues": [
+        "Lie on your back with your knees bent, feet flat, and your hands up in a guard by your head.",
+        "Sit up quickly.",
+        "At the top, rotate and drive one elbow across your body, then rotate the other way and strike with the other elbow.",
+        "Lower slowly and repeat."
+      ],
+      "video": "/resources/DoubleElbowStrikeSitUps.mp4"
     }
   },
   "cueFixes": {
@@ -5361,6 +5386,7 @@
     "L-Sit Crunch",
     "Single-Leg L-Sit",
     "Alternating DB Hammer Curls",
-    "DB Bent-Over Rows"
+    "DB Bent-Over Rows",
+    "Double Elbow Strike Sit-Ups"
   ]
 }
