@@ -24,7 +24,7 @@ def catalog(doc):
         wr = ex.get("workoutRandomizer")
         if not wr:
             continue
-        entry = {"name": ex["name"], "videoPath": ex.get("video"), "equipment": wr.get("equipment") or ["None"]}
+        entry = {"name": wr.get("name", ex["name"]), "videoPath": ex.get("video"), "equipment": wr.get("equipment") or ["None"]}
         if "singleSided" in wr:
             entry["singleSided"] = wr["singleSided"]
         if "mode" in wr:
