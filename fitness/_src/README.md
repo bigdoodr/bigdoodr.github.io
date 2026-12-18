@@ -26,7 +26,8 @@ muscle, equipment item, pattern, swap or variation points at something that isn'
   `exclude` lists notes left out on purpose, with the reason. `noteOverrides` fills
   fields a note leaves empty (muscles, equipment, cues with their credit, aliases), or
   replaces the fields named in its `replace` list. Its `alternatives` lists stand-in
-  equipment sets for a note. A `name` in `noteOverrides` renames the
+  equipment sets for a note. `cueFixes` maps typos in the notes' form cues (exact text) to their fix; the builder
+  applies them and starts every cue with a capital letter. A `name` in `noteOverrides` renames the
   note; when a catalog entry has the note's old name and they are different moves (like
   Swipers), both are kept as separate exercises.
 - `fedb-excerpt.json`: the few free-exercise-db entries used to fill empty cues. That
