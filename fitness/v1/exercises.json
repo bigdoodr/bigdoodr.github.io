@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-18.1",
+ "revision": "2026-12-19",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -547,7 +547,7 @@
     "Keep your chest up and your heels down the whole time."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/OneAndAHalfBottomedOutSquats.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -686,7 +686,7 @@
    ],
    "equipment": [],
    "level": "beginner",
-   "unilateral": true,
+   "unilateral": false,
    "cues": [
     "Start in a standing position",
     "Step one foot forward into a lunge",
@@ -1309,6 +1309,10 @@
   {
    "id": "alternating-split-squats",
    "name": "Alternating Split Squats",
+   "aliases": [
+    "Jumping Lunges",
+    "Split Squat Jumps"
+   ],
    "pattern": "lunge",
    "primary": [
     "quads",
@@ -1329,7 +1333,7 @@
    ],
    "variationOf": null,
    "video": "/resources/splitSquats.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Legs"
@@ -3039,13 +3043,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Wrap band around pullup bar",
-    "Grasp overhand with both hands at shoulder width",
-    "Lean back so that your legs are straight and your toes are off of the floor.",
-    "Begin by pulling the resistance band back, leading with the elbows",
-    "Focus on squeezing shoulder blades together",
-    "Once band is in front of face, lift arms straight up above head",
-    "Return straight down, then back to starting position"
+    "Set a rope or band at about head height and grab it with both hands, palms facing in.",
+    "Step back until your arms are straight, then brace your core.",
+    "Pull toward your face, leading with your elbows high and wide, and pull the rope apart as it reaches you.",
+    "Squeeze your shoulder blades together, then return slowly."
    ],
    "variationOf": null,
    "video": null,
@@ -3749,16 +3750,16 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Start by having your feet flat on the floor and hands behind you on the floor and propping yourself up such that your buttocks is off the floor into a supine table position.",
-    "Reach one arm across your body toward the opposite side while simultaneously kicking through with your opposite leg towards the other side (e.g. right arm toward left side and left leg toward right side).",
-    "The finish position should resemble a ‘superman plank’ (plank on hands with opposite arm reaching in front of you and leg reaching behind you), except the leg whose foot is planted on the ground will have an ‘open hip’ position (hip flexion, hip abduction and hip external rotation).",
-    "After reaching as far as you can with the arm and leg, resume the starting position and repeat on the opposite arm and leg."
+    "Sit with your feet flat and hands on the floor behind you, then lift your hips into a tabletop.",
+    "Reach one arm across your body as you kick the opposite leg through underneath you.",
+    "Let your hips turn toward the floor and reach long through the arm and leg.",
+    "Return to the tabletop and switch sides."
    ],
    "variationOf": null,
    "tags": [
     "Endurance"
    ],
-   "video": null,
+   "video": "/resources/CrabSwipers.mp4",
    "source": "casey",
    "credit": {
     "name": "Sworkit",
@@ -4292,7 +4293,7 @@
      "when": "no bench"
     }
    ],
-   "video": null,
+   "video": "/resources/DBBulgarianSplitSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4300,26 +4301,31 @@
   },
   {
    "id": "db-calf-raises-toes-out",
-   "name": "DB Calf Raises - Toes Out",
+   "name": "DB Calf Raises",
+   "aliases": [
+    "DB Calf Raises - Toes Out",
+    "DB Standing Calf Raises",
+    "Standing DB Calf Raises",
+    "DB Elevated Calf Raises"
+   ],
    "pattern": "calf",
    "primary": [
     "calves"
    ],
    "secondary": [],
    "equipment": [
-    "dumbbells",
-    "balance-board"
+    "dumbbells"
    ],
    "level": null,
    "unilateral": false,
    "cues": [
-    "Stand on edge of balance board, toes out at about 45°, with heels almost touching the ground",
-    "Place DBs behind head, on shoulders/neck",
-    "Roll up from heels to put pressure through big toe, stretching upward, squeezing calves",
-    "Roll down"
+    "Stand holding dumbbells at your sides, feet about hip width, on the floor or with the balls of your feet on a low step or platform.",
+    "Rise up onto your toes as high as you can.",
+    "Squeeze your calves and pause at the top.",
+    "Lower slowly. On a platform, let your heels drop just below its edge for a deeper stretch."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBCalfRaises.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4454,7 +4460,7 @@
     "Stiff-Leg"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBDeadlifts.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4663,7 +4669,7 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
+   "video": "/resources/DBGobletSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4785,13 +4791,11 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Place DBs on bench, so they can be grabbed one at a time with both hands at the expansion weights--not the handle nor the inner tubes",
-    "Place shoulders on bench",
-    "Place DBs at crease of thighs and pelvis, running parallel with thighs",
-    "Drop hips as far down as you can",
-    "Drive through feet into floor to get full glute contraction",
-    "Try to get hips parallel to floor",
-    "Return down"
+    "Sit on the floor with your upper back against the edge of a bench, knees bent and feet flat about hip width.",
+    "Rest a dumbbell across your hips, just below your hip bones, and hold it in place with both hands.",
+    "Brace your core and tuck your pelvis slightly, then drive through your heels to lift your hips until your body is straight from shoulders to knees, shins vertical.",
+    "Squeeze your glutes at the top without arching your lower back.",
+    "Lower your hips slowly toward the floor and repeat."
    ],
    "variationOf": null,
    "swaps": [
@@ -4800,8 +4804,12 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
+   "video": "/resources/DBHipThrusts.mp4",
    "source": "casey",
+   "credit": {
+    "name": "PureGym",
+    "url": "https://www.puregym.com/exercises/glutes/hip-thrusts/dumbbell-hip-thrust"
+   },
    "apps": [
     "eet"
    ]
@@ -5264,21 +5272,24 @@
    "secondary": [],
    "equipment": [
     "dumbbells",
-    "bench",
-    "balance-board"
+    "bench"
    ],
    "level": null,
    "unilateral": false,
    "cues": [
-    "Place balance board close to bench",
-    "Sit on bench and place toes/balls of feet on board, so that knees are forward and heels are hanging off back of board",
-    "Place DBs on top of thighs, just behind knees",
-    "Sit far back and slightly lean back on bench to extend range of motion",
-    "Squeeze calves and raise legs to full extension"
+    "Sit on a bench with the balls of your feet on a step or block and your heels hanging off its edge.",
+    "Rest a dumbbell on each thigh, just above your knees.",
+    "Let your heels drop as low as is comfortable.",
+    "Raise your heels as high as you can, squeeze your calves and pause.",
+    "Lower slowly. Keep your heels off the floor for the whole set."
    ],
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "Muscle & Strength",
+    "url": "https://www.muscleandstrength.com/exercises/seated-dumbbell-calf-raise.html"
+   },
    "apps": [
     "eet"
    ]
@@ -5557,7 +5568,7 @@
     "Perform next rep with other leg"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSprinterLunges.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -5595,35 +5606,6 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet"
-   ]
-  },
-  {
-   "id": "db-standing-calf-raises",
-   "name": "DB Standing Calf Raises",
-   "aliases": [
-    "Standing DB Calf Raises"
-   ],
-   "pattern": "calf",
-   "primary": [
-    "calves"
-   ],
-   "secondary": [],
-   "equipment": [
-    "dumbbells"
-   ],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Stand holding dumbbells at your sides, the balls of your feet on a step if you have one.",
-    "Rise up onto your toes as high as you can.",
-    "Pause at the top.",
-    "Lower slowly until your heels drop below the step."
-   ],
-   "variationOf": null,
    "video": null,
    "source": "casey",
    "apps": [
@@ -5808,8 +5790,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Palms up, as flat as possible, elbows tight to body",
-    "With PowerBlock DBs, grab at barrels"
+    "Hold one dumbbell vertically with both palms flat under the top end, elbows tight to your sides.",
+    "Curl the weight up toward your chest, keeping your palms flat.",
+    "Squeeze your biceps at the top.",
+    "Lower slowly without letting your elbows drift forward."
    ],
    "variationOf": null,
    "video": null,
@@ -6849,6 +6833,9 @@
   {
    "id": "half-kneeling-kettlebell-windmill",
    "name": "Half-Kneeling Kettlebell Windmill",
+   "aliases": [
+    "Half-Kneeling DB Windmill"
+   ],
    "pattern": "core-lateral",
    "primary": [
     "obliques"
@@ -6870,7 +6857,7 @@
     "Return to upright, keeping the kettlebell overhead the whole time."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/HalfKneelingWindmill.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7300,9 +7287,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Stand facing out of squat rack",
-    "Grab bands anchored high, palms facing down and elbows angled up",
-    "Squeeze with the chest and push arms down and across each other"
+    "Set two cables or bands high and stand between them, one handle in each hand.",
+    "Step forward into a staggered stance with a slight bend in your elbows and your arms out wide.",
+    "Squeeze your chest to bring your hands down and across in front of your hips.",
+    "Return slowly until you feel a stretch across your chest."
    ],
    "variationOf": null,
    "video": "/resources/CableCrossoverHighToLow.mp4",
@@ -9804,24 +9792,27 @@
    "name": "Physioball Glute and Ham Raises",
    "pattern": "leg-curl",
    "primary": [
-    "hamstrings",
-    "glutes"
+    "glutes",
+    "hamstrings"
    ],
    "secondary": [
     "lower-back"
    ],
    "equipment": [
+    "bench",
     "physioball"
    ],
    "level": null,
    "unilateral": false,
    "cues": [
-    "Kneel with your heels anchored under something sturdy and your hands on a physioball in front of you.",
-    "Keep your body straight from knees to head and lean forward, letting the ball roll out under your hands.",
-    "Pull yourself back up with your hamstrings and glutes as the ball rolls back in."
+    "Kneel on the ground with a soft mat or pad beneath your knees and anchor your heels behind you under a bench, squat rack cross bar or anything strong enough to stabilize the weight of your body during the movement.",
+    "With a physioball placed in front of you for support and safety as needed, begin by allowing your body to hinge forward at the hips and opening up the angle of the knees while you use the ball to roll out as far as your hamstrings can handle.",
+    "Once you've reached max capacity and distance, forcefully contract the glutes first to initiate a move back to the upright kneeling position.",
+    "As you get closer to the top you will feel your hamstrings kick in again to assist you.",
+    "Remember to not rely too much on the ball for support as you should be making the hamstrings and glutes do all the work while the ball is there to support you and prevent you from crashing forward should fatigue set in quickly."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/PhysioballGluteAndHamRaises.mp4",
    "source": "casey",
    "credit": {
     "name": "BarBend",
@@ -10368,10 +10359,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Drape band over pullup bar",
-    "Kneel down or sit -- seated is more challenging/better for home setup",
-    "Scoot back to add tension to band",
-    "Pull elbows down into your sides"
+    "Drape a band over a pull-up bar or other high anchor and grab both ends.",
+    "Kneel or sit below it, then move back until the band has tension with your arms overhead.",
+    "Pull your elbows down to your sides, squeezing your shoulder blades down and back.",
+    "Return slowly until your arms are straight."
    ],
    "variations": [
     "Prone Grip Dual Handle"
@@ -11084,41 +11075,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Anchor a light band at mid height",
-    "Stand perpendicular to squat rack",
-    "Grab band with outside hand",
-    "Tuck outside arm close to body, with forearm out at 90°",
-    "With band in hand flat across midsection, rotate out as close to 180° as possible",
-    "Repeat on opposite arm/shoulder"
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "russian-twist",
-   "name": "Russian Twist",
-   "pattern": "core-rotation",
-   "primary": [
-    "core",
-    "obliques"
-   ],
-   "secondary": [],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Sit on the floor with your heels down and lean back to about 45 degrees.",
-    "Hold your hands or a weight out in front of you and keep your eyes on them.",
-    "Rotate your torso side to side, pausing briefly in the middle.",
-    "Keep your hips and knees still; stop the twist where they start to move."
-   ],
-   "variations": [
-    "Weighted Russian Twist"
+    "Anchor a light band at about elbow height and stand side-on to it.",
+    "Hold the band in your outside hand, elbow bent to 90° and tucked against your side, forearm across your stomach.",
+    "Rotate your forearm out away from your body, keeping your elbow pinned to your side.",
+    "Return slowly. Do all reps, then switch sides."
    ],
    "variationOf": null,
    "video": null,
@@ -11131,6 +11091,9 @@
   {
    "id": "russian-v-twists",
    "name": "Russian V-Twists",
+   "aliases": [
+    "Russian Twist"
+   ],
    "pattern": "core-rotation",
    "primary": [
     "obliques",
@@ -11143,14 +11106,17 @@
    "level": "intermediate",
    "unilateral": false,
    "cues": [
-    "Sit with your knees bent and lean back to about 45°, feet off the floor if you can.",
-    "Clasp your hands in front of your chest.",
-    "Rotate your torso to tap your hands down beside one hip.",
-    "Rotate to the other side."
+    "Sit with your knees bent and lean back to about 45°, feet off the floor if you can (heels down is easier).",
+    "Clasp your hands in front of your chest, or hold a weight there.",
+    "Rotate your torso to tap your hands down beside one hip, then rotate to the other side.",
+    "Keep your back long and your knees still; turn from your ribs, not your arms."
+   ],
+   "variations": [
+    "Weighted Russian Twist"
    ],
    "variationOf": null,
    "video": "/resources/russianVTwistsAngle1.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Core"
@@ -11778,7 +11744,7 @@
     "Do all reps, then switch."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SingleLegBoxSquats.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -11800,13 +11766,13 @@
    "level": null,
    "unilateral": true,
    "cues": [
-    "Band/Cable anchored low",
-    "Step away from rack for wide range of motion in arm",
-    "Center balance over one foot on ground; one in air to counterbalance arm movement",
-    "Squeeze glute to drive up to standing position"
+    "Anchor a cable or band low and hold it in one hand, standing on the opposite leg.",
+    "Step back far enough that there is tension with your arm reaching toward the anchor.",
+    "Hinge at the hip, reaching the handle toward the anchor as your free leg lifts behind you; keep your back flat and hips square.",
+    "Squeeze the glute of your standing leg to drive back up to standing. Do all reps, then switch."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SingleLegCableRDLs.mp4",
    "source": "casey",
    "alternatives": [
     [
@@ -12167,38 +12133,6 @@
      ]
     ]
    },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "split-squat-jumps",
-   "name": "Split Squat Jumps",
-   "aliases": [
-    "Jumping Lunges"
-   ],
-   "pattern": "jump",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "calves",
-    "hamstrings"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": true,
-   "cues": [
-    "Stand in a split stance and lower into a lunge.",
-    "Jump up explosively.",
-    "Switch your legs in the air.",
-    "Land softly in a lunge with the other foot forward."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -13108,11 +13042,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Anchor bands up high",
-    "Grab bands with palms facing down",
-    "Lean forward slightly, with arms out straight and hands about eye level",
-    "Keep arms straight while lowering bands down to knees and return to starting position",
-    "2x Blue Bands / 1x Red Band"
+    "Anchor a band or cable high and grab it with your palms facing down.",
+    "Step back and hinge forward slightly, arms straight out with your hands about eye level.",
+    "Keeping your arms straight, pull your hands down in an arc to your thighs using your lats.",
+    "Return slowly to the start."
    ],
    "variationOf": null,
    "video": null,
@@ -13532,11 +13465,10 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Stand close to rack",
-    "Grab band with pals facing inward at about eye level",
-    "Pull down to where no bicep movement is needed",
-    "Engage triceps to pull band down and out to sides of thighs",
-    "Return up to top of exercise where only triceps are used"
+    "Anchor a band or cable high and stand facing it, holding it with your elbows bent and tucked at your sides.",
+    "Keep your upper arms still and push your hands down until your arms are straight.",
+    "Squeeze your triceps at the bottom.",
+    "Return slowly until your forearms are about parallel to the floor."
    ],
    "variations": [
     "Rocking Tricep Pushdown",
