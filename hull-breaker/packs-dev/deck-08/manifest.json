@@ -1,0 +1,196 @@
+{
+ "format": 1,
+ "id": "deck-08",
+ "kind": "deck",
+ "deck": 8,
+ "version": "0.1.0",
+ "minEngine": "1.8",
+ "title": "Hostile Takeover",
+ "place": "Executive Deck",
+ "requires": {
+  "core": "1.7.51"
+ },
+ "bytes": 1186590,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 19381,
+   "sha256": "b151f1d48577f9788646d865af690d8d612308e6cb218e430567234979d528af"
+  },
+  {
+   "path": "level.json",
+   "bytes": 21091,
+   "sha256": "9279faab8642b89c0c4961e6805ed6e61a55020939c8b4f49bfb731abdff5482"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 3159,
+   "sha256": "fa1a159bd664f2f46e57c3c016f53ae193409f0149fb27128fb950502facfd1f"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 4010,
+   "sha256": "8f8a7bf8478ebb1ff24d7a5785964ffa39fafdd631c5a8af9f48cc9a7c2bb1d6"
+  },
+  {
+   "path": "logs/archivist_archive.mp3",
+   "bytes": 54562,
+   "sha256": "a654e100e52808b160333202a99a534b0956ac9f12dd447af09b546fe907be72"
+  },
+  {
+   "path": "logs/hr_memo.mp3",
+   "bytes": 44740,
+   "sha256": "804eb3ece7fd35647f28e678c2da4f6909f62b56e82b8e74b2aea3e267913260"
+  },
+  {
+   "path": "logs/intern_cubicles.mp3",
+   "bytes": 45367,
+   "sha256": "376938d599380a4b7a159312b2910adf64bdff1acc5ca317afa19e3bec581d5f"
+  },
+  {
+   "path": "logs/moss_gallery.mp3",
+   "bytes": 42545,
+   "sha256": "56abbb701fa1dd9ee57e87734bfa2e2ec9d09b610d6c844648341ec4f0011cc7"
+  },
+  {
+   "path": "logs/receptionist_welcome.mp3",
+   "bytes": 47874,
+   "sha256": "7966712a0315ebdecad106ea4bb5db412952e63316925e7abaa69135fb85060f"
+  },
+  {
+   "path": "logs/sable_board.mp3",
+   "bytes": 67832,
+   "sha256": "082795b320e17f039a48e8fd5cfe87f0ffba66eb04b6d782da2674a84f6660eb"
+  },
+  {
+   "path": "logs/sable_suite.mp3",
+   "bytes": 58637,
+   "sha256": "f2d07e644c47ef4ef5d0e45a5e0e75eb181ec9a0d32bd71a35612c19fd0abad7"
+  },
+  {
+   "path": "logs/sable_welcome.mp3",
+   "bytes": 66787,
+   "sha256": "6d984b6b95d489c38c2a944ca3184050fdab6425c1a105db986a3da846d7f7cc"
+  },
+  {
+   "path": "logs/shaw_final.mp3",
+   "bytes": 58741,
+   "sha256": "8e5fc82bcf7e9d623ab5c7434340237dc2675b442f3fcaea34c139ab97e1a8c5"
+  },
+  {
+   "path": "logs/varga_comms.mp3",
+   "bytes": 50382,
+   "sha256": "180271495d4315c0f674529d23fb16e1e0ca4d2588319bcb9848c1fa721a6dba"
+  },
+  {
+   "path": "logs/volkov_spa.mp3",
+   "bytes": 47143,
+   "sha256": "faa20cb2e5910399795b153071679d063c6f2481297392366056c931ea07d6b9"
+  },
+  {
+   "path": "voice/blue.mp3",
+   "bytes": 16365,
+   "sha256": "561fe1ab602fd9a703053ff6a424cbd7d2f9baf9b53185f6ef4f98117abb93f7"
+  },
+  {
+   "path": "voice/boss_liaison.mp3",
+   "bytes": 14349,
+   "sha256": "b45e29120d97727c8ffa0cd1f4a5447b1062d5c4985f50af792de2b9823faa17"
+  },
+  {
+   "path": "voice/comms_on.mp3",
+   "bytes": 19557,
+   "sha256": "8cbc2b943bf35314444af9d934472c92afe26eee96da1924b0bbe92d870a691c"
+  },
+  {
+   "path": "voice/contract.mp3",
+   "bytes": 39213,
+   "sha256": "8fa2b65e1aed64be88ab5e277ecfcdea79b5a78acfa33d9fe5cd48199690c4ff"
+  },
+  {
+   "path": "voice/dispatch_comms.mp3",
+   "bytes": 69529,
+   "sha256": "3f10da7dcba1ba5d3d6f5bb81989ef6443f163cf00686f5ba573ac3da0bccc98"
+  },
+  {
+   "path": "voice/downline.mp3",
+   "bytes": 21069,
+   "sha256": "887a1710a3e308d42623b807f98ba1b81d7b8f71121fbbdd15d50e32bebca6c1"
+  },
+  {
+   "path": "voice/floorplan.mp3",
+   "bytes": 29973,
+   "sha256": "5b135c76121db69109a8f3d38b0bddc3fbe17fafabf63ffd554258fbee7ac928"
+  },
+  {
+   "path": "voice/hr.mp3",
+   "bytes": 17709,
+   "sha256": "611bda003e494e05b8374b00df7b8120f6c7ada2f115ec611c46c565103d9ee8"
+  },
+  {
+   "path": "voice/monitors.mp3",
+   "bytes": 16365,
+   "sha256": "96217d04508b47f516d5880af7cc6b28036ccf47fe28ebae7000f1502f261dac"
+  },
+  {
+   "path": "voice/moss_archive.mp3",
+   "bytes": 22562,
+   "sha256": "fe09e94ab5a298bdf33ad5043af0754bfdca0802fc8917d862067338cd759a93"
+  },
+  {
+   "path": "voice/moss_board.mp3",
+   "bytes": 25957,
+   "sha256": "c855a8e5e84d12ff4c9ba5c0f6976eecf402f736ee2479ba76dfef864fd6beb3"
+  },
+  {
+   "path": "voice/moss_contract.mp3",
+   "bytes": 34709,
+   "sha256": "b1462823191bd60f91c2b7a4f886aa717239c3c2cb09728a3d5da0371412d2c9"
+  },
+  {
+   "path": "voice/moss_exec.mp3",
+   "bytes": 26088,
+   "sha256": "cce6fd595732a8a5a34e991dd3d4a627014460870e1dd7d649b892f2a715a658"
+  },
+  {
+   "path": "voice/moss_liaisondown.mp3",
+   "bytes": 16553,
+   "sha256": "aad3d38b3a04b7556e457707a75eaa3de186a88c46358711b0f707985f41da33"
+  },
+  {
+   "path": "voice/moss_lobby.mp3",
+   "bytes": 28178,
+   "sha256": "0833ae74ffd4a837f8e8b0058d0472a14079e4d8e23c5e29d243482f0ea6df22"
+  },
+  {
+   "path": "voice/moss_monitors.mp3",
+   "bytes": 27133,
+   "sha256": "f799cbb2bb387ddbe53780c94754f46549452faaf524e29344e58975891731a2"
+  },
+  {
+   "path": "voice/moss_visor.mp3",
+   "bytes": 27786,
+   "sha256": "bb3e7a9af681a6a8501c0e21a4c29f7120d433438f913c24bfe983fc137c8d19"
+  },
+  {
+   "path": "voice/payoff_liaison.mp3",
+   "bytes": 13173,
+   "sha256": "21ed4abf0ca2d1f99ce6d5bbd3964b4a3501ee8d7887a1b8239dabbe7b9e1517"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 29301,
+   "sha256": "25034bfea72c0a6b610a1cf867ba823406d491b3085cc531c1dd58c82abd530f"
+  },
+  {
+   "path": "voice/visor.mp3",
+   "bytes": 31989,
+   "sha256": "d990c23915c0e8135c064bba509f1834c49e14c4858b03b1fb827dd18dc754e1"
+  },
+  {
+   "path": "voice/yellow.mp3",
+   "bytes": 26781,
+   "sha256": "1b4b05d0b0c5d3f8c2e1ad8da60dab0a9518858499b7afb08839b9da681729c0"
+  }
+ ]
+}

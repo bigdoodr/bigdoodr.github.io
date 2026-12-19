@@ -16,6 +16,8 @@ The series bible (story, characters, lore facts, deck outlines, rules for contin
 | `voice/logs_vo.py` | Records the audio logs: one Kokoro voice per speaker, recorder filter, `SEGS` for pauses, breaths, sighs, gasps and light emotion. `python3 logs_vo.py [log ids…]` re-records only those logs. |
 | `voice/pool_vo.py` | Records the casting-pool sample for every English Kokoro voice. |
 | `voice/deck03_takes.py` | Puts volunteer takes of Deck 03 logs through the recorder treatment (`log_id=take.mp3`, `--gain`, default −4 dB) into `pack/deck03_raw/`. |
+| `voice/dev_vo.py` | Records the playtest Decks 05 to 12 (`packs-dev`): Buck, Moss, Dispatch and the logs, into `pack/dev_raw/`, which `pack/build_dev.py` picks up. See `pack/DEV_DECKS.md`. |
+| `voice/buckdsp.mjs` | Runs the voice lab's `BuckDSP` in Node, for sessions with no browser (`dev_vo.py` uses it). |
 | `voice/logs_text.json` | Deck 01 log headers and scripts (the subtitles). |
 | `pages/lab_template.html` | Buck Voice Lab page (fill `__STEMS__` with `lab_stems.json`). Its `BuckDSP` script is the reference voice processor. |
 | `pages/review_template.html` | Log voice review page template. |

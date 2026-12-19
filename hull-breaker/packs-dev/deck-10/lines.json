@@ -1,0 +1,89 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "The ship's alive. Great. More tenants.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Gorgon's plan still shows a crew mess. It's a crew mess, all right.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "vending",
+   "text": "Gorgon missed one. Lunch is on them.",
+   "file": "voice/vending.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue card. Still works. Gross.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "cannon",
+   "text": "Foreclosure cannon. Now that's a closing argument.",
+   "file": "voice/cannon.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow. Spine passage.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "numb",
+   "text": "It can't feel me now. Let's see how it likes that.",
+   "file": "voice/numb.mp3"
+  },
+  {
+   "id": "boss_heart",
+   "text": "Your account is past due.",
+   "file": "voice/boss_heart.mp3"
+  },
+  {
+   "id": "payoff_heart",
+   "text": "Flatlined.",
+   "file": "voice/payoff_heart.mp3"
+  },
+  {
+   "id": "reveal_reply",
+   "text": "You're still you, Moss. Stay on the radio.",
+   "file": "voice/reveal_reply.mp3"
+  },
+  {
+   "id": "artery",
+   "text": "Down the artery. Down to the Choir.",
+   "file": "voice/artery.mp3"
+  },
+  {
+   "id": "moss_biomass",
+   "text": "This used to be the mess deck and the stores. The ship's growing a body down here, Buck. You're in it.",
+   "file": "voice/moss_biomass.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_cannon",
+   "text": "Pruitt put that in the armory. He said it was for the day the ship tried to eat him.",
+   "file": "voice/moss_cannon.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_numb",
+   "text": "It's numb. It can't feel you coming. The aorta's open.",
+   "file": "voice/moss_numb.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_reveal",
+   "text": "I'll open the way for you at the bottom of the shaft. After that, I don't think I'll be on the radio much longer.",
+   "file": "voice/moss_reveal.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "dispatch_memo",
+   "text": "Agent Hammersmith. Biological growth aboard company property is a tenant improvement. Do not damage it further.",
+   "file": "voice/dispatch_memo.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}

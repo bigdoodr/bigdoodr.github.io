@@ -1,0 +1,119 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "Engineering. Smells like overtime.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Gorgon's plan shows this all as office space. Sure it does.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "met_moss",
+   "text": "Fine. Keep your secrets, Moss.",
+   "file": "voice/met_moss.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue card. Reactor Ring.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "reactor_on",
+   "text": "Core's stable. That's a first.",
+   "file": "voice/reactor_on.mp3"
+  },
+  {
+   "id": "welder",
+   "text": "Arc welder. Doesn't say don't point it at things.",
+   "file": "voice/welder.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow. Loader bay.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "boss_foreman",
+   "text": "Your shift's over, pal.",
+   "file": "voice/boss_foreman.mp3"
+  },
+  {
+   "id": "payoff_foreman",
+   "text": "Clocked out.",
+   "file": "voice/payoff_foreman.mp3"
+  },
+  {
+   "id": "vending",
+   "text": "Gorgon even repossesses the vending machines.",
+   "file": "voice/vending.mp3"
+  },
+  {
+   "id": "downline",
+   "text": "Next stop, Security. Can't wait.",
+   "file": "voice/downline.mp3"
+  },
+  {
+   "id": "moss_hello",
+   "text": "Buck. You made it to Engineering. My workshop's past the Turbine Hall. Come find me.",
+   "file": "voice/moss_hello.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_turbine",
+   "text": "Turbines are dead. The things in here aren't. Keep moving.",
+   "file": "voice/moss_turbine.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_glass",
+   "text": "I'm behind the glass. Use the window. Don't try the door.",
+   "file": "voice/moss_glass.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_rods",
+   "text": "Three rod sockets. One here, one in the store, one in the heat exchangers.",
+   "file": "voice/moss_rods.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_reactor",
+   "text": "Core temperature's falling. Switchgear's live. Yellow card's in there somewhere.",
+   "file": "voice/moss_reactor.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_switch",
+   "text": "No power to the switchgear till those rods are in.",
+   "file": "voice/moss_switch.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_welder",
+   "text": "Volkov built that. He'd want somebody to use it.",
+   "file": "voice/moss_welder.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_loader",
+   "text": "Loader bay's down the ramp from Control. Something's still driving the big loader.",
+   "file": "voice/moss_loader.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_foremandown",
+   "text": "Dunleavy. He ran the loader crew. He was a good boss. Go, Buck. Down line's past the bay.",
+   "file": "voice/moss_foremandown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "dispatch_memo",
+   "text": "Agent Hammersmith. Overtime for this sector is not approved. Your hours are being reviewed.",
+   "file": "voice/dispatch_memo.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}

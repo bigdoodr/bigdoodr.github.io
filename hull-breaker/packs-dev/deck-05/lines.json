@@ -1,0 +1,151 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "Cold storage. Nobody told me to bring a sweater.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Gorgon's plan has the cargo cradle down as parking. Real cute.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue. Row C, here I come.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "lance",
+   "text": "Cryo lance. Says don't point at face. Whose face?",
+   "file": "voice/lance.mp3"
+  },
+  {
+   "id": "coolant_on",
+   "text": "There. Everybody stay asleep.",
+   "file": "voice/coolant_on.mp3"
+  },
+  {
+   "id": "manifest",
+   "text": "Loaded at the client's request. The client's my client.",
+   "file": "voice/manifest.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow card. The yard it is.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "red",
+   "text": "Rhee's card. Shortcut.",
+   "file": "voice/red.mp3"
+  },
+  {
+   "id": "rhee_woken",
+   "text": "Back to sleep, Rhee. I'll take it from here.",
+   "file": "voice/rhee_woken.mp3"
+  },
+  {
+   "id": "boss_nine",
+   "text": "I'm here to collect. Not to open.",
+   "file": "voice/boss_nine.mp3"
+  },
+  {
+   "id": "payoff_nine",
+   "text": "Delivery refused.",
+   "file": "voice/payoff_nine.mp3"
+  },
+  {
+   "id": "cradle",
+   "text": "Restraints on the inside. They built it a crib.",
+   "file": "voice/cradle.mp3"
+  },
+  {
+   "id": "bloodtest",
+   "text": "Not touching that one. Not with anything.",
+   "file": "voice/bloodtest.mp3"
+  },
+  {
+   "id": "cat",
+   "text": "Somebody loved you enough to freeze you. Sleep tight, Boss.",
+   "file": "voice/cat.mp3"
+  },
+  {
+   "id": "downline",
+   "text": "Out here nobody hears you file a complaint.",
+   "file": "voice/downline.mp3"
+  },
+  {
+   "id": "moss_arrive",
+   "text": "Cryo vaults. Twenty-eight hundred relief miners, still asleep. Try not to wake anybody up.",
+   "file": "voice/moss_arrive.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_coolant",
+   "text": "Vault temperature's climbing. If the coolant goes, they don't wake up. They thaw. Coolant plant's past Row D.",
+   "file": "voice/moss_coolant.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_lance",
+   "text": "That's a prototype. The techs used it on pods that went bad. Don't ask me how I know.",
+   "file": "voice/moss_lance.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_valves",
+   "text": "Three valves. Open all three.",
+   "file": "voice/moss_valves.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_coolant_on",
+   "text": "Temperature's dropping. They'll keep. The office maglock is back up.",
+   "file": "voice/moss_coolant_on.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_maglock",
+   "text": "Office runs off the coolant circuit. Get the valves first.",
+   "file": "voice/moss_maglock.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_manifest",
+   "text": "Nine came aboard because Gorgon asked for it. Gorgon knew, Buck. They knew before we ever got here.",
+   "file": "voice/moss_manifest.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_rhee",
+   "text": "Rhee's alive? Okay. Okay. That's one.",
+   "file": "voice/moss_rhee.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_ninedown",
+   "text": "Yard's quiet. Down line's up the stairs from the office.",
+   "file": "voice/moss_ninedown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_cat",
+   "text": "Leave it asleep. Best decision anybody made down there.",
+   "file": "voice/moss_cat.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "dispatch_rhee",
+   "text": "Agent Hammersmith. Fee deducted: unauthorized thaw of company personnel. Commission revised.",
+   "file": "voice/dispatch_rhee.mp3",
+   "speaker": "dispatch"
+  },
+  {
+   "id": "dispatch_norhee",
+   "text": "Agent Hammersmith. Bonus applied: asset preserved in storage. Commission revised.",
+   "file": "voice/dispatch_norhee.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}

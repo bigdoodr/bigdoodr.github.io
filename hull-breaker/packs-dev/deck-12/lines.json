@@ -1,0 +1,71 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "Final notice. For somebody.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "nave",
+   "text": "It's singing. It's singing my name.",
+   "file": "voice/nave.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue card. Even down here.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow. The Chancel.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "liens",
+   "text": "Liens released. Your turn.",
+   "file": "voice/liens.mp3"
+  },
+  {
+   "id": "boss_lienholder",
+   "text": "I'm the one who collects.",
+   "file": "voice/boss_lienholder.mp3"
+  },
+  {
+   "id": "payoff_lienholder",
+   "text": "Account closed.",
+   "file": "voice/payoff_lienholder.mp3"
+  },
+  {
+   "id": "moss_reply",
+   "text": "Thanks, Moss. Rest easy.",
+   "file": "voice/moss_reply.mp3"
+  },
+  {
+   "id": "rhee_reply",
+   "text": "On my way, Rhee. Keep it warm.",
+   "file": "voice/rhee_reply.mp3"
+  },
+  {
+   "id": "alone_end",
+   "text": "Long ride home. Nobody to bill for it.",
+   "file": "voice/alone_end.mp3"
+  },
+  {
+   "id": "mostly",
+   "text": "Ship's repossessed. Mostly.",
+   "file": "voice/mostly.mp3"
+  },
+  {
+   "id": "moss_last",
+   "text": "Buck. Still here. A little. It's quiet now. It's quiet everywhere. Go home.",
+   "file": "voice/moss_last.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "dispatch_final",
+   "text": "Agent Hammersmith. Your commission has been revised.",
+   "file": "voice/dispatch_final.mp3",
+   "speaker": "dispatch"
+  }
+ ]
+}

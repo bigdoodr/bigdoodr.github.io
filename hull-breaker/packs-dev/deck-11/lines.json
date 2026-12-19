@@ -1,0 +1,68 @@
+{
+ "lines": [
+  {
+   "id": "start",
+   "text": "Bottom of the shaft. Nobody's ever been billed this far down.",
+   "file": "voice/start.mp3"
+  },
+  {
+   "id": "floorplan",
+   "text": "Varga's survey. She mapped it all the way to the Seal.",
+   "file": "voice/floorplan.mp3"
+  },
+  {
+   "id": "blue",
+   "text": "Blue card. Varga's survey gate.",
+   "file": "voice/blue.mp3"
+  },
+  {
+   "id": "yellow",
+   "text": "Yellow. The Choir Approach.",
+   "file": "voice/yellow.mp3"
+  },
+  {
+   "id": "tuned",
+   "text": "That's not an echo. That's an answer.",
+   "file": "voice/tuned.mp3"
+  },
+  {
+   "id": "seal_shut",
+   "text": "Not yet. The stones first.",
+   "file": "voice/seal_shut.mp3"
+  },
+  {
+   "id": "alone",
+   "text": "Moss? Moss. Okay. Just me, then.",
+   "file": "voice/alone.mp3"
+  },
+  {
+   "id": "beyond",
+   "text": "Warm in here. Way too warm.",
+   "file": "voice/beyond.mp3"
+  },
+  {
+   "id": "moss_shaft",
+   "text": "You're at the bottom. Varga camped on the ledge. Her survey will get you to the Seal.",
+   "file": "voice/moss_shaft.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_stones",
+   "text": "The stones were here before Gorgon. Strike all three and the Seal will hear you. Then I'll do the rest.",
+   "file": "voice/moss_stones.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_seal",
+   "text": "I'm on the other side, Buck. I've been on the other side a while. I'm opening it now.",
+   "file": "voice/moss_seal.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_goodbye",
+   "text": "It's warm here. It's kind. Don't let it be kind to you. Goodbye, Buck.",
+   "file": "voice/moss_goodbye.mp3",
+   "speaker": "moss"
+  }
+ ]
+}

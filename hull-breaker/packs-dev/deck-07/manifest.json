@@ -1,0 +1,226 @@
+{
+ "format": 1,
+ "id": "deck-07",
+ "kind": "deck",
+ "deck": 7,
+ "version": "0.1.0",
+ "minEngine": "1.10",
+ "title": "Lockdown",
+ "place": "Security and Brig",
+ "requires": {
+  "core": "1.7.51"
+ },
+ "bytes": 1191539,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 23449,
+   "sha256": "7449a17a51831133438e40611a1ae6f720ed5d7820a42db6f31e85122af98f53"
+  },
+  {
+   "path": "level.json",
+   "bytes": 22725,
+   "sha256": "89ddf0a325d1845610324aee5e3371bc64933019368f820d2188e50d23f4b2a6"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 3624,
+   "sha256": "f3ca2a9ffc071f56e7a2d072e0e3d8a70375e05bdcd2cd9409f048dc963118ea"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 4348,
+   "sha256": "2409eb226f198be2007a494b24fdc757740d2d0d7815ce25d77e3c2a96439144"
+  },
+  {
+   "path": "logs/moss_cameras.mp3",
+   "bytes": 32514,
+   "sha256": "5ff77af64b6ca49892701d7d7b5d7478c90d9a39ada420e184104264b9aae273"
+  },
+  {
+   "path": "logs/okoro_armory.mp3",
+   "bytes": 37948,
+   "sha256": "f3396de47cb9c6401f9dc6699966b58d6ddfd8d3c667b80c24b2be61a12c3ee7"
+  },
+  {
+   "path": "logs/okoro_brig.mp3",
+   "bytes": 51636,
+   "sha256": "14cc0e77e3783c544a2b928a25dcc46909bfc765fd23559deebdbd0ccd41af59"
+  },
+  {
+   "path": "logs/okoro_cells.mp3",
+   "bytes": 35963,
+   "sha256": "6cf6ab382f62188ab22261d5b5d15e52bcfe9e08ed24a5d3f2e6b714bd24412d"
+  },
+  {
+   "path": "logs/pruitt_breakers.mp3",
+   "bytes": 42545,
+   "sha256": "6835ce35665ebcc640608c6558ad9ac4b1232be69ca51a0bd6073c5c4b3a788e"
+  },
+  {
+   "path": "logs/pruitt_interview.mp3",
+   "bytes": 45262,
+   "sha256": "d2d2b3bbb837f8cdcfcf4287414b5447979f2098a89c289d1e030a32b93ebf4f"
+  },
+  {
+   "path": "logs/pruitt_lockdown.mp3",
+   "bytes": 42963,
+   "sha256": "ad5f3f7d646d13e029c630a0a176aef3f86999da027a2bc058a1757f25affaf8"
+  },
+  {
+   "path": "logs/pruitt_range.mp3",
+   "bytes": 21125,
+   "sha256": "f5ca0b6d02336693685b4d3d7d5d749906b7bc5d3333689b2d97500c55e03f3a"
+  },
+  {
+   "path": "logs/pruitt_vents.mp3",
+   "bytes": 37425,
+   "sha256": "d5d905ba926fd038a747812ea9c379cd8b025f4da406794ce959d6fd16f6c5fe"
+  },
+  {
+   "path": "logs/reyes_checkpoint.mp3",
+   "bytes": 37216,
+   "sha256": "d742ddaec24bd11e12735c164d0ba87c8fc0ef7222256df7c1071be8aecca043"
+  },
+  {
+   "path": "logs/reyes_evidence.mp3",
+   "bytes": 36067,
+   "sha256": "65a1c1bbab1ac2c824ad774ce893b53883dc64f36d5a4cea7aa6959a65402666"
+  },
+  {
+   "path": "logs/reyes_property.mp3",
+   "bytes": 43172,
+   "sha256": "c6501a5c7a9e5f1cef36f24ae3170c0441b2d4462d89eee946ce811d977ce689"
+  },
+  {
+   "path": "logs/sable_security.mp3",
+   "bytes": 66891,
+   "sha256": "4e23148b809d879d2224cc80061e5d423bd50c77d9726fbc80150aab89c3b534"
+  },
+  {
+   "path": "voice/blue.mp3",
+   "bytes": 16197,
+   "sha256": "76d01c7a77aae93c246ed61fda3407f182992aeceeb766675dfc4997e8004e91"
+  },
+  {
+   "path": "voice/boss_sergeant.mp3",
+   "bytes": 14517,
+   "sha256": "8890c9d95473e5f2d77c375a5d13afe72ba3e8d50034f672b646ae20d3b67a54"
+  },
+  {
+   "path": "voice/cameras.mp3",
+   "bytes": 20733,
+   "sha256": "8c2bbb5e79c544b852854b247c07ee72202afa498e255fb38282880db18f3f39"
+  },
+  {
+   "path": "voice/cell_open.mp3",
+   "bytes": 14349,
+   "sha256": "8e3369c8634185ac7d2a8236aee78aef51860d8c6df9437bbeef67f505f132ca"
+  },
+  {
+   "path": "voice/dispatch_memo.mp3",
+   "bytes": 55084,
+   "sha256": "88dbef1ab0b5e8f6dbf23272890623a6a209dc2f87b861294508ef8ee8bb8092"
+  },
+  {
+   "path": "voice/downline.mp3",
+   "bytes": 26277,
+   "sha256": "d373c2327adb9c28017e2b67691ca00a361c4dc679c16599e41b34a54b69a432"
+  },
+  {
+   "path": "voice/floorplan.mp3",
+   "bytes": 22413,
+   "sha256": "24e6be26ba6a7c1a750f7a6687cb4595d73ec10507085dd3710393181d9813c1"
+  },
+  {
+   "path": "voice/gear.mp3",
+   "bytes": 18381,
+   "sha256": "9e1dbc134cdfcf4a77b6b7e3396d416364c86d5948a553d94f710ac5ed3385df"
+  },
+  {
+   "path": "voice/hook.mp3",
+   "bytes": 23757,
+   "sha256": "ce12eb92a1d9b4a9e437693218f32aade292289d98c2ce12004b92dff338aea6"
+  },
+  {
+   "path": "voice/lockdown_off.mp3",
+   "bytes": 23085,
+   "sha256": "644a4ee0a7d75370883ce6e7cdf3caa383248459eac344cb83191dbfd90476eb"
+  },
+  {
+   "path": "voice/moss_hook.mp3",
+   "bytes": 33272,
+   "sha256": "9e86319420c8e54350bc96177c0483ca5eb051d77f7d9c8c0fb1705a7b8c0e47"
+  },
+  {
+   "path": "voice/moss_lockdown.mp3",
+   "bytes": 37451,
+   "sha256": "63977d4ccaf34cfe88be4605e474a60ee186608c3b7dbca6fa0671c6dfec6e96"
+  },
+  {
+   "path": "voice/moss_pruitt.mp3",
+   "bytes": 37321,
+   "sha256": "0242feafc7d509c8a694801761d27bf3248a60aeacdb988018c2a2fbff381295"
+  },
+  {
+   "path": "voice/moss_range.mp3",
+   "bytes": 23737,
+   "sha256": "34fb387739906742e0eccdc4f433f5197774d810dbea22df57f682599cb713fe"
+  },
+  {
+   "path": "voice/moss_rangeshut.mp3",
+   "bytes": 25957,
+   "sha256": "8d25de8227b92221010562c93a61aa499982dbf2d57a8036531eb59990323173"
+  },
+  {
+   "path": "voice/moss_scan.mp3",
+   "bytes": 23345,
+   "sha256": "52ad04dfbed96bb4d5193cb05134d902d475e2faf75a2198b899384f608a7f21"
+  },
+  {
+   "path": "voice/moss_sergeantdown.mp3",
+   "bytes": 26872,
+   "sha256": "5610f065e2efaae8255ae819c472c7c3d4c6d8c764b6e3e341efab07ce5e7d91"
+  },
+  {
+   "path": "voice/moss_stalker.mp3",
+   "bytes": 31051,
+   "sha256": "370ebb6204717ca3ceb5650134703ddcacd2d051810f49bb73bf60ea807ccd15"
+  },
+  {
+   "path": "voice/nogear.mp3",
+   "bytes": 14181,
+   "sha256": "06155e5c08d6ccd117e615a780b76c3c22f5eba25ce72e6b2e9c50fb68a584e4"
+  },
+  {
+   "path": "voice/payoff_sergeant.mp3",
+   "bytes": 7461,
+   "sha256": "6ea1e6652dba64f0932a3b4817542cd7a56b99b96673fb950546c375db1d801f"
+  },
+  {
+   "path": "voice/prisoner.mp3",
+   "bytes": 20229,
+   "sha256": "ea2d9ea1d5af9db73de3ea2326f3549e25deb78e27db962eafa08bd725a8e757"
+  },
+  {
+   "path": "voice/property.mp3",
+   "bytes": 19893,
+   "sha256": "b45e243a6d24cf60efb944b980cb91c8d7e29f0da07ec8b83c6c152b4d288536"
+  },
+  {
+   "path": "voice/spoon.mp3",
+   "bytes": 23253,
+   "sha256": "712abb613f3b46e28d4c249cb19a374aadcd9296b310c1f097b74aab75edac68"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 29973,
+   "sha256": "2b851448de0ebaffcafc00950fb684cdfad1662efbe009db51ca7b1469c03f03"
+  },
+  {
+   "path": "voice/yellow.mp3",
+   "bytes": 17877,
+   "sha256": "dd0ad4ab4c2f4557b696d19954e94c1fae3fc91974a6ad33479cfc1474b55ce1"
+  }
+ ]
+}

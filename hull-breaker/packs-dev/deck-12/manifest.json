@@ -1,0 +1,141 @@
+{
+ "format": 1,
+ "id": "deck-12",
+ "kind": "deck",
+ "deck": 12,
+ "version": "0.1.0",
+ "minEngine": "1.8",
+ "title": "Final Notice",
+ "place": "The Choir",
+ "requires": {
+  "core": "1.7.51"
+ },
+ "bytes": 665594,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 16245,
+   "sha256": "9b9b952fbe677c7b69fb2831ce54167192ad1ec51423e7f8fc49cc140a3e01ab"
+  },
+  {
+   "path": "level.json",
+   "bytes": 19114,
+   "sha256": "77b9e98a3eaba4b88e9cf57bca9b525976c4559944d040ec39690774011ac39e"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 1507,
+   "sha256": "5db39b97e999e0831fb48941cb933f3a05bcfd2d0d55b65644e62f4186af37fa"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 2714,
+   "sha256": "28f16d0c59aaa10f81ae0c627d78a52db71e8195142a0672be33c0545f304d52"
+  },
+  {
+   "path": "logs/ibarra_pews.mp3",
+   "bytes": 37321,
+   "sha256": "7ecd5e39f153e482fdd5ebd5d6f59ed8467ecbf4bd1c47cfdfe16948b0e25fe2"
+  },
+  {
+   "path": "logs/kowalczyk_echo.mp3",
+   "bytes": 30529,
+   "sha256": "803cacdb1241a3a398312b4ccad4bc8f4a59f6d3d1422e66e475613a023cc974"
+  },
+  {
+   "path": "logs/lienholder_terms.mp3",
+   "bytes": 66891,
+   "sha256": "9e6af355d81341cc9c52c2e12ad53bc6fb4c13d9c1a89b022eb4bee4b5d3a65b"
+  },
+  {
+   "path": "logs/okafor_nave.mp3",
+   "bytes": 49964,
+   "sha256": "988dc1b59b62dcd892741cdebcc0ccb2989b59ae4540a5d9e2bf4f7a474af3d2"
+  },
+  {
+   "path": "logs/pruitt_chancel.mp3",
+   "bytes": 35963,
+   "sha256": "0b53e0364fa2155070fdaed7d151d623165bc85e5583b42637a4a483c95750ec"
+  },
+  {
+   "path": "logs/sable_ledger.mp3",
+   "bytes": 66996,
+   "sha256": "b1e1f9212d253d5a037ce818c1f2b85b82281690d33b01b026f4760743f5ba55"
+  },
+  {
+   "path": "logs/varga_bridge.mp3",
+   "bytes": 36276,
+   "sha256": "83b132b3a3cf4dcd9efade751600d2f4da8dfdec62c0b736ee950f51add9de91"
+  },
+  {
+   "path": "logs/varga_threshold.mp3",
+   "bytes": 59055,
+   "sha256": "4405f0bb9e3413c30013f54099ade2d97970044961d4e3600233fa254949129f"
+  },
+  {
+   "path": "voice/alone_end.mp3",
+   "bytes": 22413,
+   "sha256": "4bdce0d395cfcb24965eb011b2253d94e609244a2bbd49f5085f9db41064af71"
+  },
+  {
+   "path": "voice/blue.mp3",
+   "bytes": 18381,
+   "sha256": "12772e09a4069a03d993e6779994cf3e543114f1dad75e7c6451a24787966cce"
+  },
+  {
+   "path": "voice/boss_lienholder.mp3",
+   "bytes": 10821,
+   "sha256": "9f3d284986f259b06274f2b533ffbc558524dfc86b453a9e3957d90cbd6820fe"
+  },
+  {
+   "path": "voice/dispatch_final.mp3",
+   "bytes": 28387,
+   "sha256": "a0279beb43263d6d023355f51a4bb4d7c5bdeadd3cad8c886bb9d76a7bfcc14a"
+  },
+  {
+   "path": "voice/liens.mp3",
+   "bytes": 18381,
+   "sha256": "86ca03d310634e3ebcc35b90aabb79c555ffe51425a890f8688b45f3917c7044"
+  },
+  {
+   "path": "voice/moss_last.mp3",
+   "bytes": 30921,
+   "sha256": "0f795a25ef889435abafb8cbb5c524b9b80ccfc579f7e5f82bad161d0c6bf52d"
+  },
+  {
+   "path": "voice/moss_reply.mp3",
+   "bytes": 17037,
+   "sha256": "c508375111bd4457a79ba050064c7598adcf961fbbdae2d977649be8694984f8"
+  },
+  {
+   "path": "voice/mostly.mp3",
+   "bytes": 17373,
+   "sha256": "85f1145ca4fdb3279717f382b3decadcde211abf4b2b3ece3e2a9164b3251b55"
+  },
+  {
+   "path": "voice/nave.mp3",
+   "bytes": 18045,
+   "sha256": "3554c8349851002c977961be28ad5e017090dbfd5a5c3784dc8617aa35ca5d58"
+  },
+  {
+   "path": "voice/payoff_lienholder.mp3",
+   "bytes": 9141,
+   "sha256": "e71dcd99bc40b275fa379b0e1afa7b9a894d43af64745aa984750d1895b5f6a3"
+  },
+  {
+   "path": "voice/rhee_reply.mp3",
+   "bytes": 19053,
+   "sha256": "c7b3f0da271476912c0291708fc8255fa99cb5f64c742d1d81b9725b857622e9"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 17877,
+   "sha256": "339e943ddee9caffc0d9cc1283526cedbdd58481adf43a1807a2d97c9ebb7d8a"
+  },
+  {
+   "path": "voice/yellow.mp3",
+   "bytes": 15189,
+   "sha256": "86c9fd82d2199b7f9ccb646f0ca7267f3fdab17f3806739548518cfb6f3c9092"
+  }
+ ]
+}

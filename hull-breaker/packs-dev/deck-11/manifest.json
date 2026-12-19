@@ -1,0 +1,141 @@
+{
+ "format": 1,
+ "id": "deck-11",
+ "kind": "deck",
+ "deck": 11,
+ "version": "0.1.0",
+ "minEngine": "1.8",
+ "title": "Breach of Contract",
+ "place": "The Cavity Shaft",
+ "requires": {
+  "core": "1.7.51"
+ },
+ "bytes": 693702,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 12947,
+   "sha256": "edafc14b3ab4b4718cf30677613df5cdd5789892b37d55ee67bb6c658a013fc3"
+  },
+  {
+   "path": "level.json",
+   "bytes": 18790,
+   "sha256": "a4505308a6aeed00058e33553b6f49ecd0c8f48555ffefb7588e757c6905266e"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 1658,
+   "sha256": "828fa6866d1be9240cf98104ffe15ae33368d51fc51f059f53d118b6c47d7cc2"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 2903,
+   "sha256": "d567c5adfc014a23f7609ac4d3fabc6317c7855259bdc9f88f7bdf6b928caa90"
+  },
+  {
+   "path": "logs/geologist_cavern.mp3",
+   "bytes": 42441,
+   "sha256": "8e41e1770bccdc3d3ebb6de42d722a671060253a3f82206c70715d4fd27db908"
+  },
+  {
+   "path": "logs/moss_echo.mp3",
+   "bytes": 38575,
+   "sha256": "8643c19f2b58974ef7ff77b9032cc986e23e41507ab15a85d213c7b9be834c1b"
+  },
+  {
+   "path": "logs/okonkwo_bones.mp3",
+   "bytes": 41083,
+   "sha256": "8aea9ce26302a32f718ceab5c95851df86e677bf2378b867189e2307a7d34913"
+  },
+  {
+   "path": "logs/sable_seal.mp3",
+   "bytes": 60727,
+   "sha256": "7556043e36372c212125884134ccd1e7d1700e90391d80246ae4b035ed6fad91"
+  },
+  {
+   "path": "logs/shaw_shaft.mp3",
+   "bytes": 35336,
+   "sha256": "c541fc2da73cc9e3ef90f7bb4d2db27c591f8e29f9a27e5a3b8f0824f8e75ba6"
+  },
+  {
+   "path": "logs/unknown_beyond.mp3",
+   "bytes": 38888,
+   "sha256": "63946cdf22e6dffdcc84a9e4ba652b89bad05c0d5fca35b14fa6955bca7ffbac"
+  },
+  {
+   "path": "logs/varga_approach.mp3",
+   "bytes": 37425,
+   "sha256": "57142bf2c76c44c446c356cb40d884208b022432552780e363e13bfc21526879"
+  },
+  {
+   "path": "logs/varga_camp.mp3",
+   "bytes": 47874,
+   "sha256": "2f83e08cb3319797ef77109f53deb73bb4edf10d4aef9f561473c8ceef9558fb"
+  },
+  {
+   "path": "logs/varga_ledge.mp3",
+   "bytes": 28544,
+   "sha256": "5bef4b5a2f6ae0d0ee0674c66aa9c618bc989af7e15a8848b8149faa310e2efe"
+  },
+  {
+   "path": "voice/alone.mp3",
+   "bytes": 29637,
+   "sha256": "b1f7f46f93eaf37a7866b519921b569a5f8c6be3674f9dd644faeb2dca05e5b8"
+  },
+  {
+   "path": "voice/beyond.mp3",
+   "bytes": 18045,
+   "sha256": "9e5d9bb61142f15f5b31a588eb45d4858dfad9821d767d61fec385341917bafb"
+  },
+  {
+   "path": "voice/blue.mp3",
+   "bytes": 19557,
+   "sha256": "aa946dfbb7303d8f24bd36126c31d2689ab2de40212b340d1caf720efff55482"
+  },
+  {
+   "path": "voice/floorplan.mp3",
+   "bytes": 25437,
+   "sha256": "f850886d4ba123d6fb36edd68a86ed5eb308a8d25e163e22c51d1416d8d3f42c"
+  },
+  {
+   "path": "voice/moss_goodbye.mp3",
+   "bytes": 24390,
+   "sha256": "14bf07b60a98298fbbc4731936bf90a23922056189cd0dcde64500f05d709a5d"
+  },
+  {
+   "path": "voice/moss_seal.mp3",
+   "bytes": 25043,
+   "sha256": "3bdbba98e6cea6fecdcec7b1a1abb09c3f4cd4f6b8ce0b12569b0cc1b25e0e62"
+  },
+  {
+   "path": "voice/moss_shaft.mp3",
+   "bytes": 24651,
+   "sha256": "574894028282c3db38d7d32c476fb7a789b62ed2816b4b921e250ad43e24e542"
+  },
+  {
+   "path": "voice/moss_stones.mp3",
+   "bytes": 32619,
+   "sha256": "4e596f242fec1ebf31d5f449a21ee06a0f9353e09fc6ea6e6e20d094be278cb8"
+  },
+  {
+   "path": "voice/seal_shut.mp3",
+   "bytes": 18213,
+   "sha256": "4004f8376535286242da4b4256fb0c9595eaa82150fe8781f17df57ad06d72e0"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 30813,
+   "sha256": "aa5cba668695df6d00b342fc8c75dd89fe5c6a1aa2a29ca483d9f73f5e9e3f2d"
+  },
+  {
+   "path": "voice/tuned.mp3",
+   "bytes": 20229,
+   "sha256": "1b9c6d7a2aff185fd0d0b3e2b19532abf1a33c1d5bdbf28566fe85abb03ac08d"
+  },
+  {
+   "path": "voice/yellow.mp3",
+   "bytes": 17877,
+   "sha256": "f8d449cc6fce918dfd8a9b3db2c3d04873d3a909c68ce59c6c21741025cc29be"
+  }
+ ]
+}
