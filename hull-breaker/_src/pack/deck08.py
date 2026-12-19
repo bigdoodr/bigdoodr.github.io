@@ -99,6 +99,14 @@ def build_level():
 
 lv = build_level()
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'walls': {'u': 'woodpanel'},
+    'zones': {'cubicles': {'wall': 'glassoffice'}, 'hr': {'wall': 'glassoffice'}, 'shaw': {'wall': 'glassoffice'},
+              'boardroom': {'wall': 'boardportrait'}},
+    'floors': {'carpet': 'boardcarpet'},
+    'decor': {'t': 'desk', 'K': 'plant'},
+}
+
 DECK = {
     'deck': N, 'title': 'Hostile Takeover', 'place': 'Executive Deck', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': "Gorgon's liaison office, where the real contract is kept.",
@@ -162,7 +170,8 @@ DECK = {
         *r_boss('liaison', 'liaisonSeen', 'liaisonDown',
                 sight=[{'msg': 'A SMOOTH VOICE: "MR. HAMMERSMITH. THANK YOU FOR COMING IN. PLEASE, SIT."'}, later(2.5, say('boss_liaison', 2.6)),
                        objective('Put the Liaison down.')],
-                kill=[say('payoff_liaison', 2.4), later(2.6, say('moss_liaisondown', 4)),
+                kill=[{'scene': 'liaison_payoff'},   # the payoff scene says payoff_liaison
+                       later(2.6, say('moss_liaisondown', 4)),
                       objective('The Observation Gallery is past the boardroom. So is the down line.')]),
         {'on': {'event': 'use', 'target': 'monitors'}, 'do': [
             {'setTile': 'after'}, setf('monitors'), {'sfx': 'static'},
@@ -188,6 +197,9 @@ DECK = {
         {'until': {'flag': 'liaisonDown'}, 'to': {'enemy': 'liaison'}},
         {'to': {'use': 'breakGlass'}},
     ],
+    'cutscenes': {
+        'liaison_payoff': payoff(0.55, 'DISMISSED', 'payoff_liaison'),   # Dec 19: Buck signs off on the body (devkit.payoff)
+    },
     'par': 1800,
     'achievements': [
         paid_in_full(N),

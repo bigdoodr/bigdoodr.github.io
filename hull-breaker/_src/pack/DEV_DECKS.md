@@ -1,7 +1,7 @@
 # Decks 05 to 12: early playtest build (packs-dev)
 
 `hull-breaker/packs-dev/` is a playtest build of Decks 05 to 12 that runs on the engine that ships today (engine 1.8,
-web and Apple). It is **not for release**: every voice line and audio log is a short silent placeholder, and the new
+web and Apple). It is **not for release**: the voices are first takes (Kokoro, no volunteer reads yet), and the new
 enemies, bosses and gear are stand-ins (listed below). Decks 01 to 04 and every live packs folder are untouched;
 `packs-dev` carries byte-identical copies of Decks 01 to 04 so the folder is complete on its own.
 
@@ -57,6 +57,25 @@ Core in this folder is `1.7.51` (core 1.7.0 from packs-1.8, with the soundtrack,
 - Not checked: how any of it feels by hand, difficulty balance, lighting, and the Apple builds (same engine, same
   packs, but not run).
 
+## Voices, art and payoff scenes (Dec 19)
+
+- **Voices**: every Buck, Moss and Dispatch line and every audio log on Decks 05 to 12 is recorded by
+  `_src/voice/dev_vo.py` with the Part 1 pipelines (Buck through the voice lab's BuckDSP, run in Node by
+  `voice/buckdsp.mjs` so no browser is needed; Moss on the radio; logs on the recorder). Takes go to
+  `_src/pack/dev_raw/`, and `build_dev.py` uses a take where there is one and a silent placeholder where there isn't.
+  Speakers from Part 1 keep their voices; new speakers are cast in `dev_vo.py`'s `CAST` (a first casting, easy to change).
+  `voice/dev_vo_report.json` has what speech recognition heard for each file.
+- **Art**: `pack/art_dev.py` draws each deck's own walls, floors, gear on the ground and props (26 wall textures with
+  their breakable versions, 8 floors, 17 sprites), into core because the engine loads art from core only. Each deck's
+  `ART` table lays them over its layout (`devkit.apply_art`): a room's outline and pillars, its floor, its props. A
+  secret door in a retextured wall gets the cracked version of the same wall, so it hides as Part 1's do.
+- **Boss payoffs**: the bosses of Decks 05, 06, 07, 08, 09, 10 and 12 end with a payoff cut scene in the shape of Deck
+  04's: Buck walks up to the body, signs it off, a stamp comes down (RECLAIMED, LAID OFF, RELIEVED, DISMISSED,
+  DEPLETED, FLATLINED, SATISFIED) and he says his payoff line (`devkit.payoff`, anchored on the body).
+- **Alt fire**: the six Part 1 weapons have had their alt fires since engine 1.10 (cutter vertical beam, both barrels,
+  rivet burst, remote charges, backburn, whirlwind). The Repo Hook's is set in the tuning as "repossess" (it tears away
+  what an enemy holds, or an arm), but the engine has no hook alt fire yet, so it needs an app update.
+
 ## Stand-ins and engine work
 
 Everything here plays today with stand-ins. Each line is what the deck is meant to have, and what needs an app update
@@ -72,6 +91,11 @@ Everything here plays today with stand-ins. Each line is what the deck is meant 
 - Deck 10: swarmers, wall mouths (meant to be part of the wall); **the Heart** (boss).
 - Deck 11: Choir angels. No boss.
 - Deck 12: **the Lienholder** (final boss, no phases yet).
+
+**The Repo Hook's alt fire** ("repossess", `devkit.ALTS['hook']`): the hook flies `range` cells; a riot husk's shield,
+a welder's torch or the Sergeant's baton is torn away (that enemy fights bare-handed after), anything else loses one limb
+(`limb`); a stalker is stunned for `stun` seconds. Cooldown `cooldown`. Engine 1.10's `fireAlt` has `default: break` for
+weapon 7, so this is engine work.
 
 **New gear** (flag items that open the same doors the real ones will, but do nothing in Buck's hands): the Cryo Lance
 (05), the Arc Welder (06), the Repo Hook (07), Sable's visor filter (08; meant to show hidden text), the Mining Laser

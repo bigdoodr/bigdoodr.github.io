@@ -29,6 +29,14 @@ assert STAGE != SRC and STAGE not in LIVE, 'refusing to overwrite live packs'
 ENGINE, CORE_VERSION, DECK_VERSION = '1.8', '1.7.51', '0.1.0'   # core 1.7.51: the soundtrack, plus the hook and alt-fire tuning (engine 1.10, ignored by older)
 BASE_URL = 'https://raw.githubusercontent.com/bigdoodr/bigdoodr.github.io/claude/hull-breaker-decks-05-12/hull-breaker/packs-dev/'
 PLACEHOLDERS = []
+RAW = os.path.join(HERE, 'dev_raw')   # recorded voices and logs (../voice/dev_vo.py); anything not recorded yet is a silent placeholder
+RECORDED = []
+
+
+def audio(pid, rel, dst, secs, label):
+    src = os.path.join(RAW, pid, rel)
+    if os.path.exists(src): os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copyfile(src, dst); RECORDED.append(label)
+    else: silent(dst, secs); PLACEHOLDERS.append(label)
 
 jload = lambda p: json.load(open(p, encoding='utf-8'))
 def jsave(p, o): open(p, 'w', encoding='utf-8').write(json.dumps(o, indent=1, ensure_ascii=False) + '\n')
@@ -58,7 +66,18 @@ assert all(w['id'] != 'hook' for w in tun['weapons'])
 tun['weapons'].append(devkit.HOOK)
 for w in tun['weapons']:
     if w['id'] in devkit.ALTS: w['alt'] = devkit.ALTS[w['id']]
+# Dec 19: each deck's own walls, floors, gear and props (art_dev.py), into core because the engine loads art from core only
+import art_dev  # noqa: E402
+for k, v in devkit.DECOR.items():
+    assert k not in tun['decor'], k
+    tun['decor'][k] = v
 jsave(os.path.join(core, 'tuning.json'), tun)
+art = jload(os.path.join(core, 'art.json'))
+for key, defs in zip(('textures', 'floors', 'sprites'), art_dev.main(core)):
+    for k, v in defs.items():
+        assert k not in art[key], (key, k)
+        art[key][k] = v
+jsave(os.path.join(core, 'art.json'), art)
 
 
 def manifest(pid, extra):
@@ -82,6 +101,9 @@ def build_deck(n):
     os.makedirs(d)
     lv = mod.lv
     level = lv.write(os.path.join(d, 'level.json'), devkit.SECRET_TEX)
+    if getattr(mod, 'ART', None):   # Dec 19: the deck's own look (art_dev.py), laid over the layout
+        devkit.apply_art(mod.DECK['legend'], level, mod.ART)
+        jsave(os.path.join(d, 'level.json'), level)
     if getattr(mod, 'FRONTS', None):   # engine 1.11 `fronts` (older engines ignore them): a panel shows only on the side it's used from
         walls = mod.DECK['legend']['walls']
         def plain(x, y):
@@ -103,7 +125,7 @@ def build_deck(n):
 
     dl = []
     for k, t in mod.ALL_LINES.items():
-        f = f'voice/{k}.mp3'; silent(os.path.join(d, f)); PLACEHOLDERS.append(f'{pid} line: {k}')
+        f = f'voice/{k}.mp3'; audio(pid, f, os.path.join(d, f), .4, f'{pid} line: {k}')
         dl.append(dict(id=k, text=t, file=f) | ({'speaker': mod.SPEAKERS[k]} if k in mod.SPEAKERS else {}))
     jsave(os.path.join(d, 'lines.json'), {'lines': dl})
 
@@ -112,7 +134,7 @@ def build_deck(n):
     logs = []
     for i, (lid, speaker, text) in enumerate(mod.LOGS):
         p = placed[lid]
-        f = f'logs/{lid}.mp3'; silent(os.path.join(d, f), .6); PLACEHOLDERS.append(f'{pid} log: {lid}')
+        f = f'logs/{lid}.mp3'; audio(pid, f, os.path.join(d, f), .6, f'{pid} log: {lid}')
         logs.append(dict(id=lid, order=i + 1, header=f'LOG {i + 1:02d}', speaker=speaker, text=text, file=f, zone=lv.zone_at(p['x'], p['y'])))
     jsave(os.path.join(d, 'logs.json'), {'logs': logs})
 
@@ -140,4 +162,4 @@ cat['baseUrl'] = BASE_URL
 jsave(os.path.join(STAGE, 'catalog.json'), cat)
 
 print(f'staged {STAGE}: core {CORE_VERSION}, decks {", ".join(f"{n:02d}" for n in DECKS)} at {DECK_VERSION}, engine {ENGINE}')
-print(f'{len(PLACEHOLDERS)} silent audio placeholders (NOT shippable)')
+print(f'{len(RECORDED)} recorded voice files, {len(PLACEHOLDERS)} silent audio placeholders' + (' (NOT shippable)' if PLACEHOLDERS else ''))

@@ -91,6 +91,13 @@ def build_level():
 lv, USES = build_level()
 MOSS_FRONT = (USES['moss'][0] - 1, USES['moss'][1])   # Moss's window is on the workshop's east wall: the card lands west of it
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'zones': {'turbine': {'wall': 'turbine'}, 'concourse': {'wall': 'conduit'}, 'exchangers': {'wall': 'conduit'},
+              'switchgear': {'wall': 'breakercab'}},
+    'floors': {'grating': 'treadplate'},
+    'decor': {'K': 'toolcart'},
+}
+
 DECK = {
     'deck': N, 'title': 'Overtime', 'place': 'Engineering Core', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'Something has clocked in at the reactor and it is not on the payroll.',
@@ -152,7 +159,8 @@ DECK = {
         *r_boss('foreman', 'foremanSeen', 'foremanDown',
                 sight=[{'msg': 'THE LOADER\'S SPEAKER: "SHIFT\'S NOT OVER. NOBODY CLOCKS OUT."'}, later(2.5, say('boss_foreman', 2.6)),
                        objective('Put the Foreman down.')],
-                kill=[say('payoff_foreman', 2.4), later(2.6, say('moss_foremandown', 4)),
+                kill=[{'scene': 'foreman_payoff'},   # the payoff scene says payoff_foreman
+                       later(2.6, say('moss_foremandown', 4)),
                       objective('The down line is past the loader bay.')]),
         {'on': {'event': 'use', 'target': 'vending'}, 'do': [
             {'setTile': 'after'}, setf('vending'), {'sfx': 'clank'}, {'msg': 'OUT OF ORDER. IT TAKES YOUR COIN ANYWAY.'}, later(1.6, say('vending', 3))]},
@@ -176,6 +184,9 @@ DECK = {
         {'until': {'flag': 'foremanDown'}, 'to': {'enemy': 'foreman'}},
         {'to': {'use': 'breakGlass'}},
     ],
+    'cutscenes': {
+        'foreman_payoff': payoff(0.8, 'LAID OFF', 'payoff_foreman'),   # Dec 19: Buck signs off on the body (devkit.payoff)
+    },
     'par': 1800,
     'achievements': [
         paid_in_full(N),

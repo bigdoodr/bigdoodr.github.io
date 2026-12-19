@@ -69,6 +69,13 @@ def build_level():
 
 lv = build_level()
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'walls': {'x': 'cavitystone'},
+    'zones': {'sealroom': {'wall': 'sealwall'}},
+    'floors': {'soil': 'shaftstone'},
+    'decor': {'K': 'standingstone', 't': 'standingstone'},
+}
+
 DECK = {
     'deck': N, 'title': 'Breach of Contract', 'place': 'The Cavity Shaft', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'Down the drill shaft, into whatever was waiting under Ruin.',

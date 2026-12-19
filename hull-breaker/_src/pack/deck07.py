@@ -119,6 +119,13 @@ def build_level():
 
 lv = build_level()
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'zones': {**{z: {'wall': 'cinderblock', 'floor': 'brigfloor'} for z in ('checkpoint', 'brig', 'lockdown', 'warden')},
+              **{z: {'wall': 'cellbars', 'floor': 'brigfloor'} for z in ('cellblock', 'cell', 'holding')},
+              'evidence': {'wall': 'evidencecage', 'floor': 'brigfloor'}, 'property': {'wall': 'evidencecage', 'floor': 'brigfloor'}},
+    'decor': {'K': 'evidencebox'},
+}
+
 DECK = {
     'deck': N, 'title': 'Lockdown', 'place': 'Security and Brig', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'Sergeant Pruitt locked the ship down. Then he went into the vents.',
@@ -206,7 +213,8 @@ DECK = {
                 sight=[{'msg': 'A PARADE-GROUND VOICE: "CONTRACTOR. YOU ARE OUT OF BOUNDS."'}, later(2.5, say('boss_sergeant', 2.6)),
                        {'if': {'flag': 'repohook'}, 'then': [objective('Put Sergeant Pruitt down.')],
                         'else': [objective('You can\'t hurt him. Get to a safe room.')]}],
-                kill=[say('payoff_sergeant', 2.4), later(2.6, say('moss_sergeantdown', 5)),
+                kill=[{'scene': 'sergeant_payoff'},   # the payoff scene says payoff_sergeant
+                       later(2.6, say('moss_sergeantdown', 5)),
                       objective('The down line is past the range.')]),
         r_enter('downline', say('downline', 3), objective('Your gear is in the Property Room, off the down line.'), {'ambush': 'downline', 'delay': 2},
                 later(4, say('dispatch_memo', 6))),
@@ -239,6 +247,7 @@ DECK = {
     # The catch can happen anywhere, so the scene has no camera or Buck keys: it holds on Buck's own view, Pruitt in his face,
     # and the deck's own coordinates never come into it. It fades out by itself and the death screen comes up after it.
     'cutscenes': {
+        'sergeant_payoff': payoff(0.4, 'RELIEVED', 'payoff_sergeant'),   # Dec 19: Buck signs off on the body (devkit.payoff)
         'caught': {'duration': 5.2, 'steps': [
             {'t': 0.0, 'sfx': 'clang', 'shake': 0.7},
             {'t': 0.5, 'card': 'CONTRACTOR. YOU ARE DETAINED.', 'speaker': 'SGT. D. PRUITT'},

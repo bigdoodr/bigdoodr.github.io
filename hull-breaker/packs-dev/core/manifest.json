@@ -5,7 +5,7 @@
  "version": "1.7.51",
  "minEngine": "1.8",
  "title": "Hull Breaker shared content",
- "bytes": 6984071,
+ "bytes": 7305160,
  "files": [
   {
    "path": "achievements.json",
@@ -14,8 +14,18 @@
   },
   {
    "path": "art.json",
-   "bytes": 21743,
-   "sha256": "0a971a6ac9c7e4f4c26d70dc8f2c85c1c9092f61879618f9b2b31ac74f79f40e"
+   "bytes": 28579,
+   "sha256": "fda7785868b341560b13dfa565f96995b69501f4605163484b0208054fb82bf3"
+  },
+  {
+   "path": "floors/boardcarpet.png",
+   "bytes": 6176,
+   "sha256": "1fa1ec9acc80236ad8068e009e2436817c59a0719c63c0f753719aad494ff17c"
+  },
+  {
+   "path": "floors/brigfloor.png",
+   "bytes": 3102,
+   "sha256": "4c622308f7c794d4d19b3f0824be689c3d4eefaa63723d5948a26a9d3c6ba566"
   },
   {
    "path": "floors/carpet.png",
@@ -33,6 +43,11 @@
    "sha256": "f16e006747fb6b61ffbaf191416bb6e303499e0f04855a42c79c43e1a070958a"
   },
   {
+   "path": "floors/choirfloor.png",
+   "bytes": 5356,
+   "sha256": "927613a500b07c8b997848dc3bdbf13c3357e74835ba3af416b02c184be8b915"
+  },
+  {
    "path": "floors/clinic.png",
    "bytes": 1117,
    "sha256": "042143840ac1dfc6fb843156072a1204a5da89dcab69232e69626e35fba8b9fd"
@@ -48,9 +63,29 @@
    "sha256": "fb773c9428bc0c2f3ce627f8c4d6cea4cc2a1901bf338890950448e8348472c2"
   },
   {
+   "path": "floors/fleshfloor.png",
+   "bytes": 5627,
+   "sha256": "7ee7b5b3b29cd600fb5224832ad61a137fe4a4e60e4ea037f3d3b0c606fe2ada"
+  },
+  {
+   "path": "floors/frostplate.png",
+   "bytes": 6365,
+   "sha256": "f1925dd7992254de2ec7395f90ca4ab7f842101784e7c3edac6b42a61ce5e587"
+  },
+  {
    "path": "floors/grating.png",
    "bytes": 2777,
    "sha256": "f91db519f2f893bd7433a2185f1800197e16acbc7d0ef2ea750d0e70763f3260"
+  },
+  {
+   "path": "floors/gravel.png",
+   "bytes": 2818,
+   "sha256": "66e6b2a2ed7fef89e98fc1481abc9993ea1ca109700350e3b3224fc5836d5600"
+  },
+  {
+   "path": "floors/shaftstone.png",
+   "bytes": 4241,
+   "sha256": "baeaece84b6e9faf7eed3c40d48a8db22ae98090eb092e8efbb41c41ca431da0"
   },
   {
    "path": "floors/soil.png",
@@ -61,6 +96,11 @@
    "path": "floors/tile.png",
    "bytes": 2606,
    "sha256": "56c006413a67abce12098261b4d470112326a25af1334bbfa48f028996fcc71f"
+  },
+  {
+   "path": "floors/treadplate.png",
+   "bytes": 5967,
+   "sha256": "b88f90624bda9f76134e704ac0da660e85d52b6bffd3340837a41b2a845c7309"
   },
   {
    "path": "floors/water.png",
@@ -473,6 +513,16 @@
    "sha256": "cf8c4e6a0604ba0a370f33eb5c4d373794dbf7004a174ccf6cf004a6408cc23f"
   },
   {
+   "path": "sprites/arcwelder.em.png",
+   "bytes": 137,
+   "sha256": "f0b836a400eb4965f4d30489724994e3b024feba1a45590b3b68ac04b4f8cbbf"
+  },
+  {
+   "path": "sprites/arcwelder.png",
+   "bytes": 353,
+   "sha256": "5b8c0979ad1bda9e30f291a7d65dc419ccdc7a032cfd23f4a68dd3f447f5192f"
+  },
+  {
    "path": "sprites/armor.png",
    "bytes": 388,
    "sha256": "c7974eacbd6fbf938737daadb01a24c77e7e45ae1d7f796bcd985845145faffa"
@@ -553,6 +603,16 @@
    "sha256": "084954bdcb2d0957fbccdef2ae58c746c520936adeb6bc954ce6253acb5de405"
   },
   {
+   "path": "sprites/choirpillar.em.png",
+   "bytes": 142,
+   "sha256": "26b24ab2199b4ca3a8d3ebbd1b35f387a334c20581f5813e4f79635247cc60de"
+  },
+  {
+   "path": "sprites/choirpillar.png",
+   "bytes": 280,
+   "sha256": "d269aae5992a093a5fd5ecae583551176f242a68c970b4b96e8f7b7928460d68"
+  },
+  {
    "path": "sprites/chunk.png",
    "bytes": 167,
    "sha256": "d740170f505048e2b9d554d41ffa8fc6dc0c5a6a6ac383953621b4a204ca0c71"
@@ -568,9 +628,39 @@
    "sha256": "b3da2e8e59134060c7dad3882a82727cc82b06faa5d9b4f762faebf321cd82d2"
   },
   {
+   "path": "sprites/cryolance.em.png",
+   "bytes": 147,
+   "sha256": "bf4c3c906a5d5c557a335a484fa4e2af0ba4dc60d3174020b9c21ee8c4d05683"
+  },
+  {
+   "path": "sprites/cryolance.png",
+   "bytes": 309,
+   "sha256": "8934d4f96428dc79fb9b4fbe8cdc28eaab21239e5e625666f8dc416689ae02bf"
+  },
+  {
    "path": "sprites/cutfx.png",
    "bytes": 94,
    "sha256": "352eefba0014fae983f7d5295f981d9780bda5ea50e56c3e3b19ee9afa0942f0"
+  },
+  {
+   "path": "sprites/desk.em.png",
+   "bytes": 130,
+   "sha256": "87e96da3b032a8b193d300428dacfc69fb8d3f0b38c84e3929d0f299d3c68712"
+  },
+  {
+   "path": "sprites/desk.png",
+   "bytes": 200,
+   "sha256": "2747ea70ce2e50d19ca243710cb16439a8c80df249fb571a8702e157cd07b8cc"
+  },
+  {
+   "path": "sprites/drillbit.png",
+   "bytes": 372,
+   "sha256": "40baf2b0c6e0908ef56d5d79a3e2c9ca172bbbc85c697f1e3fa2f027f33fa330"
+  },
+  {
+   "path": "sprites/evidencebox.png",
+   "bytes": 238,
+   "sha256": "c11ff7f8c6d0c4b9e5435b7a2d5c015ea3854c86a32f3ffcf8706fccb284d598"
   },
   {
    "path": "sprites/fire.png",
@@ -586,6 +676,16 @@
    "path": "sprites/fire2.png",
    "bytes": 166,
    "sha256": "05abf3e14169dbad1720befcbfb6119dba0334b8bc6a10dcb0f286a103f61e8b"
+  },
+  {
+   "path": "sprites/foreclosure.em.png",
+   "bytes": 149,
+   "sha256": "733dd4492d6761eccaa91d01aa787ae045ff71342206b1a6d059a770e01d7d95"
+  },
+  {
+   "path": "sprites/foreclosure.png",
+   "bytes": 389,
+   "sha256": "7dd64a454b7f2a820539d98d60d58055844811b7346d5401c73fd23295ba7b61"
   },
   {
    "path": "sprites/fuel.png",
@@ -723,9 +823,39 @@
    "sha256": "4dd37f21ce5dd4f5630659b3ff517a291d85ddb5047f8120811158da17a62d36"
   },
   {
+   "path": "sprites/mininglaser.em.png",
+   "bytes": 154,
+   "sha256": "50c2cda393018349044ea2d5d619b744610a3585d388eddeab99bd844131df32"
+  },
+  {
+   "path": "sprites/mininglaser.png",
+   "bytes": 292,
+   "sha256": "d035699ff3751fce2531cbd3343d00e5e51699ca5bd6c7893184bcb38625ccc2"
+  },
+  {
    "path": "sprites/mix.png",
    "bytes": 213,
    "sha256": "29d8fca3292d8bd89ea3521bc70313939ceadd6cd87a783710fc9bcdb6ceeee3"
+  },
+  {
+   "path": "sprites/openpod.em.png",
+   "bytes": 121,
+   "sha256": "9e0eb211221c8102be5ea41601eed047f2b1aa282ff333f66174191292283a46"
+  },
+  {
+   "path": "sprites/openpod.png",
+   "bytes": 330,
+   "sha256": "72c9c8fffc815de6793df987e1ee564a28e0bf1b435da4e2df033addf54fa12c"
+  },
+  {
+   "path": "sprites/orecart.em.png",
+   "bytes": 162,
+   "sha256": "e1c86daebe38529e8dc8e7aaad5cfbd0a1d7652d172fa96215fb2c78edbbca30"
+  },
+  {
+   "path": "sprites/orecart.png",
+   "bytes": 445,
+   "sha256": "a449389155f6dc69bc7f22414bad8f044cd470dd4dd9d290349afc97d4923d85"
   },
   {
    "path": "sprites/pew.png",
@@ -738,6 +868,11 @@
    "sha256": "5eb6a465febbd2ca960e34a4520f4f58f27c0701aec774e72d9d4d0809e59394"
   },
   {
+   "path": "sprites/plant.png",
+   "bytes": 316,
+   "sha256": "54490809034afe9f6188755718997e82062bcff73a87f93df565351f23521eda"
+  },
+  {
    "path": "sprites/planter.em.png",
    "bytes": 154,
    "sha256": "afa6cfd4b453c4046e2dc8e06284c5d1c1231506c2a7f4cbfb62cae0ba10023b"
@@ -746,6 +881,26 @@
    "path": "sprites/planter.png",
    "bytes": 652,
    "sha256": "dcf440a3d452b11e794c0bc43922e8363c43a12e839cc98861affc561637950f"
+  },
+  {
+   "path": "sprites/polyp.em.png",
+   "bytes": 145,
+   "sha256": "ae317e9a7ca925264b44776207ee95a59905346d7b7e95f80e563a0e5810449b"
+  },
+  {
+   "path": "sprites/polyp.png",
+   "bytes": 321,
+   "sha256": "3563027afac464b74938013f9a63663eb0afdfb74f6dbbf97365d88ed7c36eee"
+  },
+  {
+   "path": "sprites/repohook.em.png",
+   "bytes": 117,
+   "sha256": "4ba92d7d6619fb812f97e179603b11fd5c7290306e36198a25a644204b31384a"
+  },
+  {
+   "path": "sprites/repohook.png",
+   "bytes": 377,
+   "sha256": "0f3ddc611a44c33f18adfb707bc39c3dd3aab47820f55de3fda9d770e8743630"
   },
   {
    "path": "sprites/rivetgun.png",
@@ -853,6 +1008,21 @@
    "sha256": "e289bfad771326ef5c10e33123ef9c9cadb899586c39a791657b22ddef3372e4"
   },
   {
+   "path": "sprites/spoon.png",
+   "bytes": 132,
+   "sha256": "af8fdaa227873bef8355d381df592df5eaf0617ad18732754d1ec63699eb6378"
+  },
+  {
+   "path": "sprites/standingstone.em.png",
+   "bytes": 148,
+   "sha256": "a957199934c6a3b60dfb7193ab9ae72d22fed1347b541fae57ddbca2f8b290e3"
+  },
+  {
+   "path": "sprites/standingstone.png",
+   "bytes": 237,
+   "sha256": "7c6c62cd7860953c82714202aded56bfd557c418e84d82f09c2a013fc52a1fab"
+  },
+  {
    "path": "sprites/stim.em.png",
    "bytes": 102,
    "sha256": "e7551fb80ef12482952deb4df3366dfbb337f6de6dcda10c9ebea2a440790500"
@@ -883,9 +1053,24 @@
    "sha256": "a0611f9b2ea3ab93b2c1005de04cd3c971f1e08f897a02bd4a74cb78e3a28fb4"
   },
   {
+   "path": "sprites/toolcart.png",
+   "bytes": 233,
+   "sha256": "5f7d4d5127d0fcc69ccd289c1b8888021bb81196e9f00bc27f3ff5fe2cb1f6b3"
+  },
+  {
    "path": "sprites/torch.png",
    "bytes": 324,
    "sha256": "54dc0c747a3cab89da719254292f1e722547062f3cf0b6ca2a0b02d37c7eb194"
+  },
+  {
+   "path": "sprites/visor.em.png",
+   "bytes": 144,
+   "sha256": "122cec3085b70cfe49b2189e54c6d7f98e46628c5640d5809814465438d6b5e8"
+  },
+  {
+   "path": "sprites/visor.png",
+   "bytes": 188,
+   "sha256": "bcc7a4e7cc0852905a29f0af561867b1041b6bc37180aeda84582c9b8e7d16c8"
   },
   {
    "path": "strings.json",
@@ -896,6 +1081,16 @@
    "path": "textures/apartment.png",
    "bytes": 2436,
    "sha256": "c05880f1cbbbf7e4b7aa2ed0c612ffa0d3defdc5ccf205e6b2fac74ac581fb11"
+  },
+  {
+   "path": "textures/biotank.em.png",
+   "bytes": 367,
+   "sha256": "6903981cf11981a884f561d197712ec9e454668b5e835cebbeef4cb3c6c016d5"
+  },
+  {
+   "path": "textures/biotank.png",
+   "bytes": 711,
+   "sha256": "c4d793509ead0e8cff3143509a7f737a4d782bcaef95aaa8893e5eca79023abd"
   },
   {
    "path": "textures/blood.png",
@@ -911,6 +1106,21 @@
    "path": "textures/blue.png",
    "bytes": 6191,
    "sha256": "3e75b35300ae3dde475e349897b0c181e81c0e2e873c6841db86688e236fb947"
+  },
+  {
+   "path": "textures/boardportrait.png",
+   "bytes": 1096,
+   "sha256": "e26b098207aa13e4092e156e668586c785aca67263eb697e27ab8993e8d01c4c"
+  },
+  {
+   "path": "textures/breakercab.em.png",
+   "bytes": 250,
+   "sha256": "f94be546ab5fa39881e4fbb2c99ae8e860bf3680935bf28f6b241532db273d75"
+  },
+  {
+   "path": "textures/breakercab.png",
+   "bytes": 5069,
+   "sha256": "c1c61ff13db86089ac0c676fcdcdeba16e2fb8087e5a25901f0d771d00b1950c"
   },
   {
    "path": "textures/bridge.em.png",
@@ -1003,6 +1213,26 @@
    "sha256": "c6e85fa6d2b609589a1d2208516e5a6a01070cea8d70e5a7629f9e959465c2b8"
   },
   {
+   "path": "textures/cavitystone.em.png",
+   "bytes": 355,
+   "sha256": "10b05e4a1903da1e023014c0653ba91dc42d291364999bf18b2c7353b63ac4c6"
+  },
+  {
+   "path": "textures/cavitystone.png",
+   "bytes": 4662,
+   "sha256": "bd287d92ea77ef940954b79464953deeb58da86955a765ce592a128df69cef78"
+  },
+  {
+   "path": "textures/cellbars.png",
+   "bytes": 4080,
+   "sha256": "6805396f879dfb6b6ef8e139146c480b775b19546dd957dd568833d4b87dad31"
+  },
+  {
+   "path": "textures/cellbarsopen.png",
+   "bytes": 3831,
+   "sha256": "e4d9ce5b009901e7ce1de434d907f08c763baf6f5b519c20afd0ccbe0c24336f"
+  },
+  {
    "path": "textures/chapel.em.png",
    "bytes": 324,
    "sha256": "0c4e0d46f8a683d91e87fcdeda6b80f9c3c0a7bb75b81b4fd2bb171bd3d9071e"
@@ -1013,9 +1243,39 @@
    "sha256": "765b8d9ed85d0181a2ccd0bbf16c49bd8c4875952259f82e43b9dacbe2794d0c"
   },
   {
+   "path": "textures/choirsing.em.png",
+   "bytes": 291,
+   "sha256": "5df278ad7c6da20fcf4159c1ce6b0268241dc251ed1a3dd51b8e886a719ac43a"
+  },
+  {
+   "path": "textures/choirsing.png",
+   "bytes": 7521,
+   "sha256": "e4ee515ebb3bae0f46919bab1e12d261a6c5274018a614b836dd5ae44df7d54e"
+  },
+  {
+   "path": "textures/choirwall.png",
+   "bytes": 7669,
+   "sha256": "35ca593f3a25280f90e17d63f5984858714d768a5e2a47e434111261bc052928"
+  },
+  {
+   "path": "textures/cinderblock.png",
+   "bytes": 4244,
+   "sha256": "d726e39a75981c1b75e610a7766a5a6a0b8c88e145a75d9f99c0fca668bb4294"
+  },
+  {
    "path": "textures/clinic.png",
    "bytes": 4366,
    "sha256": "f58c4b1f4a891803ad3ac64923b2065b3e814aa6bfd4ecb4a7bc88fdb2914d54"
+  },
+  {
+   "path": "textures/conduit.em.png",
+   "bytes": 251,
+   "sha256": "c3b3cdb87e024f1a11c026b2b4b2e7becc9ebe6849ccf95ddfb1d57187296c96"
+  },
+  {
+   "path": "textures/conduit.png",
+   "bytes": 4576,
+   "sha256": "e3fe442059231be2eae334dfcb3958cd145ea490469c2d6a19397688fcccbfe0"
   },
   {
    "path": "textures/console.em.png",
@@ -1028,6 +1288,11 @@
    "sha256": "9293df5a1afb7522f1bc28a48646cc129f1c5a208c8a7a49c7024f4e2b3a8514"
   },
   {
+   "path": "textures/coolant.png",
+   "bytes": 4928,
+   "sha256": "1bd94c6e4a592d1737082db7153412f614e48af76b029ade375a704d17407a4b"
+  },
+  {
    "path": "textures/crack_apartment.em.png",
    "bytes": 329,
    "sha256": "01ded4235fec4bfdca6f062f19ddec460b7bf9cef01db6aeb32d26bbf27ffabc"
@@ -1038,6 +1303,16 @@
    "sha256": "e7a4b37227055d7c60451f37da27d99c93f89f2a1e04df41d3fd558b1668659a"
   },
   {
+   "path": "textures/crack_biotank.em.png",
+   "bytes": 367,
+   "sha256": "6903981cf11981a884f561d197712ec9e454668b5e835cebbeef4cb3c6c016d5"
+  },
+  {
+   "path": "textures/crack_biotank.png",
+   "bytes": 1016,
+   "sha256": "803521abd889bcb641a2dbc7dfe9597373c2bce895576d996831d6f5304daa6c"
+  },
+  {
    "path": "textures/crack_blood.em.png",
    "bytes": 329,
    "sha256": "01ded4235fec4bfdca6f062f19ddec460b7bf9cef01db6aeb32d26bbf27ffabc"
@@ -1046,6 +1321,21 @@
    "path": "textures/crack_blood.png",
    "bytes": 6351,
    "sha256": "37370d8df6171e02423481061694c9cd5b42afc920a346545bb3044991bbe345"
+  },
+  {
+   "path": "textures/crack_boardportrait.png",
+   "bytes": 1582,
+   "sha256": "3be026dd8d998e9700759a1dc8bbf6202011120606cc75f8c61370e7b6af2f7b"
+  },
+  {
+   "path": "textures/crack_breakercab.em.png",
+   "bytes": 250,
+   "sha256": "f94be546ab5fa39881e4fbb2c99ae8e860bf3680935bf28f6b241532db273d75"
+  },
+  {
+   "path": "textures/crack_breakercab.png",
+   "bytes": 5603,
+   "sha256": "47e58dce0d3f33ca37a52b3d1795643da25c855f395a2e958e690fedca90addc"
   },
   {
    "path": "textures/crack_bridge.em.png",
@@ -1098,6 +1388,26 @@
    "sha256": "18e13053ac7adf9c9052bff0cb25d8d57a5e646f26f5981a17f59f1a5ba6ba9b"
   },
   {
+   "path": "textures/crack_cavitystone.em.png",
+   "bytes": 355,
+   "sha256": "10b05e4a1903da1e023014c0653ba91dc42d291364999bf18b2c7353b63ac4c6"
+  },
+  {
+   "path": "textures/crack_cavitystone.png",
+   "bytes": 4899,
+   "sha256": "34f309220c708faad38058d009bb168a0080f4a356e164a9b6d3616c0544e13e"
+  },
+  {
+   "path": "textures/crack_cellbars.png",
+   "bytes": 4313,
+   "sha256": "e15a66364969822f4a0c79e0acb4c2bd63a50565bd9d639a60ab3366ee005043"
+  },
+  {
+   "path": "textures/crack_cellbarsopen.png",
+   "bytes": 4046,
+   "sha256": "daf44b74a45ef843943b9027a4add65a51bd31df23d2002a02d84876352d76fe"
+  },
+  {
    "path": "textures/crack_chapel.em.png",
    "bytes": 444,
    "sha256": "ee942193de52a436549a7c9a4e903eeb53c93baea499943f6748a043af3890ba"
@@ -1108,9 +1418,39 @@
    "sha256": "06365cd52a7f5ae7eb956dcafbcb74c491f59b19352e90a738ab272729688183"
   },
   {
+   "path": "textures/crack_choirsing.em.png",
+   "bytes": 291,
+   "sha256": "5df278ad7c6da20fcf4159c1ce6b0268241dc251ed1a3dd51b8e886a719ac43a"
+  },
+  {
+   "path": "textures/crack_choirsing.png",
+   "bytes": 7658,
+   "sha256": "9cc43a251253003c80c57c00f5666ebf50cdf911d34f5c983d553016638fce3e"
+  },
+  {
+   "path": "textures/crack_choirwall.png",
+   "bytes": 7757,
+   "sha256": "de85d8766baffb90040cb24713e784605c5ca7f0d515238c025d58fd414cff75"
+  },
+  {
+   "path": "textures/crack_cinderblock.png",
+   "bytes": 4690,
+   "sha256": "0ec2622f4e9a642e17c3944c6d550436bc5a9750d326e0de82814e9edcc610a3"
+  },
+  {
    "path": "textures/crack_clinic.png",
    "bytes": 4847,
    "sha256": "05315cdf5d9dc4ca3b35c29938650e497ea5ec861fb605700e9e7c7f92cab14c"
+  },
+  {
+   "path": "textures/crack_conduit.em.png",
+   "bytes": 251,
+   "sha256": "c3b3cdb87e024f1a11c026b2b4b2e7becc9ebe6849ccf95ddfb1d57187296c96"
+  },
+  {
+   "path": "textures/crack_conduit.png",
+   "bytes": 4789,
+   "sha256": "6cb33a4e1ec43fa5d2ed3ff36f5ff6dd5472e5ff55b7df7921f70ad62908b5b2"
   },
   {
    "path": "textures/crack_console.em.png",
@@ -1123,6 +1463,11 @@
    "sha256": "028b1e92494efa97d44cdd7f885126033579c7e0f23631b9c73fc17c226de2b3"
   },
   {
+   "path": "textures/crack_coolant.png",
+   "bytes": 5263,
+   "sha256": "143c6ef1f84dc19421ac27ce9d9afb2f8d4388dcd439581c4699f2fbe88c8f54"
+  },
+  {
    "path": "textures/crack_crew.em.png",
    "bytes": 329,
    "sha256": "01ded4235fec4bfdca6f062f19ddec460b7bf9cef01db6aeb32d26bbf27ffabc"
@@ -1131,6 +1476,26 @@
    "path": "textures/crack_crew.png",
    "bytes": 2506,
    "sha256": "9ab4c529d628e7b596426a605a43cb34a260bba0698ce2b632565ca4d3584736"
+  },
+  {
+   "path": "textures/crack_cryopod.em.png",
+   "bytes": 346,
+   "sha256": "d363b694457f0ec4af4b2bbd744e1f76e4e71e1b2bba2fb2b54d213fb0475e2b"
+  },
+  {
+   "path": "textures/crack_cryopod.png",
+   "bytes": 5257,
+   "sha256": "78e9369cad18f167b0160d4baa293215aa593a5f3bbd49652bbade1556659375"
+  },
+  {
+   "path": "textures/crack_cryopoddark.em.png",
+   "bytes": 229,
+   "sha256": "da7b9bd4fd51ad9bba040e70ce590ada1ce209f747e2ffc5b555b3393888b3ef"
+  },
+  {
+   "path": "textures/crack_cryopoddark.png",
+   "bytes": 5206,
+   "sha256": "02b9e6e551538feceb5a2b4672d157579ecc312d353e66106ce26c803732c202"
   },
   {
    "path": "textures/crack_daycare.em.png",
@@ -1143,9 +1508,34 @@
    "sha256": "f58dbed932deff4ee4bc585288e4fbf1fd0b2ceb66222dee76c553186dd7ba3a"
   },
   {
+   "path": "textures/crack_evidencecage.png",
+   "bytes": 9374,
+   "sha256": "5146da9bad5b2e5504ff3c4876b1b402bc5c427537b1a058c8176c0bff81cf59"
+  },
+  {
+   "path": "textures/crack_fleshwall.png",
+   "bytes": 6285,
+   "sha256": "52ae4cff95d0cd4f6af794710b0f1f36ca59bb377dae7f9d2aa3b35c53688605"
+  },
+  {
+   "path": "textures/crack_frostwall.png",
+   "bytes": 5683,
+   "sha256": "6813cb3c8d813444606d2128855609d2cf0e7891938390b293fa1986ff38a0d1"
+  },
+  {
    "path": "textures/crack_glass.png",
    "bytes": 6335,
    "sha256": "46e337404ad18dd7dc99aa439792696cb5e9aa0740e371847f738a55d11d1461"
+  },
+  {
+   "path": "textures/crack_glassoffice.png",
+   "bytes": 4407,
+   "sha256": "bac04869de4404752abcedd7ccece67b36a636f46de70eb02d68372e3565cf15"
+  },
+  {
+   "path": "textures/crack_gorgonmark.png",
+   "bytes": 5103,
+   "sha256": "f76a80b808539a2ab002a32877c98335080433f12e5c8f1ee3158e98bac15828"
   },
   {
    "path": "textures/crack_gym.em.png",
@@ -1198,6 +1588,16 @@
    "sha256": "3c1f488ac21ba605ef8fd4592d26dadc8290585068187fb788c912bf6a081b70"
   },
   {
+   "path": "textures/crack_hymnpillar.em.png",
+   "bytes": 343,
+   "sha256": "b2b5d7323131d7c19a62f2e2eeab555fc1b1bf7536aa8cc6e1493b59b745d970"
+  },
+  {
+   "path": "textures/crack_hymnpillar.png",
+   "bytes": 4536,
+   "sha256": "ccc67c6f185cf5d53a9e60052e87938ec17863c2fe35d22d1823d60526211e2a"
+  },
+  {
    "path": "textures/crack_locker.em.png",
    "bytes": 329,
    "sha256": "01ded4235fec4bfdca6f062f19ddec460b7bf9cef01db6aeb32d26bbf27ffabc"
@@ -1221,6 +1621,16 @@
    "path": "textures/crack_morgue.png",
    "bytes": 5180,
    "sha256": "c86580b7dec6f4b4faa1de1203ad0b73dd73a0cca74df9acb85bd2d922c55831"
+  },
+  {
+   "path": "textures/crack_orevein.em.png",
+   "bytes": 490,
+   "sha256": "56a095854128ed5c3ea56e987c6c0e81c072a95ec6cd72113a5e4bb5290818a8"
+  },
+  {
+   "path": "textures/crack_orevein.png",
+   "bytes": 6499,
+   "sha256": "c0b8394de978842701dea63a38c53ed6e57dcf33de9123d17f4218d09f4d7c69"
   },
   {
    "path": "textures/crack_ovrcon.em.png",
@@ -1283,6 +1693,11 @@
    "sha256": "13f5723bdce0e964d530f514e9cb90127cce424ab17d2e7fbea1c1a4b66f529c"
   },
   {
+   "path": "textures/crack_rockface.png",
+   "bytes": 6281,
+   "sha256": "c7cf08f8334d8389ece4d627e3bfcbb13f3c8f5771f8383bf080ecdc00421875"
+  },
+  {
    "path": "textures/crack_scrawl.em.png",
    "bytes": 329,
    "sha256": "01ded4235fec4bfdca6f062f19ddec460b7bf9cef01db6aeb32d26bbf27ffabc"
@@ -1293,6 +1708,16 @@
    "sha256": "eba14ab45afce0d530feacdc3be2314a3abfbcfbc2a3e2ac76d1257c826d4fe7"
   },
   {
+   "path": "textures/crack_sealwall.em.png",
+   "bytes": 574,
+   "sha256": "2ed0e9e729363a88830d9adc2fca7e4d469e855407a4d8682b74444f64029621"
+  },
+  {
+   "path": "textures/crack_sealwall.png",
+   "bytes": 3267,
+   "sha256": "fa44456970baed92105c66ad0857ef35c120757af47d17afba1823ab9ce2d516"
+  },
+  {
    "path": "textures/crack_shelf.em.png",
    "bytes": 329,
    "sha256": "01ded4235fec4bfdca6f062f19ddec460b7bf9cef01db6aeb32d26bbf27ffabc"
@@ -1301,6 +1726,16 @@
    "path": "textures/crack_shelf.png",
    "bytes": 2726,
    "sha256": "1b286022cf8c9bf8d14a13d96c37ee08d83ecad685e8aca1468d818930713fa3"
+  },
+  {
+   "path": "textures/crack_shoring.em.png",
+   "bytes": 251,
+   "sha256": "98662bddf0895c6538cf225e949cdbbed51b376c90b2a252f2982e5af03a8dde"
+  },
+  {
+   "path": "textures/crack_shoring.png",
+   "bytes": 5125,
+   "sha256": "2649650157f811234f6eba82a6df133600f671860647b3b731f8894efa8c643c"
   },
   {
    "path": "textures/crack_terrace.png",
@@ -1328,6 +1763,26 @@
    "sha256": "0ce26752420f5b2a0fad11a591c9a89aaa5a8322fa958f23708e907bc88a38b3"
   },
   {
+   "path": "textures/crack_turbine.em.png",
+   "bytes": 512,
+   "sha256": "02194fbf22c97a72c98c3f29c68ecb89b7d8eb86ed4d1d11147b84639170fd02"
+  },
+  {
+   "path": "textures/crack_turbine.png",
+   "bytes": 5916,
+   "sha256": "3cfcf0f32d5be44d2ff87c8dde2c283a61f3473f55ed9669de4e6c44de0d8a66"
+  },
+  {
+   "path": "textures/crack_veins.em.png",
+   "bytes": 487,
+   "sha256": "653fdf72e9786974a830e17815f855655ee2a96213c1c40f46d0f723c24ab213"
+  },
+  {
+   "path": "textures/crack_veins.png",
+   "bytes": 6516,
+   "sha256": "6cb6fe3b8e20ff464bed7e44306fb938bba940a39b3645ace0dba9053750cd8a"
+  },
+  {
    "path": "textures/crack_win.em.png",
    "bytes": 457,
    "sha256": "c021f90b9247549f221a30e59dc449cba7302723d347870e2b6e19e3c8a5c52d"
@@ -1338,9 +1793,34 @@
    "sha256": "094d08f680263fe9ff2bcef91e7b8a267b33607dd83d4043f6581a633b435f6b"
   },
   {
+   "path": "textures/crack_woodpanel.png",
+   "bytes": 1341,
+   "sha256": "25bdd134f37295dcb1becdc6c3f730024d6851144ed7b57d7df4033937b3d338"
+  },
+  {
    "path": "textures/crew.png",
    "bytes": 2320,
    "sha256": "d36df6afbae67b1ba98900dde42e5341bd9f110da0301e4a91aaf1afee349da2"
+  },
+  {
+   "path": "textures/cryopod.em.png",
+   "bytes": 346,
+   "sha256": "d363b694457f0ec4af4b2bbd744e1f76e4e71e1b2bba2fb2b54d213fb0475e2b"
+  },
+  {
+   "path": "textures/cryopod.png",
+   "bytes": 5064,
+   "sha256": "077d33a2c647e41ab9b726e1f1162c65e23354b0f63c0c560dd32d017ca9a143"
+  },
+  {
+   "path": "textures/cryopoddark.em.png",
+   "bytes": 229,
+   "sha256": "da7b9bd4fd51ad9bba040e70ce590ada1ce209f747e2ffc5b555b3393888b3ef"
+  },
+  {
+   "path": "textures/cryopoddark.png",
+   "bytes": 4979,
+   "sha256": "a6e3ca976a3816b6dc244760f875b42f9b895d2a6b48c35cf259c2acf3826a88"
   },
   {
    "path": "textures/daycare.png",
@@ -1393,6 +1873,16 @@
    "sha256": "a9b8e54dbb006c3c1f9d032585a4f76c826e5c1646104e1550ef62c992894c4e"
   },
   {
+   "path": "textures/evidencecage.png",
+   "bytes": 9145,
+   "sha256": "249b303292e994ac152d98ca8a357b5ba1e331f35ce6e122b97c0297ae94c03c"
+  },
+  {
+   "path": "textures/fleshwall.png",
+   "bytes": 5925,
+   "sha256": "bf6a3ad23f796ab42c72c8760c210dbbc35194cf69e12ba56325effb62b2e98b"
+  },
+  {
    "path": "textures/flooded.em.png",
    "bytes": 314,
    "sha256": "fe34cb19d39b9ef92bc9b3082ba5ea09ebbc6fcd289b68216081ec7ed0100fc6"
@@ -1413,6 +1903,11 @@
    "sha256": "b0c9a51482e8e99e80ed65cfd24a5b83c4b26ffdc963c0b3d0e1d982b3d50af8"
   },
   {
+   "path": "textures/frostwall.png",
+   "bytes": 5504,
+   "sha256": "463a0f15e89dee3e0ec35b16927e2b48f5b5426f5ce0ed6c495459e5f571ba8e"
+  },
+  {
    "path": "textures/gantry.png",
    "bytes": 5734,
    "sha256": "72d902c14409f9e6488f0d77bf6227f65ae29ccec09007578526c075e0767028"
@@ -1421,6 +1916,16 @@
    "path": "textures/glasshouse.png",
    "bytes": 6127,
    "sha256": "8dbfd9083cb84a4c51a413d7e27070230ec0cf8d70f05a0cf3759220b1417fa1"
+  },
+  {
+   "path": "textures/glassoffice.png",
+   "bytes": 4131,
+   "sha256": "22b1d7e8f39ccb7cc889567a4fd81cbc5611bad1eb8679ada937bd1ced1ac3bc"
+  },
+  {
+   "path": "textures/gorgonmark.png",
+   "bytes": 4884,
+   "sha256": "2fbb3951d0c6f2452cd68ef7610091bca39db01913e4dbccf414d5c8d4eb3eea"
   },
   {
    "path": "textures/gorgonseal.png",
@@ -1486,6 +1991,16 @@
    "path": "textures/hydro.png",
    "bytes": 4070,
    "sha256": "eb301fb50773fe66210580c6d83cff0799df9887c2ec959c22796787a165974e"
+  },
+  {
+   "path": "textures/hymnpillar.em.png",
+   "bytes": 343,
+   "sha256": "b2b5d7323131d7c19a62f2e2eeab555fc1b1bf7536aa8cc6e1493b59b745d970"
+  },
+  {
+   "path": "textures/hymnpillar.png",
+   "bytes": 4247,
+   "sha256": "8ddf295dc93b2fc2c647c6ba3b3f1cc80c0eed83a6a0c976ddf5417e917cfe0f"
   },
   {
    "path": "textures/intercom.em.png",
@@ -1723,6 +2238,16 @@
    "sha256": "374b86e0db3208a291d7b859c105b20103e57e38a325b944ce70b5ca6ba02626"
   },
   {
+   "path": "textures/orevein.em.png",
+   "bytes": 490,
+   "sha256": "56a095854128ed5c3ea56e987c6c0e81c072a95ec6cd72113a5e4bb5290818a8"
+  },
+  {
+   "path": "textures/orevein.png",
+   "bytes": 6324,
+   "sha256": "380702dd5f16ebf7d70e7e68edba56bcd42e26d8c55289ee995fa1f850c25c3e"
+  },
+  {
    "path": "textures/ovr.em.png",
    "bytes": 310,
    "sha256": "f2e32daa4d66b1fc713d2e436ad6f7928e0a6b09cb0e6342b8e310f32f879026"
@@ -1866,6 +2391,11 @@
    "path": "textures/researchdoor.png",
    "bytes": 4327,
    "sha256": "0d056562491aa62104a659a3a48c1bf4a682031a1462fc07907b82c4715f0fa8"
+  },
+  {
+   "path": "textures/rockface.png",
+   "bytes": 6063,
+   "sha256": "6523c77e6d5a201f15ce7e52d0b08bd58e98a957950a30ce53cd03c789bf34ef"
   },
   {
    "path": "textures/rootdoor.png",
@@ -2043,6 +2573,16 @@
    "sha256": "5e1fb46fe6f201240a06581ac12db0c3e0e98be6c87919a0055a0f1eecc7b7e4"
   },
   {
+   "path": "textures/sealwall.em.png",
+   "bytes": 574,
+   "sha256": "2ed0e9e729363a88830d9adc2fca7e4d469e855407a4d8682b74444f64029621"
+  },
+  {
+   "path": "textures/sealwall.png",
+   "bytes": 2993,
+   "sha256": "2b6f91e33399ec6f40d93cb69c6fb1e53975df08bbe2549a5c93bd11651c57dd"
+  },
+  {
    "path": "textures/secret.png",
    "bytes": 2461,
    "sha256": "db44750afa4b8960a47af00e3d56d274ce5928ad778d6be4027f809b335f428c"
@@ -2091,6 +2631,16 @@
    "path": "textures/shelf.png",
    "bytes": 4119,
    "sha256": "32d31be5cb05c101e5087005066724803bae6926ac86d739f5aebd2c0b276bfa"
+  },
+  {
+   "path": "textures/shoring.em.png",
+   "bytes": 251,
+   "sha256": "98662bddf0895c6538cf225e949cdbbed51b376c90b2a252f2982e5af03a8dde"
+  },
+  {
+   "path": "textures/shoring.png",
+   "bytes": 4890,
+   "sha256": "c9160b54cdca1a911f8467fd9edde2e2b4e5117d86c7d3598c2faa6c6d6d7011"
   },
   {
    "path": "textures/shutter.png",
@@ -2163,6 +2713,16 @@
    "sha256": "356054d8e37459bbfd14abb775579631c611e97359eb79640a369b11e9c41e4e"
   },
   {
+   "path": "textures/turbine.em.png",
+   "bytes": 512,
+   "sha256": "02194fbf22c97a72c98c3f29c68ecb89b7d8eb86ed4d1d11147b84639170fd02"
+  },
+  {
+   "path": "textures/turbine.png",
+   "bytes": 5711,
+   "sha256": "f92a77de2b4ab62caa380274b2d6a0bb01bbd173cc8fc5e1e3534ebe5a5306e4"
+  },
+  {
    "path": "textures/unlock.em.png",
    "bytes": 310,
    "sha256": "f2e32daa4d66b1fc713d2e436ad6f7928e0a6b09cb0e6342b8e310f32f879026"
@@ -2223,6 +2783,16 @@
    "sha256": "77bc690bca6b8865c1b04cdad196a958223ad90365132664daa85652f9d139ac"
   },
   {
+   "path": "textures/veins.em.png",
+   "bytes": 487,
+   "sha256": "653fdf72e9786974a830e17815f855655ee2a96213c1c40f46d0f723c24ab213"
+  },
+  {
+   "path": "textures/veins.png",
+   "bytes": 6215,
+   "sha256": "3a5b3e99953e0f68803e592416239e37d4e7367b206e1284f0da98f0e9e016e2"
+  },
+  {
    "path": "textures/vent.png",
    "bytes": 2149,
    "sha256": "ce71555ce0332b9b5f9b37551ef2926911d89412fb962dc5b9d5c6a7a4f9424c"
@@ -2278,6 +2848,11 @@
    "sha256": "561b2a44495ba2c1a4c8c65352874a291b7e2025bebc11cdfd45a01439100087"
   },
   {
+   "path": "textures/woodpanel.png",
+   "bytes": 763,
+   "sha256": "0fabc0e119eee86ecb4bec8740293d434fcfae87220bebb354bff90c48adbc15"
+  },
+  {
    "path": "textures/yel.em.png",
    "bytes": 310,
    "sha256": "f2e32daa4d66b1fc713d2e436ad6f7928e0a6b09cb0e6342b8e310f32f879026"
@@ -2289,8 +2864,8 @@
   },
   {
    "path": "tuning.json",
-   "bytes": 26754,
-   "sha256": "56c8bb5bb58d4ed5dc44bc03dd97f8ff62da6c791793c4d032e7672f18d9654b"
+   "bytes": 27518,
+   "sha256": "00c8a07a9ce9e2ac150d4e4e03ff896764443d7ea8e4015351bbd06d2d93de52"
   },
   {
    "path": "voice/ach_bad_credit.mp3",

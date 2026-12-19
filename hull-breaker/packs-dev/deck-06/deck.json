@@ -147,6 +147,21 @@
      "map": "#40ff80",
      "use": "vendingAgain"
     }
+   },
+   "A": {
+    "tex": "turbine"
+   },
+   "B": {
+    "tex": "turbine"
+   },
+   "C": {
+    "tex": "conduit"
+   },
+   "H": {
+    "tex": "conduit"
+   },
+   "I": {
+    "tex": "breakercab"
    }
   },
   "doors": {
@@ -317,7 +332,7 @@
     "item": "keyR"
    },
    "K": {
-    "decor": "crate",
+    "decor": "toolcart",
     "solid": true,
     "r": 0.38
    },
@@ -893,8 +908,7 @@
      "value": false
     },
     {
-     "say": "payoff_foreman",
-     "sub": 2.4
+     "scene": "foreman_payoff"
     },
     {
      "after": 2.6,
@@ -1119,6 +1133,139 @@
    }
   }
  ],
+ "cutscenes": {
+  "foreman_payoff": {
+   "anchor": "lastBoss",
+   "duration": 10.6,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 4.95,
+     "y": 1.2,
+     "ang": 2.921592653589793
+    },
+    {
+     "t": 2.8,
+     "x": 4.15,
+     "y": 0.9,
+     "ang": 2.981592653589793
+    },
+    {
+     "t": 2.9,
+     "x": 1.35,
+     "y": 1.9,
+     "ang": -1.5707963267948966,
+     "cut": true
+    },
+    {
+     "t": 6.6,
+     "x": 1.35,
+     "y": 1.8,
+     "ang": -1.5707963267948966
+    },
+    {
+     "t": 6.7,
+     "x": 2.55,
+     "y": 0.2,
+     "ang": 3.141592653589793,
+     "cut": true
+    },
+    {
+     "t": 10.5,
+     "x": 2.45,
+     "y": 0.2,
+     "ang": 3.141592653589793
+    },
+    {
+     "t": 10.6,
+     "x": 2.15,
+     "y": 0.6,
+     "ang": 0.0,
+     "cut": true
+    }
+   ],
+   "buck": [
+    {
+     "t": 0.0,
+     "x": 3.75,
+     "y": -0.3,
+     "view": "back",
+     "pose": "walk"
+    },
+    {
+     "t": 2.8,
+     "x": 1.25,
+     "y": -0.1,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 2.9,
+     "x": 1.15,
+     "y": 0.0,
+     "view": "side",
+     "pose": "reach",
+     "flip": true
+    },
+    {
+     "t": 4.4,
+     "x": 1.15,
+     "y": 0.0,
+     "view": "side",
+     "pose": "sign",
+     "flip": true
+    },
+    {
+     "t": 6.7,
+     "x": 1.25,
+     "y": 0.0,
+     "view": "front",
+     "pose": "sign"
+    },
+    {
+     "t": 9.4,
+     "x": 1.25,
+     "y": 0.0,
+     "view": "front",
+     "pose": "idle"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "sfx": "groan",
+     "shake": 0.4
+    },
+    {
+     "t": 3.4,
+     "sfx": "clank"
+    },
+    {
+     "t": 5.0,
+     "sfx": "pen"
+    },
+    {
+     "t": 7.4,
+     "stamp": "LAID OFF"
+    },
+    {
+     "t": 7.6,
+     "sfx": "stamp",
+     "shake": 0.25
+    },
+    {
+     "t": 8.0,
+     "say": "payoff_foreman",
+     "sub": 2
+    }
+   ],
+   "handoff": {
+    "x": 2.15,
+    "y": 0.6,
+    "ang": 0.0
+   }
+  }
+ },
  "par": 1800,
  "achievements": [
   {

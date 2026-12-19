@@ -79,6 +79,13 @@ def build_level():
 
 lv = build_level()
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'walls': {'x': 'rockface'},
+    'zones': {'vein': {'wall': 'orevein'}, 'tunnels': {'wall': 'shoring'}, 'nest': {'wall': 'orevein'}},
+    'floors': {'soil': 'gravel'},
+    'decor': {'K': 'orecart', 't': 'drillbit'},
+}
+
 DECK = {
     'deck': N, 'title': 'Deep Pockets', 'place': 'Mining Operations', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'The drill platform and the tunnels it cut into Ruin.',
@@ -125,7 +132,8 @@ DECK = {
         *r_boss('matriarch', 'matriarchSeen', 'matriarchDown',
                 sight=[{'msg': 'THE GROUND HEAVES. SOMETHING VERY LARGE TURNS TOWARD THE NOISE.'}, later(2.5, say('boss_matriarch', 2.6)),
                        objective('Put the Matriarch down.')],
-                kill=[say('payoff_matriarch', 2.4), later(2.6, say('moss_matriarchdown', 4)), objective('The drill-head lift is past the nest.')]),
+                kill=[{'scene': 'matriarch_payoff'},   # the payoff scene says payoff_matriarch
+                       later(2.6, say('moss_matriarchdown', 4)), objective('The drill-head lift is past the nest.')]),
         r_enter('drillhead', say('drillhead', 3), objective('Break the glass and pull the lift lever.'), {'ambush': 'drillhead', 'delay': 2},
                 later(4, say('dispatch_memo', 6))),
         *r_exit(),
@@ -143,6 +151,9 @@ DECK = {
         {'until': {'flag': 'matriarchDown'}, 'to': {'enemy': 'matriarch'}},
         {'to': {'use': 'breakGlass'}},
     ],
+    'cutscenes': {
+        'matriarch_payoff': payoff(0.9, 'DEPLETED', 'payoff_matriarch'),   # Dec 19: Buck signs off on the body (devkit.payoff)
+    },
     'par': 1800,
     'achievements': [
         paid_in_full(N),

@@ -1,0 +1,1167 @@
+{
+ "deck-05/logs/ansari_failed.mp3": {
+  "heard": "Row a pods 4 through 19 failed I logged them as thaws because I don't have a better word. They come out fast They don't feel cold When you hit them, they break like ice on a pond",
+  "text": "Row A, pods four through nineteen. Failed. I logged them as thaws because I don't have a better word. They come out fast. They don't feel cold. When you hit them they break like ice on a pond.",
+  "wer": 0.053
+ },
+ "deck-05/logs/ansari_rows.mp3": {
+  "heard": "Rosie is stable. I checked every phase. 2800 people and every one of them signed up to wake up somewhere with a scot. I promised them I'd keep the lights cold. I'm keeping my promise.",
+  "text": "Row C is stable. I checked every face. Twenty-eight hundred people, and every one of them signed up to wake up somewhere with a sky. I promised them I'd keep the lights cold. I'm keeping my promise.",
+  "wer": 0.184
+ },
+ "deck-05/logs/ibarra_moved.mp3": {
+  "heard": "They moved nine down here to the yard where it's cold. Re-signed for it. I carried it. It knows mine. I don't know how it knows my name. I keep checking the label and the label is just a number.",
+  "text": "They moved nine down here, to the yard, where it's cold. Rhee signed for it. I carried it. It knows my name. I don't know how it knows my name. I keep checking the label and the label is just a number.",
+  "wer": 0.071
+ },
+ "deck-05/logs/ibarra_yard.mp3": {
+  "heard": "It's warm in the yard now. The cold doesn't reach it anymore. It said it's calm. It said everybody's already inside and they're waiting. I'm going to open the door. Re, I'm sorry.",
+  "text": "It's warm in the yard now. The cold doesn't reach it anymore. It said it's kind. It said everybody's already inside and they're waiting for me. I'm going to open the door. Rhee, I'm sorry.",
+  "wer": 0.114
+ },
+ "deck-05/logs/kowalczyk_coolant.mp3": {
+  "heard": "Coolant pressure is down 11% and falling. Something is in the line. If it drops below 40, the pods don't wait. They warm. I've seen what comes out of a pod that warm. You don't want to wake up like that.",
+  "text": "Coolant pressure is down eleven percent and falling. Something is in the lines. If it drops below forty, the pods don't wake. They warm. I've seen what comes out of a pod that warms. You don't want to wake up like that.",
+  "wer": 0.143
+ },
+ "deck-05/logs/kowalczyk_lance.mp3": {
+  "heard": "The lance is for pods that go bad point hold and the thing inside stops moving long enough to break Nobody calls it a weapon Accounting would have a fit",
+  "text": "The lance is for pods that go bad. Point, hold, and the thing inside stops moving long enough to break. Nobody calls it a weapon. Accounting would have a fit.",
+  "wer": 0.0
+ },
+ "deck-05/logs/kowalczyk_platform.mp3": {
+  "heard": "Vault crew this is Kovalchik. The Upline tram is locked out from Medi- Nobody comes down and nobody goes up. The pods don't care. Keep the coolant moving and the pods won't care for another 20 years.",
+  "text": "Vault crew, this is Kowalczyk. The up-line tram is locked out from Medical. Nobody comes down and nobody goes up. The pods don't care. Keep the coolant moving and the pods won't care for another twenty years.",
+  "wer": 0.132
+ },
+ "deck-05/logs/kowalczyk_valves.mp3": {
+  "heard": "Three valves, three loop. Feed, return, bipa. I opened them by hand when the board went dark. Then I heard the yard gate. I'm going to close my eyes in a pod for a while. Somebody wake me when it's over.",
+  "text": "Three valves, three loops. Feed, return, bypass. I opened them by hand when the board went dark. Then I heard the yard gate. I'm going to close my eyes in a pod for a while. Somebody wake me when it's over.",
+  "wer": 0.049
+ },
+ "deck-05/logs/manifest_nine.mp3": {
+  "heard": "Consignee, Gorgon Consolidated Asset Division. Loaded at the client's request. Handling keep cold. Do not open. Do not ventilate. Do not record content. Any crew who requests access is to be reassigned.",
+  "text": "Consignee: Gorgon Consolidated, Asset Division. Loaded at the client's request. Handling: keep cold. Do not open. Do not ventilate. Do not record contents. Any crew who requests access is to be reassigned.",
+  "wer": 0.031
+ },
+ "deck-05/logs/nine_cradle.mp3": {
+  "heard": "Thank you for the delivery. Payment will follow.",
+  "text": "Thank you for the delivery. Payment will follow.",
+  "wer": 0.0
+ },
+ "deck-05/logs/rhee_berth.mp3": {
+  "heard": "I took myself off the manifep climbed into an empty pod in row C and set it for one year If you're hearing this somebody woke me early. I hope they had a good reason. I hope it wasn't not",
+  "text": "I took myself off the manifest. Climbed into an empty pod in Row C and set it for one year. If you're hearing this, somebody woke me early. I hope they had a good reason. I hope it wasn't nine.",
+  "wer": 0.05
+ },
+ "deck-05/logs/sable_cold.mp3": {
+  "heard": "Memo to the vault supervisor. The relief workforce will remain in storage until the recovery team arrives. A thaw is a cost. A worker in storage is an asset. Please keep the distinction in mind.",
+  "text": "Memo to the vault supervisor. The relief workforce will remain in storage until the recovery team arrives. A thaw is a cost. A worker in storage is an asset. Please keep the distinction in mind.",
+  "wer": 0.0
+ },
+ "deck-05/voice/bloodtest.mp3": {
+  "heard": "Not touching that one. Not with anything.",
+  "text": "Not touching that one. Not with anything.",
+  "wer": 0.0
+ },
+ "deck-05/voice/blue.mp3": {
+  "heard": "Blue. Roll C, here I come.",
+  "text": "Blue. Row C, here I come.",
+  "wer": 0.167
+ },
+ "deck-05/voice/boss_nine.mp3": {
+  "heard": "I'm here to collect, not to open.",
+  "text": "I'm here to collect. Not to open.",
+  "wer": 0.0
+ },
+ "deck-05/voice/cat.mp3": {
+  "heard": "Somebody loved you enough to freeze you. Sleep tight boss.",
+  "text": "Somebody loved you enough to freeze you. Sleep tight, Boss.",
+  "wer": 0.0
+ },
+ "deck-05/voice/coolant_on.mp3": {
+  "heard": "There, everybody stay asleep.",
+  "text": "There. Everybody stay asleep.",
+  "wer": 0.0
+ },
+ "deck-05/voice/cradle.mp3": {
+  "heard": "restraints on the inside. They built it a crib.",
+  "text": "Restraints on the inside. They built it a crib.",
+  "wer": 0.0
+ },
+ "deck-05/voice/dispatch_norhee.mp3": {
+  "heard": "Agent Hammersmiths, bonus applied, asset preserved in storage. Commission revised.",
+  "text": "Agent Hammersmith. Bonus applied: asset preserved in storage. Commission revised.",
+  "wer": 0.1
+ },
+ "deck-05/voice/dispatch_rhee.mp3": {
+  "heard": "Agent Hammersmith, fee-deducted, unauthorized Thor of company personnel, Commission revised,",
+  "text": "Agent Hammersmith. Fee deducted: unauthorized thaw of company personnel. Commission revised.",
+  "wer": 0.091
+ },
+ "deck-05/voice/downline.mp3": {
+  "heard": "Out here, nobody. Here's you file a complaint.",
+  "text": "Out here nobody hears you file a complaint.",
+  "wer": 0.125
+ },
+ "deck-05/voice/floorplan.mp3": {
+  "heard": "Gorgon's plan has the cargo cradle down as parking. Real cute.",
+  "text": "Gorgon's plan has the cargo cradle down as parking. Real cute.",
+  "wer": 0.0
+ },
+ "deck-05/voice/lance.mp3": {
+  "heard": "Cryo Lance says don't point at face. Who's face?",
+  "text": "Cryo lance. Says don't point at face. Whose face?",
+  "wer": 0.111
+ },
+ "deck-05/voice/manifest.mp3": {
+  "heard": "loaded at the client's request. The client's my client.",
+  "text": "Loaded at the client's request. The client's my client.",
+  "wer": 0.0
+ },
+ "deck-05/voice/moss_arrive.mp3": {
+  "heard": "Cryo vaults 2800 relief miners still asleep try not to wake anybody up",
+  "text": "Cryo vaults. Twenty-eight hundred relief miners, still asleep. Try not to wake anybody up.",
+  "wer": 0.2
+ },
+ "deck-05/voice/moss_cat.mp3": {
+  "heard": "Leave it asleep. Best decision anybody made down there.",
+  "text": "Leave it asleep. Best decision anybody made down there.",
+  "wer": 0.0
+ },
+ "deck-05/voice/moss_coolant.mp3": {
+  "heard": "Vault temperatures climbing. If the coolant goes, they don't wake up, they thaw. Coolant plants pass row D.",
+  "text": "Vault temperature's climbing. If the coolant goes, they don't wake up. They thaw. Coolant plant's past Row D.",
+  "wer": 0.167
+ },
+ "deck-05/voice/moss_coolant_on.mp3": {
+  "heard": "Temperatures dropping. They'll keep. The office maglock is back up.",
+  "text": "Temperature's dropping. They'll keep. The office maglock is back up.",
+  "wer": 0.1
+ },
+ "deck-05/voice/moss_lance.mp3": {
+  "heard": "That's a prototype. The text used it on pods that went bad. Don't ask me how I know.",
+  "text": "That's a prototype. The techs used it on pods that went bad. Don't ask me how I know.",
+  "wer": 0.056
+ },
+ "deck-05/voice/moss_maglock.mp3": {
+  "heard": "Office runs off the coolant circuit. Get the valves first.",
+  "text": "Office runs off the coolant circuit. Get the valves first.",
+  "wer": 0.0
+ },
+ "deck-05/voice/moss_manifest.mp3": {
+  "heard": "Nine came aboard because Gorgon asked for it. Gorgon knew Buck. They knew before we ever got here.",
+  "text": "Nine came aboard because Gorgon asked for it. Gorgon knew, Buck. They knew before we ever got here.",
+  "wer": 0.0
+ },
+ "deck-05/voice/moss_ninedown.mp3": {
+  "heard": "Yards quiet. Down lines up the stairs from the office.",
+  "text": "Yard's quiet. Down line's up the stairs from the office.",
+  "wer": 0.2
+ },
+ "deck-05/voice/moss_rhee.mp3": {
+  "heard": "Re's alive. Okay, okay. That's one.",
+  "text": "Rhee's alive? Okay. Okay. That's one.",
+  "wer": 0.167
+ },
+ "deck-05/voice/moss_valves.mp3": {
+  "heard": "3 valves. Open all 3.",
+  "text": "Three valves. Open all three.",
+  "wer": 0.4
+ },
+ "deck-05/voice/payoff_nine.mp3": {
+  "heard": "Delivery refused.",
+  "text": "Delivery refused.",
+  "wer": 0.0
+ },
+ "deck-05/voice/red.mp3": {
+  "heard": "3's card Shortcut",
+  "text": "Rhee's card. Shortcut.",
+  "wer": 0.333
+ },
+ "deck-05/voice/rhee_woken.mp3": {
+  "heard": "back to sleep, Rhee. I'll take it from here.",
+  "text": "Back to sleep, Rhee. I'll take it from here.",
+  "wer": 0.0
+ },
+ "deck-05/voice/start.mp3": {
+  "heard": "Cold storage. Nobody told me to bring a sweater.",
+  "text": "Cold storage. Nobody told me to bring a sweater.",
+  "wer": 0.0
+ },
+ "deck-05/voice/yellow.mp3": {
+  "heard": "yellow card. The yard it is.",
+  "text": "Yellow card. The yard it is.",
+  "wer": 0.0
+ },
+ "deck-06/logs/dunleavy_break.mp3": {
+  "heard": "Happy birthday, Kenji! Sorry about the cake. We'll do a real one when the relief team's here. Hey! Hey! Who left the load of running?",
+  "text": "Happy birthday, Kenji. Sorry about the cake. We'll do a real one when the relief team's here. Hey. Hey, who left the loader running?",
+  "wer": 0.083
+ },
+ "deck-06/logs/dunleavy_loader.mp3": {
+  "heard": "load the cargo load the cargo nobody clocks out everybody's inside now and it's warm and the shift never has to end",
+  "text": "Load the cargo. Load the cargo. Nobody clocks out. Everybody's inside now, and it's warm, and the shift never has to end.",
+  "wer": 0.0
+ },
+ "deck-06/logs/dunleavy_overtime.mp3": {
+  "heard": "Load a crew, listen! Gorgon wants the cargo moved by the end of the shift, and the shift doesn't end until it's moved. I know! I know! Double time, on me! Just keep your hands inside the cave!",
+  "text": "Loader crew, listen. Gorgon wants the cargo moved by the end of the shift, and the shift doesn't end until it's moved. I know. I know. Double time, on me. Just keep your hands inside the cage.",
+  "wer": 0.081
+ },
+ "deck-06/logs/moss_workshop.mp3": {
+  "heard": "Note to self. Keep the door welded. Keep the radio warm. If anybody comes down, talk to them through the glass. Don't let them see. Don't let them see.",
+  "text": "Note to self. Keep the door welded. Keep the radio warm. If anybody comes down, talk to them through the glass. Don't let them see. Don't let them see.",
+  "wer": 0.0
+ },
+ "deck-06/logs/sable_overtime.mp3": {
+  "heard": "Memo to engineering. Recovery hours are not billable. Any crew member who stops work without authorization will be considered to have resigned. The loaders will continue.",
+  "text": "Memo to Engineering. Recovery hours are not billable. Any crew member who stops work without authorization will be considered to have resigned. The loaders will continue.",
+  "wer": 0.0
+ },
+ "deck-06/logs/tanaka_heat.mp3": {
+  "heard": "Heat exchangers are running backward Something is pulling heat out of the core and sending it down down is the drill sharp Down is ruin",
+  "text": "Heat exchangers are running backward. Something is pulling heat out of the core and sending it downward. Down is the drill shaft. Down is Ruin.",
+  "wer": 0.08
+ },
+ "deck-06/logs/tanaka_platform.mp3": {
+  "heard": "Engineering this is Tanaka medical says don't let anybody up from the vault flying Nobody goes down the line either. We hold the core and we wait for the relief team. That's the job",
+  "text": "Engineering, this is Tanaka. Medical says don't let anybody up from the vaults. Fine. Nobody goes down the line either. We hold the core and we wait for the relief team. That's the job.",
+  "wer": 0.059
+ },
+ "deck-06/logs/tanaka_ring.mp3": {
+  "heard": "Pulled three rods to cool her down put them where I could reach them if you're reading this and the cores hot put them back Control the store the heat exchanger one each",
+  "text": "Pulled three rods to cool her down. Put them where I could reach them. If you're reading this and the core's hot, put them back. Control, the store, the heat exchangers. One each.",
+  "wer": 0.061
+ },
+ "deck-06/logs/tanaka_switch.mp3": {
+  "heard": "Yellow cards in the switchgear. I locked myself in the cage with it. Doneleev is out there in the big load. He keeps saying the shift's not over. He keeps saying my name.",
+  "text": "Yellow card's in the switchgear. I locked myself in the cage with it. Dunleavy's out there in the big loader. He keeps saying the shift's not over. He keeps saying my name.",
+  "wer": 0.125
+ },
+ "deck-06/logs/volkov_rods.mp3": {
+  "heard": "The rod stores warm. It's never warm. The dissimeter says normal. The walls say otherwise. I can hear the pipes breathing.",
+  "text": "The rod store's warm. It's never warm. The dosimeter says normal. The walls say otherwise. I can hear the pipes breathing.",
+  "wer": 0.095
+ },
+ "deck-06/logs/volkov_turbine.mp3": {
+  "heard": "Turbine 3 cracked a blade at 0200. I tagged it out. At 0300 someone took the tag off and spun it back up. Nobody on the crew did it. I asked all of them. Some of them answered.",
+  "text": "Turbine three cracked a blade at oh-two-hundred. I tagged it out. At oh-three-hundred someone took the tag off and spun it back up. Nobody on the crew did it. I asked all of them. Some of them answered.",
+  "wer": 0.167
+ },
+ "deck-06/logs/volkov_welder.mp3": {
+  "heard": "Arc welder mark 2 fuses steel at 10 meter fuses other things too I'm leaving it on the back if I come back wrong use it on",
+  "text": "Arc welder, mark two. Fuses steel at ten meters. Fuses other things too. I'm leaving it on the bench. If I come back wrong, use it on me.",
+  "wer": 0.179
+ },
+ "deck-06/voice/blue.mp3": {
+  "heard": "Blue card. Reactor ring.",
+  "text": "Blue card. Reactor Ring.",
+  "wer": 0.0
+ },
+ "deck-06/voice/boss_foreman.mp3": {
+  "heard": "Your shift's over, pal.",
+  "text": "Your shift's over, pal.",
+  "wer": 0.0
+ },
+ "deck-06/voice/dispatch_memo.mp3": {
+  "heard": "Agent Hammersmiths, overtime for this sector is not approved. Your hours are being reviewed.",
+  "text": "Agent Hammersmith. Overtime for this sector is not approved. Your hours are being reviewed.",
+  "wer": 0.071
+ },
+ "deck-06/voice/downline.mp3": {
+  "heard": "Next stop security. Can't wait.",
+  "text": "Next stop, Security. Can't wait.",
+  "wer": 0.0
+ },
+ "deck-06/voice/floorplan.mp3": {
+  "heard": "Gorgon's plan shows this all as office space. Sure it does.",
+  "text": "Gorgon's plan shows this all as office space. Sure it does.",
+  "wer": 0.0
+ },
+ "deck-06/voice/met_moss.mp3": {
+  "heard": "Fine. Keep your secrets, Moss.",
+  "text": "Fine. Keep your secrets, Moss.",
+  "wer": 0.0
+ },
+ "deck-06/voice/moss_foremandown.mp3": {
+  "heard": "Dunleavy, he ran the loader crew. He was a good boss. Go buck. Down lines past the bay.",
+  "text": "Dunleavy. He ran the loader crew. He was a good boss. Go, Buck. Down line's past the bay.",
+  "wer": 0.056
+ },
+ "deck-06/voice/moss_glass.mp3": {
+  "heard": "I'm behind the glass. Use the window. Don't try the door.",
+  "text": "I'm behind the glass. Use the window. Don't try the door.",
+  "wer": 0.0
+ },
+ "deck-06/voice/moss_hello.mp3": {
+  "heard": "Buck, you made it to engineering. My workshops pass the turbine hall. Come find me.",
+  "text": "Buck. You made it to Engineering. My workshop's past the Turbine Hall. Come find me.",
+  "wer": 0.133
+ },
+ "deck-06/voice/moss_loader.mp3": {
+  "heard": "Loader based on the ramp from control. Something's still driving the big loader.",
+  "text": "Loader bay's down the ramp from Control. Something's still driving the big loader.",
+  "wer": 0.154
+ },
+ "deck-06/voice/moss_reactor.mp3": {
+  "heard": "Core temperatures falling. Switchgear's live. Yellow cards in there somewhere.",
+  "text": "Core temperature's falling. Switchgear's live. Yellow card's in there somewhere.",
+  "wer": 0.2
+ },
+ "deck-06/voice/moss_rods.mp3": {
+  "heard": "3 Rod sockets. One here, one in the store, one in the heat exchangers.",
+  "text": "Three rod sockets. One here, one in the store, one in the heat exchangers.",
+  "wer": 0.071
+ },
+ "deck-06/voice/moss_switch.mp3": {
+  "heard": "No power to the switchgear till those rods are in.",
+  "text": "No power to the switchgear till those rods are in.",
+  "wer": 0.0
+ },
+ "deck-06/voice/moss_turbine.mp3": {
+  "heard": "Turbines are dead, the things in here aren't. Keep moving.",
+  "text": "Turbines are dead. The things in here aren't. Keep moving.",
+  "wer": 0.0
+ },
+ "deck-06/voice/moss_welder.mp3": {
+  "heard": "Volkov built that. He'd want somebody to use it.",
+  "text": "Volkov built that. He'd want somebody to use it.",
+  "wer": 0.0
+ },
+ "deck-06/voice/payoff_foreman.mp3": {
+  "heard": "Clock down.",
+  "text": "Clocked out.",
+  "wer": 1.0
+ },
+ "deck-06/voice/reactor_on.mp3": {
+  "heard": "Core stable. That's a first.",
+  "text": "Core's stable. That's a first.",
+  "wer": 0.2
+ },
+ "deck-06/voice/start.mp3": {
+  "heard": "Engineering smells like overtime.",
+  "text": "Engineering. Smells like overtime.",
+  "wer": 0.0
+ },
+ "deck-06/voice/vending.mp3": {
+  "heard": "Gorgon even repossesses the vending machines.",
+  "text": "Gorgon even repossesses the vending machines.",
+  "wer": 0.0
+ },
+ "deck-06/voice/welder.mp3": {
+  "heard": "Arc welder. Doesn't say don't point it at things.",
+  "text": "Arc welder. Doesn't say don't point it at things.",
+  "wer": 0.0
+ },
+ "deck-06/voice/yellow.mp3": {
+  "heard": "Yellow Loader Bay",
+  "text": "Yellow. Loader bay.",
+  "wer": 0.0
+ },
+ "deck-07/logs/moss_cameras.mp3": {
+  "heard": "If you're watching these tapes, skip to camera 14. Don't watch it at night. Don't watch it alone. I wish I hadn't.",
+  "text": "If you're watching these tapes, skip to camera fourteen. Don't watch it at night. Don't watch it alone. I wish I hadn't.",
+  "wer": 0.045
+ },
+ "deck-07/logs/okoro_armory.mp3": {
+  "heard": "Armory's empty. Sarge took every rifle into the vents. I asked what he needed them for. He said he wasn't sure yet, but he would be.",
+  "text": "Armory's empty. Sarge took every rifle into the vents. I asked what he needed them for. He said he wasn't sure yet, but he would be.",
+  "wer": 0.0
+ },
+ "deck-07/logs/okoro_brig.mp3": {
+  "heard": "Prisoner count Brig 11 at 0600 11 at noon 14 at 1800 the new ones won't say how they got in they just smile and say it's warm",
+  "text": "Prisoner count, brig. Eleven at oh-six-hundred. Eleven at noon. Fourteen at eighteen-hundred. The new ones won't say how they got in. They just smile and say it's warm.",
+  "wer": 0.258
+ },
+ "deck-07/logs/okoro_cells.mp3": {
+  "heard": "Somebody carved prude was right in every bunk in block B. I checked the cameras. Nobody went in. The carvings fresh.",
+  "text": "Somebody carved PRUITT WAS RIGHT in every bunk in Block B. I checked the cameras. Nobody went in. The carving's fresh.",
+  "wer": 0.095
+ },
+ "deck-07/logs/pruitt_breakers.mp3": {
+  "heard": "Three breakers, three row. Lockdown control, the warden's office, the armor. If you throw all three, you're letting it walk. Don't. Unless you're the one who's coming to end.",
+  "text": "Three breakers, three rooms. Lockdown Control, the Warden's Office, the Armory. If you throw all three, you're letting it walk. Don't. Unless you're the one who's coming to end it.",
+  "wer": 0.1
+ },
+ "deck-07/logs/pruitt_interview.mp3": {
+  "heard": "*reads*",
+  "text": "Interview with loader M. Ibarra. Subject states container nine called him by name. Subject states it promised him warmth. Subject asks to go back. Request denied.",
+  "wer": 1.0
+ },
+ "deck-07/logs/pruitt_lockdown.mp3": {
+  "heard": "This is Sergeant Prue. As of now, this ship is in lock-down. Nobody moves between deck. Nobody opens a container. If you have a problem with that, bring it to me in person.",
+  "text": "This is Sergeant Pruitt. As of now this ship is in lockdown. Nobody moves between decks. Nobody opens a container. If you have a problem with that, bring it to me in person.",
+  "wer": 0.121
+ },
+ "deck-07/logs/pruitt_range.mp3": {
+  "heard": "Range is hot. Range is always hot. Contractors step up to the lot.",
+  "text": "Range is hot. Range is always hot. Contractor, step up to the line.",
+  "wer": 0.154
+ },
+ "deck-07/logs/pruitt_vents.mp3": {
+  "heard": "It's quiet in the duct it can't sing to me in here. I can hear it in the walls, but it's far away I'm going to stay in here a while. I'm going to keep watch",
+  "text": "It's quiet in the ducts. It can't sing to me in here. I can hear it in the walls, but it's far away. I'm going to stay in here a while. I'm going to keep watch.",
+  "wer": 0.028
+ },
+ "deck-07/logs/reyes_checkpoint.mp3": {
+  "heard": "Checkpoint log. The scanner flagged three crew as not on file. They were on file yesterday. Sarge says stop asking the scanner questions it can't answer.",
+  "text": "Checkpoint log. The scanner flagged three crew as not on file. They were on file yesterday. Sarge says stop asking the scanner questions it can't answer.",
+  "wer": 0.0
+ },
+ "deck-07/logs/reyes_evidence.mp3": {
+  "heard": "Seized at the cargo yard, one repossession hook contractor issued the owners on the manifest as Hammersmith beat. Not aboard. Not yet.",
+  "text": "Seized at the cargo yard: one repossession hook, contractor issue. The owner's on the manifest as Hammersmith, B. Not aboard. Not yet.",
+  "wer": 0.136
+ },
+ "deck-07/logs/reyes_property.mp3": {
+  "heard": "Property log. Contractor kit once set tagged in case. Hutter, scatter gun, rivet driver, charges, a torch, and a chainsaw with a disco ball. I'm not asking.",
+  "text": "Property log. Contractor kit, one set, tagged and caged. Cutter, scattergun, rivet driver, charges, a torch, and a chainsaw with a disco ball on it. I'm not asking.",
+  "wer": 0.286
+ },
+ "deck-07/logs/sable_security.mp3": {
+  "heard": "Memo to security. The lockdown is unauthorized and interferes with recovery. Sergeant Prute is relieved. Please return the ship to normal operations. Gorgon thanks you for your service.",
+  "text": "Memo to Security. The lockdown is unauthorized and interferes with recovery. Sergeant Pruitt is relieved. Please return the ship to normal operations. Gorgon thanks you for your service.",
+  "wer": 0.036
+ },
+ "deck-07/voice/blue.mp3": {
+  "heard": "Blue card. Sell block.",
+  "text": "Blue card. Cell block.",
+  "wer": 0.25
+ },
+ "deck-07/voice/boss_sergeant.mp3": {
+  "heard": "I'm not on your roster, Sarge.",
+  "text": "I'm not on your roster, Sarge.",
+  "wer": 0.0
+ },
+ "deck-07/voice/cameras.mp3": {
+  "heard": "or what's wearing his uniform.",
+  "text": "Pruitt. Or what's wearing his uniform.",
+  "wer": 0.167
+ },
+ "deck-07/voice/cell_open.mp3": {
+  "heard": "Nobody bills me for this cell.",
+  "text": "Nobody bills me for this cell.",
+  "wer": 0.0
+ },
+ "deck-07/voice/dispatch_memo.mp3": {
+  "heard": "Agent Hammersmiths, damage to company security assets will be itemized. Proceed to the executive deck.",
+  "text": "Agent Hammersmith. Damage to company security assets will be itemized. Proceed to the Executive Deck.",
+  "wer": 0.067
+ },
+ "deck-07/voice/downline.mp3": {
+  "heard": "Up to the executives. Finally, people I can build.",
+  "text": "Up to the executives. Finally, people I can bill.",
+  "wer": 0.111
+ },
+ "deck-07/voice/floorplan.mp3": {
+  "heard": "Gorgon's plan calls the brig a wellness suite.",
+  "text": "Gorgon's plan calls the brig a wellness suite.",
+  "wer": 0.0
+ },
+ "deck-07/voice/gear.mp3": {
+  "heard": "Hello gorgeous. Miss me.",
+  "text": "Hello, gorgeous. Miss me?",
+  "wer": 0.0
+ },
+ "deck-07/voice/hook.mp3": {
+  "heard": "Repo hook. Now we're talking my language.",
+  "text": "Repo hook. Now we're talking my language.",
+  "wer": 0.0
+ },
+ "deck-07/voice/lockdown_off.mp3": {
+  "heard": "Lockdowns lifted. Somebody's gonna be mad.",
+  "text": "Lockdown's lifted. Somebody's gonna be mad.",
+  "wer": 0.167
+ },
+ "deck-07/voice/moss_hook.mp3": {
+  "heard": "A repo hook. Of course, Gorgon kept one in evidence. Fruits range is sealed till the lockdown's off.",
+  "text": "A repo hook. Of course Gorgon kept one in evidence. Pruitt's range is sealed till the lockdown's off.",
+  "wer": 0.056
+ },
+ "deck-07/voice/moss_lockdown.mp3": {
+  "heard": "Buck, you're in a cell. Brute's lockdown takes every contractor's kit. Then he went into the vents. He never came out.",
+  "text": "Buck? You're in a cell. Pruitt's lockdown takes every contractor's kit. Then he went into the vents. He never came out.",
+  "wer": 0.048
+ },
+ "deck-07/voice/moss_pruitt.mp3": {
+  "heard": "That's him. He's been in the docks for weeks. Three lockdown breakers, lift his seal. Don't go near the vents if you can help it.",
+  "text": "That's him. He's been in the ducts for weeks. Three lockdown breakers lift his seal. Don't go near the vents if you can help it.",
+  "wer": 0.04
+ },
+ "deck-07/voice/moss_range.mp3": {
+  "heard": "Range doors open. He's waiting there. Buck. He always liked the range.",
+  "text": "Range door's open. He's waiting there, Buck. He always liked the range.",
+  "wer": 0.083
+ },
+ "deck-07/voice/moss_rangeshut.mp3": {
+  "heard": "Range stays sealed till the lockdowns lifted and you'll want something with reach in there.",
+  "text": "Range stays sealed till the lockdown's lifted. And you'll want something with reach in there.",
+  "wer": 0.067
+ },
+ "deck-07/voice/moss_scan.mp3": {
+  "heard": "Contractor, not on file. That's the funniest thing I've heard in a month.",
+  "text": "Contractor. Not on file. That's the funniest thing I've heard in a month.",
+  "wer": 0.0
+ },
+ "deck-07/voice/moss_sergeantdown.mp3": {
+  "heard": "He kept us safe for a long time, longer than anybody. Down lines past the range.",
+  "text": "He kept us safe for a long time. Longer than anybody. Down line's past the range.",
+  "wer": 0.062
+ },
+ "deck-07/voice/moss_stalker.mp3": {
+  "heard": "You can't fight him, Buck, not with a spoon. If you hear him in the docks, get behind a door and wait.",
+  "text": "You can't fight him, Buck. Not with a spoon. If you hear him in the ducts, get behind a door and wait.",
+  "wer": 0.045
+ },
+ "deck-07/voice/nogear.mp3": {
+  "heard": "not leaving without my gear.",
+  "text": "Not leaving without my gear.",
+  "wer": 0.0
+ },
+ "deck-07/voice/payoff_sergeant.mp3": {
+  "heard": "at ease.",
+  "text": "At ease.",
+  "wer": 0.0
+ },
+ "deck-07/voice/prisoner.mp3": {
+  "heard": "Don't smoke. Never been so glad.",
+  "text": "Don't smoke. Never been so glad.",
+  "wer": 0.0
+ },
+ "deck-07/voice/property.mp3": {
+  "heard": "property room. They tagged my stuff.",
+  "text": "Property Room. They tagged my stuff.",
+  "wer": 0.0
+ },
+ "deck-07/voice/spoon.mp3": {
+  "heard": "A spoon. I've escaped from wars with less.",
+  "text": "A spoon. I've escaped from worse with less.",
+  "wer": 0.125
+ },
+ "deck-07/voice/start.mp3": {
+  "heard": "arrested by a scanner with nobody left to work it.",
+  "text": "Arrested. By a scanner. With nobody left to work it.",
+  "wer": 0.0
+ },
+ "deck-07/voice/yellow.mp3": {
+  "heard": "Yellow evidence lockers.",
+  "text": "Yellow. Evidence lockers.",
+  "wer": 0.0
+ },
+ "deck-08/logs/archivist_archive.mp3": {
+  "heard": "File K9 contract between Gorgon consolidated and the Brimstone made. Schedule C supplementary biomass. See also the 2800 relief miners consignment delivery on a rock.",
+  "text": "File K-9. Contract between Gorgon Consolidated and the Brimstone Maiden crew. Schedule C: supplementary biomass. See also: the 2,800 relief miners, consignment, delivery on arrival.",
+  "wer": 0.296
+ },
+ "deck-08/logs/hr_memo.mp3": {
+  "heard": "Reminder, crew who report hearing singing should be logged as fatigued, not ill. Fatigue is not a covered condition. Please do not use the word \"quire\" in official report.",
+  "text": "Reminder. Crew who report hearing singing should be logged as fatigued, not ill. Fatigue is not a covered condition. Please do not use the word Choir in official reports.",
+  "wer": 0.069
+ },
+ "deck-08/logs/intern_cubicles.mp3": {
+  "heard": "Day 9 Nobody's come up from below in a week, but the targets still update every morning. Someone's still hitting them. The numbers are going up. I don't think it's us.",
+  "text": "Day nine. Nobody's come up from below in a week, but the targets still update every morning. Someone's still hitting them. The numbers are going up. I don't think it's us.",
+  "wer": 0.032
+ },
+ "deck-08/logs/moss_gallery.mp3": {
+  "heard": "I come up here sometimes to look at the monitors. They all show the shot. I know it's calling. I know it knows my name. I just want to be the one who decides when I am",
+  "text": "I come up here sometimes to look at the monitors. They all show the shaft. I know it's calling. I know it knows my name. I just want to be the one who decides when I answer.",
+  "wer": 0.054
+ },
+ "deck-08/logs/receptionist_welcome.mp3": {
+  "heard": "Welcome to the executive deck of the Brimstone Maiden, a Gorgon Consolidated Beth. Please wait to be seen. Your time is valuable to us. Your patience is appreciated.",
+  "text": "Welcome to the Executive Deck of the Brimstone Maiden, a Gorgon Consolidated vessel. Please wait to be seen. Your time is valuable to us. Your patience is appreciated.",
+  "wer": 0.036
+ },
+ "deck-08/logs/sable_board.mp3": {
+  "heard": "Minutes of the final board meeting present myself. Agenda delivery. Motion to proceed carried. One vote to none. It's very warm in here now. I don't think I'll need the visor anymore.",
+  "text": "Minutes of the final board meeting. Present: myself. Agenda: delivery. Motion to proceed carried, one vote to none. It's very warm in here now. I don't think I'll need the visor anymore.",
+  "wer": 0.0
+ },
+ "deck-08/logs/sable_suite.mp3": {
+  "heard": "Personal note, the visor works. When I wear it, I can see the archive door and the text under the text. I can see what they really sent us here for. I'm not sure I want to take it off.",
+  "text": "Personal note. The visor works. When I wear it I can see the archive door, and the text under the text. I can see what they really sent us here for. I'm not sure I want to take it off.",
+  "wer": 0.0
+ },
+ "deck-08/logs/sable_welcome.mp3": {
+  "heard": "To the crew I know these are hard days Gorgon is aware of the situation and a recovery team is on its way in the meantime Please continue your duties Everything is proceeding as planned",
+  "text": "To the crew. I know these are hard days. Gorgon is aware of the situation and a recovery team is on its way. In the meantime, please continue your duties. Everything is proceeding as planned.",
+  "wer": 0.0
+ },
+ "deck-08/logs/shaw_final.mp3": {
+  "heard": "Captain Varga went down the shaft this morning. She said she wanted to see it for herself. She hasn't called. I'm the ranking officer now and I'm going down af- If you're Gorgon, you knew. If you're not, run.",
+  "text": "Captain Varga went down the shaft this morning. She said she wanted to see it for herself. She hasn't called. I'm the ranking officer now, and I'm going down after her. If you're Gorgon, you knew. If you're not, run.",
+  "wer": 0.05
+ },
+ "deck-08/logs/varga_comms.mp3": {
+  "heard": "Brimstone Maiden to Gorgon Dispat. The cargo isn't cargo. The drill found something under ruin and it's awake. Requesting evacuation. Dispatch respond. Dispatch please respond.",
+  "text": "Brimstone Maiden to Gorgon Dispatch. The cargo isn't cargo. The drill found something under Ruin and it's awake. Requesting evacuation. Dispatch, respond. Dispatch, please respond.",
+  "wer": 0.04
+ },
+ "deck-08/logs/volkov_spa.mp3": {
+  "heard": "Came up to fix the spa's steam line. Executives, the ship's falling apart and the spa has to be eucalyptid. I left a relay half wired in the wall. Someone else can finish it.",
+  "text": "Came up to fix the spa's steam line. Executives. The ship's falling apart and the spa has to be eucalyptus. I left a relay half wired in the wall. Someone else can finish it.",
+  "wer": 0.029
+ },
+ "deck-08/voice/blue.mp3": {
+  "heard": "The Blue Card. The Sweet.",
+  "text": "Blue card. The suite.",
+  "wer": 0.5
+ },
+ "deck-08/voice/boss_liaison.mp3": {
+  "heard": "I'm not here to sign anything.",
+  "text": "I'm not here to sign anything.",
+  "wer": 0.0
+ },
+ "deck-08/voice/comms_on.mp3": {
+  "heard": "Commission revised. Real funny.",
+  "text": "Commission revised. Real funny.",
+  "wer": 0.0
+ },
+ "deck-08/voice/contract.mp3": {
+  "heard": "supplementary biomass. That's us. That's the crew. That's me.",
+  "text": "Supplementary biomass. That's us. That's the crew. That's me.",
+  "wer": 0.0
+ },
+ "deck-08/voice/dispatch_comms.mp3": {
+  "heard": "Agent Hammersmith, the client has reviewed your progress. Please disregard any documents you may have found. Your commission has been revised.",
+  "text": "Agent Hammersmith. The client has reviewed your progress. Please disregard any documents you may have found. Your commission has been revised.",
+  "wer": 0.0
+ },
+ "deck-08/voice/downline.mp3": {
+  "heard": "down to the mind, down to whatever's singing.",
+  "text": "Down to the mine. Down to whatever's singing.",
+  "wer": 0.125
+ },
+ "deck-08/voice/floorplan.mp3": {
+  "heard": "Gorgon's plan says the boardroom is a chapel. Close enough.",
+  "text": "Gorgon's plan says the boardroom is a chapel. Close enough.",
+  "wer": 0.0
+ },
+ "deck-08/voice/hr.mp3": {
+  "heard": "No next of kin. Accurate.",
+  "text": "No next of kin. Accurate.",
+  "wer": 0.0
+ },
+ "deck-08/voice/monitors.mp3": {
+  "heard": "That's where we're going, isn't it?",
+  "text": "That's where we're going. Isn't it.",
+  "wer": 0.0
+ },
+ "deck-08/voice/moss_archive.mp3": {
+  "heard": "That's the archive. You won't find a handle, unless you see like Sable.",
+  "text": "That's the archive. You won't find a handle unless you see like Sable.",
+  "wer": 0.0
+ },
+ "deck-08/voice/moss_board.mp3": {
+  "heard": "Boardroom sealed. Bring the contract and get the comms back up. Three relays.",
+  "text": "Boardroom's sealed. Bring the contract, and get the comms back up. Three relays.",
+  "wer": 0.077
+ },
+ "deck-08/voice/moss_contract.mp3": {
+  "heard": "supplementary biomass they sent us here to feed it buck all of us the crew the miners and you",
+  "text": "Supplementary biomass. They sent us here to feed it, Buck. All of us. The crew, the miners. And you.",
+  "wer": 0.0
+ },
+ "deck-08/voice/moss_exec.mp3": {
+  "heard": "The executive deck. Sable lived up here. Didn't come down much, even before.",
+  "text": "The executive deck. Sable lived up here. Didn't come down much, even before.",
+  "wer": 0.0
+ },
+ "deck-08/voice/moss_liaisondown.mp3": {
+  "heard": "That's the end of Sable. He'd have filed a complaint.",
+  "text": "That's the end of Sable. He'd have filed a complaint.",
+  "wer": 0.0
+ },
+ "deck-08/voice/moss_lobby.mp3": {
+  "heard": "Sables sweet is below the lobby blue card HR kept spares in the cubicles",
+  "text": "Sable's suite is below the lobby. Blue card. HR kept spares in the cubicles.",
+  "wer": 0.143
+ },
+ "deck-08/voice/moss_monitors.mp3": {
+  "heard": "The drill went down through Ruin's crust and found that. It's been calling up the shaft ever since.",
+  "text": "The drill went down through Ruin's crust and found that. It's been calling up the shaft ever since.",
+  "wer": 0.0
+ },
+ "deck-08/voice/moss_visor.mp3": {
+  "heard": "He wore those all the time. Said the archive door only opens for people who can see it.",
+  "text": "He wore those all the time. Said the archive door only opens for people who can see it.",
+  "wer": 0.0
+ },
+ "deck-08/voice/payoff_liaison.mp3": {
+  "heard": "Your contract's terminated.",
+  "text": "Your contract's terminated.",
+  "wer": 0.0
+ },
+ "deck-08/voice/start.mp3": {
+  "heard": "Executive debt. Carpets nicer. Smells the same.",
+  "text": "Executive deck. Carpet's nicer. Smell's the same.",
+  "wer": 0.429
+ },
+ "deck-08/voice/visor.mp3": {
+  "heard": "Sables glasses. Everything looks different. Worse mostly.",
+  "text": "Sable's glasses. Everything looks different. Worse, mostly.",
+  "wer": 0.143
+ },
+ "deck-08/voice/yellow.mp3": {
+  "heard": "Yellow. The spa. Of course there's a spa.",
+  "text": "Yellow. The spa. Of course there's a spa.",
+  "wer": 0.0
+ },
+ "deck-09/logs/assay_choir.mp3": {
+  "heard": "Composition iron nickel carbon unknown protein the protein is the same in every sample The protein is the same as the samples. Dr. Ocaffer sent up from medic",
+  "text": "Composition: iron, nickel, carbon, unknown protein. The protein is the same in every sample. The protein is the same as the samples Dr. Okafor sent up from Medical.",
+  "wer": 0.071
+ },
+ "deck-09/logs/foreman_shift.mp3": {
+  "heard": "Shift change is cancelled. Nobody comes up, nobody goes down. Drill stays parked till the captain says \"Other one.\" Keep the dust down and the radios off. The radios are singing.",
+  "text": "Shift change is cancelled. Nobody comes up, nobody goes down. Drill stays parked till the captain says otherwise. Keep the dust down and the radios off. The radios are singing.",
+  "wer": 0.067
+ },
+ "deck-09/logs/geologist_burrow.mp3": {
+  "heard": "The burrows are too regular. Hexagonal. Something built them. Something is still building them under the flats around a larger chamber.",
+  "text": "The burrows are too regular. Hexagonal. Something built them. Something is still building them, under the flats, around a larger chamber.",
+  "wer": 0.0
+ },
+ "deck-09/logs/geologist_depth.mp3": {
+  "heard": "Depth 1100. The drill went through the crust into something hollow. Then the something hollow closed around the drill bit, gently like a half.",
+  "text": "Depth eleven hundred. The drill went through the crust into something hollow. Then the something hollow closed around the drill bit, gently, like a hand.",
+  "wer": 0.12
+ },
+ "deck-09/logs/geologist_ore.mp3": {
+  "heard": "The ore from below 600 meters is warm when it comes up, not geothermal warm, body warm. It cools in an hour the way a body would.",
+  "text": "The ore from below six hundred meters is warm when it comes up. Not geothermal warm. Body warm. It cools in an hour, the way a body would.",
+  "wer": 0.071
+ },
+ "deck-09/logs/miner_dorms.mp3": {
+  "heard": "12 of us in this bunk room and 8 came back from tunnel 4. The other 4 are still down there. They call up the shaft at night. They sound happy.",
+  "text": "Twelve of us in this bunk room and eight came back from Tunnel 4. The other four are still down there. They call up the shaft at night. They sound happy.",
+  "wer": 0.097
+ },
+ "deck-09/logs/miner_tunnel.mp3": {
+  "heard": "There's something under the flap it hears the drill when the drill stops it stopped when the drill starts it comes up to see",
+  "text": "There's something under the flats. It hears the drill. When the drill stops, it stops. When the drill starts, it comes up to see.",
+  "wer": 0.083
+ },
+ "deck-09/logs/sable_ore.mp3": {
+  "heard": "Memo to Mining Production Targets Stand The Deep Seam is to be worked regardless of personnel losses. Personnel losses are expected and budgeted for.",
+  "text": "Memo to Mining. Production targets stand. The deep seam is to be worked regardless of personnel losses. Personnel losses are expected and budgeted for.",
+  "wer": 0.0
+ },
+ "deck-09/logs/smelter_heat.mp3": {
+  "heard": "We melted down a load from the deep seam and the slag moo. I'm not putting that in a report I'm putting it in the furnace again",
+  "text": "We melted down a load from the deep seam and the slag moved. I'm not putting that in a report. I'm putting it in the furnace again.",
+  "wer": 0.037
+ },
+ "deck-09/logs/varga_nest.mp3": {
+  "heard": "I went past the nest on my way down. It let me path. It knew where I was going. Everything down here knows where I'm going. Sure if you follow me don't.",
+  "text": "I went past the nest on my way down. It let me pass. It knew where I was going. Everything down here knows where I'm going. Shaw, if you follow me, don't.",
+  "wer": 0.062
+ },
+ "deck-09/voice/blue.mp3": {
+  "heard": "Blue Card, Crew Lift",
+  "text": "Blue card. Crew lift.",
+  "wer": 0.0
+ },
+ "deck-09/voice/boss_matriarch.mp3": {
+  "heard": "Ma'am, you're behind on rent.",
+  "text": "Ma'am, you're behind on rent.",
+  "wer": 0.0
+ },
+ "deck-09/voice/dispatch_memo.mp3": {
+  "heard": "Agent Hammersmith. Descent below the drill platform voids all coverage. Please confirm.",
+  "text": "Agent Hammersmith. Descent below the drill platform voids all coverage. Please confirm.",
+  "wer": 0.0
+ },
+ "deck-09/voice/drill_on.mp3": {
+  "heard": "drills cutting. Hope it doesn't hit anything important.",
+  "text": "Drill's cutting. Hope it doesn't hit anything important.",
+  "wer": 0.125
+ },
+ "deck-09/voice/drillhead.mp3": {
+  "heard": "going down, further than anybody should.",
+  "text": "Going down. Further than anybody should.",
+  "wer": 0.0
+ },
+ "deck-09/voice/floorplan.mp3": {
+  "heard": "Gorgon's plan stops at Tunnel 4. The tunnels don't.",
+  "text": "Gorgon's plan stops at Tunnel 4. The tunnels don't.",
+  "wer": 0.0
+ },
+ "deck-09/voice/laser.mp3": {
+  "heard": "Mining laser cuts rock cuts anything.",
+  "text": "Mining laser. Cuts rock. Cuts anything.",
+  "wer": 0.0
+ },
+ "deck-09/voice/moss_drill.mp3": {
+  "heard": "Drills through, it opened the nest. Whatever's in there is awake now.",
+  "text": "Drill's through. It opened the nest. Whatever's in there is awake now.",
+  "wer": 0.083
+ },
+ "deck-09/voice/moss_laser.mp3": {
+  "heard": "That cut the shaft, every meter of it. Now it's yours.",
+  "text": "That cut the shaft. Every meter of it. Now it's yours.",
+  "wer": 0.0
+ },
+ "deck-09/voice/moss_lift.mp3": {
+  "heard": "Crew lift needs a blue card. The miners bunked below the platform.",
+  "text": "Crew lift needs a blue card. The miners bunked below the platform.",
+  "wer": 0.0
+ },
+ "deck-09/voice/moss_matriarchdown.mp3": {
+  "heard": "That was guarding the way down. The drill head lift goes all the way to the bottom.",
+  "text": "That was guarding the way down. The drill-head lift goes all the way to the bottom.",
+  "wer": 0.0
+ },
+ "deck-09/voice/moss_mine.mp3": {
+  "heard": "Mining operations the drill platforms right above the shaft you're close now buck",
+  "text": "Mining Operations. The drill platform's right above the shaft. You're close now, Buck.",
+  "wer": 0.077
+ },
+ "deck-09/voice/payoff_matriarch.mp3": {
+  "heard": "I VECTED",
+  "text": "Evicted.",
+  "wer": 2.0
+ },
+ "deck-09/voice/start.mp3": {
+  "heard": "The Mine. Gorgon's favorite place. Mine.",
+  "text": "The mine. Gorgon's favorite place. Mine.",
+  "wer": 0.0
+ },
+ "deck-09/voice/yellow.mp3": {
+  "heard": "Yellow Tunnel 4",
+  "text": "Yellow. Tunnel 4.",
+  "wer": 0.0
+ },
+ "deck-10/logs/cook_mess.mp3": {
+  "heard": "Last day of servant I made the soup any nobody came I left it on the stove when I came back the stove was part of the wall and The soup was gone",
+  "text": "Last day of service. I made the soup anyway. Nobody came. I left it on the stove. When I came back the stove was part of the wall, and the soup was gone.",
+  "wer": 0.061
+ },
+ "deck-10/logs/moss_ribs.mp3": {
+  "heard": "I walked these corridors every day for two years. Now they have ribs. I touched one. It was warm. It was me a little. I think it was me.",
+  "text": "I walked these corridors every day for two years. Now they have ribs. I touched one. It was warm. It was me, a little. I think it was me.",
+  "wer": 0.0
+ },
+ "deck-10/logs/okafor_biomass.mp3": {
+  "heard": "It isn't an infection. It's a construction. The protein from the deep seam is building something out of the ship. The way a cell builds a body. We are not patients. We are materials.",
+  "text": "It isn't an infection. It's a construction. The protein from the deep seam is building something out of the ship, the way a cell builds a body. We're not patients. We're materials.",
+  "wer": 0.125
+ },
+ "deck-10/logs/okafor_nerve.mp3": {
+  "heard": "3 ganglia. They carry everything the heart feels. Cut them and it's blind and deaf. I could do it. I'm not sure I want to. It's beautiful and it's killing us.",
+  "text": "Three ganglia. They carry everything the Heart feels. Cut them and it's blind and deaf. I could do it. I'm not sure I want to. It's beautiful, and it's killing us.",
+  "wer": 0.032
+ },
+ "deck-10/logs/okafor_stomach.mp3": {
+  "heard": "The hall digests anything metal or a lie. It doesn't digest paper. Gorgon's badges come out the other end hole. Even the ship knows what isn't food.",
+  "text": "The hall digests anything metal or alive. It doesn't digest paper. Gorgon's badges come out the other end whole. Even the ship knows what isn't food.",
+  "wer": 0.115
+ },
+ "deck-10/logs/pruitt_armory.mp3": {
+  "heard": "But the cannon in here unsealed it. When the ship comes for me, I want something with stopping power. Nobody gets repossessed on my want.",
+  "text": "Put the cannon in here and sealed it. When the ship comes for me, I want something with stopping power. Nobody gets repossessed on my watch.",
+  "wer": 0.154
+ },
+ "deck-10/logs/varga_heart.mp3": {
+  "heard": "The heart pumps something down the shack. Not blood. A little of everyone, every beat. I've stopped being afraid of it. That should frighten me more than it does.",
+  "text": "The Heart pumps something down the shaft. Not blood. Us. A little of everyone, every beat. I've stopped being afraid of it. That should frighten me more than it does.",
+  "wer": 0.067
+ },
+ "deck-10/logs/volkov_lung.mp3": {
+  "heard": "The air scrubbers are lungs now. They breathe in on the hours. I timed it. When they breathe in, you can hear singing from below.",
+  "text": "The air scrubbers are lungs now. They breathe in on the hour. I timed it. When they breathe in, you can hear singing from below.",
+  "wer": 0.04
+ },
+ "deck-10/voice/artery.mp3": {
+  "heard": "Down the artery, down to the choir.",
+  "text": "Down the artery. Down to the Choir.",
+  "wer": 0.0
+ },
+ "deck-10/voice/blue.mp3": {
+  "heard": "Blue card. Still works. Gross.",
+  "text": "Blue card. Still works. Gross.",
+  "wer": 0.0
+ },
+ "deck-10/voice/boss_heart.mp3": {
+  "heard": "Your account is passed due.",
+  "text": "Your account is past due.",
+  "wer": 0.2
+ },
+ "deck-10/voice/cannon.mp3": {
+  "heard": "Foreclosure Cannon. Now that's a closing argument.",
+  "text": "Foreclosure cannon. Now that's a closing argument.",
+  "wer": 0.0
+ },
+ "deck-10/voice/dispatch_memo.mp3": {
+  "heard": "Agent Hammersmiths Biological growth aboard company property is a tenant improvement. Do not damage it further.",
+  "text": "Agent Hammersmith. Biological growth aboard company property is a tenant improvement. Do not damage it further.",
+  "wer": 0.062
+ },
+ "deck-10/voice/floorplan.mp3": {
+  "heard": "Gorgon's plan still shows a crew mess. It's a crew mess, all right.",
+  "text": "Gorgon's plan still shows a crew mess. It's a crew mess, all right.",
+  "wer": 0.0
+ },
+ "deck-10/voice/moss_biomass.mp3": {
+  "heard": "This used to be the mess deck and the stores. The ship's growing a body down here. Buck. You're in it.",
+  "text": "This used to be the mess deck and the stores. The ship's growing a body down here, Buck. You're in it.",
+  "wer": 0.0
+ },
+ "deck-10/voice/moss_cannon.mp3": {
+  "heard": "Prute put that in the armory. He said it was for the day the ship tried to eat him.",
+  "text": "Pruitt put that in the armory. He said it was for the day the ship tried to eat him.",
+  "wer": 0.053
+ },
+ "deck-10/voice/moss_numb.mp3": {
+  "heard": "It's numb, it can't feel you coming. The aorta's open.",
+  "text": "It's numb. It can't feel you coming. The aorta's open.",
+  "wer": 0.0
+ },
+ "deck-10/voice/moss_reveal.mp3": {
+  "heard": "I'll open the way for you, at the bottom of the shaft. After that, I don't think I'll be on the radio much longer.",
+  "text": "I'll open the way for you at the bottom of the shaft. After that, I don't think I'll be on the radio much longer.",
+  "wer": 0.0
+ },
+ "deck-10/voice/numb.mp3": {
+  "heard": "It can't feel me now. Let's see how it likes that.",
+  "text": "It can't feel me now. Let's see how it likes that.",
+  "wer": 0.0
+ },
+ "deck-10/voice/payoff_heart.mp3": {
+  "heard": "Flatlined",
+  "text": "Flatlined.",
+  "wer": 0.0
+ },
+ "deck-10/voice/reveal_reply.mp3": {
+  "heard": "You're still you, Moss. Stay on the radio.",
+  "text": "You're still you, Moss. Stay on the radio.",
+  "wer": 0.0
+ },
+ "deck-10/voice/start.mp3": {
+  "heard": "The ship's alive. Great. More tenants.",
+  "text": "The ship's alive. Great. More tenants.",
+  "wer": 0.0
+ },
+ "deck-10/voice/vending.mp3": {
+  "heard": "Gorgon missed one. Lunch is on them.",
+  "text": "Gorgon missed one. Lunch is on them.",
+  "wer": 0.0
+ },
+ "deck-10/voice/yellow.mp3": {
+  "heard": "Yellow. Spine passage.",
+  "text": "Yellow. Spine passage.",
+  "wer": 0.0
+ },
+ "deck-11/logs/geologist_cavern.mp3": {
+  "heard": "The boar cavern isn't rock. It's shell. We drilled through the shell of something. Gorgon News. The survey flag here is 20 years old.",
+  "text": "The bore cavern isn't rock. It's shell. We drilled through the shell of something. Gorgon knew. The survey flag here is twenty years old.",
+  "wer": 0.125
+ },
+ "deck-11/logs/moss_echo.mp3": {
+  "heard": "Buck if you find this it means I've gone through the echo gallery repeats what you say a little chain I Said my name and it said it back as a number",
+  "text": "Buck, if you find this, it means I've gone through. The Echo Gallery repeats what you say, a little changed. I said my name and it said it back as a number.",
+  "wer": 0.031
+ },
+ "deck-11/logs/okonkwo_bones.mp3": {
+  "heard": "The four from tunnel four I found them in the garden they are part of the garden now They told me it doesn't hurt. They told me to stay",
+  "text": "The four from Tunnel 4. I found them in the garden. They're part of the garden now. They told me it doesn't hurt. They told me to stay.",
+  "wer": 0.107
+ },
+ "deck-11/logs/sable_seal.mp3": {
+  "heard": "Survey note filed 20 years ago, countersigned last month. Seal intact. Asset dormant. Recommend delivery of biomass to wake it. Projected return considerable.",
+  "text": "Survey note, filed twenty years ago, countersigned last month. Seal intact. Asset dormant. Recommend delivery of biomass to wake it. Projected return: considerable.",
+  "wer": 0.043
+ },
+ "deck-11/logs/shaw_shaft.mp3": {
+  "heard": "Made it to the bottom, the captain's rope was cut clean from below. Something wanted her down here and didn't want her climbing back.",
+  "text": "Made it to the bottom. The captain's rope was cut, clean, from below. Something wanted her down here and didn't want her climbing back.",
+  "wer": 0.0
+ },
+ "deck-11/logs/unknown_beyond.mp3": {
+  "heard": "Well, you have come so far to collect. We have been waiting to settle the account.",
+  "text": "Welcome. You have come so far to collect. We have been waiting to settle the account.",
+  "wer": 0.062
+ },
+ "deck-11/logs/varga_approach.mp3": {
+  "heard": "The carvings show a ship coming down. They show the crew going in. They show it every time. This has happened before. Gorgon has done this before.",
+  "text": "The carvings show a ship coming down. They show the crew going in. They show it every time. This has happened before. Gorgon has done this before.",
+  "wer": 0.0
+ },
+ "deck-11/logs/varga_camp.mp3": {
+  "heard": "Survey complete. The shaft opens on a cavity the size of a city. The drill found it. Gorgon surveyors found it first years ago. They put a seal on it and rode it down as an ass-",
+  "text": "Survey complete. The shaft opens on a cavity the size of a city. The drill found it. Gorgon's surveyors found it first, years ago. They put a seal on it and wrote it down as an asset.",
+  "wer": 0.081
+ },
+ "deck-11/logs/varga_ledge.mp3": {
+  "heard": "The angels don't attack if you hum along. I hummed all the way down the ledge. I'm not sure I'll be able to stop.",
+  "text": "The angels don't attack if you hum along. I hummed all the way down the ledge. I'm not sure I'll be able to stop.",
+  "wer": 0.0
+ },
+ "deck-11/voice/alone.mp3": {
+  "heard": "Moss, Moss, okay. Just me then.",
+  "text": "Moss? Moss. Okay. Just me, then.",
+  "wer": 0.0
+ },
+ "deck-11/voice/beyond.mp3": {
+  "heard": "Warm in here. Way too warm.",
+  "text": "Warm in here. Way too warm.",
+  "wer": 0.0
+ },
+ "deck-11/voice/blue.mp3": {
+  "heard": "Blue Card, Vargas Survey Gate",
+  "text": "Blue card. Varga's survey gate.",
+  "wer": 0.2
+ },
+ "deck-11/voice/floorplan.mp3": {
+  "heard": "Vargas survey. She mapped it all the way to the seal.",
+  "text": "Varga's survey. She mapped it all the way to the Seal.",
+  "wer": 0.091
+ },
+ "deck-11/voice/moss_goodbye.mp3": {
+  "heard": "It's warm here. It's kind. Don't let it be kind to you. Goodbye, Buck.",
+  "text": "It's warm here. It's kind. Don't let it be kind to you. Goodbye, Buck.",
+  "wer": 0.0
+ },
+ "deck-11/voice/moss_seal.mp3": {
+  "heard": "I'm on the other side, Buck. I've been on the other side a while. I'm opening it now.",
+  "text": "I'm on the other side, Buck. I've been on the other side a while. I'm opening it now.",
+  "wer": 0.0
+ },
+ "deck-11/voice/moss_shaft.mp3": {
+  "heard": "You're at the bottom, Varga camped on the ledge. Her survey will get you to the seal.",
+  "text": "You're at the bottom. Varga camped on the ledge. Her survey will get you to the Seal.",
+  "wer": 0.0
+ },
+ "deck-11/voice/moss_stones.mp3": {
+  "heard": "The stones were here before Gorgon. Strike all three and the seal will hear you. Then I'll do the rest.",
+  "text": "The stones were here before Gorgon. Strike all three and the Seal will hear you. Then I'll do the rest.",
+  "wer": 0.0
+ },
+ "deck-11/voice/seal_shut.mp3": {
+  "heard": "Not yet. The stones first.",
+  "text": "Not yet. The stones first.",
+  "wer": 0.0
+ },
+ "deck-11/voice/start.mp3": {
+  "heard": "bottom of the shaft. Nobody's ever been built this far down.",
+  "text": "Bottom of the shaft. Nobody's ever been billed this far down.",
+  "wer": 0.091
+ },
+ "deck-11/voice/tuned.mp3": {
+  "heard": "That's not an echo. That's an answer.",
+  "text": "That's not an echo. That's an answer.",
+  "wer": 0.0
+ },
+ "deck-11/voice/yellow.mp3": {
+  "heard": "yellow the choir approach",
+  "text": "Yellow. The Choir Approach.",
+  "wer": 0.0
+ },
+ "deck-12/logs/ibarra_pews.mp3": {
+  "heard": "I opened the door. I'm sorry, Reap. It's warm in here and it's kind and it's a lot. If you're the one who came to collect, collect.",
+  "text": "I opened the door. I'm sorry, Rhee. It's warm in here, and it's kind, and it's a lie. If you're the one who came to collect, collect.",
+  "wer": 0.074
+ },
+ "deck-12/logs/kowalczyk_echo.mp3": {
+  "heard": "I kept them cold 2800 I kept every one of them cold Tell me I kept them cold",
+  "text": "I kept them cold. Twenty-eight hundred. I kept every one of them cold. Tell me I kept them cold.",
+  "wer": 0.15
+ },
+ "deck-12/logs/lienholder_terms.mp3": {
+  "heard": "Turn the second. The collateral is retained. The borrower is retained. The collector is retained. All accounts remain unferrent. Please sign the letter.",
+  "text": "Terms of settlement. The collateral is retained. The borrower is retained. The collector is retained. All accounts remain open. Forever. Please sign below.",
+  "wer": 0.304
+ },
+ "deck-12/logs/okafor_nave.mp3": {
+  "heard": "The choir isn't a creature. It's a ledger. Every life it takes in it keeps, and it keeps the account open. Gorgon didn't sell us to it. Gorgon took out a loan against us.",
+  "text": "The Choir isn't a creature. It's a ledger. Every life it takes in, it keeps, and it keeps the account open. Gorgon didn't sell us to it. Gorgon took out a loan against us.",
+  "wer": 0.0
+ },
+ "deck-12/logs/pruitt_chancel.mp3": {
+  "heard": "Three liens hold the seat break them and it has to come down to me I do it myself, but I'm not myself contractor finish it",
+  "text": "Three liens hold the seat. Break them and it has to come down to meet you. I'd do it myself, but I'm not myself. Contractor. Finish it.",
+  "wer": 0.111
+ },
+ "deck-12/logs/sable_ledger.mp3": {
+  "heard": "Final statement. Collateral delivered in full. Lean holder satisfied. The maiden and her crew are hereby assigned. I signed it myself. I'm in the ledger too now. Page one.",
+  "text": "Final statement. Collateral delivered in full. Lienholder satisfied. The Maiden and her crew are hereby assigned. I signed it myself. I'm in the ledger too, now. Page one.",
+  "wer": 0.071
+ },
+ "deck-12/logs/varga_bridge.mp3": {
+  "heard": "This is Captain Varga of the Brimstone Maiden. If anyone hears this, the ship isn't locked. The ship was sold. Somebody come and take it back.",
+  "text": "This is Captain Varga of the Brimstone Maiden. If anyone hears this, the ship isn't lost. The ship was sold. Somebody come and take it back.",
+  "wer": 0.038
+ },
+ "deck-12/logs/varga_threshold.mp3": {
+  "heard": "I'm at the threshold. I can hear every one of them. Jorah, Aqefr, Ibera, Prude. They're all in there and they're all singing and they all sound happy. I'm going in. I'm the captain. It's my crew.",
+  "text": "I'm at the threshold. I can hear every one of them. Shaw. Okafor. Ibarra. Pruitt. They're all in there, and they're all singing, and they all sound happy. I'm going in. I'm the captain. It's my crew.",
+  "wer": 0.108
+ },
+ "deck-12/voice/alone_end.mp3": {
+  "heard": "Long ride home. Nobody to bill for it.",
+  "text": "Long ride home. Nobody to bill for it.",
+  "wer": 0.0
+ },
+ "deck-12/voice/blue.mp3": {
+  "heard": "blue card even down here",
+  "text": "Blue card. Even down here.",
+  "wer": 0.0
+ },
+ "deck-12/voice/boss_lienholder.mp3": {
+  "heard": "I'm the one who collects.",
+  "text": "I'm the one who collects.",
+  "wer": 0.0
+ },
+ "deck-12/voice/dispatch_final.mp3": {
+  "heard": "Agent Hammersmith, your commission has been revised.",
+  "text": "Agent Hammersmith. Your commission has been revised.",
+  "wer": 0.0
+ },
+ "deck-12/voice/liens.mp3": {
+  "heard": "Leans released. Your turn.",
+  "text": "Liens released. Your turn.",
+  "wer": 0.25
+ },
+ "deck-12/voice/moss_last.mp3": {
+  "heard": "Buck, still here, a little. It's quiet now. It's quiet everywhere. Go home.",
+  "text": "Buck. Still here. A little. It's quiet now. It's quiet everywhere. Go home.",
+  "wer": 0.0
+ },
+ "deck-12/voice/moss_reply.mp3": {
+  "heard": "Thanks, Moss. Rest easy.",
+  "text": "Thanks, Moss. Rest easy.",
+  "wer": 0.0
+ },
+ "deck-12/voice/mostly.mp3": {
+  "heard": "ships repossessed. Mostly",
+  "text": "Ship's repossessed. Mostly.",
+  "wer": 0.333
+ },
+ "deck-12/voice/nave.mp3": {
+  "heard": "It's singing. It's singing my name.",
+  "text": "It's singing. It's singing my name.",
+  "wer": 0.0
+ },
+ "deck-12/voice/payoff_lienholder.mp3": {
+  "heard": "The account closed.",
+  "text": "Account closed.",
+  "wer": 0.5
+ },
+ "deck-12/voice/rhee_reply.mp3": {
+  "heard": "on my way re- keep it warm",
+  "text": "On my way, Rhee. Keep it warm.",
+  "wer": 0.143
+ },
+ "deck-12/voice/start.mp3": {
+  "heard": "final notice for somebody",
+  "text": "Final notice. For somebody.",
+  "wer": 0.0
+ },
+ "deck-12/voice/yellow.mp3": {
+  "heard": "Yellow. The chancel.",
+  "text": "Yellow. The Chancel.",
+  "wer": 0.0
+ }
+}

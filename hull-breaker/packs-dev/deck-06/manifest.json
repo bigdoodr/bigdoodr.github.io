@@ -10,17 +10,17 @@
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 294438,
+ "bytes": 1092059,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 16899,
-   "sha256": "3ac11be3aeff6357603769d35fed394d4ad2e966c7383a5197707a3e8845fe55"
+   "bytes": 18952,
+   "sha256": "69527f2fd3ae717ecdca041477c9ce6e102436a78f5f2f9a4ff864ae214a96cd"
   },
   {
    "path": "level.json",
-   "bytes": 19292,
-   "sha256": "a43607d7dfdce01bdd2b5c9e9c4af3514b5a9be6fb22686d918aaf7106a760d5"
+   "bytes": 21767,
+   "sha256": "f3306363fb995cada34b3d0ac9afb1f067fe0f1433e7066a6299861e7c43277d"
   },
   {
    "path": "lines.json",
@@ -34,168 +34,168 @@
   },
   {
    "path": "logs/dunleavy_break.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 42754,
+   "sha256": "38bf1ef6e150e9d7655bb28bd3bb54bf4ea70d9f414b4a4e45c371fbd2b17c68"
   },
   {
    "path": "logs/dunleavy_loader.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 42963,
+   "sha256": "bbf8c837a1b6c78e76e85e51ca1a3f737415e5536d044e35d655bb224ee6cd28"
   },
   {
    "path": "logs/dunleavy_overtime.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 62294,
+   "sha256": "a010c98b46d3ab464a3c8f1358ef51154e79cbefeaf19a315ef37d8943c7e375"
   },
   {
    "path": "logs/moss_workshop.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 41396,
+   "sha256": "487989f23e7778423f2e4f76614e630566437e397f16812b222ea0bd4b876474"
   },
   {
    "path": "logs/sable_overtime.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 58010,
+   "sha256": "0503dcb3168252ba536cb3ef6f3827e5c23df7661b00e7ed8b94b0052926baaa"
   },
   {
    "path": "logs/tanaka_heat.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 42023,
+   "sha256": "fa07b777e1094c56e0533276db446ecbcf0ffbbc739cfbda98b65f88da55cb4a"
   },
   {
    "path": "logs/tanaka_platform.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 57487,
+   "sha256": "732d827812b0335e153b32a750d131d56b582889c8c4f7e06074540fd2bc4f2f"
   },
   {
    "path": "logs/tanaka_ring.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 49860,
+   "sha256": "b9b78808b3941cc392f66793582a76186309aa7cdc1da6d2c031002b52ee84db"
   },
   {
    "path": "logs/tanaka_switch.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 48710,
+   "sha256": "a1b0f19083c421478b643696eeeb65516982d377dd4cf90ff1de4b6921c655f8"
   },
   {
    "path": "logs/volkov_rods.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 39097,
+   "sha256": "10de61e24fb5cfc5386820f227d1b01cab1dd5d67c500ff9ec12ad914328dc06"
   },
   {
    "path": "logs/volkov_turbine.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 54353,
+   "sha256": "5ba14ae300899263436535e7b533d7ab116506d5b2917d2dbf60f26a54480910"
   },
   {
    "path": "logs/volkov_welder.mp3",
-   "bytes": 9644,
-   "sha256": "a4123500a65062486be13aaf56f984afa5a692562f85ded21df5bb41224a4619"
+   "bytes": 40874,
+   "sha256": "dda677c7b6e31b883146240a4380ba83d93e71c863136bf56e70d97a915b5b3c"
   },
   {
    "path": "voice/blue.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 17709,
+   "sha256": "1275ae8e66243b6992de723678b4983288258062cbcc71bd57060c399237af85"
   },
   {
    "path": "voice/boss_foreman.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 11661,
+   "sha256": "e5d4c1d5cb560d73772095a2254bd523946a2affbc9ec549c00db2d35f693f5d"
   },
   {
    "path": "voice/dispatch_memo.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 48684,
+   "sha256": "8fbe0676032ec92742be9ae4cfd8e72ccbce4217aa799ac6905a08de30ddbfc4"
   },
   {
    "path": "voice/downline.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 21237,
+   "sha256": "9c3a1e1b222fbeac8ab5cb0eff8359e2964391ce55951eef8a2ed698898d0609"
   },
   {
    "path": "voice/floorplan.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 31149,
+   "sha256": "ee53f43fcddd82481ec3595397cd0cca97205664906f346cfac61ea56d71cb9b"
   },
   {
    "path": "voice/met_moss.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 19053,
+   "sha256": "9a6006fd46dc9a550ad5fbc4382ad2bbf858b8811597ee74c062d96c1fd1d711"
   },
   {
    "path": "voice/moss_foremandown.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 31966,
+   "sha256": "b9a404a615c65cddb941aa99c70ba35cb10552eacb17c624167ab8ff33c3bc60"
   },
   {
    "path": "voice/moss_glass.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 20080,
+   "sha256": "e4c66aa5e2b70d8ec46a67c48a0f3233101aa260c290ce2c2b3877d89fe33d80"
   },
   {
    "path": "voice/moss_hello.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 28700,
+   "sha256": "6e5b9989af238f058ae5611648810f5ed7da56dfb8e28136eb2f4be74297c5c7"
   },
   {
    "path": "voice/moss_loader.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 23345,
+   "sha256": "a7bf0d7d4bb8009418ce6380dc7784ab90bf7aa98f116f404eaf9a620bc0d132"
   },
   {
    "path": "voice/moss_reactor.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 23345,
+   "sha256": "0a4f7b0a109034858fbe25e411e151d713d037e2e26bea67ac0220209e9c5fb2"
   },
   {
    "path": "voice/moss_rods.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 25304,
+   "sha256": "58717339c95bc2cb5265c9424d8f24959791341e810e8953bf875f877a664deb"
   },
   {
    "path": "voice/moss_switch.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 15900,
+   "sha256": "c47e0009d41cc92a3dfc085f4b437df8fcf033b6e0457906ff0870b0e399c32f"
   },
   {
    "path": "voice/moss_turbine.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 20211,
+   "sha256": "32abfbb3a398ef05de5022fe8ea0cfb772694d3391727386dc2e325b2baeb8ea"
   },
   {
    "path": "voice/moss_welder.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 17206,
+   "sha256": "4414bf72d5f9fd19407ccdbf98a9d0fe6bffcc26014f9597ff6b0ea1fef581b3"
   },
   {
    "path": "voice/payoff_foreman.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 7461,
+   "sha256": "02d79d2e0f2e77383f7dd4eafbff94cbee0d06d477966592cebccdd0918a6bb0"
   },
   {
    "path": "voice/reactor_on.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 17709,
+   "sha256": "3c31fa8550244efdff3c5b4f7539a97e2fd3b0d8e30d8757c82c19e01e32fa6b"
   },
   {
    "path": "voice/start.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 20565,
+   "sha256": "955c1989af5ced99a35e1739e90efc227755c5b1da9b83da3d0c9dbff623c6b6"
   },
   {
    "path": "voice/vending.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 23925,
+   "sha256": "39f7e7bb157afdfb66e2c946318e1f285f261c4b712733c82316d832c35d8952"
   },
   {
    "path": "voice/welder.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 24093,
+   "sha256": "7beb3ad355cb343625c2e608387abe79b400ae2e1532e34bb9cef973850723b9"
   },
   {
    "path": "voice/yellow.mp3",
-   "bytes": 6444,
-   "sha256": "07e3adc4e8ee2a5174de2f3ecc26aa7e8e8e9e85a1b30e77df5fc4087186a9d5"
+   "bytes": 15021,
+   "sha256": "3e715945c474b88c1720034764510e035f5597536ffa4ad21f95387a92c9a6cb"
   }
  ]
 }

@@ -63,6 +63,11 @@ ALTS = {
     'rivet': dict(id='burst', perShot=3, burst=3, damage=1.75, cooldown=.45),              # a three-round burst
     'charges': dict(id='remote', cooldown=.75),                                            # thrown, set off by the next press
     'groovy': dict(id='whirlwind', perShot=8, spin=.45, radius=1.7, damage=9, cooldown=1.2, sfx='sawrev'),   # replaces the unused "rev"
+    # Dec 19 (Casey asked for every weapon's alt fire): the Repo Hook's is "repossess". The hook goes out, catches what an
+    # enemy holds (a riot husk's shield, a welder's torch, the Sergeant's baton) and tears it away; on a plain husk it takes
+    # an arm. Numbers only: engine 1.10 has no hook alt fire yet (Deck07.swift fireAlt, `default: break`), so this needs an
+    # app update (DEV_DECKS.md, engine list) and does nothing until then.
+    'hook': dict(id='repossess', range=6, cooldown=1.4, stun=1.0, limb=1),
 }
 
 
@@ -73,17 +78,17 @@ def gear(flag, name, sprite):
 
 
 STAND_IN_ITEMS = {
-    'cryolance': gear('cryolance', 'THE CRYO LANCE', 'torch'),
-    'arcwelder': gear('arcwelder', 'THE ARC WELDER', 'rivetgun'),
+    'cryolance': gear('cryolance', 'THE CRYO LANCE', 'cryolance'),
+    'arcwelder': gear('arcwelder', 'THE ARC WELDER', 'arcwelder'),
     # engine 1.10: the flag item is also weapon 7 (an older engine keeps only the flag)
-    'repohook': dict(gear('repohook', 'THE REPO HOOK', 'satchel'), weapon=6, msg='PICKED UP THE REPO HOOK  [7]'),
-    'visor': gear('visor', 'THE VISOR FILTER', 'card'),
-    'mininglaser': gear('mininglaser', 'THE MINING LASER', 'torch'),
-    'foreclosure': gear('foreclosure', 'THE FORECLOSURE CANNON', 'shotgun'),
+    'repohook': dict(gear('repohook', 'THE REPO HOOK', 'repohook'), weapon=6, msg='PICKED UP THE REPO HOOK  [7]'),
+    'visor': gear('visor', 'THE VISOR FILTER', 'visor'),
+    'mininglaser': gear('mininglaser', 'THE MINING LASER', 'mininglaser'),
+    'foreclosure': gear('foreclosure', 'THE FORECLOSURE CANNON', 'foreclosure'),
     'manifest': dict(flag='manifest', msg='CARGO MANIFEST, CONTAINER 09', sprite='book', height=.5, mapItem=True),
     'contract': dict(flag='contract', msg='YOUR CONTRACT. THE FINE PRINT IS SMALL.', sprite='book', height=.5, mapItem=True),
-    'spoon': dict(flag='spoon', msg='A BENT SPOON. STANDARD ISSUE.', sprite='card', height=.2, mapItem=True),
-    'gear': dict(flag='gear', msg="YOUR GEAR. ALL OF IT. THEY DIDN'T EVEN CLEAN IT.", sprite='satchel', height=.3, glow=.8, mapItem=True),
+    'spoon': dict(flag='spoon', msg='A BENT SPOON. STANDARD ISSUE.', sprite='spoon', height=.2, mapItem=True),
+    'gear': dict(flag='gear', msg="YOUR GEAR. ALL OF IT. THEY DIDN'T EVEN CLEAN IT.", sprite='evidencebox', height=.3, glow=.8, mapItem=True),
     'snack': dict(flag='snack', msg='ONE CANDY BAR. STILL IN DATE, SOMEHOW.', sprite='med', height=.26, mapItem=False),
 }
 
@@ -142,6 +147,78 @@ SECRET_TEX = {'#': 'crack_hull', '=': 'crack_hull2', 'h': 'crack_haz', 'p': 'cra
               'm': 'crack_morgue', 'r': 'crack_reactor', 'k': 'crack_locker', 'o': 'crack_cargo', 'q': 'crack_crew', 'u': 'crack_bridge',
               'n': 'crack_console', 'x': 'crack_cave', 'y': 'crack_cargo2', 'e': 'crack_terrace', 'z': 'crack_rack', 'j': 'crack_shelf',
               'f': 'crack_blood', 'i': 'crack_theater', 't': 'crack_scrawl'}
+
+# ---------------- the decks' own look (Dec 19, art_dev.py) ----------------
+# New props, as core decor (sprites drawn by art_dev.py)
+DECOR = {'openpod': dict(sprite='openpod', height=1.0), 'toolcart': dict(sprite='toolcart', height=.55),
+         'evidencebox': dict(sprite='evidencebox', height=.4), 'desk': dict(sprite='desk', height=.55),
+         'plant': dict(sprite='plant', height=.75), 'orecart': dict(sprite='orecart', height=.55),
+         'drillbit': dict(sprite='drillbit', height=1.3), 'polyp': dict(sprite='polyp', height=.85),
+         'standingstone': dict(sprite='standingstone', height=1.4), 'choirpillar': dict(sprite='choirpillar', height=1.6)}
+
+
+def apply_art(legend, level, art):
+    """Lay a deck's own look over its layout. art = {'zones': {zone: {'wall': tex, 'floor': floor}}, 'walls': {char: tex},
+    'decor': {object char: decor id}}. A zone's `wall` retextures the plain walls of its outline and inside it (pod banks,
+    pillars), never a wall with a job (use, role, light, after), and a secret door in those walls gets the cracked version
+    of the same texture, so it still hides as Part 1's do."""
+    walls = legend['walls']
+    for ch, t in art.get('walls', {}).items(): walls[ch] = dict(walls[ch], tex=t)
+    for ch, dec in art.get('decor', {}).items(): legend['objects'][ch] = dict(legend['objects'][ch], decor=dec)
+    plain = lambda ch: ch in walls and not any(k in walls[ch] for k in ('use', 'role', 'light', 'after'))
+    used = set(walls) | set(legend.get('doors', {})) | {'.', ' '}
+    pool = [c for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!$%&*+,-/:;<>?@[]^_`{|}~' if c not in used]
+    geo = [list(r) for r in level['geo']]
+    zr = {z['id']: z for z in level['zones']}
+    for z in level['zones']: z['floor'] = art.get('floors', {}).get(z['floor'], z['floor'])
+    made = {}
+    for zid, o in art.get('zones', {}).items():
+        z = zr[zid]
+        if 'floor' in o: z['floor'] = o['floor']
+        if 'wall' not in o: continue
+        for y in range(z['y1'] - 1, z['y2'] + 2):
+            for x in range(z['x1'] - 1, z['x2'] + 2):
+                ch = geo[y][x]
+                if not plain(ch): continue
+                key = (ch, o['wall'])
+                if key not in made:
+                    nc = pool.pop(0); walls[nc] = dict(walls[ch], tex=o['wall']); made[key] = nc
+                geo[y][x] = made[key]
+    level['geo'] = [''.join(r) for r in geo]
+    for dr in level.get('doors', []):   # secret doors: crack the texture their neighbours now show
+        if not str(dr.get('tex', '')).startswith('crack_'): continue
+        near = [walls[geo[dr['y'] + dy][dr['x'] + dx]]['tex'] for dx, dy in ((-1, 0), (1, 0), (0, -1), (0, 1))
+                if geo[dr['y'] + dy][dr['x'] + dx] in walls and plain(geo[dr['y'] + dy][dr['x'] + dx])]
+        new = [t for t in near if t in ART_TEX]
+        if new: dr['tex'] = 'crack_' + max(set(new), key=new.count)
+
+
+ART_TEX = {'frostwall', 'cryopod', 'cryopoddark', 'coolant', 'turbine', 'conduit', 'breakercab', 'cinderblock', 'cellbars',
+           'cellbarsopen', 'evidencecage', 'woodpanel', 'glassoffice', 'boardportrait', 'gorgonmark', 'rockface', 'orevein',
+           'shoring', 'fleshwall', 'veins', 'biotank', 'cavitystone', 'sealwall', 'choirwall', 'choirsing', 'hymnpillar'}
+
+
+def payoff(r, stamp, line, sfx='groan'):
+    """A boss payoff cut scene (engine 1.5, anchored on the body), after Deck 04's surgery_payoff: Buck walks up to the body,
+    reaches into it and signs the paperwork, faces the camera, a red stamp slams down and he says his payoff line. Every
+    x is moved out by the boss's size past the Head of Surgery's (r .85), so Buck stands at the body's edge, not in it."""
+    k = r - .85
+    X = lambda v: round(v + k, 2)
+    a = 2.921592653589793
+    return {
+        'anchor': 'lastBoss', 'duration': 10.6,
+        'cam': [dict(t=0.0, x=X(5.0), y=1.2, ang=a), dict(t=2.8, x=X(4.2), y=.9, ang=a + .06),
+                dict(t=2.9, x=X(1.4), y=1.9, ang=-PI / 2, cut=True), dict(t=6.6, x=X(1.4), y=1.8, ang=-PI / 2),
+                dict(t=6.7, x=X(2.6), y=.2, ang=PI, cut=True), dict(t=10.5, x=X(2.5), y=.2, ang=PI),
+                dict(t=10.6, x=X(2.2), y=.6, ang=0.0, cut=True)],
+        'buck': [dict(t=0.0, x=X(3.8), y=-.3, view='back', pose='walk'), dict(t=2.8, x=X(1.3), y=-.1, view='back', pose='idle'),
+                 dict(t=2.9, x=X(1.2), y=0.0, view='side', pose='reach', flip=True), dict(t=4.4, x=X(1.2), y=0.0, view='side', pose='sign', flip=True),
+                 dict(t=6.7, x=X(1.3), y=0.0, view='front', pose='sign'), dict(t=9.4, x=X(1.3), y=0.0, view='front', pose='idle')],
+        'steps': [dict(t=0.0, sfx=sfx, shake=.4), dict(t=3.4, sfx='clank'), dict(t=5.0, sfx='pen'), dict(t=7.4, stamp=stamp),
+                  dict(t=7.6, sfx='stamp', shake=.25), dict(t=8.0, say=line, sub=2)],
+        'handoff': dict(x=X(2.2), y=.6, ang=0.0),
+    }
+
 
 # ---------------- rules ----------------
 def say(line, sub=3.0): return {'say': line, 'sub': sub}

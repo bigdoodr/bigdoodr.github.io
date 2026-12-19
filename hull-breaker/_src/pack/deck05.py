@@ -105,6 +105,14 @@ def build_level():
 lv, USES = build_level()
 POD_FRONT = (USES['rhee'][0] + 1, USES['rhee'][1])     # the pod is on Row C's west wall: Rhee steps out east of it
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'zones': {**{z: {'wall': 'cryopod', 'floor': 'frostplate'} for z in ('rowB', 'rowD')},
+              **{z: {'wall': 'cryopoddark', 'floor': 'frostplate'} for z in ('rowA', 'rowC')},
+              'thaw': {'wall': 'frostwall', 'floor': 'frostplate'}, 'coolant': {'wall': 'coolant', 'floor': 'frostplate'},
+              'lockers': {'wall': 'frostwall'}, 'control': {'floor': 'frostplate'}},
+    'decor': {'g': 'openpod'},
+}
+
 DECK = {
     'deck': N, 'title': 'Cold Storage', 'place': 'Cryo Vaults', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'Twenty-eight hundred relief miners were sleeping here. Were.',
@@ -175,7 +183,8 @@ DECK = {
         *r_boss('nine', 'nineSeen', 'nineDown',
                 sight=[{'msg': 'IT TALKS IN A LOADER\'S VOICE: "OPEN THE DOOR, IBARRA."'}, later(2.5, say('boss_nine', 2.6)),
                        objective('Put container nine down.')],
-                kill=[say('payoff_nine', 2.4), later(2.6, {'msg': 'A CHORUS, VERY FAINT: "IT IS WARM. IT IS KIND."'}), later(5, say('moss_ninedown', 4)),
+                kill=[{'scene': 'nine_payoff'},   # the payoff scene says payoff_nine
+                       later(2.6, {'msg': 'A CHORUS, VERY FAINT: "IT IS WARM. IT IS KIND."'}), later(5, say('moss_ninedown', 4)),
                       objective('The down line is up the stairs from the Manifest Office.')]),
         r_enter('cradle', later(.5, say('cradle', 3))),
 
@@ -210,6 +219,9 @@ DECK = {
         {'until': {'flag': 'nineDown'}, 'to': {'enemy': 'nine'}},
         {'to': {'use': 'breakGlass'}},
     ],
+    'cutscenes': {
+        'nine_payoff': payoff(0.7, 'RECLAIMED', 'payoff_nine'),   # Dec 19: Buck signs off on the body (devkit.payoff)
+    },
     'par': 1800,
     'achievements': [
         paid_in_full(N),

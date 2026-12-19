@@ -1331,7 +1331,14 @@
    "damage": 4,
    "cooldown": 0.9,
    "stun": 1.4,
-   "hazardDamage": 60
+   "hazardDamage": 60,
+   "alt": {
+    "id": "repossess",
+    "range": 6,
+    "cooldown": 1.4,
+    "stun": 1.0,
+    "limb": 1
+   }
   }
  ],
  "ammo": {
@@ -1620,7 +1627,7 @@
   "cryolance": {
    "flag": "cryolance",
    "msg": "THE CRYO LANCE  (PROTOTYPE: NOT WIRED UP IN THIS BUILD)",
-   "sprite": "torch",
+   "sprite": "cryolance",
    "height": 0.22,
    "glow": 0.8,
    "mapItem": true
@@ -1628,7 +1635,7 @@
   "arcwelder": {
    "flag": "arcwelder",
    "msg": "THE ARC WELDER  (PROTOTYPE: NOT WIRED UP IN THIS BUILD)",
-   "sprite": "rivetgun",
+   "sprite": "arcwelder",
    "height": 0.22,
    "glow": 0.8,
    "mapItem": true
@@ -1636,7 +1643,7 @@
   "repohook": {
    "flag": "repohook",
    "msg": "PICKED UP THE REPO HOOK  [7]",
-   "sprite": "satchel",
+   "sprite": "repohook",
    "height": 0.22,
    "glow": 0.8,
    "mapItem": true,
@@ -1645,7 +1652,7 @@
   "visor": {
    "flag": "visor",
    "msg": "THE VISOR FILTER  (PROTOTYPE: NOT WIRED UP IN THIS BUILD)",
-   "sprite": "card",
+   "sprite": "visor",
    "height": 0.22,
    "glow": 0.8,
    "mapItem": true
@@ -1653,7 +1660,7 @@
   "mininglaser": {
    "flag": "mininglaser",
    "msg": "THE MINING LASER  (PROTOTYPE: NOT WIRED UP IN THIS BUILD)",
-   "sprite": "torch",
+   "sprite": "mininglaser",
    "height": 0.22,
    "glow": 0.8,
    "mapItem": true
@@ -1661,7 +1668,7 @@
   "foreclosure": {
    "flag": "foreclosure",
    "msg": "THE FORECLOSURE CANNON  (PROTOTYPE: NOT WIRED UP IN THIS BUILD)",
-   "sprite": "shotgun",
+   "sprite": "foreclosure",
    "height": 0.22,
    "glow": 0.8,
    "mapItem": true
@@ -1683,14 +1690,14 @@
   "spoon": {
    "flag": "spoon",
    "msg": "A BENT SPOON. STANDARD ISSUE.",
-   "sprite": "card",
+   "sprite": "spoon",
    "height": 0.2,
    "mapItem": true
   },
   "gear": {
    "flag": "gear",
    "msg": "YOUR GEAR. ALL OF IT. THEY DIDN'T EVEN CLEAN IT.",
-   "sprite": "satchel",
+   "sprite": "evidencebox",
    "height": 0.3,
    "glow": 0.8,
    "mapItem": true
@@ -1772,6 +1779,46 @@
   "seats3": {
    "sprite": "seats3",
    "height": 0.89
+  },
+  "openpod": {
+   "sprite": "openpod",
+   "height": 1.0
+  },
+  "toolcart": {
+   "sprite": "toolcart",
+   "height": 0.55
+  },
+  "evidencebox": {
+   "sprite": "evidencebox",
+   "height": 0.4
+  },
+  "desk": {
+   "sprite": "desk",
+   "height": 0.55
+  },
+  "plant": {
+   "sprite": "plant",
+   "height": 0.75
+  },
+  "orecart": {
+   "sprite": "orecart",
+   "height": 0.55
+  },
+  "drillbit": {
+   "sprite": "drillbit",
+   "height": 1.3
+  },
+  "polyp": {
+   "sprite": "polyp",
+   "height": 0.85
+  },
+  "standingstone": {
+   "sprite": "standingstone",
+   "height": 1.4
+  },
+  "choirpillar": {
+   "sprite": "choirpillar",
+   "height": 1.6
   }
  },
  "barrel": {

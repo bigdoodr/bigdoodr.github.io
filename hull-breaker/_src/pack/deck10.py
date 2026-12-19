@@ -73,6 +73,13 @@ def build_level():
 
 lv = build_level()
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'walls': {'f': 'fleshwall'},
+    'zones': {'nerve': {'wall': 'veins'}, 'heart': {'wall': 'veins'}, 'artery': {'wall': 'veins'}, 'mess': {'wall': 'biotank'}},
+    'floors': {'soil': 'fleshfloor'},
+    'decor': {'t': 'polyp'},
+}
+
 DECK = {
     'deck': N, 'title': 'Gut Check', 'place': 'The Biomass Decks', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'The ship is becoming a body. You are inside it.',
@@ -123,7 +130,8 @@ DECK = {
         r_enter('heart', {'set': 'arenaRed', 'value': True}),
         *r_boss('heart', 'heartSeen', 'heartDown',
                 sight=[{'msg': 'THE WHOLE ROOM BEATS. EVERY BEAT SAYS YOUR NAME.'}, later(2.5, say('boss_heart', 2.6)), objective('Stop the Heart.')],
-                kill=[say('payoff_heart', 2.4), setf('mossRevealed'),
+                kill=[{'scene': 'heart_payoff'},   # the payoff scene says payoff_heart
+                       setf('mossRevealed'),
                       later(3, {'msg': 'MOSS: "Buck. I need to tell you something. I\'ve been part of this for weeks."'}),
                       later(6.5, {'msg': 'MOSS: "That\'s why the glass. I\'m more ship than man now. I\'m still me. For now."'}),
                       later(10, say('moss_reveal', 5)), later(15.5, say('reveal_reply', 3)),
@@ -146,6 +154,9 @@ DECK = {
         {'until': {'flag': 'heartDown'}, 'to': {'enemy': 'heart'}},
         {'to': {'use': 'breakGlass'}},
     ],
+    'cutscenes': {
+        'heart_payoff': payoff(1.0, 'FLATLINED', 'payoff_heart'),   # Dec 19: Buck signs off on the body (devkit.payoff)
+    },
     'par': 1800,
     'achievements': [
         paid_in_full(N),

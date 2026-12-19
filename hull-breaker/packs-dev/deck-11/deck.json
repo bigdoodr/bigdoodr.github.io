@@ -96,7 +96,7 @@
     }
    },
    "x": {
-    "tex": "caverock"
+    "tex": "cavitystone"
    },
    "S": {
     "tex": "hatchinjector",
@@ -126,6 +126,9 @@
      "map": "#40ff80",
      "use": "sealAgain"
     }
+   },
+   "A": {
+    "tex": "sealwall"
    }
   },
   "doors": {
@@ -295,12 +298,12 @@
     "item": "keyR"
    },
    "K": {
-    "decor": "crate",
+    "decor": "standingstone",
     "solid": true,
     "r": 0.38
    },
    "t": {
-    "decor": "table",
+    "decor": "standingstone",
     "solid": true,
     "r": 0.42
    },

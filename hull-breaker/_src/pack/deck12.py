@@ -77,6 +77,13 @@ def build_level():
 
 lv = build_level()
 
+ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
+    'walls': {'z': 'choirwall', 'x': 'cavitystone'},
+    'zones': {'nave': {'wall': 'choirsing'}, 'chancel': {'wall': 'choirsing'}, 'seat': {'wall': 'choirsing'}, 'pews': {'wall': 'hymnpillar'}},
+    'floors': {'soil': 'choirfloor'},
+    'decor': {'K': 'choirpillar', 't': 'choirpillar'},
+}
+
 DECK = {
     'deck': N, 'title': 'Final Notice', 'place': 'The Choir', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'Every account comes due.',
@@ -122,7 +129,8 @@ DECK = {
         *r_boss('lienholder', 'lienholderSeen', 'lienholderDown',
                 sight=[{'msg': 'EVERY VOICE AT ONCE: "MR. HAMMERSMITH. YOUR ACCOUNT IS PAST DUE."'}, later(2.5, say('boss_lienholder', 2.6)),
                        objective('Close the account.')],
-                kill=[say('payoff_lienholder', 2.4), {'shake': 1.0},
+                kill=[{'scene': 'lienholder_payoff'},   # the payoff scene says payoff_lienholder
+                       {'shake': 1.0},
                       later(2.6, {'msg': 'THE CHOIR GOES QUIET. FOR THE FIRST TIME IN WEEKS, NOTHING IS SINGING.'}),
                       later(6, say('moss_last', 5)), later(11.5, say('moss_reply', 2.4)),
                       objective('Take the way out.')]),
@@ -147,6 +155,9 @@ DECK = {
         {'until': {'flag': 'lienholderDown'}, 'to': {'enemy': 'lienholder'}},
         {'to': {'use': 'breakGlass'}},
     ],
+    'cutscenes': {
+        'lienholder_payoff': payoff(1.1, 'SATISFIED', 'payoff_lienholder'),   # Dec 19: Buck signs off on the body (devkit.payoff)
+    },
     'par': 1800,
     'achievements': [
         paid_in_full(N),
