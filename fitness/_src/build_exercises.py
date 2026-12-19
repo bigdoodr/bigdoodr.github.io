@@ -331,7 +331,8 @@ def main():
             ex = by_name.pop(same[name])
             if ex["name"] != name:
                 ex["aliases"].append(ex["name"])
-            ex.update(id=cat["id"], name=name, video=cat["video"], level=cat["level"],
+            # The catalog entry says whether it is done one side at a time.
+            ex.update(id=cat["id"], name=name, video=cat["video"], level=cat["level"], unilateral=cat["unilateral"],
                       workoutRandomizer=cat["workoutRandomizer"], source="casey+workoutrandomizer")
             if not ex["primary"]:
                 ex["primary"], ex["secondary"] = cat["primary"], cat["secondary"]

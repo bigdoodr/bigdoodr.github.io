@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-17",
+  "revision": "2026-12-19",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "routines": [
     {
@@ -560,7 +560,7 @@
     },
     {
       "id": "legs-1",
-      "revision": 2,
+      "revision": 3,
       "name": "Legs 1",
       "apps": [
         "eet"
@@ -616,7 +616,7 @@
           "notes": "Each leg."
         },
         {
-          "exercise": "db-standing-calf-raises",
+          "exercise": "db-calf-raises-toes-out",
           "name": "Standing DB Calf Raises",
           "sets": 3,
           "reps": 15,
@@ -1261,7 +1261,7 @@
     },
     {
       "id": "home-workout-b-beginner",
-      "revision": 4,
+      "revision": 5,
       "name": "Home Workout B · Beginner",
       "apps": [
         "eet"
@@ -1347,7 +1347,7 @@
           "link": true
         },
         {
-          "exercise": "split-squat-jumps",
+          "exercise": "alternating-split-squats",
           "name": "Split Squat Jumps",
           "sets": 1,
           "seconds": 60,
@@ -1567,7 +1567,7 @@
     },
     {
       "id": "home-workout-b-advanced",
-      "revision": 4,
+      "revision": 5,
       "name": "Home Workout B · Advanced",
       "apps": [
         "eet"
@@ -1653,7 +1653,7 @@
           "link": true
         },
         {
-          "exercise": "split-squat-jumps",
+          "exercise": "alternating-split-squats",
           "name": "Split Squat Jumps",
           "sets": 1,
           "seconds": 60,
@@ -3180,7 +3180,7 @@
     },
     {
       "id": "video-recording-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 3: Legs",
       "apps": [
         "eet"
@@ -3188,7 +3188,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
-      "description": "Week 1, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
+      "description": "Week 1, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 13 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
       "steps": [
@@ -3261,18 +3261,10 @@
         },
         {
           "exercise": "db-calf-raises-toes-out",
-          "name": "DB Calf Raises - Toes Out",
+          "name": "DB Calf Raises",
           "sets": 1,
           "reps": 12,
           "rest": 90
-        },
-        {
-          "exercise": "split-squat-jumps",
-          "name": "Split Squat Jumps",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90,
-          "notes": "Each side."
         },
         {
           "exercise": "3-step-core-getup",
@@ -3296,13 +3288,6 @@
           "reps": 12,
           "rest": 90,
           "notes": "Each side. Use a dumbbell in place of the kettlebell."
-        },
-        {
-          "exercise": "russian-twist",
-          "name": "Russian Twist",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
         }
       ]
     },
@@ -3939,7 +3924,7 @@
     },
     {
       "id": "video-recording-day-9",
-      "revision": 2,
+      "revision": 3,
       "name": "Recording Day 9: Legs",
       "apps": [
         "eet"
@@ -3947,7 +3932,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
-      "description": "Week 3, day 1 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 14 exercises, about an hour with rest.",
+      "description": "Week 3, day 1 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 13 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
       "steps": [
@@ -4008,13 +3993,6 @@
         {
           "exercise": "slick-floor-bridge-hamstring-curls",
           "name": "Slick Floor Bridge Hamstring Curls",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
-        },
-        {
-          "exercise": "db-standing-calf-raises",
-          "name": "DB Standing Calf Raises",
           "sets": 1,
           "reps": 12,
           "rest": 90
