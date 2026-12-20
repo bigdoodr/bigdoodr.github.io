@@ -210,7 +210,7 @@ DECK = {
         r_denied('range', say('moss_rangeshut', 3.4)),
         r_enter('range', {'set': 'arenaRed', 'value': True}),
         *r_boss('sergeant', 'sergeantSeen', 'sergeantDown',
-                sight=[{'msg': 'A PARADE-GROUND VOICE: "CONTRACTOR. YOU ARE OUT OF BOUNDS."'}, later(2.5, say('boss_sergeant', 2.6)),
+                sight=[voiced('pruitt_bounds', 'A PARADE-GROUND VOICE: "CONTRACTOR. YOU ARE OUT OF BOUNDS."', 2.4), later(2.5, say('boss_sergeant', 2.6)),
                        {'if': {'flag': 'repohook'}, 'then': [objective('Put Sergeant Pruitt down.')],
                         'else': [objective('You can\'t hurt him. Get to a safe room.')]}],
                 kill=[{'scene': 'sergeant_payoff'},   # the payoff scene says payoff_sergeant
@@ -255,7 +255,7 @@ DECK = {
             {'t': 2.9, 'cardOff': True},
             {'t': 3.0, 'card': 'HOLD STILL. THIS GOES ON YOUR RECORD.', 'speaker': 'SGT. D. PRUITT'},
             {'t': 4.5, 'sfx': 'thud', 'shake': 0.4},
-        ]},
+        ] + ([{'t': 0.5, 'say': 'pruitt_detained', 'sub': 2.2}, {'t': 3.0, 'say': 'pruitt_record', 'sub': 2.4}] if ENGINE_112 else [])},
     },
     'achievements': [
         paid_in_full(N),
@@ -299,8 +299,14 @@ MOSS = {
 DISPATCH = {
     'dispatch_memo': "Agent Hammersmith. Damage to company security assets will be itemized. Proceed to the Executive Deck.",
 }
-SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}}
-ALL_LINES = {**LINES, **MOSS, **DISPATCH}
+# Engine 1.12's new speakers (devkit.voiced): spoken with HB_ENGINE=1.12, HUD text otherwise. Recorded by voice/dev_vo.py.
+VOICED = {
+    'pruitt_bounds': ('pruitt', 'Contractor. You are out of bounds.'),
+    'pruitt_detained': ('pruitt', 'Contractor. You are detained.'),
+    'pruitt_record': ('pruitt', 'Hold still. This goes on your record.'),
+}
+SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}, **{k: sp for k, (sp, _) in VOICED.items()}}
+ALL_LINES = {**LINES, **MOSS, **DISPATCH, **{k: t for k, (_, t) in VOICED.items()}}
 
 LOGS = [
     ('pruitt_lockdown', 'SGT. D. PRUITT',

@@ -66,6 +66,18 @@
    "text": "Agent Hammersmith. Your commission has been revised.",
    "file": "voice/dispatch_final.mp3",
    "speaker": "dispatch"
+  },
+  {
+   "id": "lienholder_due",
+   "text": "Mister Hammersmith. Your account is past due.",
+   "file": "voice/lienholder_due.mp3",
+   "speaker": "lienholder"
+  },
+  {
+   "id": "rhee_tram",
+   "text": "Hammersmith. It's Rhee. I've got a tram warming up at the vaults. Move it.",
+   "file": "voice/rhee_tram.mp3",
+   "speaker": "rhee"
   }
  ]
 }

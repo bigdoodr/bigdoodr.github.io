@@ -10,7 +10,7 @@
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1191539,
+ "bytes": 1239650,
  "files": [
   {
    "path": "deck.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "lines.json",
-   "bytes": 3624,
-   "sha256": "f3ca2a9ffc071f56e7a2d072e0e3d8a70375e05bdcd2cd9409f048dc963118ea"
+   "bytes": 4061,
+   "sha256": "08306468cbff7b6b2b8a5ec92fb9dc3f6d8eaa9ba9e318be84011f5d304faaca"
   },
   {
    "path": "logs.json",
@@ -206,6 +206,21 @@
    "path": "voice/property.mp3",
    "bytes": 19893,
    "sha256": "b45e243a6d24cf60efb944b980cb91c8d7e29f0da07ec8b83c6c152b4d288536"
+  },
+  {
+   "path": "voice/pruitt_bounds.mp3",
+   "bytes": 15587,
+   "sha256": "24c77cda0d2db77ece8634d6f8cb6e1bf61bbddf21a4871cafb37acec46645fb"
+  },
+  {
+   "path": "voice/pruitt_detained.mp3",
+   "bytes": 15038,
+   "sha256": "00fad066b795768e250352db741222175ad94223f2c681c896bcaa5e0614b6bd"
+  },
+  {
+   "path": "voice/pruitt_record.mp3",
+   "bytes": 17049,
+   "sha256": "3e651dc252017103e68f6e7a606f17357319560bc9ce06b27f28e0f59e0d2105"
   },
   {
    "path": "voice/spoon.mp3",

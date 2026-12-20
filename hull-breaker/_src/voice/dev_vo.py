@@ -1,7 +1,7 @@
 """Record the voices of the playtest Decks 05 to 12 (packs-dev) with the established pipelines.
 
     cd _src/voice && ln -s ~/kok kok
-    ASR_DIR=~/sherpa-onnx-whisper-small.en python3 dev_vo.py [05,06,...] [buck] [moss] [dispatch] [logs] [check]
+    ASR_DIR=~/sherpa-onnx-whisper-small.en python3 dev_vo.py [05,06,...] [buck] [moss] [dispatch] [speakers] [logs] [check]
     ONLY=id,id python3 dev_vo.py 07 buck          (redo some lines)
 
 Writes MP3s into _src/pack/dev_raw/deck-NN/{voice,logs}. build_dev.py takes a recorded file where there is one and a
@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ARGS = sys.argv[1:]
 DECKS = [a for a in ARGS if re.fullmatch(r'\d\d(,\d\d)*', a)]
 DECKS = DECKS[0].split(',') if DECKS else ['05', '06', '07', '08', '09', '10', '11', '12']
-WHAT = {a for a in ARGS if not re.fullmatch(r'\d\d(,\d\d)*', a)} or {'buck', 'moss', 'dispatch', 'logs', 'check'}
+WHAT = {a for a in ARGS if not re.fullmatch(r'\d\d(,\d\d)*', a)} or {'buck', 'moss', 'dispatch', 'speakers', 'logs', 'check'}
 sys.argv = [sys.argv[0], 'none']          # import the older recorders without running their own jobs
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '..', 'pack')); sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 import deck02_vo as V                      # noqa: E402
@@ -184,6 +184,34 @@ def record_dispatch(n):
         V.to_mp3(y, os.path.join(od, k + '.mp3'), 'loudnorm=I=-16:TP=-1.5', br='56k'); print('dispatch', n, k)
 
 
+# ---------------- engine 1.12's new speakers (deck VOICED) ----------------
+# Rhee on the radio like Moss; Pruitt and Sable in person, clean; Nine speaks through Ibarra's voice (Container Nine's log
+# treatment), and its last words are a faint chorus; the Lienholder is the treatment of its log.
+SPEAKER_VOICE = {'rhee': 'af_sarah', 'pruitt': 'am_fenrir', 'sable': 'bm_george', 'nine': 'am_onyx', 'lienholder': 'bm_lewis'}
+
+
+def record_speakers(n):
+    d = deck(n); od = out_dir(n, 'voice')
+    for k, (sp, t) in pick(getattr(d, 'VOICED', {})).items():
+        v = SPEAKER_VOICE[sp]
+        y = L3.paced(t, v, None, gap=.36)
+        if sp == 'rhee':
+            y = y / np.abs(y).max() * .85
+            key = V.squelch(int(SR * .12), .3); tail = V.squelch(int(SR * .1), .22)
+            y = np.concatenate([key, np.zeros(int(SR * .06)), y, np.zeros(int(SR * .08)), tail, np.zeros(int(SR * .03))])
+            hiss = V.bp(V.rng.standard_normal(len(y)), 500, 3200, SR); y += hiss / np.abs(hiss).max() * .008
+            V.to_mp3(y, os.path.join(od, k + '.mp3'), V.RADIO, '40k')
+        else:
+            if sp == 'nine' and 'warm' in t:   # a chorus: three voices together, very faint
+                parts = [L3.paced(t, w, None, gap=.36) for w in ('am_onyx', 'bf_emma', 'af_bella')]
+                m = max(len(q) for q in parts); y = sum(np.pad(q / np.abs(q).max(), (0, m - len(q))) for q in parts)
+            if sp == 'nine': y = unknown(y)
+            if sp == 'lienholder': y = lienholder(y)
+            y = np.concatenate([np.zeros(int(SR * .05)), y / np.abs(y).max(), np.zeros(int(SR * .1))])
+            V.to_mp3(y, os.path.join(od, k + '.mp3'), 'loudnorm=I=-16:TP=-1.5', br='56k')
+        print('speaker', n, k, sp)
+
+
 # ---------------- logs ----------------
 def spoken(t):
     return re.sub(r'\s+', ' ', re.sub(r'\([^)]*\)\s*', '', t)).strip()
@@ -231,7 +259,8 @@ def check():
     rp = os.path.join(HERE, 'dev_vo_report.json'); rep = json.load(open(rp)) if os.path.exists(rp) else {}
     for n in DECKS:
         d = deck(n)
-        items = [(f'deck-{n}/voice/{k}.mp3', t) for k, t in {**d.LINES, **getattr(d, 'MOSS', {}), **getattr(d, 'DISPATCH', {})}.items()]
+        items = [(f'deck-{n}/voice/{k}.mp3', t) for k, t in {**d.LINES, **getattr(d, 'MOSS', {}), **getattr(d, 'DISPATCH', {}),
+                                                              **{k: t for k, (_, t) in getattr(d, 'VOICED', {}).items()}}.items()]
         items += [(f'deck-{n}/logs/{k}.mp3', spoken(t)) for k, _, t in d.LOGS]
         for rel, t in items:
             if ONLY and os.path.basename(rel)[:-4] not in ONLY: continue
@@ -247,5 +276,6 @@ if __name__ == '__main__':
         if 'buck' in WHAT: record_buck(n)
         if 'moss' in WHAT: record_moss(n)
         if 'dispatch' in WHAT: record_dispatch(n)
+        if 'speakers' in WHAT: record_speakers(n)
         if 'logs' in WHAT: record_logs(n)
     if 'check' in WHAT: check()

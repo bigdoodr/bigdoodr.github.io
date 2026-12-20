@@ -133,6 +133,24 @@
    "text": "Agent Hammersmith. Damage to company security assets will be itemized. Proceed to the Executive Deck.",
    "file": "voice/dispatch_memo.mp3",
    "speaker": "dispatch"
+  },
+  {
+   "id": "pruitt_bounds",
+   "text": "Contractor. You are out of bounds.",
+   "file": "voice/pruitt_bounds.mp3",
+   "speaker": "pruitt"
+  },
+  {
+   "id": "pruitt_detained",
+   "text": "Contractor. You are detained.",
+   "file": "voice/pruitt_detained.mp3",
+   "speaker": "pruitt"
+  },
+  {
+   "id": "pruitt_record",
+   "text": "Hold still. This goes on your record.",
+   "file": "voice/pruitt_record.mp3",
+   "speaker": "pruitt"
   }
  ]
 }

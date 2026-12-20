@@ -113,6 +113,12 @@
    "text": "Agent Hammersmith. The client has reviewed your progress. Please disregard any documents you may have found. Your commission has been revised.",
    "file": "voice/dispatch_comms.mp3",
    "speaker": "dispatch"
+  },
+  {
+   "id": "sable_sit",
+   "text": "Mister Hammersmith. Thank you for coming in. Please, sit.",
+   "file": "voice/sable_sit.mp3",
+   "speaker": "sable"
   }
  ]
 }

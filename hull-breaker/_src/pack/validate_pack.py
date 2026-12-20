@@ -26,7 +26,7 @@ EVENTS = {'start', 'enterZone', 'pickup', 'use', 'useDecor', 'doorUnlock', 'door
 ACTIONS = {'say', 'msg', 'objective', 'sfx', 'flash', 'shake', 'set', 'add', 'ambush', 'autosave', 'music', 'setTile', 'after', 'if', 'win', 'depart', 'achieve',
            'scene', 'hint', 'floorplan', 'drop', 'stashWeapons', 'returnWeapons'}   # stashWeapons, returnWeapons: engine 1.10   # drop: engine 1.8   # engine 1.3: scene, hint, floorplan (swap Gorgon's schematic for the real map)
 HINTS = {'move', 'limbs', 'kick', 'stayDown', 'map', 'guide', 'stomp', 'lurker', 'swim', 'torch', 'rooter', 'groovy', 'stitcher'}   # groovy, stitcher: 1.8; engine 1.3 tutorial prompts; torch, rooter: 1.7
-SPEAKERS = {'dispatch', 'moss', 'okafor', 'okafor_live'}   # okafor_live: engine 1.8 (the intercom)
+SPEAKERS = {'dispatch', 'moss', 'okafor', 'okafor_live', 'rhee', 'nine', 'pruitt', 'sable', 'lienholder'}   # the last five: engine 1.12 (older engines subtitle them as Buck)   # okafor_live: engine 1.8 (the intercom)
 SPEAKERS = SPEAKERS   # okafor: engine 1.7 (played like a log)
 DIFFS = ['Very Easy', 'Easy', 'Normal', 'Hard', 'Nightmare']
 errors, warns = [], []

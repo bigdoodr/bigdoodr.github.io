@@ -169,6 +169,16 @@
   "text": "Three valves. Open all three.",
   "wer": 0.4
  },
+ "deck-05/voice/nine_door.mp3": {
+  "heard": "Open the door, either.",
+  "text": "Open the door, Ibarra.",
+  "wer": 0.25
+ },
+ "deck-05/voice/nine_warm.mp3": {
+  "heard": "It is warm. It is kind.",
+  "text": "It is warm. It is kind.",
+  "wer": 0.0
+ },
  "deck-05/voice/payoff_nine.mp3": {
   "heard": "Delivery refused.",
   "text": "Delivery refused.",
@@ -178,6 +188,16 @@
   "heard": "3's card Shortcut",
   "text": "Rhee's card. Shortcut.",
   "wer": 0.333
+ },
+ "deck-05/voice/rhee_wake1.mp3": {
+  "heard": "You're not prude. Good. Prude's not prude anymore either.",
+  "text": "You're not Pruitt. Good. Pruitt's not Pruitt anymore either.",
+  "wer": 0.333
+ },
+ "deck-05/voice/rhee_wake2.mp3": {
+  "heard": "Red card, my lockers go straight through to the yard. Don't open 9.",
+  "text": "Red card. My lockers go straight through to the yard. Don't open nine.",
+  "wer": 0.077
  },
  "deck-05/voice/rhee_woken.mp3": {
   "heard": "back to sleep, Rhee. I'll take it from here.",
@@ -534,6 +554,21 @@
   "text": "Property Room. They tagged my stuff.",
   "wer": 0.0
  },
+ "deck-07/voice/pruitt_bounds.mp3": {
+  "heard": "Contractor. You are out of bounds.",
+  "text": "Contractor. You are out of bounds.",
+  "wer": 0.0
+ },
+ "deck-07/voice/pruitt_detained.mp3": {
+  "heard": "Contractor. You are detained.",
+  "text": "Contractor. You are detained.",
+  "wer": 0.0
+ },
+ "deck-07/voice/pruitt_record.mp3": {
+  "heard": "Hold still. This goes on your record.",
+  "text": "Hold still. This goes on your record.",
+  "wer": 0.0
+ },
  "deck-07/voice/spoon.mp3": {
   "heard": "A spoon. I've escaped from wars with less.",
   "text": "A spoon. I've escaped from worse with less.",
@@ -693,6 +728,11 @@
   "heard": "Your contract's terminated.",
   "text": "Your contract's terminated.",
   "wer": 0.0
+ },
+ "deck-08/voice/sable_sit.mp3": {
+  "heard": "Mr. Hammersmith, thank you for coming in. Please set a",
+  "text": "Mister Hammersmith. Thank you for coming in. Please, sit.",
+  "wer": 0.333
  },
  "deck-08/voice/start.mp3": {
   "heard": "Executive debt. Carpets nicer. Smells the same.",
@@ -1119,6 +1159,11 @@
   "text": "Agent Hammersmith. Your commission has been revised.",
   "wer": 0.0
  },
+ "deck-12/voice/lienholder_due.mp3": {
+  "heard": "Mr. Hamlet, your account is past you.",
+  "text": "Mister Hammersmith. Your account is past due.",
+  "wer": 0.429
+ },
  "deck-12/voice/liens.mp3": {
   "heard": "Leans released. Your turn.",
   "text": "Liens released. Your turn.",
@@ -1153,6 +1198,11 @@
   "heard": "on my way re- keep it warm",
   "text": "On my way, Rhee. Keep it warm.",
   "wer": 0.143
+ },
+ "deck-12/voice/rhee_tram.mp3": {
+  "heard": "Hammersmith, it's Ray. I've got a tram warming up at the vaults. Move it.",
+  "text": "Hammersmith. It's Rhee. I've got a tram warming up at the vaults. Move it.",
+  "wer": 0.071
  },
  "deck-12/voice/start.mp3": {
   "heard": "final notice for somebody",

@@ -168,7 +168,7 @@ DECK = {
         r_denied('board', say('moss_board', 4)),
         r_enter('boardroom', {'set': 'arenaRed', 'value': True}),
         *r_boss('liaison', 'liaisonSeen', 'liaisonDown',
-                sight=[{'msg': 'A SMOOTH VOICE: "MR. HAMMERSMITH. THANK YOU FOR COMING IN. PLEASE, SIT."'}, later(2.5, say('boss_liaison', 2.6)),
+                sight=[voiced('sable_sit', 'A SMOOTH VOICE: "MR. HAMMERSMITH. THANK YOU FOR COMING IN. PLEASE, SIT."', 3.2), later(2.5, say('boss_liaison', 2.6)),
                        objective('Put the Liaison down.')],
                 kill=[{'scene': 'liaison_payoff'},   # the payoff scene says payoff_liaison
                        later(2.6, say('moss_liaisondown', 4)),
@@ -238,8 +238,12 @@ MOSS = {
 DISPATCH = {
     'dispatch_comms': "Agent Hammersmith. The client has reviewed your progress. Please disregard any documents you may have found. Your commission has been revised.",
 }
-SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}}
-ALL_LINES = {**LINES, **MOSS, **DISPATCH}
+# Engine 1.12's new speakers (devkit.voiced): spoken with HB_ENGINE=1.12, HUD text otherwise. Recorded by voice/dev_vo.py.
+VOICED = {
+    'sable_sit': ('sable', 'Mister Hammersmith. Thank you for coming in. Please, sit.'),
+}
+SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}, **{k: sp for k, (sp, _) in VOICED.items()}}
+ALL_LINES = {**LINES, **MOSS, **DISPATCH, **{k: t for k, (_, t) in VOICED.items()}}
 
 LOGS = [
     ('receptionist_welcome', 'RECEPTION // RECORDED GREETING',

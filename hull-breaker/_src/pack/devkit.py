@@ -3,8 +3,13 @@ rule builders. Engine 1.8 vocabulary only, so these decks play on the engine tha
 
 What is a stand-in here, and needs engine work before the deck is final, is listed in DEV_DECKS.md.
 """
-import math
+import math, os
 PI = math.pi
+
+# Engine 1.12 (Apple PR 9, draft) voices Rhee, Nine, Pruitt, Sable and the Lienholder. Until its web build is on the site,
+# packs-dev keeps those characters' words as HUD text so the test link keeps working on the engine it runs today.
+# `HB_ENGINE=1.12 python3 build_dev.py` builds the voiced version (those decks then need engine 1.12).
+ENGINE_112 = os.environ.get('HB_ENGINE') == '1.12'
 
 COOL, WARD, SICK, AMBER, LAB, RED = [.72, .86, 1], [.92, .95, 1], [.7, 1, .78], [1, .8, .5], [.6, 1, .85], [1, .45, .4]
 ICE, STEEL, GOLD, VIOLET, FLESH, EMBER = [.6, .85, 1.1], [.8, .85, .9], [1, .85, .55], [.8, .55, 1], [1, .55, .55], [1, .55, .3]
@@ -222,6 +227,9 @@ def payoff(r, stamp, line, sfx='groan'):
 
 # ---------------- rules ----------------
 def say(line, sub=3.0): return {'say': line, 'sub': sub}
+def voiced(line, msg, sub=3.0):
+    """A line by one of engine 1.12's new speakers: spoken (deck VOICED, voice/dev_vo.py) with HB_ENGINE=1.12, else HUD text."""
+    return say(line, sub) if ENGINE_112 else {'msg': msg}
 def later(t, *acts): return {'after': t, 'do': list(acts)}
 def objective(text, show=None): return {'objective': text, **({'show': show} if show else {})}
 def setf(flag, v=True): return {'set': flag, 'value': v}

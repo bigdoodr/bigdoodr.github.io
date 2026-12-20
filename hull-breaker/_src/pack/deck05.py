@@ -173,18 +173,18 @@ DECK = {
         # Rhee, in her pod in Row C (optional). She leaves the red card and goes back to sleep in the warm.
         {'on': {'event': 'use', 'target': 'rheePod'}, 'do': [
             {'setTile': 'after'}, {'sfx': 'hatch'}, setf('rheeRescued'), {'achieve': 'hb.thawed_relations'},
-            {'msg': 'RHEE: "You\'re not Pruitt. Good. Pruitt\'s not Pruitt anymore either."'},
-            later(3.5, {'msg': 'RHEE: "Red card. My lockers go straight through to the yard. Don\'t open nine."'}),
+            voiced('rhee_wake1', 'RHEE: "You\'re not Pruitt. Good. Pruitt\'s not Pruitt anymore either."', 3.4),
+            later(3.5, voiced('rhee_wake2', 'RHEE: "Red card. My lockers go straight through to the yard. Don\'t open nine."', 3.6)),
             later(3.6, {'drop': 'keyR', 'cell': list(POD_FRONT)}), later(7.5, say('rhee_woken', 3)),
             later(11, say('moss_rhee', 4)), {'autosave': 'events'}]},
         r_pickup('keyR', say('red', 2)),
 
         # Nine.
         *r_boss('nine', 'nineSeen', 'nineDown',
-                sight=[{'msg': 'IT TALKS IN A LOADER\'S VOICE: "OPEN THE DOOR, IBARRA."'}, later(2.5, say('boss_nine', 2.6)),
+                sight=[voiced('nine_door', 'IT TALKS IN A LOADER\'S VOICE: "OPEN THE DOOR, IBARRA."', 2.4), later(2.5, say('boss_nine', 2.6)),
                        objective('Put container nine down.')],
                 kill=[{'scene': 'nine_payoff'},   # the payoff scene says payoff_nine
-                       later(2.6, {'msg': 'A CHORUS, VERY FAINT: "IT IS WARM. IT IS KIND."'}), later(5, say('moss_ninedown', 4)),
+                       later(2.6, voiced('nine_warm', 'A CHORUS, VERY FAINT: "IT IS WARM. IT IS KIND."', 2.6)), later(5, say('moss_ninedown', 4)),
                       objective('The down line is up the stairs from the Manifest Office.')]),
         r_enter('cradle', later(.5, say('cradle', 3))),
 
@@ -268,8 +268,15 @@ DISPATCH = {
     'dispatch_rhee': "Agent Hammersmith. Fee deducted: unauthorized thaw of company personnel. Commission revised.",
     'dispatch_norhee': "Agent Hammersmith. Bonus applied: asset preserved in storage. Commission revised.",
 }
-SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}}
-ALL_LINES = {**LINES, **MOSS, **DISPATCH}
+# Engine 1.12's new speakers (devkit.voiced): spoken with HB_ENGINE=1.12, HUD text otherwise. Recorded by voice/dev_vo.py.
+VOICED = {
+    'rhee_wake1': ('rhee', "You're not Pruitt. Good. Pruitt's not Pruitt anymore either."),
+    'rhee_wake2': ('rhee', "Red card. My lockers go straight through to the yard. Don't open nine."),
+    'nine_door': ('nine', 'Open the door, Ibarra.'),
+    'nine_warm': ('nine', 'It is warm. It is kind.'),
+}
+SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}, **{k: sp for k, (sp, _) in VOICED.items()}}
+ALL_LINES = {**LINES, **MOSS, **DISPATCH, **{k: t for k, (_, t) in VOICED.items()}}
 
 LOGS = [   # (id, speaker, text), in archive order
     ('kowalczyk_platform', 'CRYO TECH A. KOWALCZYK',

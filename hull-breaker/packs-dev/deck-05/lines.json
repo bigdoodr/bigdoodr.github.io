@@ -146,6 +146,30 @@
    "text": "Agent Hammersmith. Bonus applied: asset preserved in storage. Commission revised.",
    "file": "voice/dispatch_norhee.mp3",
    "speaker": "dispatch"
+  },
+  {
+   "id": "rhee_wake1",
+   "text": "You're not Pruitt. Good. Pruitt's not Pruitt anymore either.",
+   "file": "voice/rhee_wake1.mp3",
+   "speaker": "rhee"
+  },
+  {
+   "id": "rhee_wake2",
+   "text": "Red card. My lockers go straight through to the yard. Don't open nine.",
+   "file": "voice/rhee_wake2.mp3",
+   "speaker": "rhee"
+  },
+  {
+   "id": "nine_door",
+   "text": "Open the door, Ibarra.",
+   "file": "voice/nine_door.mp3",
+   "speaker": "nine"
+  },
+  {
+   "id": "nine_warm",
+   "text": "It is warm. It is kind.",
+   "file": "voice/nine_warm.mp3",
+   "speaker": "nine"
   }
  ]
 }

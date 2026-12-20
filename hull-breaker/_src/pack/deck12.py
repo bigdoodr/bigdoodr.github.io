@@ -127,7 +127,7 @@ DECK = {
                             objective('The last door is off the Chancel.'), {'ambush': 'liens', 'delay': 3}, {'autosave': 'events'}]),
         r_enter('seat', {'set': 'arenaRed', 'value': True}),
         *r_boss('lienholder', 'lienholderSeen', 'lienholderDown',
-                sight=[{'msg': 'EVERY VOICE AT ONCE: "MR. HAMMERSMITH. YOUR ACCOUNT IS PAST DUE."'}, later(2.5, say('boss_lienholder', 2.6)),
+                sight=[voiced('lienholder_due', 'EVERY VOICE AT ONCE: "MR. HAMMERSMITH. YOUR ACCOUNT IS PAST DUE."', 3), later(2.5, say('boss_lienholder', 2.6)),
                        objective('Close the account.')],
                 kill=[{'scene': 'lienholder_payoff'},   # the payoff scene says payoff_lienholder
                        {'shake': 1.0},
@@ -136,7 +136,7 @@ DECK = {
                       objective('Take the way out.')]),
         r_enter('wayout', objective('Pull the lever. Go home.'),
                 {'if': {'flag': 'rheeRescued'},
-                 'then': [later(.5, {'msg': 'RHEE, ON THE RADIO: "HAMMERSMITH. IT\'S RHEE. I\'VE GOT A TRAM WARMING UP AT THE VAULTS. MOVE IT."'}),
+                 'then': [later(.5, voiced('rhee_tram', 'RHEE, ON THE RADIO: "HAMMERSMITH. IT\'S RHEE. I\'VE GOT A TRAM WARMING UP AT THE VAULTS. MOVE IT."', 4)),
                           later(4.6, say('rhee_reply', 3))],
                  'else': [later(.5, say('alone_end', 3))]},
                 later(8, say('dispatch_final', 5)), later(13.4, say('mostly', 3))),
@@ -192,8 +192,13 @@ MOSS = {
 DISPATCH = {
     'dispatch_final': "Agent Hammersmith. Your commission has been revised.",
 }
-SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}}
-ALL_LINES = {**LINES, **MOSS, **DISPATCH}
+# Engine 1.12's new speakers (devkit.voiced): spoken with HB_ENGINE=1.12, HUD text otherwise. Recorded by voice/dev_vo.py.
+VOICED = {
+    'lienholder_due': ('lienholder', 'Mister Hammersmith. Your account is past due.'),
+    'rhee_tram': ('rhee', "Hammersmith. It's Rhee. I've got a tram warming up at the vaults. Move it."),
+}
+SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}, **{k: sp for k, (sp, _) in VOICED.items()}}
+ALL_LINES = {**LINES, **MOSS, **DISPATCH, **{k: t for k, (_, t) in VOICED.items()}}
 
 LOGS = [
     ('varga_threshold', 'CAPT. I. VARGA',

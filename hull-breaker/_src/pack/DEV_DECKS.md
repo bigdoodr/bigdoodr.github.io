@@ -65,6 +65,10 @@ Core in this folder is `1.7.51` (core 1.7.0 from packs-1.8, with the soundtrack,
   `_src/pack/dev_raw/`, and `build_dev.py` uses a take where there is one and a silent placeholder where there isn't.
   Speakers from Part 1 keep their voices; new speakers are cast in `dev_vo.py`'s `CAST` (a first casting, easy to change).
   `voice/dev_vo_report.json` has what speech recognition heard for each file.
+- **Engine 1.12's new speakers** (Dec 20): Rhee, Nine, Pruitt, Sable and the Lienholder's ten lines (each deck's `VOICED`)
+  are recorded too (`dev_vo.py ... speakers`). Engine 1.12 (Apple PR 9, a draft) plays them; until its web build is on
+  the site, packs-dev keeps those words as HUD text so the test link still works. `HB_ENGINE=1.12 python3
+  _src/pack/build_dev.py` builds the voiced version, which sets Decks 05, 07, 08 and 12 to `minEngine` 1.12.
 - **Art**: `pack/art_dev.py` draws each deck's own walls, floors, gear on the ground and props (26 wall textures with
   their breakable versions, 8 floors, 17 sprites), into core because the engine loads art from core only. Each deck's
   `ART` table lays them over its layout (`devkit.apply_art`): a room's outline and pillars, its floor, its props. A

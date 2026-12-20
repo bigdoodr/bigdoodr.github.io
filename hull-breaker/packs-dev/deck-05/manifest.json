@@ -10,7 +10,7 @@
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1346918,
+ "bytes": 1465959,
  "files": [
   {
    "path": "deck.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "lines.json",
-   "bytes": 3894,
-   "sha256": "ab879fea4a37b165e53b040d39b402bdb682786c9903d120ab8ab2bdafd8228e"
+   "bytes": 4477,
+   "sha256": "d8eaa1bc67da8248723891ce2c20b8b8d161773a0ce123679fbec92132306117"
   },
   {
    "path": "logs.json",
@@ -203,6 +203,16 @@
    "sha256": "2a94de2488560b945cd3448fe909be96593fbe9afc4f2111aedf74c3e8b60117"
   },
   {
+   "path": "voice/nine_door.mp3",
+   "bytes": 32775,
+   "sha256": "8ca78b98e37737e38261106dd365d7e183773e10ef72784e13658118789b2b32"
+  },
+  {
+   "path": "voice/nine_warm.mp3",
+   "bytes": 39907,
+   "sha256": "69478caceffc7206e21d861b247299ab4aac05a3ade5fd46c98a4798241fd8cb"
+  },
+  {
    "path": "voice/payoff_nine.mp3",
    "bytes": 11325,
    "sha256": "e7a7d89ec014c615df4b4aa239524617b2834a9a054b8ab79d969b92bd69e4b5"
@@ -211,6 +221,16 @@
    "path": "voice/red.mp3",
    "bytes": 15693,
    "sha256": "83163ddf59f8f10db8f3d1ef34e28020225a68dd0cad4559598d7952fbca2fde"
+  },
+  {
+   "path": "voice/rhee_wake1.mp3",
+   "bytes": 20733,
+   "sha256": "3083fb3ca164314d70f5478bb624ebf7807f007681b5c29e188c7f079b09c896"
+  },
+  {
+   "path": "voice/rhee_wake2.mp3",
+   "bytes": 25043,
+   "sha256": "a10be27da9edc959899f966eda315432eaa0485b8a76bd26319ad6c7e6ec848f"
   },
   {
    "path": "voice/rhee_woken.mp3",

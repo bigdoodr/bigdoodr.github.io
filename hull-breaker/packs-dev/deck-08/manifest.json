@@ -10,7 +10,7 @@
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1186590,
+ "bytes": 1221536,
  "files": [
   {
    "path": "deck.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "lines.json",
-   "bytes": 3159,
-   "sha256": "fa1a159bd664f2f46e57c3c016f53ae193409f0149fb27128fb950502facfd1f"
+   "bytes": 3318,
+   "sha256": "a74b5bffdbc0d7a987bbd1b43554077f878bce0d12277283b589930aae14d22a"
   },
   {
    "path": "logs.json",
@@ -176,6 +176,11 @@
    "path": "voice/payoff_liaison.mp3",
    "bytes": 13173,
    "sha256": "21ed4abf0ca2d1f99ce6d5bbd3964b4a3501ee8d7887a1b8239dabbe7b9e1517"
+  },
+  {
+   "path": "voice/sable_sit.mp3",
+   "bytes": 34787,
+   "sha256": "bc4d368a152554fd520837245ea29d6da7996969562319e4fbf540655bea6f30"
   },
   {
    "path": "voice/start.mp3",
