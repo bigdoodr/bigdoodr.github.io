@@ -12,7 +12,7 @@ import { createSoundtrack } from './music.js';
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
 // where the packs are: ?packs=, else the page's <meta name="hb-packs">, else the engine 1.7 folder beside the page
-const PACKS = new URL(params.get('packs') || document.querySelector('meta[name="hb-packs"]')?.content || 'packs-1.7/', location.href).href;
+const PACKS = new URL(params.get('packs') || document.querySelector('meta[name="hb-packs"]')?.content || 'packs-1.9/', location.href).href;
 const WASM = new URL('hullbreaker.wasm', import.meta.url).href;
 const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -454,7 +454,7 @@ function releaseInput() {
 }
 function applySettings() {
   saveSettings(settings);
-  hb?.settings(engineSettings(settings));
+  hb?.settings(engineSettingsNow());
   $('#scan').style.display = settings.scanlines ? '' : 'none';
   audio.levels(0);
 }
@@ -835,7 +835,7 @@ function openControls(back) {
     : scheme === 'controller' ? ['Controller', [['Move', 'Left stick'], ['Look', 'Right stick'], ['Run', 'Push the left stick all the way'], ['Fire', 'Right trigger'], ['Alt fire', 'Left trigger'], ['Use', 'A'],
       ['Kick', 'B, X or left bumper'], ['Next weapon', 'Y or right bumper'], ['Pick a weapon', 'D-pad left and right'], ['Map', 'View (Back)'], ['PATH guide', 'Click a stick'], ['Pause', 'Menu (Start)']]]
     : ['Keyboard and mouse', [['Move', 'W A S D'], ['Turn', 'Left and right arrows'], ['Look', 'Mouse (click the game to capture it)'], ['Run', 'Shift'], ['Fire', 'Space or left click'], ['Alt fire', 'R or right click'],
-      ['Use', 'E'], ['Kick', 'F or middle click'], ['Next weapon', 'Q, or 1 to 7'], ['Map', 'M or Tab'], ['PATH guide', 'G'], ['Console', '~ (from the pause menu)'], ['Pause', 'Esc or P']]];
+      ['Use', 'E'], ['Kick', 'F or middle click'], ['Next weapon', 'Q, or 1 to 0 and -'], ['Map', 'M or Tab'], ['PATH guide', 'G'], ['Console', '~ (from the pause menu)'], ['Pause', 'Esc or P']]];
   openPage({
     rows: [{ act: back }], back, inGame: true,
     render: (sel) => `<div style="display:flex;flex-direction:column;gap:calc(var(--h)*.012)"><div class="title" style="font-size:calc(var(--h)*.09)">CONTROLS</div>
@@ -882,12 +882,14 @@ $('#page').addEventListener('keydown', (e) => {
 // Carry-over (as the Apple app): clearing a deck stores Buck's loadout for the next one; starting a deck
 // fresh uses that, or the engine's assumed loadout; Restart Deck starts with the same carry again.
 let currentCarry = null;
+// engine 1.12: the console's `warp` may start any deck this build has downloaded
+const engineSettingsNow = () => ({ ...engineSettings(settings), decks: Object.keys(decks).map(Number) });
 function storedCarry(n) { const c = store.get('carry-' + packId(n)); return c && typeof c === 'object' ? c : null; }
 function startDeck(n, diff, resume = null, carry = undefined) {
   audio.unlock(); audio.quiet?.();
   const ach = store.raw('achievements');
   if (!resume) currentCarry = carry !== undefined ? carry : storedCarry(n);
-  hb.settings(engineSettings(settings));
+  hb.settings(engineSettingsNow());
   hb.open(packId(n), diff, 0, ach ? unb64(ach) : null, resume ? 'none' : currentCarry);
   hb.scheme(scheme);
   info = hb.info();
@@ -1091,10 +1093,15 @@ function drawFace(g, x, y, size, hp, mood, look) {
 }
 // ---------------------------------------------------------------- HUD (matches Apps/Shared/HUDView.swift)
 const C = { void: '#04060a', steel: '#8b98a5', ink: '#e8edf1', rig: '#3fe0c5', amber: '#ffb627', blood: '#d0142f', term: '#6dff9a', cyan: '#5ff6ff' };
-const WEAPONS = ['CUTTER', 'BOOMSTICK', 'RIVET DRIVER', 'CHARGES', 'PURGE TORCH', 'THE GROOVY', 'REPO HOOK'], AMMO = ['cells', 'shells', 'rivets', 'bombs', 'fuel', 'mix', ''];
-// engine 1.10: Deck 07 takes Buck's weapons (UNARMED), and the Repo Hook has no ammo count
+const WEAPONS = ['CUTTER', 'BOOMSTICK', 'RIVET DRIVER', 'CHARGES', 'PURGE TORCH', 'THE GROOVY', 'REPO HOOK',
+  'CRYO LANCE', 'ARC WELDER', 'MINING LASER', 'FORECLOSURE'], AMMO = ['cells', 'shells', 'rivets', 'bombs', 'fuel', 'mix', ''];
+// engine 1.10: Deck 07 takes Buck's weapons (UNARMED), and the Repo Hook has no ammo count;
+// engine 1.12: the engine names the ammo of the weapons of Decks 05 to 10 (`ammoKey`, '' for none)
 const weaponName = (p) => p.weapons.some(Boolean) ? (WEAPONS[p.wpn] ?? '') : 'UNARMED';
-const ammoCount = (p) => !p.weapons.some(Boolean) || !AMMO[p.wpn] ? '' : String(p.ammo[AMMO[p.wpn]] ?? 0);
+const ammoOf = (p) => p.ammoKey ?? AMMO[p.wpn] ?? '';
+const ammoCount = (p) => !p.weapons.some(Boolean) || !ammoOf(p) ? '' : String(p.ammo[ammoOf(p)] ?? 0);
+// engine 1.12: a subtitle's speaker color (matches StatusBar.speakerColor in Apps/Shared/HUDView.swift)
+const speakerColor = (n) => n === 'MOSS' ? '#ff9a3c' : n === 'DISPATCH' ? '#8fd8ff' : n === 'BUCK' ? C.amber : n === 'RHEE' ? '#7fe0b0' : '#d8a0ff';
 let last = null;
 const face = { mood: 0, look: 0, t: 0 };
 const faceCache = new Map();
@@ -1223,7 +1230,7 @@ function drawHUD(s, dt) {
     rect(cx - bw / 2, y, bw, h * 0.014, 'rgba(0,0,0,.75)'); rect(cx - bw / 2, y, bw * hud.bossHealth, h * 0.014, C.blood);
   }
   if (hud.subtitleT > 0) {
-    const sc = hud.speaker === 'MOSS' ? '#ff9a3c' : hud.speaker === 'DISPATCH' ? '#8fd8ff' : C.amber;
+    const sc = speakerColor(hud.speaker);
     textBox({ lines: hud.subtitle, prefix: { text: hud.speaker + ': ', color: sc }, fontSpec: font(2.8), color: C.ink, x: cx, y: h - h * 0.16,
       maxW: w * 0.8, padX: h * 0.02, padY: h * 0.01, bg: 'rgba(0,0,0,.6)', anchor: 'bc', align: 'center' });
   }
@@ -1321,8 +1328,12 @@ function drawScene(hud, w, h) {
   if (hud.stamp) {
     const k = Math.min(1, hud.stampT * 6), sc = 1 + (1 - k) * 1.5;
     hg.save(); hg.translate(RW / 2 * s, RH * 0.42 * s); hg.rotate(-0.18); hg.scale(sc, sc); hg.globalAlpha = Math.min(1, k * 1.2);
-    hg.strokeStyle = '#d0142f'; hg.lineWidth = 3 * s; hg.strokeRect(-70 * s, -14 * s, 140 * s, 28 * s);
-    hg.font = `${16 * s}px Silkscreen`; text(hud.stamp, 0, 0, '#d0142f', 'center', 'middle'); hg.restore();
+    // the box fits the words (Casey, Dec 15: ACCOUNT REMAINS OPEN ran far past it); long words get a smaller size so the stamp stays on screen
+    hg.font = `${16 * s}px Silkscreen`; let tw = hg.measureText(hud.stamp).width / s, fs = 16;
+    if (tw > 200) { fs = 16 * 200 / tw; tw = 200; hg.font = `${fs * s}px Silkscreen`; }
+    const bw = Math.max(140, tw + 22), bh = Math.max(22, fs + 12);
+    hg.strokeStyle = '#d0142f'; hg.lineWidth = 3 * s; hg.strokeRect(-bw / 2 * s, -bh / 2 * s, bw * s, bh * s);
+    text(hud.stamp, 0, 0, '#d0142f', 'center', 'middle'); hg.restore();
   }
   r(0, 0, RW, RH * 0.08, '#000'); r(0, RH * 0.92, RW, RH * 0.08, '#000');
 }
