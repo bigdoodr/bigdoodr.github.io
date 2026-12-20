@@ -4,18 +4,18 @@
  "kind": "deck",
  "deck": 12,
  "version": "0.1.0",
- "minEngine": "1.8",
+ "minEngine": "1.12",
  "title": "Final Notice",
  "place": "The Choir",
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 737254,
+ "bytes": 737148,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 16245,
-   "sha256": "9b9b952fbe677c7b69fb2831ce54167192ad1ec51423e7f8fc49cc140a3e01ab"
+   "bytes": 16139,
+   "sha256": "6881b9a87660f5a517d2d044440ff51adf32549958423dc4896a960f9780dc46"
   },
   {
    "path": "level.json",

@@ -869,7 +869,8 @@
        "music": 1
       },
       {
-       "msg": "A SMOOTH VOICE: \"MR. HAMMERSMITH. THANK YOU FOR COMING IN. PLEASE, SIT.\""
+       "say": "sable_sit",
+       "sub": 3.2
       },
       {
        "after": 2.5,

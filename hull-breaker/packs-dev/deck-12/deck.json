@@ -637,7 +637,8 @@
        "music": 1
       },
       {
-       "msg": "EVERY VOICE AT ONCE: \"MR. HAMMERSMITH. YOUR ACCOUNT IS PAST DUE.\""
+       "say": "lienholder_due",
+       "sub": 3
       },
       {
        "after": 2.5,
@@ -734,7 +735,8 @@
        "after": 0.5,
        "do": [
         {
-         "msg": "RHEE, ON THE RADIO: \"HAMMERSMITH. IT'S RHEE. I'VE GOT A TRAM WARMING UP AT THE VAULTS. MOVE IT.\""
+         "say": "rhee_tram",
+         "sub": 4
         }
        ]
       },

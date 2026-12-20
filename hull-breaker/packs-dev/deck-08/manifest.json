@@ -4,18 +4,18 @@
  "kind": "deck",
  "deck": 8,
  "version": "0.1.0",
- "minEngine": "1.8",
+ "minEngine": "1.12",
  "title": "Hostile Takeover",
  "place": "Executive Deck",
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1221536,
+ "bytes": 1221490,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 19381,
-   "sha256": "b151f1d48577f9788646d865af690d8d612308e6cb218e430567234979d528af"
+   "bytes": 19335,
+   "sha256": "c53c2af1856c96079fed2ea7155c423bc4679a6e09e47212a41ae70e78172a84"
   },
   {
    "path": "level.json",

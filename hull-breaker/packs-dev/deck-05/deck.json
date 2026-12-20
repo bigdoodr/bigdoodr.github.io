@@ -850,13 +850,15 @@
      "achieve": "hb.thawed_relations"
     },
     {
-     "msg": "RHEE: \"You're not Pruitt. Good. Pruitt's not Pruitt anymore either.\""
+     "say": "rhee_wake1",
+     "sub": 3.4
     },
     {
      "after": 3.5,
      "do": [
       {
-       "msg": "RHEE: \"Red card. My lockers go straight through to the yard. Don't open nine.\""
+       "say": "rhee_wake2",
+       "sub": 3.6
       }
      ]
     },
@@ -931,7 +933,8 @@
        "music": 1
       },
       {
-       "msg": "IT TALKS IN A LOADER'S VOICE: \"OPEN THE DOOR, IBARRA.\""
+       "say": "nine_door",
+       "sub": 2.4
       },
       {
        "after": 2.5,
@@ -976,7 +979,8 @@
      "after": 2.6,
      "do": [
       {
-       "msg": "A CHORUS, VERY FAINT: \"IT IS WARM. IT IS KIND.\""
+       "say": "nine_warm",
+       "sub": 2.6
       }
      ]
     },

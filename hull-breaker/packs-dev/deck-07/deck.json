@@ -1049,7 +1049,8 @@
        "music": 1
       },
       {
-       "msg": "A PARADE-GROUND VOICE: \"CONTRACTOR. YOU ARE OUT OF BOUNDS.\""
+       "say": "pruitt_bounds",
+       "sub": 2.4
       },
       {
        "after": 2.5,
@@ -1527,6 +1528,16 @@
      "t": 4.5,
      "sfx": "thud",
      "shake": 0.4
+    },
+    {
+     "t": 0.5,
+     "say": "pruitt_detained",
+     "sub": 2.2
+    },
+    {
+     "t": 3.0,
+     "say": "pruitt_record",
+     "sub": 2.4
     }
    ]
   }
