@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techno Claus gift archive</title>
+<meta name="description" content="Every gadget gift David Pogue has picked as Techno Claus on CBS Sunday Morning, 2009 to 2026, with makers, prices and links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#1b1416,#f3ecee);--soft:light-dark(#6b5a5f,#b9a9ae);--red:#b3122e;--redd:#8a0c22;--gold:#f2c14e;--pine:light-dark(#17603f,#5fd19a);--line:light-dark(#ecdfe2,#33282b);--tint:light-dark(#fbf3f4,#1d1719)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--red);color:#fff}
+h1,h2{font-family:Sora,Inter,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px)}
+header p{max-width:62ch;margin:14px 0 0;font-size:17px;color:#ffe9ec}
+header p b{color:var(--gold)}
+.boxes{display:grid;grid-template-columns:repeat(18,minmax(0,1fr));gap:clamp(3px,.8vw,10px);align-items:end;height:clamp(150px,22vw,230px);margin-top:28px}
+.box{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;text-decoration:none;color:#fff}
+.gift{position:relative;background:#fff;border-radius:3px 3px 0 0;box-shadow:inset -6px 0 0 rgba(0,0,0,.08)}
+.gift::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:18%;transform:translateX(-50%);background:var(--gold)}
+.gift::after{content:"";position:absolute;left:50%;top:-8px;width:60%;height:8px;transform:translateX(-50%);border:3px solid var(--gold);border-bottom:0;border-radius:50% 50% 0 0}
+.gift span{position:absolute;top:6px;left:0;right:0;text-align:center;font:600 13px Inter,sans-serif;color:var(--redd)}
+.yr{font-size:13px;text-align:center;margin-top:6px;color:#ffe9ec}
+.box:hover .gift,.box:focus-visible .gift{background:#fff3c9}
+.box:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+@media(max-width:640px){.yr{font-size:11px;writing-mode:vertical-rl;transform:rotate(180deg);margin-inline:auto}.gift span{font-size:11px}}
+.bar{background:var(--bg);border-bottom:1px solid var(--line)}
+@media(min-width:900px){.bar{position:sticky;top:0;z-index:2}}
+.bar .wrap{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding-block:12px}
+input{font:16px Inter,sans-serif;padding:10px 14px;min-height:44px;border:2px solid var(--line);border-radius:8px;background:var(--tint);color:var(--ink);flex:1 1 260px}
+input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+#count{color:var(--soft);font-size:14px;flex-basis:100%}
+.vh{position:absolute;left:-9999px}
+select{font:16px Inter,sans-serif;padding:10px 12px;min-height:44px;border:2px solid var(--line);border-radius:8px;background:var(--tint);color:var(--ink)}
+select:focus-visible,.chk input:focus-visible{outline:3px solid var(--red);outline-offset:1px}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;font-size:16px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--red);flex:none;min-height:0;padding:0}
+td.g a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px;text-decoration-thickness:2px}
+td.g a::after{content:" \2197";font-weight:400;color:var(--red)}
+.now{display:block;font-size:13px;font-weight:400;color:var(--soft);white-space:normal}
+.w{font-size:14px;white-space:nowrap}
+.w.maker,.w.amazon{color:var(--pine);font-weight:600}
+.w.stock{color:light-dark(#8a5a00,#f2c14e);font-weight:600}
+.w.gone,.w.none{color:var(--soft)}
+.lnote{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+section.year{padding-block:26px;border-bottom:1px solid var(--line)}
+.yh{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin-bottom:10px}
+h2{font-size:clamp(28px,3.6vw,40px);color:var(--red)}
+:root[data-theme=dark] h2{color:#ff6b84}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) h2{color:#ff6b84}}
+.meta{color:var(--soft);font-size:14px}
+.meta a{color:inherit}
+.note{background:var(--tint);border-left:3px solid var(--gold);padding:8px 12px;font-size:14px;margin:8px 0 12px;border-radius:0 6px 6px 0}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;padding:6px 10px;border-bottom:2px solid var(--line)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.g{font-weight:600}
+td.p{color:var(--pine);font-weight:600;white-space:nowrap}
+td.m{color:var(--soft)}
+tr.cut td{opacity:.8}
+.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--gold);color:#3a2a00;border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:1px}
+.about{background:var(--tint)}
+.about h2{color:var(--ink)}
+.about ul{padding-left:20px;max-width:80ch}
+.about li{margin:6px 0}
+.about a{color:var(--red)}
+#none{display:none;padding:30px 0;color:var(--soft)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--soft);font-weight:400;font-size:13px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p style="margin:0 0 14px;font-size:14px"><a href="/" style="color:#ffe9ec">bigDoodR Things</a></p>
+    <h1>Techno Claus gift archive</h1>
+    <p>Every gadget David Pogue has picked as Techno Claus on CBS Sunday Morning, from his first visit in 2009 to the 18th in 2026: <b id="total">121 gifts</b>, with each year's maker, price as given that year, and a link to the source.</p>
+    <nav class="boxes" id="boxes" aria-label="Jump to a year"></nav>
+  </div>
+</header>
+<div class="bar band" style="padding-block:0">
+  <div class="wrap">
+    <label for="q" class="vh">Search the gifts</label>
+    <input id="q" type="search" placeholder="Search gifts, makers or descriptions" autocomplete="off">
+    <label for="pr" class="vh">Price as aired</label>
+    <select id="pr"><option value="">Any price</option><option value="0-25">Under $25</option><option value="25-50">$25 to $50</option><option value="50-100">$50 to $100</option><option value="100-250">$100 to $250</option><option value="250-1e9">$250 and up</option></select>
+    <label class="chk"><input id="sold" type="checkbox"> Still sold</label>
+    <span id="count" aria-live="polite"></span>
+  </div>
+</div>
+<main class="band" style="padding-top:0">
+  <div class="wrap" id="list"></div>
+  <div class="wrap" id="none">No gifts match that search.</div>
+</main>
+<section class="band about">
+  <div class="wrap">
+    <h2>About this archive</h2>
+    <ul>
+      <li>No combined list of Techno Claus picks seemed to exist, so this page pulls them together from CBS News's companion article for each year's segment, plus Pogue's own Substack post for 2026.</li>
+      <li>Each list is the one CBS published beside that year's segment. The broadcast itself may have shown an item or two more or fewer.</li>
+      <li>Prices are the ones given that year, and the price filter uses them. Where today's price differs by more than 10%, it shows underneath; many are lower now on holiday sales. 2009's article gave no prices at all.</li>
+      <li>Links go to the maker's own product page where it's still sold, or to Amazon. Every maker's page was checked on December 20, 2026. Amazon blocks automated checks, so Amazon links are the listings search turned up for that product, not checked for stock. "Stock unclear" means the maker's page exists but didn't show a price or a buy button that could be confirmed.</li>
+      <li>CBS's 2010, 2011, 2015 and 2024 pages show no publish date. The 2011 page is dated only by its "gift guide 2011" heading.</li>
+      <li>Where the article named no maker, the maker column says so, or names the maker the product link points to.</li>
+      <li>Sources checked: CBS News articles and videos for each year, the CBS Sunday Morning video pages, Pogue's Substack, AOL's syndicated copies of the 2024 and 2025 lists, and general web searches for an existing all-years list. Pulled December 20, 2026.</li>
+    </ul>
+  </div>
+</section>
+<script>
+{
+const C='https://www.cbsnews.com/news/';
+const Y=[
+{y:2009,d:'December 20, 2009',src:C+'yes-virginia-there-is-a-techno-claus',note:'The CBS article for this first segment gave no prices.',g:[
+['Nikon projector camera','Nikon','','A camera with a tiny projector in front for showing slideshows on a wall or ceiling.'],
+['Sonos S5 wireless speakers','Sonos','','Whole-house wireless music speakers controlled from an iPhone or iPod touch.'],
+['Philips DirectLife','Philips','','A wearable that tracks daily activity and syncs your progress to a computer.'],
+['Novatel MiFi','Novatel','','A portable personal hotspot for internet in the car or on the move, paid monthly.'],
+['NeatReceipts','Neat','','A scanner that reads receipts and turns them into a finished expense report.'],
+['Freehand gloves','Freehand','','Gloves with flaps at the index finger and thumb so you can use a touchscreen.']]},
+{y:2010,d:'',src:C+'techno-claus-2010',g:[
+['Apple iPad','Apple','$500 and up','The tablet that runs apps.'],
+['Solid Line Bluetooth keyboard case','Solid Line','$135','An iPad case that folds out into a full keyboard.'],
+['Etch A Sketch iPad case','Headcase','$38','A bulky novelty iPad case styled like an Etch A Sketch.'],
+['Camera lens mug','Photojojo','$24','A coffee mug shaped like a camera lens, with a cap.'],
+['Scrabble Flash cubes','Scrabble','$20','Letter cubes that sense their order and signal whether you made a word.'],
+['NookColor','Barnes & Noble','$250','A color touchscreen e-book reader.'],
+['Prank Pack gift boxes','Prankpack.com','$8','Gift boxes disguised as fake products, to hide a real gift inside.'],
+['Xbox Kinect','Microsoft','$150','A motion-sensing Xbox accessory that plays games without a controller.']]},
+{y:2011,d:'',src:C+'holiday-tech-gift-ideas-from-techno-claus',g:[
+['Bedol water clock','Bedol','$19','An alarm clock that runs on plain water instead of batteries.'],
+['Roku LT','Roku','$50','A WiFi streaming box for Netflix, Hulu Plus and other internet TV.'],
+['iWatchz band for iPod nano','iWatchz','$21','A band that turns the iPod nano into a wristwatch.'],
+['Jambox','Jawbone (not named on the page)','$200','A battery-powered Bluetooth speaker that fills a small room.'],
+['iPhone multi-lens','Photojojo','$49','A multi-lens attachment for the iPhone camera.'],
+['iPhone telephoto lens','Photojojo','$35','A telephoto attachment for the iPhone camera.'],
+['iPhone lens combo','Photojojo','$70','Fisheye, close-up and 8x zoom lenses for the iPhone, plus a tripod.'],
+['Withings WiFi scale','Withings','$159','A scale that measures weight and body fat and uploads it for several users.'],
+['Parrot AR.Drone quadricopter','Parrot','$300','A camera drone flown from a smartphone.']]},
+{y:2012,d:'December 9, 2012',src:C+'holiday-gift-ideas-from-techno-claus',g:[
+['Zooka wireless speaker','Carbon Audio','$99.95','A Bluetooth speaker bar that clips onto the edge of a laptop.'],
+['Tagg pet tracker','Tagg','$99.95','A GPS collar tag that texts you when your pet wanders too far.'],
+['POP Bluetooth handset','Native Union','$49.99','A retro cordless handset for taking cellphone calls.'],
+['Monopoly Zapped Edition','Hasbro','$29.99','Monopoly with an iPad running the game and handling payments.'],
+['Necomimi brainwave cat ears','Necomimi','$99.99','Cat ears that move in response to the wearer\'s brain waves.'],
+['Kindle','Amazon','$69','The basic e-reader, with no touchscreen or built-in light.'],
+['Sleep Therapy pillow','Sound Oasis','$49.99','A pillow with flat stereo speakers inside the foam.'],
+['iAlert tag','Cirago','','Listed only under "For more info", with no price or description.']]},
+{y:2013,d:'December 22, 2013',src:C+'holiday-gift-ideas-from-techno-claus-2013',g:[
+['WeMo Insight Switch','Belkin','$60','A smart plug you control from your phone, with schedules and energy tracking.'],
+['Triggertrap','Triggertrap','$30','An app-driven camera trigger for sound, vibration, faces and time-lapse.'],
+['Flips headphones','Flips Audio','$120','Headphones that turn inside-out into portable speakers.'],
+['Beats Pill','Beats by Dre','$200','A portable Bluetooth speaker with strong sound for outdoor use.'],
+['Mini Jambox','Jawbone','$180','A smaller Bluetooth speaker with about ten hours of battery.'],
+['Chromecast','Google','$35','A TV streaming stick you control from your phone.'],
+['AirRam cordless vacuum','Gtech','$350','A light cordless vacuum that uses less power than rivals.']]},
+{y:2014,d:'December 14, 2014',src:C+'holiday-gift-ideas-from-techno-claus-2014',g:[
+['Pivot Power Genius','Quirky + GE','$50','A bendable power strip with two outlets you switch from your phone.'],
+['Cruzer Fit 64GB','SanDisk','$32','A tiny USB drive that lives in a laptop port for extra storage.'],
+['Universal Pod + reading glasses','ThinOptics','$24.95','Ultra-slim reading glasses in a pod, so you always have a spare pair.'],
+['XXL Christmas tree stand','Krinner','$90','A tree stand one person can lock with a foot pump, no screws.'],
+['SL-M2020W laser printer','Samsung','$80','A compact, cheap laser printer that prints from computers and phones.'],
+['Harmony Home Hub','Logitech','$100','A hub that learns your entertainment gear and runs it from your phone.'],
+['Bebop drone','Parrot','$500','A stable, easy-to-fly drone that records HD video.']]},
+{y:2015,d:'',src:C+'holiday-gift-ideas-from-techno-claus-2015',g:[
+['Chromecast Audio','Google','$35','An adapter that turns any speaker into a wireless one for music apps.'],
+['CrashGuard bumper','RhinoShield','$25','A bumper band that helps a phone survive drops.'],
+['60-piece gift bag set','Giftmate','$25','Sixty reusable gift bags.'],
+['Snap instant camera','Polaroid','$100','A digital camera that prints sticker-backed photos in about a minute.'],
+['Selfie stick','Innogear','$22','An extendable selfie stick whose handle doubles as a tripod.'],
+['Singtrix','Singtrix','$350','A karaoke system with pitch correction, harmonies and YouTube tunes.']]},
+{y:2016,d:'December 11, 2016',src:C+'gift-ideas-from-techno-claus-2016',g:[
+['NES Classic Edition','Nintendo','$60','A mini retro console with 30 classic games built in.'],
+['Iris digital frame','Nixplay','$200','A photo frame you send pictures to remotely, which sleeps when no one is near.'],
+['Zus car locator and charger','Nonda','$30','A glowing two-port car charger whose app shows where you parked.'],
+['Sensorwake alarm clock','Sensorwake','$109','Wakes you with a scent, then music if you\'re still asleep after three minutes.'],
+['Rocketbook Wave','Rocketbook','$27','A reusable notebook that uploads your handwritten pages.']]},
+{y:2017,d:'December 17, 2017',src:C+'holiday-gift-ideas-from-techno-claus-2017',g:[
+['Hot Logic Mini lunchbox','Hot Logic','$35','A heated lunchbox that keeps food warm through the day.'],
+['MoviePass','MoviePass','$10 a month','A subscription card for unlimited movie theater visits.'],
+['Color-blindness sunglasses','EnChroma','$350','Sunglasses that help people with red-green color blindness see more color.'],
+['Sonos One with Alexa','Sonos','$200','A multi-room speaker with Amazon\'s Alexa built in.'],
+['Dash Wand with Alexa','Amazon','$20','Order household items by voice or barcode, with the price refunded on first order.'],
+['Spark drone','DJI','$380','A compact drone you can steer with hand gestures.']]},
+{y:2018,d:'December 9, 2018',src:C+'holiday-tech-gift-ideas-from-techno-claus-2018',g:[
+['Moodo smart aroma diffuser','Moodo','$98','An app-controlled home scent diffuser that mixes capsules.'],
+['Furbo dog camera','Furbo','$169','A pet camera with two-way audio that tosses treats from an app.'],
+['PowerBar','Jackery','$130','A power bank with a regular wall outlet built in.'],
+['Compact Bluetooth folding keyboard and case','Plugable','$55','A full-size folding keyboard whose case doubles as a phone stand.'],
+['Reusable straws','HotSips','$9','Washable reusable straws with a carrying case.'],
+['Parliament wallet with tracker','Ekster','$83','A slim wallet with a card-ejector button and a solar-powered tracker.']]},
+{y:2019,d:'December 15, 2019',src:C+'holiday-gift-ideas-from-techno-claus-2019',g:[
+['Glass dry-erase desktop computer pads','Quartet','$27','Glass dry-erase pads that replace sticky notes on your monitor.'],
+['MiniPump','The Distinguished Nerd','$95','A rechargeable tire pump that stops by itself at the right pressure.'],
+['Rechargeable emergency LED bulbs','JackonLux','$18 for two','Bulbs with a battery inside that stay lit in a power outage.'],
+['Handsfree shoes','Kizik','$100 to $170','Shoes you step into without hands, with a titanium-spring heel.'],
+['GuideLight','SnapPower','$17','A night light built into an outlet cover, slimmer than a plug-in.'],
+['The Frame 55-inch 4K TV','Samsung','$1,400','A TV that shows art when off and sleeps when no one is in the room.']]},
+{y:2020,d:'December 13, 2020',src:C+'2020-gift-ideas-from-techno-claus',g:[
+['Heated mouse','ValueRays','$22.95','A computer mouse with two heat settings.'],
+['Echo Flex','Amazon','$9.99','A plug-in Alexa speaker that takes add-ons like a night light or clock.'],
+['Bose Frames','Bose','$179.95 to $249.95','Sunglasses with built-in audio and up to 5.5 hours of battery.'],
+['FlipFlip flipbook','FlipFlip','$19.99','Turns a 4-to-15-second video into a printed flipbook.'],
+['Clip-on gooseneck ring light','Not named','$9.99','A dimmable ring light and desk lamp for better video calls.'],
+['Luma 350 portable projector','Kodak','$299.99','A battery-powered projector with Bluetooth, WiFi, USB and HDMI.']]},
+{y:2021,d:'December 5, 2021',src:C+'2021-holiday-gift-ideas-from-techno-claus-david-pogue',g:[
+['Ruggie alarm clock mat','Ruggie','$99','An alarm that stops only after you stand on it for three seconds.'],
+['Custom-designed card','Mobilo','$29','A business card that hands your contact info to a phone held near it.'],
+['EyeVac and EyeVac Air','EyeVac','$114 / $189','Self-emptying electric dustpans; the Air also filters the air.'],
+['inCharge X Max','inCharge','$39','One charging cable with five different connector ends.'],
+['Personal Rise Garden','Rise Gardens','$279','An indoor hydroponic garden with an app that coaches you.'],
+['Friendship Lamps','Friendship Lamps','$198','A pair of linked lamps: touch one and the other lights up anywhere.']]},
+{y:2022,d:'December 11, 2022',src:C+'holiday-gift-ideas-from-techno-claus-2022',g:[
+['MuteMe button','MuteMe','$40','A light-up button that shows whether your mic is live on calls.'],
+['Rechargeable hand warmers','Hotdot','$30','Reusable electric hand warmers that can also charge a phone.'],
+['Cordless jump rope','Renpho','$26','A smart jump rope that counts your jumps, cord or no cord.'],
+['Clip 4 Bluetooth speaker','JBL','$45','A small waterproof speaker with a built-in clip.'],
+['CovoBox','Not named','$57 and up','Handmade hidden storage built from a bundle of recycled books.'],
+['LED car sign','KJOY','$60','A Bluetooth LED panel that shows messages to the drivers behind you.'],
+['Smart Goggles','Therabody','$200','Heated eye-massage goggles with guided app sessions.']]},
+{y:2023,d:'December 10, 2023',src:C+'holiday-gift-ideas-from-techno-claus-for-2023',g:[
+['Smart bird feeder','Bird Buddy','$300','A solar camera feeder that identifies visiting birds and sends photos.'],
+['AirFly SE audio transmitter','Twelve South','$35','Lets Bluetooth earbuds play from any headphone jack, like a seatback screen.'],
+['Nomad 10 solar panel','Goal Zero','$100','A weatherproof portable solar charger for hiking and travel.'],
+['Hai smart shower system','Hai','$150','A smart showerhead that shows when the water is hot and tracks use. CBS spelled it "Hair".'],
+['InstaGLO R180 toaster','Revolution','$350','A faster toaster with a countdown timer. Pogue called it "outrageous, almost" for the price.'],
+['The Sero rotating TV','Samsung','$1,500','A 43-inch 4K TV that rotates so vertical phone videos fill it.']]},
+{y:2024,d:'',src:C+'2024-holiday-gift-ideas-from-techno-claus',g:[
+['Shelfy fridge purifier','Vitesy','$126','Cleans the air in your fridge so food keeps longer.'],
+['MAG:3 dual device charging tray','Courant','$120','A linen bedside tray that charges your phone, AirPods and watch.'],
+['Electric heated pants','Fernida','$70','Self-heating pants with eight heat pads and three levels.'],
+['FlexFlame rechargeable arc lighter','Suprus','$8','A gas-free electric lighter for candles, camping and grills.'],
+['Automatic curtain opener','SwitchBot','$90','Clips onto a curtain rod to open curtains by app, schedule or voice.'],
+['LED neck reading light','Glocusent','$22','A rechargeable reading light you wear around your neck.'],
+['Ninebot S2','Segway','$450','A lean-to-steer self-balancing scooter with about 20 miles of range.']]},
+{y:2025,d:'December 7, 2025',src:C+'2025-holiday-gift-ideas-from-techno-claus',g:[
+['Bluetooth beanie hat','Zukuco','$15','A winter hat with built-in lights, speakers and a mic.'],
+['TinyTV 2','TinyCircuits','$60','A pocket TV with a 1-inch screen that plays preloaded or your own videos.'],
+['iPhone keyboard case','Clicks','$140','A case that adds a physical BlackBerry-style keyboard.'],
+['Mini projector','PVO','$60','A small projector with Bluetooth audio for phones, laptops and games.'],
+['Duo Cam Pan','Wyze','$70','A pair of pan-and-tilt indoor or outdoor cameras run from your phone.'],
+['30 Second Dance Party button','Not named','$20','Press it and a 30-second dance party starts.'],
+['Neo drone','DJI','$199','A light drone that launches from your palm and follows and films you.']]},
+{y:2026,d:'December 13, 2026',src:C+'2026-holiday-gift-ideas-from-techno-claus',src2:'https://pogueman.substack.com/p/what-techno-claus-couldnt-say-this',g:[
+['Mini bag sealer','VortecSys','$15','Heat-seals snack bags shut and has a cutting blade.'],
+['Brick phone blocker','Brick','$60','An NFC block that locks distracting apps until you tap your phone to it again.'],
+['Heated dog leash','PowerPaw','$40','A leash with a heated handle, three levels and about seven hours per charge.'],
+['Hi-Print 3x3 photo printer','Polaroid','$102','A portable Bluetooth printer for 3x3-inch dye-sublimation prints.'],
+['Folding piano keyboard','Garvee','$70','A foldable touch-sensitive keyboard with case, pedal, stand and headphones.'],
+['Tin Can landline phone','Tin Can','$100','A screenless WiFi phone for kids, with parent-approved contacts.'],
+['Neo hybrid headphone speakers','TDM','$250','Headphones that twist into Bluetooth speakers.'],
+['MV24A jump starter','Wolfbox','$150','Jump starter, tire inflator, floodlight and power bank in one.','cut']]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const max=Math.max(...Y.map(r=>r.g.length));
+const total=Y.reduce((n,r)=>n+r.g.length,0);
+document.getElementById('total').textContent=total+' gifts';
+document.getElementById('boxes').innerHTML=Y.map(r=>`<a class="box" href="#y${r.y}" aria-label="${r.y}, ${r.g.length} gifts"><div class="gift" style="height:${Math.round(r.g.length/max*100)-12}%"><span>${r.g.length}</span></div><div class="yr">${r.y}</div></a>`).join('');
+const LK={"2009|Nikon projector camera": ["", "gone", "", ""], "2009|Sonos S5 wireless speakers": ["", "gone", "", ""], "2009|Philips DirectLife": ["", "gone", "", ""], "2009|Novatel MiFi": ["", "gone", "", ""], "2009|NeatReceipts": ["", "gone", "", ""], "2009|Freehand gloves": ["https://www.amazon.com/dp/B004FJJ05S", "amazon", "", "Closest current Freehands glove."], "2010|Apple iPad": ["https://www.apple.com/shop/buy-ipad/ipad", "maker", "From $449", ""], "2010|Solid Line Bluetooth keyboard case": ["", "gone", "", ""], "2010|Etch A Sketch iPad case": ["", "gone", "", ""], "2010|Camera lens mug": ["", "none", "", ""], "2010|Scrabble Flash cubes": ["", "gone", "", ""], "2010|NookColor": ["", "gone", "", ""], "2010|Prank Pack gift boxes": ["https://www.amazon.com/dp/B07586Y1T9", "amazon", "", ""], "2010|Xbox Kinect": ["", "gone", "", ""], "2011|Bedol water clock": ["https://www.amazon.com/dp/B004M17UOW", "amazon", "", ""], "2011|Roku LT": ["", "gone", "", ""], "2011|iWatchz band for iPod nano": ["", "gone", "", ""], "2011|Jambox": ["", "gone", "", ""], "2011|iPhone multi-lens": ["", "gone", "", ""], "2011|iPhone telephoto lens": ["", "gone", "", ""], "2011|iPhone lens combo": ["", "gone", "", ""], "2011|Withings WiFi scale": ["", "gone", "", ""], "2011|Parrot AR.Drone quadricopter": ["", "gone", "", ""], "2012|Zooka wireless speaker": ["", "gone", "", ""], "2012|Tagg pet tracker": ["", "gone", "", ""], "2012|POP Bluetooth handset": ["https://www.nativeunion.com/products/pop-phone", "maker", "$39.99", "Now sold as a wired USB-C handset."], "2012|Monopoly Zapped Edition": ["", "gone", "", ""], "2012|Necomimi brainwave cat ears": ["", "gone", "", ""], "2012|Kindle": ["https://www.amazon.com/dp/B0DDZT2Z1L", "amazon", "", "Link goes to today's basic Kindle, which has a touchscreen and light."], "2012|Sleep Therapy pillow": ["", "gone", "", ""], "2012|iAlert tag": ["", "gone", "", ""], "2013|WeMo Insight Switch": ["", "gone", "", ""], "2013|Triggertrap": ["", "gone", "", ""], "2013|Flips headphones": ["", "gone", "", ""], "2013|Beats Pill": ["https://www.beatsbydre.com/speakers/beats-pill", "maker", "$99.99 (sale; list $149.99)", "Link goes to the 2024 Beats Pill."], "2013|Mini Jambox": ["", "gone", "", ""], "2013|Chromecast": ["", "gone", "", ""], "2013|AirRam cordless vacuum": ["https://www.gtech.co.uk/cordless-vacuum-cleaners/airram-3.html", "maker", "£399.99 (AirRAM 3, UK site)", "Link goes to the AirRAM 3 on Gtech's UK site."], "2014|Pivot Power Genius": ["", "gone", "", ""], "2014|Cruzer Fit 64GB": ["https://www.amazon.com/dp/B07MDXBTL1", "amazon", "", ""], "2014|Universal Pod + reading glasses": ["https://www.thinoptics.com/products/readers-black-universal-pod-case", "maker", "$34.00", ""], "2014|XXL Christmas tree stand": ["https://www.amazon.com/dp/B000XRQUSQ", "amazon", "", ""], "2014|SL-M2020W laser printer": ["", "gone", "", ""], "2014|Harmony Home Hub": ["", "gone", "", ""], "2014|Bebop drone": ["", "gone", "", ""], "2015|Chromecast Audio": ["", "gone", "", ""], "2015|CrashGuard bumper": ["https://rhinoshield.io/crashguard-nx", "stock", "", ""], "2015|60-piece gift bag set": ["https://www.amazon.com/dp/B084GWSNWF", "amazon", "", ""], "2015|Snap instant camera": ["", "gone", "", ""], "2015|Selfie stick": ["", "none", "", ""], "2015|Singtrix": ["https://www.amazon.com/dp/B00JBJ2HNO", "amazon", "$399.99 list on singtrix.com (sold out there)", ""], "2016|NES Classic Edition": ["", "gone", "", ""], "2016|Iris digital frame": ["", "none", "", ""], "2016|Zus car locator and charger": ["https://www.nonda.co/products/zus-smart-car-charger", "maker", "$19.99 (sale, list $34.99)", ""], "2016|Sensorwake alarm clock": ["", "none", "", ""], "2016|Rocketbook Wave": ["https://getrocketbook.com/products/rocketbook-wave", "maker", "$29", ""], "2017|Hot Logic Mini lunchbox": ["https://hotlogic.com/products/hotlogic-mini", "maker", "$39.95 (sale, list $49.95)", ""], "2017|MoviePass": ["https://www.moviepass.com/plans", "maker", "from $10 a month", "MoviePass relaunched with credit-based plans."], "2017|Color-blindness sunglasses": ["https://enchroma.com/collections/outdoor-color-blind-glasses", "maker", "$149 to $349", ""], "2017|Sonos One with Alexa": ["", "gone", "", ""], "2017|Dash Wand with Alexa": ["", "gone", "", ""], "2017|Spark drone": ["", "gone", "", ""], "2018|Moodo smart aroma diffuser": ["https://moodo.co/shop/devices/moodo-smart-home-aroma-diffuser/", "stock", "", ""], "2018|Furbo dog camera": ["https://www.furbo.com/products/furbo-dog-camera", "maker", "$30 (sale, list $184)", "Link goes to the newer Furbo 360."], "2018|PowerBar": ["https://www.amazon.com/dp/B076DXWPHS", "amazon", "", ""], "2018|Compact Bluetooth folding keyboard and case": ["https://plugable.com/products/BT-KEY3", "stock", "$49.95 (out of stock)", "Out of stock at Plugable."], "2018|Reusable straws": ["https://www.amazon.com/dp/B0FGGL6VNG", "amazon", "", ""], "2018|Parliament wallet with tracker": ["https://www.ekster.com/products/parliament", "maker", "$69 (tracker card add-on extra)", ""], "2019|Glass dry-erase desktop computer pads": ["https://www.quartet.com/p/dry-erase-boards/desktop-products/desktop-glass-whiteboard-computer-pads/", "maker", "$29.76 (backordered, expected Jan 7, 2027)", "Backordered until January 2027."], "2019|MiniPump": ["", "none", "", ""], "2019|Rechargeable emergency LED bulbs": ["https://www.amazon.com/dp/B0797RK52Q", "amazon", "", ""], "2019|Handsfree shoes": ["https://kizik.com/collections/shop-all-kizik", "maker", "$79.99 to $199.95 (most $99.95 to $174.95)", ""], "2019|GuideLight": ["https://www.snappower.com/products/guidelight", "maker", "from $23", ""], "2019|The Frame 55-inch 4K TV": ["https://www.samsung.com/us/lifestyle-tvs/the-frame/55-inch-the-frame-qled-4k-tv-ls03he-sku-qn55ls03hefxza/", "maker", "$1,199.99 (2026 model LS03HE)", "Link goes to the 2026 model."], "2020|Heated mouse": ["https://www.amazon.com/dp/B00DBLT93O", "amazon", "", ""], "2020|Echo Flex": ["", "gone", "", ""], "2020|Bose Frames": ["", "gone", "", ""], "2020|FlipFlip flipbook": ["", "none", "", ""], "2020|Clip-on gooseneck ring light": ["", "none", "", ""], "2020|Luma 350 portable projector": ["https://www.amazon.com/dp/B07RB7P439", "amazon", "", ""], "2021|Ruggie alarm clock mat": ["", "none", "$99 (sold out on ruggie.co)", ""], "2021|Custom-designed card": ["https://mobilocard.com/product/custom-classic-card", "maker", "$19.50 (sale, reg. $39)", ""], "2021|EyeVac and EyeVac Air": ["https://eyevac.com/products/eyevac-air", "maker", "$199 Air / $129 Home (sale)", "Link goes to the EyeVac Air."], "2021|inCharge X Max": ["https://rollingsquare.com/products/incharge-x-max", "maker", "$19.90 (sale, reg. $39.90)", ""], "2021|Personal Rise Garden": ["https://www.risegardens.com/products/personal-indoor-garden", "maker", "$299", ""], "2021|Friendship Lamps": ["https://www.amazon.com/dp/B07NF2Z192", "amazon", "", ""], "2022|MuteMe button": ["https://muteme.com/products/muteme™", "maker", "$39.99", ""], "2022|Rechargeable hand warmers": ["https://www.amazon.com/dp/B0CHMRX1ZN", "amazon", "", ""], "2022|Cordless jump rope": ["https://renpho.com/products/smart-jump-rope-with-cordless-ball", "maker", "$30.99", ""], "2022|Clip 4 Bluetooth speaker": ["https://www.amazon.com/dp/B08PJ7JMQM", "amazon", "$44.95 on jbl.com (shown sold out)", ""], "2022|CovoBox": ["https://www.amazon.com/dp/B07D96S8JW", "amazon", "", ""], "2022|LED car sign": ["https://www.amazon.com/dp/B09Y32DV5Q", "amazon", "", ""], "2022|Smart Goggles": ["https://www.amazon.com/dp/B0DH7K1M8C", "amazon", "$219.99 on therabody.com (2nd Gen, sold out there)", ""], "2023|Smart bird feeder": ["https://mybirdbuddy.com/product/smart-bird-feeder-with-solar-roof/", "maker", "$199 (sale, reg. $299)", "Now sold as the Birdbuddy Pro Solar."], "2023|AirFly SE audio transmitter": ["https://www.twelvesouth.com/products/airfly", "maker", "$29.99", ""], "2023|Nomad 10 solar panel": ["https://www.amazon.com/dp/B085KVK22P", "amazon", "$99.95 on goalzero.com (sold out there)", ""], "2023|Hai smart shower system": ["https://www.amazon.com/dp/B0BKK39HNT", "amazon", "$199 on gethai.com (sold out there)", ""], "2023|InstaGLO R180 toaster": ["https://www.amazon.com/dp/B086H69SJ2", "amazon", "", ""], "2023|The Sero rotating TV": ["", "gone", "", ""], "2024|Shelfy fridge purifier": ["https://vitesy.com/shelfy", "maker", "", ""], "2024|MAG:3 dual device charging tray": ["https://www.amazon.com/dp/B0CH1JZV1T", "amazon", "", ""], "2024|Electric heated pants": ["https://www.amazon.com/dp/B08HY94LCZ", "amazon", "", ""], "2024|FlexFlame rechargeable arc lighter": ["https://www.suprus.com/products/suprus-lighter-rechargeable-usb-lighter-arc-electric-lighters-candle-lighter-for-camping-cooking", "maker", "$19.99", ""], "2024|Automatic curtain opener": ["https://us.switch-bot.com/products/switchbot-curtain-3", "maker", "$89.99", ""], "2024|LED neck reading light": ["https://glocusent.com/products/glocusent-eyecaring-led-neck-reading-light-gray", "maker", "$24.79 (sale, reg. $39.99)", ""], "2024|Ninebot S2": ["https://store.segway.com/ninebot-s2", "stock", "", ""], "2025|Bluetooth beanie hat": ["", "none", "", ""], "2025|TinyTV 2": ["https://tinycircuits.com/products/tinytv-2", "maker", "$59.95", ""], "2025|iPhone keyboard case": ["https://www.amazon.com/dp/B0DY2K75K9", "amazon", "$139 on clicks.tech (iPhone 17 model, out of stock there)", ""], "2025|Mini projector": ["https://www.amazon.com/dp/B08B8DKYPS", "amazon", "", ""], "2025|Duo Cam Pan": ["https://www.wyze.com/products/wyze-duo-cam-pan", "maker", "$57.98 (sale, reg. $69.98)", ""], "2025|30 Second Dance Party button": ["https://www.amazon.com/dp/B09LDB1SV9", "amazon", "", ""], "2025|Neo drone": ["https://www.dji.com/neo", "stock", "", ""], "2026|Mini bag sealer": ["https://www.amazon.com/dp/B0GSSX1LBQ", "amazon", "", ""], "2026|Brick phone blocker": ["https://getbrick.com/products/brick", "maker", "$59", ""], "2026|Heated dog leash": ["https://www.amazon.com/dp/B0HQGHZC8N", "amazon", "", ""], "2026|Hi-Print 3x3 photo printer": ["https://www.polaroid.com/en_us/products/hi-print-3x3-printer", "stock", "", ""], "2026|Folding piano keyboard": ["https://www.amazon.com/dp/B0HBBPQ8XX", "amazon", "", "Amazon listing; Garvee's own site is out of stock."], "2026|Tin Can landline phone": ["https://tincan.kids/products/tin-can", "maker", "$100", ""], "2026|Neo hybrid headphone speakers": ["https://www.amazon.com/dp/B0HHQXQF52", "amazon", "$249 on tdmofficial.com (US sold out there)", ""], "2026|MV24A jump starter": ["https://www.amazon.com/dp/B0DWRYJWKG", "amazon", "", ""]};
+const W={maker:"Maker's site",amazon:'Amazon',stock:'Maker\u2019s site, stock unclear',gone:'No longer sold',none:"Couldn't find it"};
+const lk=(y,g)=>LK[y+'|'+g[0]]||['','none','',''];
+const num=p=>{const m=String(p).replace(/,/g,'').match(/\$(\d+(\.\d+)?)/);return m?+m[1]:null};
+const row=(g,y)=>{const [u,st,now,nt]=lk(y,g);const nm=esc(g[0]);return `<tr data-y="${y}" data-p="${num(g[2])??''}" data-s="${st}" class="${g[4]?'cut':''}"><td class="g">${u?`<a href="${esc(u)}" rel="noopener">${nm}</a>`:nm}${g[4]?'<span class="tag">Cut for time</span>':''}</td><td class="m">${esc(g[1])}</td><td class="p">${esc(g[2]||'Not given')}${now&&st!=='gone'&&!(num(now)&&num(g[2])&&Math.abs(num(now)-num(g[2]))<=num(g[2])*.1)?`<span class="now">Now ${esc(now)}</span>`:''}</td><td>${esc(g[3])}${nt?`<span class="lnote">${esc(nt)}</span>`:''}</td><td><span class="w ${st}">${W[st]}</span></td></tr>`};
+const list=document.getElementById('list');
+list.innerHTML=Y.slice().reverse().map(r=>`<section class="year" id="y${r.y}"><div class="yh"><h2>${r.y}</h2><span class="meta">${r.d?'Aired '+esc(r.d):'No date on the CBS page'} · <a href="${r.src}">CBS list</a>${r.src2?' · <a href="'+r.src2+'">Pogue\u2019s Substack post</a>':''}</span></div>${r.note?'<div class="note">'+esc(r.note)+'</div>':''}${r.y===2026?'<div class="note">The Wolfbox MV24A was cut from the broadcast for time. It appears only in Pogue\u2019s Substack post.</div>':''}<div class="scroll"><table class="stack"><thead><tr><th>Gift</th><th>Maker</th><th>Price</th><th>What it does</th><th>Where to buy</th></tr></thead><tbody>${r.g.map(g=>row(g,r.y)).join('')}</tbody></table></div></section>`).join('');
+const q=document.getElementById('q'),pr=document.getElementById('pr'),sold=document.getElementById('sold'),count=document.getElementById('count'),none=document.getElementById('none');
+function filter(){
+  const t=q.value.trim().toLowerCase(),[lo,hi]=pr.value?pr.value.split('-').map(Number):[null,null],so=sold.checked;let shown=0;
+  for(const s of list.querySelectorAll('section.year')){
+    let n=0;
+    for(const tr of s.querySelectorAll('tbody tr')){
+      const p=tr.dataset.p===''?null:+tr.dataset.p;
+      const ok=(!t||tr.textContent.toLowerCase().includes(t)||tr.dataset.y.includes(t))&&(lo===null||(p!==null&&p>=lo&&p<hi))&&(!so||/maker|amazon|stock/.test(tr.dataset.s));
+      tr.hidden=!ok;if(ok)n++}
+    s.hidden=n===0;shown+=n;
+  }
+  const on=t||pr.value||so;
+  count.textContent=on?`${shown} of ${total} gifts`:`${total} gifts across ${Y.length} years`;
+  none.style.display=shown?'none':'block';
+}
+for(const el of[q,pr,sold])el.addEventListener(el===q?'input':'change',filter);
+addEventListener('DOMContentLoaded',filter);filter();
+}
+</script>
+</body>
+</html>
