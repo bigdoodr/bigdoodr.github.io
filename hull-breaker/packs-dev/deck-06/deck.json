@@ -7,7 +7,7 @@
  "ship": "BRIMSTONE MAIDEN",
  "blurb": "Something has clocked in at the reactor and it is not on the payroll.",
  "intro": {
-  "objective": "Find Moss. He says he is in a workshop past the Turbine Hall.\nThe reactor is running hot.",
+  "objective": "Find Moss. She says she is in a workshop past the Turbine Hall.\nThe reactor is running hot.",
   "tips": [
    "Welders keep their torches. Close the distance fast.",
    "Welders keep their torches. Close the distance fast.",
@@ -19,7 +19,7 @@
  },
  "outro": {
   "heading": "DECK 06 OF 12 CLEARED",
-  "body": "The reactor holds. Moss stays behind his glass. Buck rides down toward Security, where Pruitt locked the ship and then went quiet.",
+  "body": "The reactor holds. Moss stays behind her glass. Buck rides down toward Security, where Pruitt locked the ship and then went quiet.",
   "tease": "Deck 07: Lockdown. Security and Brig.",
   "music": "braam_4",
   "line": "core:deck_clear"
@@ -487,7 +487,7 @@
      ]
     },
     {
-     "objective": "Find Moss in his workshop, past the Turbine Hall.",
+     "objective": "Find Moss in her workshop, past the Turbine Hall.",
      "show": 7
     }
    ]

@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 8
 PLUSH = [1, .9, .75]
@@ -119,6 +120,7 @@ DECK = {
     },
     'outro': {'heading': 'DECK 08 OF 12 CLEARED', 'body': "Part Two is closed. Buck has the contract and the truth in it. Below the ship, the drill is still turning.",
               'tease': 'Deck 09: Deep Pockets. Mining Operations.', 'music': 'braam_4', 'line': 'core:deck_clear'},
+
     'legend': {
         'floor': '.',
         'walls': walls({
@@ -157,7 +159,9 @@ DECK = {
         r_pickup('keyB', say('blue', 2), objective('The Liaison Suite is down the stairs from the lobby.')),
         r_pickup('visor', say('visor', 3), later(3.2, say('moss_visor', 4)), objective('The Records Archive is below the suite.'), {'autosave': 'events'}),
         r_denied('visor', say('moss_archive', 3)),
-        r_pickup('contract', say('contract', 3.4), later(3.6, say('moss_contract', 6)), {'achieve': 'hb.fine_print'}, {'autosave': 'events'}),
+        r_pickup('contract', *([{'scene': 'contract'}, later(.3, say('moss_contract', 6))] if ENGINE_113 else   # Dec 21: Buck reads his file
+                               [say('contract', 3.4), later(3.6, say('moss_contract', 6))]),
+                 {'achieve': 'hb.fine_print'}, {'autosave': 'events'}),
         r_pickup('keyY', say('yellow', 2), objective('The Wellness Spa is off the lobby. The comms are past it.')),
         r_ambush('spa', 'spa', 2.5), r_ambush('archive', 'archive', 3),
         r_counted_use('relay', 'relays', 3, 'comms',
@@ -269,3 +273,17 @@ LOGS = [
     ('moss_gallery', 'MOSS',
      "I come up here sometimes to look at the monitors. They all show the shaft. I know it's calling. I know it knows my name. I just want to be the one who decides when I answer."),
 ]
+
+# Dec 21 (engine 1.13): Buck reads his own file, and the End of Part Two movie (scenes_dev.py)
+SCENES_113 = ENGINE_113
+if ENGINE_113:
+    DECK['cutscenes'].update(contract=scenes_dev.contract((46.5, 35.5)), part2=scenes_dev.part2())   # the contract lies at the archive's (.5, .3)
+    DECK['outro']['movie'] = 'part2'
+    LINES.update({'buck_part2a': "Then they can come and collect it.",
+                  'buck_part2b': "Supplementary. I've been called worse. Never in writing."})
+    MOSS.update({'moss_part2a': "Biomass. They wrote us down like inventory. Shaw. Varga. Me. You.",
+                 'moss_part2b': "Buck. There's singing on the radio again. Ignore it. I am."})
+    DISPATCH.update({'dispatch_part2': "Agent Hammersmith. Records show you opened a confidential personnel file. Your classification is unchanged. Proceed to Mining Operations."})
+    VOICED.update({'nine_part2': ('nine', "Collateral in transit.")})
+    SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}, **{k: sp for k, (sp, _) in VOICED.items()}}
+    ALL_LINES = {**LINES, **MOSS, **DISPATCH, **{k: t for k, (_, t) in VOICED.items()}}

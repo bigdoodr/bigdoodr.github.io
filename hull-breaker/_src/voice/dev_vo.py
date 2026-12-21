@@ -175,6 +175,11 @@ def record_moss(n):
         y = np.concatenate([key, np.zeros(int(SR * .06)), y, np.zeros(int(SR * .08)), tail, np.zeros(int(SR * .03))])
         hiss = V.bp(V.rng.standard_normal(len(y)), 500, 3200, SR); y += hiss / np.abs(hiss).max() * .008
         V.to_mp3(y, os.path.join(od, k + '.mp3'), V.RADIO, '40k'); print('moss', n, k)
+    # Dec 21: Moss in person (Deck 06's moss_meet): the same voice, clean, no radio
+    for k, t in pick(getattr(d, 'MOSS_LIVE', {})).items():
+        y = V.paced(t, 'af_bella', 'en-us', 1.04, gap=.32)
+        y = np.concatenate([np.zeros(int(SR * .05)), y / np.abs(y).max() * .9, np.zeros(int(SR * .1))])
+        V.to_mp3(y, os.path.join(od, k + '.mp3'), 'loudnorm=I=-16:TP=-1.5', '56k'); print('moss live', n, k)
 
 
 def record_dispatch(n):
@@ -259,7 +264,7 @@ def check():
     rp = os.path.join(HERE, 'dev_vo_report.json'); rep = json.load(open(rp)) if os.path.exists(rp) else {}
     for n in DECKS:
         d = deck(n)
-        items = [(f'deck-{n}/voice/{k}.mp3', t) for k, t in {**d.LINES, **getattr(d, 'MOSS', {}), **getattr(d, 'DISPATCH', {}),
+        items = [(f'deck-{n}/voice/{k}.mp3', t) for k, t in {**d.LINES, **getattr(d, 'MOSS', {}), **getattr(d, 'MOSS_LIVE', {}), **getattr(d, 'DISPATCH', {}),
                                                               **{k: t for k, (_, t) in getattr(d, 'VOICED', {}).items()}}.items()]
         items += [(f'deck-{n}/logs/{k}.mp3', spoken(t)) for k, _, t in d.LOGS]
         for rel, t in items:

@@ -15,6 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 5
 ICEBLUE = [.55, .8, 1.1]
@@ -173,10 +174,14 @@ DECK = {
         # Rhee, in her pod in Row C (optional). She leaves the red card and goes back to sleep in the warm.
         {'on': {'event': 'use', 'target': 'rheePod'}, 'do': [
             {'setTile': 'after'}, {'sfx': 'hatch'}, setf('rheeRescued'), {'achieve': 'hb.thawed_relations'},
-            voiced('rhee_wake1', 'RHEE: "You\'re not Pruitt. Good. Pruitt\'s not Pruitt anymore either."', 3.4),
-            later(3.5, voiced('rhee_wake2', 'RHEE: "Red card. My lockers go straight through to the yard. Don\'t open nine."', 3.6)),
-            later(3.6, {'drop': 'keyR', 'cell': list(POD_FRONT)}), later(7.5, say('rhee_woken', 3)),
-            later(11, say('moss_rhee', 4)), {'autosave': 'events'}]},
+            *([{'scene': 'rhee_wake'},   # Dec 21 (engine 1.13): she steps out, talks, points the way and goes back in
+               later(.2, {'drop': 'keyR', 'cell': list(POD_FRONT)}), later(.6, say('rhee_woken', 3)), later(4, say('moss_rhee', 4))]
+              if ENGINE_113 else
+              [voiced('rhee_wake1', 'RHEE: "You\'re not Pruitt. Good. Pruitt\'s not Pruitt anymore either."', 3.4),
+               later(3.5, voiced('rhee_wake2', 'RHEE: "Red card. My lockers go straight through to the yard. Don\'t open nine."', 3.6)),
+               later(3.6, {'drop': 'keyR', 'cell': list(POD_FRONT)}), later(7.5, say('rhee_woken', 3)),
+               later(11, say('moss_rhee', 4))]),
+            {'autosave': 'events'}]},
         r_pickup('keyR', say('red', 2)),
 
         # Nine.
@@ -220,6 +225,7 @@ DECK = {
         {'to': {'use': 'breakGlass'}},
     ],
     'cutscenes': {
+        **({'rhee_wake': scenes_dev.rhee_wake(USES['rhee'])} if ENGINE_113 else {}),
         'nine_payoff': payoff(0.7, 'RECLAIMED', 'payoff_nine'),   # Dec 19: Buck signs off on the body (devkit.payoff)
     },
     'par': 1800,
@@ -304,3 +310,5 @@ LOGS = [   # (id, speaker, text), in archive order
     ('nine_cradle', 'UNKNOWN',
      "(The recording is warm static. Under it, many voices sing one note. Then a calm voice, very close.) Thank you for the delivery. Payment will follow."),
 ]
+
+SCENES_113 = ENGINE_113   # Dec 21: Rhee's wake scene (scenes_dev.py) needs engine 1.13

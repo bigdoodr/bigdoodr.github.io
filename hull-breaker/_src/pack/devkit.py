@@ -9,7 +9,9 @@ PI = math.pi
 # Engine 1.12 (Apple PR 9, draft) voices Rhee, Nine, Pruitt, Sable and the Lienholder. Until its web build is on the site,
 # packs-dev keeps those characters' words as HUD text so the test link keeps working on the engine it runs today.
 # `HB_ENGINE=1.12 python3 build_dev.py` builds the voiced version (those decks then need engine 1.12).
-ENGINE_112 = os.environ.get('HB_ENGINE') == '1.12'
+ENGINE_112 = os.environ.get('HB_ENGINE') in ('1.12', '1.13')
+# `HB_ENGINE=1.13` also adds the story scenes and movies of scenes_dev.py (Moss and Rhee on screen, the ending's shots).
+ENGINE_113 = os.environ.get('HB_ENGINE') == '1.13'
 
 COOL, WARD, SICK, AMBER, LAB, RED = [.72, .86, 1], [.92, .95, 1], [.7, 1, .78], [1, .8, .5], [.6, 1, .85], [1, .45, .4]
 ICE, STEEL, GOLD, VIOLET, FLESH, EMBER = [.6, .85, 1.1], [.8, .85, .9], [1, .85, .55], [.8, .55, 1], [1, .55, .55], [1, .55, .3]

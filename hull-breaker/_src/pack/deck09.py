@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 9
 DUST = [1, .8, .6]
@@ -125,8 +126,9 @@ DECK = {
         r_ambush('tunnels', 'tunnels', 2.5), r_ambush('flats', 'flats', 3),
         r_counted_use('bore', 'bores', 3, 'drill',
                       each=[{'msg': 'BORE VALVE OPEN: {bores} OF 3'}],
-                      done=[{'msg': 'DRILL RESTARTED. CUTTING.'}, {'sfx': 'powerup'}, {'shake': .6}, say('drill_on', 2.4),
-                            later(2.6, say('moss_drill', 4)), objective('The drill cut a hole in the floor of Burrower Flats.'),
+                      done=[{'msg': 'DRILL RESTARTED. CUTTING.'},
+                            *([{'scene': 'drill'}, later(.3, say('moss_drill', 4))] if ENGINE_113 else   # Dec 21: a look at the bore hole
+                              [{'sfx': 'powerup'}, {'shake': .6}, say('drill_on', 2.4), later(2.6, say('moss_drill', 4))]), objective('The drill cut a hole in the floor of Burrower Flats.'),
                             {'ambush': 'drill', 'delay': 3}, {'autosave': 'events'}]),
         r_enter('nest', {'set': 'arenaRed', 'value': True}),
         *r_boss('matriarch', 'matriarchSeen', 'matriarchDown',
@@ -207,3 +209,9 @@ LOGS = [
     ('varga_nest', 'CAPT. I. VARGA',
      "I went past the nest on my way down. It let me pass. It knew where I was going. Everything down here knows where I'm going. Shaw, if you follow me, don't."),
 ]
+
+# Dec 21 (engine 1.13): a look at the bore hole as the drill breaks through (scenes_dev.py)
+SCENES_113 = ENGINE_113
+if ENGINE_113:
+    _hole = next((x, y) for y, row in enumerate(lv.G) for x, c in enumerate(row) if c == '4')
+    DECK['cutscenes']['drill'] = scenes_dev.drill(lv.rect['flats'], _hole)

@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 10
 MEAT = [1, .55, .55]
@@ -132,9 +133,10 @@ DECK = {
                 sight=[{'msg': 'THE WHOLE ROOM BEATS. EVERY BEAT SAYS YOUR NAME.'}, later(2.5, say('boss_heart', 2.6)), objective('Stop the Heart.')],
                 kill=[{'scene': 'heart_payoff'},   # the payoff scene says payoff_heart
                        setf('mossRevealed'),
-                      later(3, {'msg': 'MOSS: "Buck. I need to tell you something. I\'ve been part of this for weeks."'}),
-                      later(6.5, {'msg': 'MOSS: "That\'s why the glass. I\'m more ship than man now. I\'m still me. For now."'}),
-                      later(10, say('moss_reveal', 5)), later(15.5, say('reveal_reply', 3)),
+                      *([later(.4, {'scene': 'moss_reveal'})] if ENGINE_113 else   # Dec 21: Moss tells him, in a scene of its own
+                        [later(3, {'msg': 'MOSS: "Buck. I need to tell you something. I\'ve been part of this for weeks."'}),
+                         later(6.5, {'msg': 'MOSS: "That\'s why the glass. I\'m more ship than me now. I\'m still me. For now."'}),
+                         later(10, say('moss_reveal', 5)), later(15.5, say('reveal_reply', 3))]),
                       objective('The artery leads down to the shaft.')]),
         r_enter('artery', say('artery', 3), objective('Pull the valve lever to go down.'), {'ambush': 'artery', 'delay': 2},
                 later(4, say('dispatch_memo', 6))),
@@ -215,3 +217,12 @@ LOGS = [
     ('varga_heart', 'CAPT. I. VARGA',
      "The Heart pumps something down the shaft. Not blood. Us. A little of everyone, every beat. I've stopped being afraid of it. That should frighten me more than it does."),
 ]
+
+# Dec 21 (engine 1.13): Moss tells Buck the truth, voiced, in a scene by the Heart's body (scenes_dev.py)
+SCENES_113 = ENGINE_113
+if ENGINE_113:
+    DECK['cutscenes']['moss_reveal'] = scenes_dev.moss_reveal()
+    MOSS.update({'moss_reveal1': "Buck. I need to tell you something. I've been part of this for weeks.",
+                 'moss_reveal2': "The leg was never a loader. It's the singing. I'm more ship than me now. I'm still me. For now."})
+    SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}}
+    ALL_LINES = {**LINES, **MOSS, **DISPATCH}

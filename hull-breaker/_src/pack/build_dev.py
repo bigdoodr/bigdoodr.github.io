@@ -78,6 +78,13 @@ for key, defs in zip(('textures', 'floors', 'sprites'), art_dev.main(core)):
         assert k not in art[key], (key, k)
         art[key][k] = v
 jsave(os.path.join(core, 'art.json'), art)
+if devkit.ENGINE_113:   # Dec 21: the scores for the decks' cut scenes and movies (dev_music.py), into core's soundtrack
+    import dev_music
+    mus = jload(os.path.join(core, 'music.json'))
+    for k, v in dev_music.T.items():
+        assert k not in mus['tracks'], k
+        mus['tracks'][k] = v
+    with open(os.path.join(core, 'music.json'), 'w') as fh: fh.write(json.dumps(mus, separators=(',', ':')) + '\n')
 
 
 def manifest(pid, extra):
@@ -115,6 +122,9 @@ def build_deck(n):
         jsave(os.path.join(d, 'level.json'), level)
 
     deck = dict(format=1, id=pid, **mod.DECK)
+    if devkit.ENGINE_113:   # Dec 21: each scene's own score (dev_music.py; engine 1.9 reads deck music)
+        import dev_music
+        deck['music'] = {'track': pid, 'cutscenes': {k: v for k, v in dev_music.CUES.get(pid, {}).items() if k in deck.get('cutscenes', {})}}
     deck['achievements'] = [dict(a) for a in deck['achievements']]
     for a in deck['achievements']:
         if 'cond' in a: a['if'] = a.pop('cond')
@@ -140,6 +150,7 @@ def build_deck(n):
 
     eng = getattr(mod, 'MIN_ENGINE', ENGINE)   # engine 1.10: a deck that needs a newer engine than the rest (Deck 07)
     if devkit.ENGINE_112 and getattr(mod, 'VOICED', None): eng = '1.12'   # the new speakers' lines are spoken (devkit.voiced)
+    if devkit.ENGINE_113 and getattr(mod, 'SCENES_113', None): eng = '1.13'   # Dec 21: the story scenes and movies (scenes_dev.py)
     m, sha = manifest(pid, dict(kind='deck', deck=n, version=DECK_VERSION, minEngine=eng, title=mod.DECK['title'],
                                 place=mod.DECK['place'], requires={'core': CORE_VERSION}))
     return dict(id=pid, kind='deck', version=DECK_VERSION, minEngine=eng, bytes=m['bytes'], manifest=f'{pid}/manifest.json',

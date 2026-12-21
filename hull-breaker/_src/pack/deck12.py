@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 12
 CHOIR, GILT = [.85, .75, 1.1], [1, .85, .6]
@@ -132,14 +133,14 @@ DECK = {
                 kill=[{'scene': 'lienholder_payoff'},   # the payoff scene says payoff_lienholder
                        {'shake': 1.0},
                       later(2.6, {'msg': 'THE CHOIR GOES QUIET. FOR THE FIRST TIME IN WEEKS, NOTHING IS SINGING.'}),
-                      later(6, say('moss_last', 5)), later(11.5, say('moss_reply', 2.4)),
+                      *([] if ENGINE_113 else [later(6, say('moss_last', 5)), later(11.5, say('moss_reply', 2.4))]),   # Dec 21: in the ending movie
                       objective('Take the way out.')]),
         r_enter('wayout', objective('Pull the lever. Go home.'),
                 {'if': {'flag': 'rheeRescued'},
                  'then': [later(.5, voiced('rhee_tram', 'RHEE, ON THE RADIO: "HAMMERSMITH. IT\'S RHEE. I\'VE GOT A TRAM WARMING UP AT THE VAULTS. MOVE IT."', 4)),
                           later(4.6, say('rhee_reply', 3))],
                  'else': [later(.5, say('alone_end', 3))]},
-                later(8, say('dispatch_final', 5)), later(13.4, say('mostly', 3))),
+                *([] if ENGINE_113 else [later(8, say('dispatch_final', 5)), later(13.4, say('mostly', 3))])),   # Dec 21: in the ending movie
         *r_exit(),
     ],
     'ambushes': {
@@ -218,3 +219,16 @@ LOGS = [
     ('lienholder_terms', 'THE LIENHOLDER',
      "Terms of settlement. The collateral is retained. The borrower is retained. The collector is retained. All accounts remain open. Forever. Please sign below."),
 ]
+
+# Dec 21 (engine 1.13): the ending movie (scenes_dev.py): the Inhibitor into the core, the drill dropped down the shaft,
+# the Maiden flying away from Ruin, Moss's last words and Buck's one quiet line, the end card and the stinger.
+SCENES_113 = ENGINE_113
+if ENGINE_113:
+    DECK['cutscenes']['ending'] = scenes_dev.ending(scenes_dev.C(*lv.rel('seat', .5, .55)))
+    DECK['outro']['movie'] = 'ending'
+    DECK['outro']['tease'] = 'Thanks for playing.'
+    LINES.update({'buck_inject': "Paid in full."})
+    VOICED.update({'rhee_end': ('rhee', "Vaults are holding, Hammersmith. Twenty-eight hundred, still cold. Still breathing."),
+                   'nine_received': ('nine', "Payment received.")})
+    SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}, **{k: sp for k, (sp, _) in VOICED.items()}}
+    ALL_LINES = {**LINES, **MOSS, **DISPATCH, **{k: t for k, (_, t) in VOICED.items()}}

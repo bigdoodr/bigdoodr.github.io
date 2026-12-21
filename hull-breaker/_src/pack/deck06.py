@@ -1,7 +1,7 @@
 """Deck 06, Overtime (Engineering Core). Early playtest build. Engine 1.8 vocabulary.
 
 Progression: download the floor plan in the concourse, go through the Turbine Hall to Moss's workshop and meet Moss
-through the glass (he slides out the blue card), open the Reactor Ring, seat the three fuel rods (Reactor Control, the
+through the glass (she slides out the blue card; with engine 1.13 she comes out, limping, and hands it over), open the Reactor Ring, seat the three fuel rods (Reactor Control, the
 Fuel Rod Store, the Heat Exchangers) to bring the switchgear back, take the yellow card in the Switchgear room, open the
 Power Loader Bay from Reactor Control and put the Foreman down, then take the down line. The Arc Welder prototype is
 in the Welding Shop, off the Break Room.
@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 6
 
@@ -90,6 +91,7 @@ def build_level():
 
 lv, USES = build_level()
 MOSS_FRONT = (USES['moss'][0] - 1, USES['moss'][1])   # Moss's window is on the workshop's east wall: the card lands west of it
+MEET_DROP = (USES['moss'][0] - 3, USES['moss'][1])    # engine 1.13: the card lands where Buck stands in the scene
 
 ART = {   # Dec 19: the deck's own look (art_dev.py, devkit.apply_art)
     'zones': {'turbine': {'wall': 'turbine'}, 'concourse': {'wall': 'conduit'}, 'exchangers': {'wall': 'conduit'},
@@ -102,13 +104,13 @@ DECK = {
     'deck': N, 'title': 'Overtime', 'place': 'Engineering Core', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'Something has clocked in at the reactor and it is not on the payroll.',
     'intro': {
-        'objective': 'Find Moss. He says he is in a workshop past the Turbine Hall.\nThe reactor is running hot.',
+        'objective': 'Find Moss. She says she is in a workshop past the Turbine Hall.\nThe reactor is running hot.',
         'tips': tips('Welders keep their torches. Close the distance fast.',
                      'Welders hit hard up close. Take an arm and the torch goes with it.',
                      'Welders come in pairs here. Use doorways.'),
         'music': 'braam_3',
     },
-    'outro': {'heading': 'DECK 06 OF 12 CLEARED', 'body': "The reactor holds. Moss stays behind his glass. Buck rides down toward Security, where Pruitt locked the ship and then went quiet.",
+    'outro': {'heading': 'DECK 06 OF 12 CLEARED', 'body': "The reactor holds. Moss " + ('limps back behind' if ENGINE_113 else 'stays behind') + " her glass. Buck rides down toward Security, where Pruitt locked the ship and then went quiet.",
               'tease': 'Deck 07: Lockdown. Security and Brig.', 'music': 'braam_4', 'line': 'core:deck_clear'},
     'legend': {
         'floor': '.',
@@ -134,16 +136,21 @@ DECK = {
     'carryCounts': False,
     'rules': [
         {'on': {'event': 'start'}, 'do': [say('start', 3), later(3.4, say('moss_hello', 5)),
-                                           objective('Find Moss in his workshop, past the Turbine Hall.', 7)]},
+                                           objective('Find Moss in her workshop, past the Turbine Hall.', 7)]},
         r_floorplan('floorplan'),
         r_enter('turbine', later(1, say('moss_turbine', 4))),
         r_enter('workshop', objective('Moss is behind the glass on the far wall.'), later(.6, say('moss_glass', 3))),
         {'on': {'event': 'use', 'target': 'mossWindow'}, 'do': [
-            setf('metMoss'), {'sfx': 'intercom'}, {'setTile': 'after'},
-            {'msg': 'MOSS, THROUGH THE GLASS: "Don\'t. I\'ve been down here a long time. Trust me, you don\'t want to see me."'},
-            later(3.6, {'msg': 'MOSS: "Blue card. Reactor Ring. Seat three rods before the core cooks us both."'}),
-            later(3.8, {'drop': 'keyB', 'cell': list(MOSS_FRONT)}, {'sfx': 'key'}),
-            later(7, say('met_moss', 3)), objective('Open the Reactor Ring from the concourse. Seat the three fuel rods.'), {'autosave': 'events'}]},
+            setf('metMoss'),
+            *([{'setTile': 'after'}, {'scene': 'moss_meet'},   # Dec 21 (engine 1.13): she comes out, limping, and hands him the card (scenes_dev.py)
+               later(.2, {'drop': 'keyB', 'cell': list(MEET_DROP)}, {'sfx': 'key'}), later(.6, say('met_moss', 3))]
+              if ENGINE_113 else
+              [{'sfx': 'intercom'}, {'setTile': 'after'},
+               {'msg': 'MOSS, THROUGH THE GLASS: "Don\'t. I\'ve been down here a long time. Trust me, you don\'t want to see me."'},
+               later(3.6, {'msg': 'MOSS: "Blue card. Reactor Ring. Seat three rods before the core cooks us both."'}),
+               later(3.8, {'drop': 'keyB', 'cell': list(MOSS_FRONT)}, {'sfx': 'key'}),
+               later(7, say('met_moss', 3))]),
+            objective('Open the Reactor Ring from the concourse. Seat the three fuel rods.'), {'autosave': 'events'}]},
         {'on': {'event': 'use', 'target': 'mossAgain'}, 'do': [{'msg': 'MOSS: "Go. I\'ll be on the radio."'}]},
         r_pickup('keyB', say('blue', 2)),
         r_ambush('ring', 'ring', 3), r_ambush('exchangers', 'exchangers', 2.5), r_ambush('welding', 'welding', 2),
@@ -185,6 +192,7 @@ DECK = {
         {'to': {'use': 'breakGlass'}},
     ],
     'cutscenes': {
+        **({'moss_meet': scenes_dev.moss_meet(USES['moss'], lv.rect['workshop'])} if ENGINE_113 else {}),
         'foreman_payoff': payoff(0.8, 'LAID OFF', 'payoff_foreman'),   # Dec 19: Buck signs off on the body (devkit.payoff)
     },
     'par': 1800,
@@ -220,11 +228,22 @@ MOSS = {
     'moss_loader': "Loader bay's down the ramp from Control. Something's still driving the big loader.",
     'moss_foremandown': "Dunleavy. He ran the loader crew. He was a good boss. Go, Buck. Down line's past the bay.",
 }
+# Dec 21: Moss in person (moss_meet, engine 1.13): her own voice, clean, not through the radio (voice/dev_vo.py)
+MOSS_LIVE = {
+    'moss_meet1': "Buck Hammersmith. You're taller than you sound on the radio.",
+    'moss_meet2': "Caught it on a loader. It's nothing.",
+    'moss_meet3': "Blue card. Reactor Ring. Seat three rods before the core cooks us both. I'll keep the doors talking to you.",
+}
+if ENGINE_113:   # the scene's own lines, only in the 1.13 build
+    LINES.update({'buck_meet1': "What's with the leg?", 'buck_meet2': "Stay off that leg."})
+    MOSS['moss_meet0'] = "Hold on. Still me. Still the orange suit. Don't shoot."
+else:
+    MOSS_LIVE = {}
 DISPATCH = {
     'dispatch_memo': "Agent Hammersmith. Overtime for this sector is not approved. Your hours are being reviewed.",
 }
-SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}}
-ALL_LINES = {**LINES, **MOSS, **DISPATCH}
+SPEAKERS = {**{k: 'moss' for k in {**MOSS, **MOSS_LIVE}}, **{k: 'dispatch' for k in DISPATCH}}
+ALL_LINES = {**LINES, **MOSS, **MOSS_LIVE, **DISPATCH}
 
 LOGS = [
     ('tanaka_platform', 'CHIEF ENGINEER B. TANAKA',
@@ -252,3 +271,5 @@ LOGS = [
     ('dunleavy_loader', 'SHIFT FOREMAN G. DUNLEAVY',
      "(The loader's speaker crackles.) Load the cargo. Load the cargo. Nobody clocks out. Everybody's inside now, and it's warm, and the shift never has to end."),
 ]
+
+SCENES_113 = ENGINE_113   # Dec 21: Moss in person (scenes_dev.py) needs engine 1.13

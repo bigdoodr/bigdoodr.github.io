@@ -381,3 +381,22 @@ packs-1.8 carries them with `minEngine` unchanged. `actors` changes what a scene
 | `parity.py` | Starts the real game on every difficulty and checks it spawns exactly what the pack describes. |
 
 Later decks are authored as packs directly: a `build_level.py` for the map, a `deckNN.py` for the rules, recorded lines and logs, then `validate_pack.py` before anything ships.
+
+## Engine 1.13 additions (Decks 05 to 12's cut scenes and movies: packs-dev, HB_ENGINE=1.13)
+
+Apple branch `claude/engine-1.13-cutscenes` (not merged yet). An engine older than 1.13 draws an unknown shot kind as the
+cockpit and leaves out an actor it doesn't know, so a deck that uses these needs `minEngine` 1.13 (`build_dev.py` sets
+it for the decks that carry 1.13 scenes, and only when built with `HB_ENGINE=1.13`).
+
+- **Cut scene `actors` `moss` and `rhee`** (`CrewArt` in HullBreakerCore), keyed like `okafor`. Moss (orange coverall,
+  headset, a braced left leg): poses `stand`, `limp` (her walk), `talk` and `away`. Rhee (frosted cryo undersuit):
+  poses `shiver`, `point` and `away`. `talk: true` moves the mouth, as for Okafor.
+- **Shot kind `spine:N`**: the tram ride down the ship's spine from Deck N to Deck N+1 (the seams and deck numbers
+  scroll past for those decks). Plain `spine` is `spine:4`, the Part One finale's.
+- **Shot kind `drillfall`**: the drill head dropping through the Ruin's crust, the impact a little past halfway, then
+  rock and dust.
+- **Shot kind `flyaway`**: the Maiden pulling away from the moon as the Ruin's glow dies and its crater falls in, with
+  a dust ring. Timed to its own length, so any `t`/`end` works (Deck 12's ending uses 28 seconds).
+- Nothing else changes: these are the same `cutscenes`, `shots`, `actors`, `outro.movie` and `music.cutscenes` keys
+  as engines 1.5 to 1.11.
+

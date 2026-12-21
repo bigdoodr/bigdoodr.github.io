@@ -3,7 +3,7 @@
 Progression: from the Shaft Foot, Varga's survey (the floor plan) is at her camp on the ledge; the blue card is in the
 Bone Garden off the Bore Cavern; open the Echo Gallery for the yellow card; open the Choir Approach; strike the three
 tuning stones (the Bore Cavern, the Echo Gallery, the Choir Approach) so the Seal answers; Moss opens the Seal from the
-other side and his radio goes quiet; go through. No boss on this deck.
+other side and her radio goes quiet; go through. No boss on this deck.
 
 Stand-ins (DEV_DECKS.md): angels fight like husks; the tuning stones are use walls; Moss opening the Seal is text.
 """
@@ -12,6 +12,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 11
 CAVE, CHOIR = [.75, .7, .9], [.85, .75, 1.1]
@@ -80,7 +81,7 @@ DECK = {
     'deck': N, 'title': 'Breach of Contract', 'place': 'The Cavity Shaft', 'ship': 'BRIMSTONE MAIDEN',
     'blurb': 'Down the drill shaft, into whatever was waiting under Ruin.',
     'intro': {
-        'objective': 'Reach the Seal at the bottom of the shaft.\nMoss says he can open it.',
+        'objective': 'Reach the Seal at the bottom of the shaft.\nMoss says she can open it.',
         'tips': tips('Angels are fast and they sing. Hit them while they sing.',
                      'Angels are fast. Their singing tells you where they are.',
                      'Angels come from every side. There is no boss here, only the climb down.'),
@@ -118,9 +119,12 @@ DECK = {
                             say('tuned', 2.4), objective('Go to the Seal.'), {'autosave': 'events'}]),
         {'on': {'event': 'use', 'target': 'seal'}, 'do': [
             {'if': {'flag': 'tuned'}, 'then': [
-                {'setTile': 'after'}, setf('sealOpen'), {'sfx': 'hatch'}, {'shake': .7},
-                say('moss_seal', 5), later(5.4, say('moss_goodbye', 4)), later(9.6, {'sfx': 'static'}, setf('mossGone'), {'msg': 'RADIO: NO SIGNAL'}),
-                later(11, say('alone', 3)), objective('Go through the Seal.'), {'ambush': 'seal', 'delay': 4}, {'autosave': 'events'}],
+                {'setTile': 'after'}, setf('sealOpen'),
+                *([setf('mossGone'), {'scene': 'seal_open'}] if ENGINE_113 else   # Dec 21: Moss walks into the light (scenes_dev.py)
+                  [{'sfx': 'hatch'}, {'shake': .7},
+                   say('moss_seal', 5), later(5.4, say('moss_goodbye', 4)), later(9.6, {'sfx': 'static'}, setf('mossGone'), {'msg': 'RADIO: NO SIGNAL'}),
+                   later(11, say('alone', 3))]),
+                objective('Go through the Seal.'), {'ambush': 'seal', 'delay': 4}, {'autosave': 'events'}],
              'else': [{'msg': 'THE SEAL DOES NOT MOVE. THE STONES ARE SILENT.'}, say('seal_shut', 2.4)]}]},
         {'on': {'event': 'use', 'target': 'sealAgain'}, 'do': [{'msg': 'THE SEAL STANDS OPEN.'}]},
         r_enter('beyond', say('beyond', 3), objective('Pull the lever to go on.')),
@@ -184,3 +188,10 @@ LOGS = [
     ('unknown_beyond', 'UNKNOWN',
      "(Many voices, very close, very kind.) Welcome. You have come so far to collect. We have been waiting to settle the account."),
 ]
+
+# Dec 21 (engine 1.13): Moss opens the Seal and walks into the light (scenes_dev.py)
+SCENES_113 = ENGINE_113
+if ENGINE_113:
+    _seal = next((x, y) for y, row in enumerate(lv.G) for x, c in enumerate(row) if c == '4')
+    _panel = next((x, y) for y, row in enumerate(lv.G) for x, c in enumerate(row) if c == 'G')
+    DECK['cutscenes'] = {**DECK.get('cutscenes', {}), 'seal_open': scenes_dev.seal_open(_panel, _seal, lv.rect['beyond'])}

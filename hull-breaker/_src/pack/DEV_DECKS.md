@@ -80,6 +80,27 @@ Core in this folder is `1.7.51` (core 1.7.0 from packs-1.8, with the soundtrack,
   rivet burst, remote charges, backburn, whirlwind). The Repo Hook's is set in the tuning as "repossess" (it tears away
   what an enemy holds, or an arm), but the engine has no hook alt fire yet, so it needs an app update.
 
+## Cut scenes and movies (Dec 21)
+
+Built only with `HB_ENGINE=1.13 python3 _src/pack/build_dev.py` (engine 1.13, Apple branch `claude/engine-1.13-cutscenes`).
+The default build keeps the earlier text-and-radio versions, so the test link still works on the live 1.12 engine.
+
+- **Story scenes** (`pack/scenes_dev.py`): Rhee waking in her pod (05), meeting Moss in person (06: she comes out,
+  limping, and hands Buck the blue card), the contract and its SUPPLEMENTARY BIOMASS stamp (08), the drill going in (09),
+  Moss's reveal after the Heart (10), and Moss opening the Seal (11).
+- **Movies** (`outro.movie`): End of Part Two (08, 64 s: the tram down the spine, the Ruin, PAST DUE) and the ending
+  (12, 76 s: the injection, the drill falling, the Maiden flying away as the moon collapses, the end card, ACCOUNT
+  CLOSED, and the "Payment received." stinger). The ending has two versions, with and without Rhee (`rheeRescued`).
+- **Lines**: 16 new takes (Buck, Moss in person, Dispatch, Rhee, Nine) in `dev_raw`; Moss in person is her own clean
+  voice, not the radio (`dev_vo.py`'s `MOSS_LIVE`). Deck 12's last Moss and Dispatch lines move into the ending.
+- **Music**: one score per scene (`pack/dev_music.py`), merged into packs-dev's `core/music.json` and cued from each
+  deck's `music.cutscenes`.
+- **Previews**: `_src/movie/render_all.sh <wasm> <packs> <outdir>` plays every scene in the engine and writes a
+  1280x720 video with the web shell's overlays and the sound (`capture.mjs`, `compose.py`; needs node, Pillow and
+  ffmpeg). `_src/movie/walk.mjs` is the bot that plays a deck through.
+- **Not done**: the ending's injection has no visible core to inject; the Payment Received achievement isn't awarded
+  (a scene can't award one). Moss is "she" throughout (the bible), fixed on Decks 06, 10 and 11.
+
 ## Stand-ins and engine work
 
 Everything here plays today with stand-ins. Each line is what the deck is meant to have, and what needs an app update
@@ -108,9 +129,8 @@ weapon 7, so this is engine work.
 **Story and presentation**:
 - Voices other than Buck, Moss and Dispatch (Rhee, Nine, Pruitt, Sable, the Lienholder) are HUD text. The engine knows
   four speakers (`moss`, `dispatch`, `okafor`, `okafor_live`); new speakers need engine work.
-- Moss in person (Deck 06's glass, Deck 10's reveal, Deck 11's Seal) is text and radio lines, not a character or a cut
-  scene.
-- Deck 12's ending is lines and HUD text; "Payment received." is the outro's tease line, not a post-credits scene.
+- Moss in person (Deck 06's glass, Deck 10's reveal, Deck 11's Seal) and Deck 12's ending are cut scenes and movies
+  with engine 1.13 (above); on older engines they stay text and radio lines.
 - The tram exits on Decks 09 to 12 reuse the break-glass lever (a drill-head lift, an artery valve, the Seal, the way out).
 - `rheeRescued` is set on Deck 05 and carried to Deck 12 as a story flag. The save code has its own Rhee bit; check
   that a save code made after Deck 05 keeps her (the story flag list in `SaveCode.swift` doesn't include it).
