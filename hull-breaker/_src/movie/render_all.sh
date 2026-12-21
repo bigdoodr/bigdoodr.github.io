@@ -11,14 +11,24 @@ run() {  # name deck scene title [capture options...]
   [ -n "$ONLY" ] && [[ ",$ONLY," != *",$name,"* ]] && return
   node $HERE/capture.mjs $W $P $deck $scene $CAP/$name "$@" | tail -1
   python3 $HERE/compose.py $CAP/$name $P $O/$name.mp4 "$title"
-  rm -f $CAP/$name/base.rgba
+  rm -f "${CAP:?}"/"${name:?}"/base.rgba
 }
+# Part 1 (Decks 01 to 04) from P1, the live packs (default packs-1.9 beside these packs). Part 1's bosses fight in parts,
+# which capture.mjs wears down; the Head of Surgery's heart is high, so Buck aims up (--look 2).
+P0=$P; P=${P1:-$(dirname "$P0")/packs-1.9}
+run 01-opening  deck-01 opening          "DECK 01  THE OPENING"
+run 02-payoff   deck-02 super_payoff     "DECK 02  THE SUPER: PAYOFF"      --boss super
+run 03-payoff   deck-03 root_payoff      "DECK 03  MOTHER ROOT: PAYOFF"    --boss motherroot
+run 04-okafor   deck-04 okafor_meet      "DECK 04  OKAFOR" --clear
+run 04-payoff   deck-04 surgery_payoff   "DECK 04  HEAD OF SURGERY: PAYOFF" --boss headofsurgery --look 2
+run 04-finale   deck-04 finale           "DECK 04  END OF PART ONE"
+P=$P0
 run 05-rhee     deck-05 rhee_wake        "DECK 05  RHEE WAKES" --clear
 run 05-payoff   deck-05 nine_payoff      "DECK 05  NINE: RECLAIMED"       --boss nine
 run 06-moss     deck-06 moss_meet        "DECK 06  MOSS, IN PERSON" --clear
 run 06-payoff   deck-06 foreman_payoff   "DECK 06  THE FOREMAN: LAID OFF" --boss foreman
 run 07-caught   deck-07 caught           "DECK 07  CAUGHT"
-P0=$P; P=${P07:-$P}
+P=${P07:-$P}
 run 07-payoff   deck-07 sergeant_payoff  "DECK 07  THE SERGEANT: RELIEVED" --boss sergeant
 run 08-contract deck-08 contract         "DECK 08  THE CONTRACT" --clear
 run 08-payoff   deck-08 liaison_payoff   "DECK 08  THE LIAISON: DISMISSED" --boss liaison

@@ -8,6 +8,7 @@ const a = process.argv.slice(2);
 const [wasm, packs, deck, scene, out] = a;
 const opt = (k) => { const i = a.indexOf(k); return i >= 0 ? a[i + 1] : null; };
 const boss = opt('--boss'), flags = (opt('--flags') || '').split(',').filter(Boolean), at = opt('--at');
+const look = Number(opt('--look') || 0);   // --look 2: aim up (pixels a tick for half a second), for a target hung high
 const maxSec = Number(opt('--max') || 150), nth = Number(opt('--nth') || 1);   // --nth 2: record the second scene that plays
 fs.mkdirSync(out, { recursive: true });
 const hb = await HB.load(fs.readFileSync(wasm), () => {});
@@ -30,6 +31,7 @@ if (boss) {
   if (j.player.weapons) j.player.weapons[w] = true;
   if (j.player.ammo && w === 6) j.player.ammo.hook = j.player.ammo.hook ?? 9;
   bossE.hp = 1; bossE.lhp = bossE.lhp.map(() => 1);
+  if (bossE.partHp !== undefined) bossE.partHp = 1;   // Part 1's bosses fight in parts
 }
 if (!hb.restore(new TextEncoder().encode(JSON.stringify(j)))) { console.error('restore failed'); process.exit(1); }
 hb.console('god'); hb.console('notarget');
@@ -41,7 +43,11 @@ for (let k = 0; k < 60 * (maxSec + 40); k++) {
   const s0 = hb.state();
   if (t0 !== null || (s0.hud.cutOn && starts + (wasOn ? 0 : 1) >= nth)) for (const e of s0.audio) { if (e.t === 'track') track = track ?? e.id; audio.push({ ...e, at: t0 === null ? 0 : (k - t0) / 60 }); }
   const firing = boss && t0 === null && !s0.hud.cutOn;
-  hb.tick(1 / 60, '', { flags: firing ? FIRE : 0 });
+  if (firing && bossE.partHp !== undefined && k % 20 === 10) {   // a parts boss: each part refills when the last breaks, so keep it at 1
+    const q = JSON.parse(new TextDecoder().decode(hb.snapshot())), e = q.enemies.find((z) => z.type === boss);
+    if (e) { e.partHp = 1; e.hp = 1; Object.assign(q.player, { x: e.x - 2.2, y: e.y, ang: 0 }); hb.restore(new TextEncoder().encode(JSON.stringify(q))); }
+  }
+  hb.tick(1 / 60, '', { flags: firing ? FIRE : 0, lookY: firing && k < 30 ? look : 0 });
   const s = hb.state();
   if (s.hud.cutOn && !wasOn) starts++;
   wasOn = s.hud.cutOn;
