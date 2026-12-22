@@ -649,47 +649,11 @@
        "value": true
       },
       {
-       "sfx": "hatch"
+       "set": "mossGone",
+       "value": true
       },
       {
-       "shake": 0.7
-      },
-      {
-       "say": "moss_seal",
-       "sub": 5
-      },
-      {
-       "after": 5.4,
-       "do": [
-        {
-         "say": "moss_goodbye",
-         "sub": 4
-        }
-       ]
-      },
-      {
-       "after": 9.6,
-       "do": [
-        {
-         "sfx": "static"
-        },
-        {
-         "set": "mossGone",
-         "value": true
-        },
-        {
-         "msg": "RADIO: NO SIGNAL"
-        }
-       ]
-      },
-      {
-       "after": 11,
-       "do": [
-        {
-         "say": "alone",
-         "sub": 3
-        }
-       ]
+       "scene": "seal_open"
       },
       {
        "objective": "Go through the Seal."
@@ -910,6 +874,179 @@
    "#5ff6ff"
   ]
  ],
+ "cutscenes": {
+  "seal_open": {
+   "duration": 19.0,
+   "cam": [
+    {
+     "t": 0,
+     "x": 69.7,
+     "y": 38.6,
+     "ang": -0.374,
+     "cut": true
+    },
+    {
+     "t": 3.0,
+     "x": 69.9,
+     "y": 38.4,
+     "ang": -0.333
+    },
+    {
+     "t": 3.1,
+     "x": 64.5,
+     "y": 44.5,
+     "ang": 1.571,
+     "cut": true
+    },
+    {
+     "t": 13.7,
+     "x": 64.5,
+     "y": 45.5,
+     "ang": 1.571
+    },
+    {
+     "t": 13.8,
+     "x": 69.5,
+     "y": 37.8,
+     "ang": -0.149,
+     "cut": true
+    },
+    {
+     "t": 19.0,
+     "x": 69.7,
+     "y": 37.8,
+     "ang": -0.165
+    }
+   ],
+   "buck": [
+    {
+     "t": 0,
+     "x": 71.5,
+     "y": 37.5,
+     "view": "side",
+     "pose": "reach"
+    },
+    {
+     "t": 1.4,
+     "x": 71.5,
+     "y": 37.5,
+     "view": "side",
+     "pose": "idle"
+    },
+    {
+     "t": 3.1,
+     "x": 71.5,
+     "y": 37.5,
+     "view": "side",
+     "pose": "idle",
+     "hide": true
+    },
+    {
+     "t": 13.8,
+     "x": 71.5,
+     "y": 37.5,
+     "view": "front",
+     "pose": "idle"
+    },
+    {
+     "t": 16.4,
+     "x": 71.5,
+     "y": 37.5,
+     "view": "front",
+     "pose": "look"
+    }
+   ],
+   "actors": [
+    {
+     "t": 0,
+     "id": "moss",
+     "x": 64.5,
+     "y": 49.6,
+     "pose": "away",
+     "hide": true
+    },
+    {
+     "t": 4.6,
+     "id": "moss",
+     "x": 64.5,
+     "y": 49.4,
+     "pose": "away"
+    },
+    {
+     "t": 11.0,
+     "id": "moss",
+     "x": 64.5,
+     "y": 52.8,
+     "pose": "away"
+    },
+    {
+     "t": 11.3,
+     "id": "moss",
+     "x": 64.5,
+     "y": 52.8,
+     "pose": "away",
+     "hide": true
+    }
+   ],
+   "steps": [
+    {
+     "t": 0,
+     "sfx": "hatch",
+     "shake": 0.7
+    },
+    {
+     "t": 0.6,
+     "say": "moss_seal",
+     "sub": 5.0
+    },
+    {
+     "t": 3.4,
+     "sfx": "gantry",
+     "shake": 0.5
+    },
+    {
+     "t": 3.5,
+     "door": [
+      64,
+      47
+     ]
+    },
+    {
+     "t": 6.2,
+     "say": "moss_goodbye",
+     "sub": 4.8
+    },
+    {
+     "t": 11.3,
+     "sfx": "static"
+    },
+    {
+     "t": 11.5,
+     "card": "RADIO: NO SIGNAL"
+    },
+    {
+     "t": 13.6,
+     "cardOff": true
+    },
+    {
+     "t": 14.2,
+     "say": "alone",
+     "sub": 4.2
+    }
+   ],
+   "handoff": {
+    "x": 71.5,
+    "y": 37.5,
+    "ang": 1.5707963267948966
+   }
+  }
+ },
+ "music": {
+  "track": "deck-11",
+  "cutscenes": {
+   "seal_open": "cut-seal"
+  }
+ },
  "schematic": {
   "hide": [
    [

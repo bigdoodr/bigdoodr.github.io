@@ -5,7 +5,7 @@
  "version": "1.7.51",
  "minEngine": "1.8",
  "title": "Hull Breaker shared content",
- "bytes": 7305160,
+ "bytes": 7314276,
  "files": [
   {
    "path": "achievements.json",
@@ -114,8 +114,8 @@
   },
   {
    "path": "music.json",
-   "bytes": 26827,
-   "sha256": "e5912da8a1ee8d9897d9b6606124a75261549b83d39bb3f18003f924b1a822b7"
+   "bytes": 35943,
+   "sha256": "48c4ee85bce883a7037351ce4620bbb158ecff311806e09cec6a9df7cb166438"
   },
   {
    "path": "sfx.json",

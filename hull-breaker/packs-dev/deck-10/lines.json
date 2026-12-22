@@ -80,6 +80,18 @@
    "speaker": "moss"
   },
   {
+   "id": "moss_reveal1",
+   "text": "Buck. I need to tell you something. I've been part of this for weeks.",
+   "file": "voice/moss_reveal1.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_reveal2",
+   "text": "The leg was never a loader. It's the singing. I'm more ship than me now. I'm still me. For now.",
+   "file": "voice/moss_reveal2.mp3",
+   "speaker": "moss"
+  },
+  {
    "id": "dispatch_memo",
    "text": "Agent Hammersmith. Biological growth aboard company property is a tenant improvement. Do not damage it further.",
    "file": "voice/dispatch_memo.mp3",

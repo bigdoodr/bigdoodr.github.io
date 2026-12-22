@@ -4,18 +4,18 @@
  "kind": "deck",
  "deck": 10,
  "version": "0.1.0",
- "minEngine": "1.8",
+ "minEngine": "1.13",
  "title": "Gut Check",
  "place": "The Biomass Decks",
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 786143,
+ "bytes": 840547,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 17267,
-   "sha256": "3ed04ead3725a26c8bf0c09163be151e6c0b6c8a45af9bd2eaa0a994c89628d7"
+   "bytes": 18202,
+   "sha256": "595be79905fb29f0fb97b6a6b76551456c021f3bdf16e837bec9639f17e16a41"
   },
   {
    "path": "level.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "lines.json",
-   "bytes": 2251,
-   "sha256": "2b2643ff7b4aa7d588296bc69b65a690f0f15c75e26c5d043f8011552e97d567"
+   "bytes": 2629,
+   "sha256": "57898141eee5717865a2e7c82433a6166138b2f733abf12712c1068eb5cd3243"
   },
   {
    "path": "logs.json",
@@ -121,6 +121,16 @@
    "path": "voice/moss_reveal.mp3",
    "bytes": 32749,
    "sha256": "e5770e44d8afb6fe02427b6cdbd98885e25548d239c865cafa8641699a4de763"
+  },
+  {
+   "path": "voice/moss_reveal1.mp3",
+   "bytes": 21517,
+   "sha256": "883ac3b1180ee6f80c51f2858a2e9ca1c523d27020b2c42408f47f15f6c8c2f8"
+  },
+  {
+   "path": "voice/moss_reveal2.mp3",
+   "bytes": 31574,
+   "sha256": "b1979df839fedb2df084a1ab7b20ce1c0d1b7f6729ded4cc6e56461ea5bf5ca0"
   },
   {
    "path": "voice/numb.mp3",

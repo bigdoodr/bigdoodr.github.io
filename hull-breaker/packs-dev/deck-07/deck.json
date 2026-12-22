@@ -1612,6 +1612,13 @@
    "#5ff6ff"
   ]
  ],
+ "music": {
+  "track": "deck-07",
+  "cutscenes": {
+   "caught": "cut-caught",
+   "sergeant_payoff": "cut-pay-dev"
+  }
+ },
  "schematic": {
   "hide": [
    [

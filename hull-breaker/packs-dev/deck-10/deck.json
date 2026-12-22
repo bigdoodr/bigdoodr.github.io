@@ -806,36 +806,10 @@
      "value": true
     },
     {
-     "after": 3,
+     "after": 0.4,
      "do": [
       {
-       "msg": "MOSS: \"Buck. I need to tell you something. I've been part of this for weeks.\""
-      }
-     ]
-    },
-    {
-     "after": 6.5,
-     "do": [
-      {
-       "msg": "MOSS: \"That's why the glass. I'm more ship than me now. I'm still me. For now.\""
-      }
-     ]
-    },
-    {
-     "after": 10,
-     "do": [
-      {
-       "say": "moss_reveal",
-       "sub": 5
-      }
-     ]
-    },
-    {
-     "after": 15.5,
-     "do": [
-      {
-       "say": "reveal_reply",
-       "sub": 3
+       "scene": "moss_reveal"
       }
      ]
     },
@@ -1136,6 +1110,99 @@
     "y": 0.6,
     "ang": 0.0
    }
+  },
+  "moss_reveal": {
+   "anchor": "lastBoss",
+   "duration": 23.0,
+   "cam": [
+    {
+     "t": 0,
+     "x": 5.0,
+     "y": 0.9,
+     "ang": 3.092,
+     "cut": true
+    },
+    {
+     "t": 12.1,
+     "x": 4.3,
+     "y": 0.7,
+     "ang": 3.122
+    },
+    {
+     "t": 12.2,
+     "x": 2.7,
+     "y": 2.6,
+     "ang": -1.571,
+     "cut": true
+    },
+    {
+     "t": 23.0,
+     "x": 2.75,
+     "y": 2.3,
+     "ang": -1.571
+    }
+   ],
+   "buck": [
+    {
+     "t": 0,
+     "x": 2.8,
+     "y": 0.4,
+     "view": "front",
+     "pose": "idle"
+    },
+    {
+     "t": 5.6,
+     "x": 2.8,
+     "y": 0.4,
+     "view": "front",
+     "pose": "look"
+    },
+    {
+     "t": 12.2,
+     "x": 2.8,
+     "y": 0.4,
+     "view": "side",
+     "pose": "idle"
+    },
+    {
+     "t": 19.1,
+     "x": 2.8,
+     "y": 0.4,
+     "view": "side",
+     "pose": "look"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.6,
+     "sfx": "static"
+    },
+    {
+     "t": 1.0,
+     "say": "moss_reveal1",
+     "sub": 4.3
+    },
+    {
+     "t": 5.6,
+     "say": "moss_reveal2",
+     "sub": 6.3
+    },
+    {
+     "t": 12.4,
+     "say": "moss_reveal",
+     "sub": 6.5
+    },
+    {
+     "t": 19.3,
+     "say": "reveal_reply",
+     "sub": 3.1
+    }
+   ],
+   "handoff": {
+    "x": 2.8,
+    "y": 0.4,
+    "ang": 0.0
+   }
   }
  },
  "par": 1800,
@@ -1200,6 +1267,13 @@
    "#5ff6ff"
   ]
  ],
+ "music": {
+  "track": "deck-10",
+  "cutscenes": {
+   "moss_reveal": "cut-reveal",
+   "heart_payoff": "cut-pay-dev"
+  }
+ },
  "schematic": {
   "hide": [
    [

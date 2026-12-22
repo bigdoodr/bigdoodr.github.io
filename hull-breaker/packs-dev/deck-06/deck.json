@@ -19,7 +19,7 @@
  },
  "outro": {
   "heading": "DECK 06 OF 12 CLEARED",
-  "body": "The reactor holds. Moss stays behind her glass. Buck rides down toward Security, where Pruitt locked the ship and then went quiet.",
+  "body": "The reactor holds. Moss limps back behind her glass. Buck rides down toward Security, where Pruitt locked the ship and then went quiet.",
   "tease": "Deck 07: Lockdown. Security and Brig.",
   "music": "braam_4",
   "line": "core:deck_clear"
@@ -579,29 +579,18 @@
      "value": true
     },
     {
-     "sfx": "intercom"
-    },
-    {
      "setTile": "after"
     },
     {
-     "msg": "MOSS, THROUGH THE GLASS: \"Don't. I've been down here a long time. Trust me, you don't want to see me.\""
+     "scene": "moss_meet"
     },
     {
-     "after": 3.6,
-     "do": [
-      {
-       "msg": "MOSS: \"Blue card. Reactor Ring. Seat three rods before the core cooks us both.\""
-      }
-     ]
-    },
-    {
-     "after": 3.8,
+     "after": 0.2,
      "do": [
       {
        "drop": "keyB",
        "cell": [
-        70,
+        68,
         7
        ]
       },
@@ -611,7 +600,7 @@
      ]
     },
     {
-     "after": 7,
+     "after": 0.6,
      "do": [
       {
        "say": "met_moss",
@@ -1134,6 +1123,261 @@
   }
  ],
  "cutscenes": {
+  "moss_meet": {
+   "duration": 27.0,
+   "cam": [
+    {
+     "t": 0,
+     "x": 65.9,
+     "y": 8.1,
+     "ang": 0.06,
+     "cut": true
+    },
+    {
+     "t": 5.2,
+     "x": 66.4,
+     "y": 8.1,
+     "ang": 0.08
+    },
+    {
+     "t": 5.3,
+     "x": 67.1,
+     "y": 9.8,
+     "ang": -0.187,
+     "cut": true
+    },
+    {
+     "t": 8.1,
+     "x": 67.3,
+     "y": 9.7,
+     "ang": -0.632
+    },
+    {
+     "t": 8.2,
+     "x": 68.82,
+     "y": 10.3,
+     "ang": -1.571,
+     "cut": true
+    },
+    {
+     "t": 16.2,
+     "x": 68.92,
+     "y": 10.1,
+     "ang": -1.571
+    },
+    {
+     "t": 16.3,
+     "x": 68.65,
+     "y": 7.95,
+     "ang": 0.343,
+     "cut": true
+    },
+    {
+     "t": 23.1,
+     "x": 68.75,
+     "y": 7.95,
+     "ang": 0.395
+    },
+    {
+     "t": 23.2,
+     "x": 68.82,
+     "y": 10.3,
+     "ang": -1.571,
+     "cut": true
+    },
+    {
+     "t": 27.0,
+     "x": 68.92,
+     "y": 10.2,
+     "ang": -1.571
+    }
+   ],
+   "buck": [
+    {
+     "t": 0,
+     "x": 68.3,
+     "y": 7.9,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 0.5,
+     "x": 68.3,
+     "y": 7.9,
+     "view": "back",
+     "pose": "reach"
+    },
+    {
+     "t": 1.4,
+     "x": 68.3,
+     "y": 7.9,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 8.2,
+     "x": 68.3,
+     "y": 7.9,
+     "view": "side",
+     "pose": "idle"
+    },
+    {
+     "t": 16.3,
+     "x": 68.3,
+     "y": 7.9,
+     "view": "side",
+     "pose": "idle",
+     "hide": true
+    },
+    {
+     "t": 23.2,
+     "x": 68.3,
+     "y": 7.9,
+     "view": "side",
+     "pose": "reach"
+    },
+    {
+     "t": 24.4,
+     "x": 68.3,
+     "y": 7.9,
+     "view": "side",
+     "pose": "idle"
+    }
+   ],
+   "actors": [
+    {
+     "t": 0,
+     "id": "moss",
+     "x": 70.8,
+     "y": 9.1,
+     "pose": "limp",
+     "hide": true
+    },
+    {
+     "t": 5.6,
+     "id": "moss",
+     "x": 70.8,
+     "y": 9.1,
+     "pose": "limp"
+    },
+    {
+     "t": 8.0,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "limp"
+    },
+    {
+     "t": 8.4,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "stand",
+     "talk": true
+    },
+    {
+     "t": 11.9,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "stand"
+    },
+    {
+     "t": 13.8,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "limp",
+     "talk": true
+    },
+    {
+     "t": 16.1,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "stand"
+    },
+    {
+     "t": 16.5,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "talk",
+     "talk": true
+    },
+    {
+     "t": 23.0,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "stand"
+    },
+    {
+     "t": 25.4,
+     "id": "moss",
+     "x": 69.35,
+     "y": 8.2,
+     "pose": "away"
+    },
+    {
+     "t": 26.9,
+     "id": "moss",
+     "x": 69.85,
+     "y": 8.5,
+     "pose": "away"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.2,
+     "sfx": "intercom"
+    },
+    {
+     "t": 0.9,
+     "say": "moss_meet0",
+     "sub": 4.3
+    },
+    {
+     "t": 5.4,
+     "sfx": "hatch",
+     "shake": 0.15
+    },
+    {
+     "t": 8.4,
+     "say": "moss_meet1",
+     "sub": 3.4
+    },
+    {
+     "t": 12.2,
+     "say": "buck_meet1",
+     "sub": 1.2
+    },
+    {
+     "t": 13.8,
+     "say": "moss_meet2",
+     "sub": 2.3
+    },
+    {
+     "t": 16.5,
+     "say": "moss_meet3",
+     "sub": 6.4
+    },
+    {
+     "t": 23.6,
+     "sfx": "key"
+    },
+    {
+     "t": 24.0,
+     "say": "buck_meet2",
+     "sub": 1.5
+    }
+   ],
+   "handoff": {
+    "x": 68.3,
+    "y": 7.9,
+    "ang": 0.0
+   }
+  },
   "foreman_payoff": {
    "anchor": "lastBoss",
    "duration": 10.6,
@@ -1323,6 +1567,13 @@
    "#5ff6ff"
   ]
  ],
+ "music": {
+  "track": "deck-06",
+  "cutscenes": {
+   "moss_meet": "cut-moss",
+   "foreman_payoff": "cut-pay-dev"
+  }
+ },
  "schematic": {
   "hide": [
    [

@@ -56,6 +56,16 @@
    "file": "voice/downline.mp3"
   },
   {
+   "id": "buck_meet1",
+   "text": "What's with the leg?",
+   "file": "voice/buck_meet1.mp3"
+  },
+  {
+   "id": "buck_meet2",
+   "text": "Stay off that leg.",
+   "file": "voice/buck_meet2.mp3"
+  },
+  {
    "id": "moss_hello",
    "text": "Buck. You made it to Engineering. My workshop's past the Turbine Hall. Come find me.",
    "file": "voice/moss_hello.mp3",
@@ -107,6 +117,30 @@
    "id": "moss_foremandown",
    "text": "Dunleavy. He ran the loader crew. He was a good boss. Go, Buck. Down line's past the bay.",
    "file": "voice/moss_foremandown.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_meet0",
+   "text": "Hold on. Still me. Still the orange suit. Don't shoot.",
+   "file": "voice/moss_meet0.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_meet1",
+   "text": "Buck Hammersmith. You're taller than you sound on the radio.",
+   "file": "voice/moss_meet1.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_meet2",
+   "text": "Caught it on a loader. It's nothing.",
+   "file": "voice/moss_meet2.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_meet3",
+   "text": "Blue card. Reactor Ring. Seat three rods before the core cooks us both. I'll keep the doors talking to you.",
+   "file": "voice/moss_meet3.mp3",
    "speaker": "moss"
   },
   {

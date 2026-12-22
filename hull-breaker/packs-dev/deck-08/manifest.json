@@ -4,18 +4,18 @@
  "kind": "deck",
  "deck": 8,
  "version": "0.1.0",
- "minEngine": "1.12",
+ "minEngine": "1.13",
  "title": "Hostile Takeover",
  "place": "Executive Deck",
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1221490,
+ "bytes": 1425464,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 19335,
-   "sha256": "c53c2af1856c96079fed2ea7155c423bc4679a6e09e47212a41ae70e78172a84"
+   "bytes": 21791,
+   "sha256": "66ced85663a8b000c9b95a1e02ab85f6ca442712a077f9c3de203e147c66593e"
   },
   {
    "path": "level.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "lines.json",
-   "bytes": 3318,
-   "sha256": "a74b5bffdbc0d7a987bbd1b43554077f878bce0d12277283b589930aae14d22a"
+   "bytes": 4284,
+   "sha256": "59bcf0f2c7f511fb42153a1dfe0b55bbfe8d8e9c116e108742968a838097efa8"
   },
   {
    "path": "logs.json",
@@ -98,6 +98,16 @@
    "sha256": "b45e29120d97727c8ffa0cd1f4a5447b1062d5c4985f50af792de2b9823faa17"
   },
   {
+   "path": "voice/buck_part2a.mp3",
+   "bytes": 12837,
+   "sha256": "038bbbb6d98f4fd1d09151053043cc4222a1da3d7e1de97361c680fe6866717e"
+  },
+  {
+   "path": "voice/buck_part2b.mp3",
+   "bytes": 30309,
+   "sha256": "bd6978438b5dc0843e91ba898d984e7794ed81ce5cbab8bf44e30a92d7e3180a"
+  },
+  {
    "path": "voice/comms_on.mp3",
    "bytes": 19557,
    "sha256": "8cbc2b943bf35314444af9d934472c92afe26eee96da1924b0bbe92d870a691c"
@@ -111,6 +121,11 @@
    "path": "voice/dispatch_comms.mp3",
    "bytes": 69529,
    "sha256": "3f10da7dcba1ba5d3d6f5bb81989ef6443f163cf00686f5ba573ac3da0bccc98"
+  },
+  {
+   "path": "voice/dispatch_part2.mp3",
+   "bytes": 73552,
+   "sha256": "f378595cdc4af8d49315ffa9fc1926a3d967d5640e51cb63ed3b8d49983fdd07"
   },
   {
    "path": "voice/downline.mp3",
@@ -168,9 +183,24 @@
    "sha256": "f799cbb2bb387ddbe53780c94754f46549452faaf524e29344e58975891731a2"
   },
   {
+   "path": "voice/moss_part2a.mp3",
+   "bytes": 30790,
+   "sha256": "00c818f834249aeffebf2d586fde12ab32e536af6ac800d06b48b5cec404c665"
+  },
+  {
+   "path": "voice/moss_part2b.mp3",
+   "bytes": 23215,
+   "sha256": "655db511761a5fee9d2b216eb28d7b5634b1b90a4b235253e472fa6828f21846"
+  },
+  {
    "path": "voice/moss_visor.mp3",
    "bytes": 27786,
    "sha256": "bb3e7a9af681a6a8501c0e21a4c29f7120d433438f913c24bfe983fc137c8d19"
+  },
+  {
+   "path": "voice/nine_part2.mp3",
+   "bytes": 29849,
+   "sha256": "ecf79687f813e00e45b6895a81445ddf1cb69e79af48bb0fda62ef5cb50bb41b"
   },
   {
    "path": "voice/payoff_liaison.mp3",

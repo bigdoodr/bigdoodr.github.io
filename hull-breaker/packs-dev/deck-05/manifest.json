@@ -4,18 +4,18 @@
  "kind": "deck",
  "deck": 5,
  "version": "0.1.0",
- "minEngine": "1.12",
+ "minEngine": "1.13",
  "title": "Cold Storage",
  "place": "Cryo Vaults",
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1465816,
+ "bytes": 1468321,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 21430,
-   "sha256": "422b205d7f8c22876610048e75f8903a0c32945178c6a04fddeab2495186898c"
+   "bytes": 23935,
+   "sha256": "13f71fcafeb10f8b78883f2cdad7a303c5a0f1faf6d913118236dba2e1abe1b2"
   },
   {
    "path": "level.json",

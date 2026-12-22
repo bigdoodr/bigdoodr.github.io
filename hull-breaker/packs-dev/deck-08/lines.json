@@ -61,6 +61,16 @@
    "file": "voice/downline.mp3"
   },
   {
+   "id": "buck_part2a",
+   "text": "Then they can come and collect it.",
+   "file": "voice/buck_part2a.mp3"
+  },
+  {
+   "id": "buck_part2b",
+   "text": "Supplementary. I've been called worse. Never in writing.",
+   "file": "voice/buck_part2b.mp3"
+  },
+  {
    "id": "moss_exec",
    "text": "The executive deck. Sable lived up here. Didn't come down much, even before.",
    "file": "voice/moss_exec.mp3",
@@ -109,9 +119,27 @@
    "speaker": "moss"
   },
   {
+   "id": "moss_part2a",
+   "text": "Biomass. They wrote us down like inventory. Shaw. Varga. Me. You.",
+   "file": "voice/moss_part2a.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_part2b",
+   "text": "Buck. There's singing on the radio again. Ignore it. I am.",
+   "file": "voice/moss_part2b.mp3",
+   "speaker": "moss"
+  },
+  {
    "id": "dispatch_comms",
    "text": "Agent Hammersmith. The client has reviewed your progress. Please disregard any documents you may have found. Your commission has been revised.",
    "file": "voice/dispatch_comms.mp3",
+   "speaker": "dispatch"
+  },
+  {
+   "id": "dispatch_part2",
+   "text": "Agent Hammersmith. Records show you opened a confidential personnel file. Your classification is unchanged. Proceed to Mining Operations.",
+   "file": "voice/dispatch_part2.mp3",
    "speaker": "dispatch"
   },
   {
@@ -119,6 +147,12 @@
    "text": "Mister Hammersmith. Thank you for coming in. Please, sit.",
    "file": "voice/sable_sit.mp3",
    "speaker": "sable"
+  },
+  {
+   "id": "nine_part2",
+   "text": "Collateral in transit.",
+   "file": "voice/nine_part2.mp3",
+   "speaker": "nine"
   }
  ]
 }

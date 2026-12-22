@@ -850,20 +850,10 @@
      "achieve": "hb.thawed_relations"
     },
     {
-     "say": "rhee_wake1",
-     "sub": 3.4
+     "scene": "rhee_wake"
     },
     {
-     "after": 3.5,
-     "do": [
-      {
-       "say": "rhee_wake2",
-       "sub": 3.6
-      }
-     ]
-    },
-    {
-     "after": 3.6,
+     "after": 0.2,
      "do": [
       {
        "drop": "keyR",
@@ -875,7 +865,7 @@
      ]
     },
     {
-     "after": 7.5,
+     "after": 0.6,
      "do": [
       {
        "say": "rhee_woken",
@@ -884,7 +874,7 @@
      ]
     },
     {
-     "after": 11,
+     "after": 4,
      "do": [
       {
        "say": "moss_rhee",
@@ -1306,6 +1296,184 @@
   }
  ],
  "cutscenes": {
+  "rhee_wake": {
+   "duration": 13.8,
+   "cam": [
+    {
+     "t": 0,
+     "x": 23.0,
+     "y": 34.4,
+     "ang": 1.611,
+     "cut": true
+    },
+    {
+     "t": 5.7,
+     "x": 23.0,
+     "y": 34.9,
+     "ang": 1.591
+    },
+    {
+     "t": 5.8,
+     "x": 22.9,
+     "y": 40.6,
+     "ang": -1.541,
+     "cut": true
+    },
+    {
+     "t": 11.1,
+     "x": 22.9,
+     "y": 40.2,
+     "ang": -1.551
+    },
+    {
+     "t": 11.2,
+     "x": 23.85,
+     "y": 37.5,
+     "ang": 3.142,
+     "cut": true
+    },
+    {
+     "t": 13.8,
+     "x": 23.7,
+     "y": 37.5,
+     "ang": 3.142
+    }
+   ],
+   "buck": [
+    {
+     "t": 0,
+     "x": 23.55,
+     "y": 37.5,
+     "view": "side",
+     "pose": "idle",
+     "flip": true
+    },
+    {
+     "t": 0.3,
+     "x": 23.55,
+     "y": 37.5,
+     "view": "side",
+     "pose": "reach",
+     "flip": true
+    },
+    {
+     "t": 1.5,
+     "x": 23.55,
+     "y": 37.5,
+     "view": "side",
+     "pose": "idle",
+     "flip": true
+    },
+    {
+     "t": 11.2,
+     "x": 23.55,
+     "y": 37.5,
+     "view": "side",
+     "pose": "idle",
+     "flip": true,
+     "hide": true
+    }
+   ],
+   "actors": [
+    {
+     "t": 0,
+     "id": "rhee",
+     "x": 21.7,
+     "y": 37.5,
+     "pose": "shiver",
+     "hide": true
+    },
+    {
+     "t": 1.0,
+     "id": "rhee",
+     "x": 22.1,
+     "y": 37.5,
+     "pose": "shiver"
+    },
+    {
+     "t": 1.6,
+     "id": "rhee",
+     "x": 22.45,
+     "y": 37.5,
+     "pose": "shiver",
+     "talk": true
+    },
+    {
+     "t": 5.7,
+     "id": "rhee",
+     "x": 22.45,
+     "y": 37.5,
+     "pose": "shiver"
+    },
+    {
+     "t": 6.0,
+     "id": "rhee",
+     "x": 22.45,
+     "y": 37.5,
+     "pose": "point",
+     "talk": true
+    },
+    {
+     "t": 11.0,
+     "id": "rhee",
+     "x": 22.45,
+     "y": 37.5,
+     "pose": "shiver"
+    },
+    {
+     "t": 12.0,
+     "id": "rhee",
+     "x": 22.45,
+     "y": 37.5,
+     "pose": "away"
+    },
+    {
+     "t": 13.2,
+     "id": "rhee",
+     "x": 21.8,
+     "y": 37.5,
+     "pose": "away"
+    },
+    {
+     "t": 13.3,
+     "id": "rhee",
+     "x": 21.8,
+     "y": 37.5,
+     "pose": "away",
+     "hide": true
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.2,
+     "sfx": "hatch",
+     "shake": 0.2
+    },
+    {
+     "t": 0.8,
+     "sfx": "whoosh"
+    },
+    {
+     "t": 1.6,
+     "say": "rhee_wake1",
+     "sub": 4.1
+    },
+    {
+     "t": 6.0,
+     "say": "rhee_wake2",
+     "sub": 5.0
+    },
+    {
+     "t": 12.6,
+     "sfx": "hatch"
+    }
+   ],
+   "handoff": {
+    "x": 23.55,
+    "y": 37.5,
+    "ang": 3.141592653589793
+   }
+  },
   "nine_payoff": {
    "anchor": "lastBoss",
    "duration": 10.6,
@@ -1512,6 +1680,13 @@
    "#5ff6ff"
   ]
  ],
+ "music": {
+  "track": "deck-05",
+  "cutscenes": {
+   "rhee_wake": "cut-rhee",
+   "nine_payoff": "cut-pay-dev"
+  }
+ },
  "schematic": {
   "hide": [
    [

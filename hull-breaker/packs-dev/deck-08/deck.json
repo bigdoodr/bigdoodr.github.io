@@ -22,7 +22,8 @@
   "body": "Part Two is closed. Buck has the contract and the truth in it. Below the ship, the drill is still turning.",
   "tease": "Deck 09: Deep Pockets. Mining Operations.",
   "music": "braam_4",
-  "line": "core:deck_clear"
+  "line": "core:deck_clear",
+  "movie": "part2"
  },
  "legend": {
   "floor": ".",
@@ -689,11 +690,10 @@
    },
    "do": [
     {
-     "say": "contract",
-     "sub": 3.4
+     "scene": "contract"
     },
     {
-     "after": 3.6,
+     "after": 0.3,
      "do": [
       {
        "say": "moss_contract",
@@ -1274,6 +1274,163 @@
     "y": 0.6,
     "ang": 0.0
    }
+  },
+  "contract": {
+   "duration": 14.0,
+   "cam": [
+    {
+     "t": 0,
+     "x": 48.2,
+     "y": 36.6,
+     "ang": -2.567,
+     "cut": true
+    },
+    {
+     "t": 14.0,
+     "x": 47.8,
+     "y": 36.3,
+     "ang": -2.59
+    }
+   ],
+   "buck": [
+    {
+     "t": 0,
+     "x": 46.5,
+     "y": 35.5,
+     "view": "front",
+     "pose": "sign"
+    },
+    {
+     "t": 12.6,
+     "x": 46.5,
+     "y": 35.5,
+     "view": "front",
+     "pose": "idle"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.3,
+     "sfx": "pickup"
+    },
+    {
+     "t": 0.8,
+     "card": "GORGON CONSOLIDATED. PERSONNEL ANNEX 7.\nHAMMERSMITH, B. REPOSSESSION AGENT. CONTRACTOR.\nSTATUS ON ARRIVAL: SUPPLEMENTARY BIOMASS.",
+     "speaker": "THE REAL CONTRACT"
+    },
+    {
+     "t": 6.4,
+     "cardOff": true
+    },
+    {
+     "t": 6.6,
+     "stamp": "SUPPLEMENTARY BIOMASS"
+    },
+    {
+     "t": 6.8,
+     "sfx": "stamp",
+     "shake": 0.2
+    },
+    {
+     "t": 7.7,
+     "say": "contract",
+     "sub": 5.6
+    }
+   ],
+   "handoff": {
+    "x": 46.5,
+    "y": 35.5,
+    "ang": 0.575
+   }
+  },
+  "part2": {
+   "duration": 64.0,
+   "blackUntil": 0.6,
+   "shots": [
+    {
+     "t": 0.6,
+     "end": 20.0,
+     "kind": "tramcar"
+    },
+    {
+     "t": 20.0,
+     "end": 30.0,
+     "kind": "spine:8"
+    },
+    {
+     "t": 30.0,
+     "end": 44.0,
+     "kind": "ruinfall"
+    },
+    {
+     "t": 44.0,
+     "end": 54.0,
+     "kind": "tramcar"
+    },
+    {
+     "t": 54.0,
+     "end": 64.0,
+     "kind": "endcard"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.6,
+     "sfx": "tram_depart",
+     "shake": 0.3
+    },
+    {
+     "t": 3.0,
+     "say": "dispatch_part2",
+     "sub": 10.5
+    },
+    {
+     "t": 14.0,
+     "say": "moss_part2a",
+     "sub": 6.1
+    },
+    {
+     "t": 20.4,
+     "say": "buck_part2a",
+     "sub": 1.8
+    },
+    {
+     "t": 30.5,
+     "sfx": "choir_faint"
+    },
+    {
+     "t": 33.0,
+     "say": "nine_part2",
+     "sub": 4.2
+    },
+    {
+     "t": 44.6,
+     "say": "moss_part2b",
+     "sub": 4.6
+    },
+    {
+     "t": 49.6,
+     "say": "buck_part2b",
+     "sub": 4.3
+    },
+    {
+     "t": 54.0,
+     "card": "HULL BREAKER"
+    },
+    {
+     "t": 56.8,
+     "card": "END OF PART TWO"
+    },
+    {
+     "t": 60.0,
+     "stamp": "PAST DUE"
+    },
+    {
+     "t": 60.2,
+     "sfx": "stamp",
+     "shake": 0.2
+    }
+   ]
   }
  },
  "par": 1800,
@@ -1341,6 +1498,14 @@
    "#5ff6ff"
   ]
  ],
+ "music": {
+  "track": "deck-08",
+  "cutscenes": {
+   "contract": "cut-contract",
+   "part2": "cut-part2",
+   "liaison_payoff": "cut-pay-dev"
+  }
+ },
  "schematic": {
   "hide": [
    [

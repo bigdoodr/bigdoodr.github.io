@@ -619,17 +619,10 @@
        "msg": "DRILL RESTARTED. CUTTING."
       },
       {
-       "sfx": "powerup"
+       "scene": "drill"
       },
       {
-       "shake": 0.6
-      },
-      {
-       "say": "drill_on",
-       "sub": 2.4
-      },
-      {
-       "after": 2.6,
+       "after": 0.3,
        "do": [
         {
          "say": "moss_drill",
@@ -1030,6 +1023,71 @@
     "y": 0.6,
     "ang": 0.0
    }
+  },
+  "drill": {
+   "duration": 9.6,
+   "cam": [
+    {
+     "t": 0,
+     "x": 46.5,
+     "y": 41.6,
+     "ang": 1.571,
+     "cut": true
+    },
+    {
+     "t": 9.6,
+     "x": 46.5,
+     "y": 42.8,
+     "ang": 1.571
+    }
+   ],
+   "buck": [
+    {
+     "t": 0,
+     "x": 46.9,
+     "y": 39.2,
+     "view": "front",
+     "pose": "idle",
+     "hide": true
+    }
+   ],
+   "steps": [
+    {
+     "t": 0,
+     "sfx": "powerup",
+     "shake": 0.5
+    },
+    {
+     "t": 1.0,
+     "sfx": "sawrev"
+    },
+    {
+     "t": 2.2,
+     "shake": 0.8,
+     "sfx": "groan"
+    },
+    {
+     "t": 3.2,
+     "sfx": "explode",
+     "shake": 1.0
+    },
+    {
+     "t": 3.3,
+     "door": [
+      46,
+      45
+     ]
+    },
+    {
+     "t": 4.4,
+     "sfx": "thud"
+    },
+    {
+     "t": 5.2,
+     "say": "drill_on",
+     "sub": 3.8
+    }
+   ]
   }
  },
  "par": 1800,
@@ -1085,6 +1143,13 @@
    "#5ff6ff"
   ]
  ],
+ "music": {
+  "track": "deck-09",
+  "cutscenes": {
+   "drill": "cut-drill",
+   "matriarch_payoff": "cut-pay-dev"
+  }
+ },
  "schematic": {
   "hide": [
    [
