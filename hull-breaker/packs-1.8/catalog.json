@@ -15,21 +15,21 @@
   {
    "id": "deck-01",
    "kind": "deck",
-   "version": "1.3.3",
+   "version": "1.3.4",
    "minEngine": "1.5",
-   "bytes": 1307224,
+   "bytes": 1307251,
    "manifest": "deck-01/manifest.json",
-   "manifestSha256": "ec48fcf88e335b732bb196f5c331e51fdcb3b86bd1774ab28e6e89271d2e3da1",
+   "manifestSha256": "af7b546e084e16672458017c333dc5abe345dcc00f34b2d5d8f8834303c6d8a1",
    "deck": 1
   },
   {
    "id": "deck-02",
    "kind": "deck",
-   "version": "1.2.5",
+   "version": "1.2.6",
    "minEngine": "1.6",
-   "bytes": 1991329,
+   "bytes": 1991330,
    "manifest": "deck-02/manifest.json",
-   "manifestSha256": "def8dbf686ba0b5d3480be6f57e2533336e33ecd6b96e1c41a4417cf438bc3c0",
+   "manifestSha256": "856d2c8d7638400ffb9ec05598bd343c2aef072e764e5b29835dae3a73023c53",
    "deck": 2
   },
   {

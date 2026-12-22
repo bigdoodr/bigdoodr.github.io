@@ -43,7 +43,7 @@ import art_deck03 as A3   # noqa: E402
 SRC, DST = os.path.abspath(sys.argv[1]), os.path.abspath(sys.argv[2]) if len(sys.argv) > 2 else None
 RAW = os.path.join(HERE, 'dec15_raw')
 TEXT = json.load(open(os.path.join(HERE, 'playtest_dec15_lines.json')))
-VERSIONS = {'core': '1.7.1', 'deck-01': '1.3.3', 'deck-02': '1.2.5', 'deck-03': '1.0.10', 'deck-04': '1.0.1'}
+VERSIONS = {'core': '1.7.1', 'deck-01': '1.3.4', 'deck-02': '1.2.6', 'deck-03': '1.0.10', 'deck-04': '1.0.1'}
 V111 = {'deck-04': ('1.1.0', '1.11')}
 
 
