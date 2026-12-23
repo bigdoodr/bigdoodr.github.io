@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-19",
+  "revision": "2026-12-23",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "routines": [
     {
@@ -2131,6 +2131,7 @@
       ],
       "style": "timed",
       "kind": "cardio",
+      "series": "Set for Set HIIT",
       "category": "HIIT",
       "description": "Five moves, 30 seconds on and 30 seconds off, two rounds. About 10 minutes, no equipment.",
       "credit": {
@@ -2234,6 +2235,7 @@
       ],
       "style": "timed",
       "kind": "cardio",
+      "series": "Set for Set HIIT",
       "category": "HIIT",
       "description": "One move, 20 seconds on and 10 seconds off, eight times. Four minutes. Swap in whichever move is hardest for you.",
       "credit": {
@@ -2319,6 +2321,7 @@
       ],
       "style": "timed",
       "kind": "cardio",
+      "series": "Set for Set HIIT",
       "category": "HIIT",
       "description": "Five moves, 40 seconds on and 20 seconds off, four rounds. About 20 minutes.",
       "credit": {
@@ -2504,6 +2507,7 @@
       ],
       "style": "timed",
       "kind": "cardio",
+      "series": "Set for Set HIIT",
       "category": "HIIT",
       "description": "Six moves, 20 seconds on and 10 seconds off, five rounds. About 15 minutes.",
       "credit": {
@@ -2755,6 +2759,7 @@
       ],
       "style": "timed",
       "kind": "cardio",
+      "series": "Set for Set HIIT",
       "category": "HIIT",
       "description": "Fifteen moves in a row, 40 seconds on and 20 seconds off. About 15 minutes. For an easier day, try 30 on and 30 off.",
       "credit": {

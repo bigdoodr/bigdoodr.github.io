@@ -97,7 +97,7 @@ python3 fitness/_src/check_routines.py
 - `style`: `timed` (fixed seconds per step, like WorkoutRandomizer's saved routines) or
   `sets` (sets, reps and supersets, like ExpandableExerciseTimer's).
 - `kind`: `workout`, `stretch`, `core` or `cardio` (how WorkoutRandomizer files it in Apple Health).
-- `series` groups routines in ExpandableExerciseTimer; `category` is a WorkoutRandomizer folder.
+- `series` names the section a routine gets in both apps once it's added. `category` is a WorkoutRandomizer folder, used when there's no `series` (and by WorkoutRandomizer versions before series sections).
 - `builtIn`: for routines an app already has compiled in, that app's id for its own copy,
   so the app doesn't add a second copy.
 - `steps`: see below.
