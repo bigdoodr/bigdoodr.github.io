@@ -3001,7 +3001,8 @@
     "Bodyweight Squats": "Squats",
     "Long Leg Marches": "Walking Marches",
     "Split Squat Jumps": "Alternating Split Squats",
-    "Russian Twist": "Russian V-Twists"
+    "Russian Twist": "Russian V-Twists",
+    "Ab Wheel Rollout": "Ab-Roller"
   },
   "variationOf": {
     "Alpine Climbers": "Mountain Climbers",
@@ -3123,7 +3124,7 @@
       "no bands"
     ],
     [
-      "Ab Wheel Rollout",
+      "Ab-Roller",
       "Planks",
       "no ab wheel"
     ],

@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-23",
+ "revision": "2026-12-23.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -815,8 +815,11 @@
    ]
   },
   {
-   "id": "ab-wheel-rollout",
-   "name": "Ab Wheel Rollout",
+   "id": "ab-roller",
+   "name": "Ab-Roller",
+   "aliases": [
+    "Ab Wheel Rollout"
+   ],
    "pattern": "core-stability",
    "primary": [
     "core"
@@ -827,7 +830,7 @@
    "equipment": [
     "ab-wheel"
    ],
-   "level": null,
+   "level": "beginner",
    "unilateral": false,
    "cues": [
     "Kneel with your knees apart and both hands on the ab wheel, eyes on the floor just ahead.",
@@ -842,37 +845,8 @@
      "when": "no ab wheel"
     }
    ],
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "ab-roller",
-   "name": "Ab-Roller",
-   "pattern": "core-stability",
-   "primary": [
-    "core"
-   ],
-   "secondary": [
-    "lats"
-   ],
-   "equipment": [
-    "ab-wheel"
-   ],
-   "level": "beginner",
-   "unilateral": false,
-   "cues": [
-    "Kneel with your hands on the ab wheel under your shoulders.",
-    "Brace your abs and roll forward slowly, keeping your back from sagging.",
-    "Go only as far as you can keep your hips in line.",
-    "Pull the wheel back toward your knees with your abs, not your hips."
-   ],
-   "variationOf": null,
    "video": "/resources/abRollerAngle1.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Core: Strength"
