@@ -1,4 +1,4 @@
-# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.11 are marked)
+# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.12 are marked)
 
 A deck pack is everything one deck needs, as data and media files, with no code. The native apps download packs from GitHub Pages and the web game will read the same files. App Review guideline 2.5.2 forbids downloading code that changes features, so packs only describe a deck in a fixed vocabulary that the engine already understands. New mechanics (an enemy behavior, a weapon, a boss, a new rule verb) need an engine update, and a pack that uses them raises its `minEngine`.
 
@@ -309,6 +309,38 @@ Packs that use any of these set `minEngine` 1.8.
 - **A new deck or cut scene**: write its track in `music.py` (copy a deck track and change the chords, `bpm` and parts), add its cue, run `python3 music.py <packs>/core/music.json` and `remanifest.py <packs> core <version>`. Listen with `hbtool music <music.json> <folder> <track>` from the engine repo. A one-shot cut scene track is timed in bars: pick a `bpm` so the scene's big moments land on bar lines (a 2-second bar is 120 bpm).
 - **Players**: the engine sends `track` audio events (`""` fades out). Apple renders off the main thread and plays the stems on `AVAudioPlayerNode`s; the web build renders in a worker (`music.js`, exports `hb_music_load` and `hb_music_render`). Both crossfade over 1.6 s and keep the last two rendered tracks (a 40-second track is about 30 MB as floats).
 
+## Engine 1.10 additions (Deck 07, core 1.7.51 in packs-dev)
+
+Packs that use any of these set `minEngine` 1.10. Core can carry the tuning below and stay at its own `minEngine`:
+an older engine ignores it.
+
+- **Rules**: action `{"stashWeapons": true}` takes every weapon Buck has into a stash (he keeps his kick and his ammo;
+  a remote charge bomb that is out goes off). `{"returnWeapons": true}` gives the stash back on top of whatever he found
+  meanwhile and switches to the best of them. The stash is kept in saves and counts as carried in the loadout, and
+  clearing the deck gives it back. New signals: `caught` (field `enemy`): a stalker caught Buck (he dies, cause
+  `caught`); `hazard` (fields `enemy`, `hazard`: `barrel` or `wall`): the Repo Hook dragged an enemy into one.
+- **level.json zones**: `"safe": true` is a safe room. A stalker never steps into it, never opens a door beside it,
+  never comes out of a vent in it, and stops hunting Buck while he's inside.
+- **Walls**: role `hazard` (a live panel, a fan) hurts an enemy the Repo Hook drags against it (`hazardDamage`).
+- **Enemies** (tuning): a `stalker` object makes an enemy a stalker (the Sergeant). Placed on the map, he starts in the
+  vents. Nothing hurts him but the Repo Hook (`hookMul` times its damage) and a hazard he's dragged through. Contact is
+  death whatever Buck's health. Numbers, with defaults: `flag` (he waits until this deck flag is set; none: from the
+  start), `hearNoise` .5 (a gunshot's or kick's noise × this adds to what he's heard), `hearRun` 2.5 and `hearWalk` .2
+  (a second of running or walking), `hearDecay` .6 a second, `emergeAt` 12 (he comes out when he's heard this much, or
+  when his patrol comes round, every `patrolMin` 30 to `patrolMax` 60 seconds Buck spends outside safe rooms), out of a
+  vent between `emergeMin` 5 and `emergeMax` 14 cells from Buck; he goes back after `loseTime` 6 seconds without seeing
+  Buck or `huntMax` 60 seconds of hunting; `catch` .25 (reach past touching), `hookMul` 3.
+- **Weapons**: the seventh weapon, `hook` (the Repo Hook, weapon index 6, no ammo). Tuning: a `weapons` entry with
+  `id: "hook"` and `range` 9, `pull` 4.5 (cells it drags an enemy toward Buck), `damage` 4, `cooldown` .9, `stun` 1.4
+  (how long a hooked stalker reels), `hazardDamage` 60. A hook that hits no enemy throws a `use` wall it lands on
+  ("YANKED"), as if Buck used it. An item may have both `flag` and `weapon`: an older engine sets only the flag.
+- **Alt fire** (a weapon's `alt` object; everything but the torch's is new in 1.10): `cutter` a vertical beam
+  (`perShot` 1, `damage` 1 × the beam's damage, `cooldown` .5); `boomstick` both barrels (`perShot` 2, `damage` 1.5 ×,
+  `cooldown` 1.25); `rivet` a burst (`perShot` 3, `burst` 3, `damage` 1.75 ×, `cooldown` .45 after the burst);
+  `charges` a remote bomb that goes off on the next alt-fire press (`cooldown` .75); `torch` the Backburn (engine 1.7's
+  numbers); `groovy` a whirlwind, a full turn that hits everything within `radius` 1.7 (`perShot` 8, `spin` .45
+  seconds, `damage` 9, `cooldown` 1.2; this replaces the never-wired `rev`). The Repo Hook has no alt fire yet.
+
 ## Engine 1.11 additions (the Dec 15 playtest fixes: packs-1.9)
 
 All of these are optional. Engines before 1.11 ignore `fronts`, `slices` and `call` and draw and play the deck as before, so
@@ -337,6 +369,51 @@ packs-1.8 carries them with `minEngine` unchanged. `actors` changes what a scene
 - **Say queue**: a line queued by a `doorDenied` rule is dropped if the lock is open by the time it would play (Deck 03's
   "not until the air's vented" no longer plays after the vent). No pack change.
 
+## Engine 1.12 additions (Decks 05 to 12: packs-dev)
+
+Core can carry all of the tuning below and keep its own `minEngine`: an older engine ignores it. A deck that relies on a
+new weapon, the visor's `hidden` messages or a new speaker's voice should set `minEngine` 1.12.
+
+- **Weapons**: four more, by index: `cryolance` 7 (the Cryo Lance), `arcwelder` 8 (the Arc Welder), `mininglaser` 9 (the
+  Mining Laser), `foreclosure` 10 (the Foreclosure cannon). Keys 8, 9, 0 and `-` pick them. Save codes already hold 12
+  weapons. A flag item whose `flag` is one of those ids (packs-dev's stand-in gear) also gives the weapon, with the message
+  core string `got.<id>` (default `PICKED UP THE CRYO LANCE  [8]`); an item may still name `weapon` itself. Each takes a
+  `weapons` entry with that `id`; every number in it is read, with these defaults:
+  - `cryolance`: `range` 10, `damage` 1.5, `freeze` .4 (cold added per bolt; at 1 the enemy freezes), `freezeTime` 4,
+    `cooldown` .55. A frozen enemy shatters on the next hit of anything (kill cause `shatter`). Bosses and stalkers never
+    freeze; cold slows a boss. An enemy's `cryo` object can set `mul` (how fast it chills; thaws default to 2.5, so one bolt).
+  - `arcwelder`: held fire, `range` 3.2, `damage` 1.1 a tick, `cooldown` .09, `chain` 2.2 (the arc jumps to the nearest
+    other enemy that close), `chainDamage` .6.
+  - `mininglaser`: `range` 14, `limbDamage` 6, `torsoDamage` 4, `pierce` 6 (enemies one beam goes through), `cooldown` .9.
+  - `foreclosure`: a plasma bolt, `speed` 9, `damage` 40 on a direct hit, then a blast of `radius` 3.2 that hurts Buck too
+    (`selfDamage` 40 at its center), `cooldown` 2.2.
+  - `ammo` (any of them): the ammo type it spends, `perShot` at a time (default 1), with an item and `ammo` max like the
+    others. With no `ammo` the weapon fires on its cooldown and the HUD shows no count.
+- **The Repo Hook's alt fire** (`hook`'s `alt`, id `repossess`): `range` 6, `cooldown` 1.4, `stun` 1, `limb` 1, `bossLimb`
+  .25. A riot husk's shield, a welder's torch or the Sergeant's baton is torn away and that enemy fights bare-handed (its
+  hits times `bareMul`, default .5). Anything else loses `limb` limbs; a boss loses `bossLimb` of one limb's strength
+  instead; a parts boss takes a yank of 18 on its current part. A stalker is stunned for `stun` seconds (and loses his baton).
+- **Enemies** (tuning): `holds` names what an enemy holds (`shield`, `torch`, `baton`, or `none`); `riot`, `welder` and
+  `sergeant` hold their shield, torch and baton by default. A shield takes all but `shieldBlock` (.15) of shots from in
+  front at its body and arms; blasts, kicks, the hook and the Groovy go past it. What's torn away stays gone in a save.
+- **Looks**: the engine draws `thaw`, `nine`, `welder`, `foreman`, `riot`, `sergeant`, `manager`, `liaison`, `burrower`,
+  `matriarch`, `swarmer`, `wallmouth`, `heart`, `angel` and `lienholder` as themselves (burrowers and swarmers on the
+  crawler's body). Their behavior is still the husk's, crawler's or brute's.
+- **Sable's visor filter**: Buck wears it once the deck flag `visorFlag` (default `visor`) is set, for example by picking
+  up an item with that flag (the pickup shows core string `got.visor`). While he does:
+  - a wall in the legend with `"visor": {"tex": "poster_obey"}` shows that texture instead;
+  - deck.json `hidden`: `[{"id": "obey1", "x": 40, "y": 12, "text": "OBEY", "range": 3}]` are messages he reads when he is
+    within `range` cells of that cell, can see it and faces it. Each one shows once (`VISOR: OBEY`, core string `visorRead`),
+    adds to the counter `hiddenFound` (and `hiddenTotal` is set to how many the deck has), and fires the signal `reveal`
+    (fields `id`, `found`, `total`).
+- **Signals**: `freeze` (field `enemy`), `shatter` (`enemy`, `by`: what broke it), `repossess` (`enemy`, `gear`), `reveal`.
+  Stat `repossessed` counts torn-away gear.
+- **Speakers**: a line's `speaker` may be any id. `rhee` (on the radio, with static), `nine` (CONTAINER NINE), `pruitt`,
+  `sable` and `lienholder` (THE LIENHOLDER) have names; core string `speaker.<id>` names any other or renames one, and an
+  unknown id shows in capitals. They play like Moss: one at a time, after a log, with their name on the subtitle.
+- **Save codes**: the `rheeRescued` bit now also comes from the loadout's story flags, and a code gives the flag back.
+- **Console**: `warp NN` starts any deck the app or the web build has downloaded, for playtesting.
+
 ## Tools
 
 | Script | Use |
@@ -349,3 +426,22 @@ packs-1.8 carries them with `minEngine` unchanged. `actors` changes what a scene
 | `parity.py` | Starts the real game on every difficulty and checks it spawns exactly what the pack describes. |
 
 Later decks are authored as packs directly: a `build_level.py` for the map, a `deckNN.py` for the rules, recorded lines and logs, then `validate_pack.py` before anything ships.
+
+## Engine 1.13 additions (Decks 05 to 12's cut scenes and movies: packs-dev, HB_ENGINE=1.13)
+
+Apple branch `claude/engine-1.13-cutscenes` (not merged yet). An engine older than 1.13 draws an unknown shot kind as the
+cockpit and leaves out an actor it doesn't know, so a deck that uses these needs `minEngine` 1.13 (`build_dev.py` sets
+it for the decks that carry 1.13 scenes, and only when built with `HB_ENGINE=1.13`).
+
+- **Cut scene `actors` `moss` and `rhee`** (`CrewArt` in HullBreakerCore), keyed like `okafor`. Moss (orange coverall,
+  headset, a braced left leg): poses `stand`, `limp` (her walk), `talk` and `away`. Rhee (frosted cryo undersuit):
+  poses `shiver`, `point` and `away`. `talk: true` moves the mouth, as for Okafor.
+- **Shot kind `spine:N`**: the tram ride down the ship's spine from Deck N to Deck N+1 (the seams and deck numbers
+  scroll past for those decks). Plain `spine` is `spine:4`, the Part One finale's.
+- **Shot kind `drillfall`**: the drill head dropping through the Ruin's crust, the impact a little past halfway, then
+  rock and dust.
+- **Shot kind `flyaway`**: the Maiden pulling away from the moon as the Ruin's glow dies and its crater falls in, with
+  a dust ring. Timed to its own length, so any `t`/`end` works (Deck 12's ending uses 28 seconds).
+- Nothing else changes: these are the same `cutscenes`, `shots`, `actors`, `outro.movie` and `music.cutscenes` keys
+  as engines 1.5 to 1.11.
+

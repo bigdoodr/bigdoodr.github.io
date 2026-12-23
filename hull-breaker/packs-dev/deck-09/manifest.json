@@ -1,0 +1,161 @@
+{
+ "format": 1,
+ "id": "deck-09",
+ "kind": "deck",
+ "deck": 9,
+ "version": "0.1.0",
+ "minEngine": "1.13",
+ "title": "Deep Pockets",
+ "place": "Mining Operations",
+ "requires": {
+  "core": "1.7.51"
+ },
+ "bytes": 803259,
+ "files": [
+  {
+   "path": "deck.json",
+   "bytes": 16456,
+   "sha256": "e369786edb0de9538ddb3f7e76971bf9160a9d8f3a8378aa75a69c839c9abf31"
+  },
+  {
+   "path": "level.json",
+   "bytes": 20226,
+   "sha256": "ef7dfaf5d7ebd3d7bd3d9e21aabbc47a11f1e799909bd57ec2e4c5c8c9502914"
+  },
+  {
+   "path": "lines.json",
+   "bytes": 2106,
+   "sha256": "a1b1527cb23b0ceb4d231dd9869527820fd64ee7d041491a89bb0a353a25c24e"
+  },
+  {
+   "path": "logs.json",
+   "bytes": 3336,
+   "sha256": "2c91522967626926ee34fdc95699763262f321906b0f35bf6c50c3129f126324"
+  },
+  {
+   "path": "logs/assay_choir.mp3",
+   "bytes": 46516,
+   "sha256": "69136e06beb9089fbc2c864cb778e8b96cbffe39ea734520b7a5a8d97e248ff7"
+  },
+  {
+   "path": "logs/foreman_shift.mp3",
+   "bytes": 47770,
+   "sha256": "e871fc3d069773b992e849f7d14481cbaba1b0d1f3167a3357d63d2a7f2d8a5c"
+  },
+  {
+   "path": "logs/geologist_burrow.mp3",
+   "bytes": 39306,
+   "sha256": "d72601604268c1724e64648960c6a8a8ee94c91397750e982f2f28defb4062ca"
+  },
+  {
+   "path": "logs/geologist_depth.mp3",
+   "bytes": 39097,
+   "sha256": "c69d6bfaf531504d581995f742a06d9691e6b403b3fd6fd7251754b32266273e"
+  },
+  {
+   "path": "logs/geologist_ore.mp3",
+   "bytes": 43172,
+   "sha256": "d0ffbcb381ee5bbb86c8ad639a9361b36741a5132419ef00e47518930b2aafd7"
+  },
+  {
+   "path": "logs/miner_dorms.mp3",
+   "bytes": 42127,
+   "sha256": "9d3e992a0ea7982011c0e65e794a241328db5cf0f0cab79d4c2c21ef55834437"
+  },
+  {
+   "path": "logs/miner_tunnel.mp3",
+   "bytes": 36903,
+   "sha256": "32d014ca09a54cc6a496c7465337ab87f5bc7b541524c172b57c980a7e3f227b"
+  },
+  {
+   "path": "logs/sable_ore.mp3",
+   "bytes": 52263,
+   "sha256": "5043a2be2f2f53896dc0c2134057dced17b48b46201ef9bd7a48eeb96961dee5"
+  },
+  {
+   "path": "logs/smelter_heat.mp3",
+   "bytes": 33246,
+   "sha256": "198fc0cdbab2f7700a3abe20aef3ff3b90981ead96643579950c3ef8175611f8"
+  },
+  {
+   "path": "logs/varga_nest.mp3",
+   "bytes": 37843,
+   "sha256": "241fcc8bce5c7d780dbd8e558f92791931f56a075ba54e0c6a534ecf013c0193"
+  },
+  {
+   "path": "voice/blue.mp3",
+   "bytes": 16869,
+   "sha256": "bab7ec16ef92c23db74f744ca2b51ed74116124528a0cd191efbed31650a4c65"
+  },
+  {
+   "path": "voice/boss_matriarch.mp3",
+   "bytes": 13677,
+   "sha256": "1a77576498ff5c1cbeb193cb7d76f3d5c44cc4bb5a65e4eb0facce09f6d5a929"
+  },
+  {
+   "path": "voice/dispatch_memo.mp3",
+   "bytes": 47221,
+   "sha256": "513a7f461195198c4ec57ba2aaccb34a36286e7096bd1ad1b8bfbf449137bf22"
+  },
+  {
+   "path": "voice/drill_on.mp3",
+   "bytes": 26781,
+   "sha256": "5b1a5baa59e6b80370a1a519617c4ee5656b4edcc95c875ccd851220e3c07b8f"
+  },
+  {
+   "path": "voice/drillhead.mp3",
+   "bytes": 21237,
+   "sha256": "c237923ad902301b6f90cbaf7a91775c085f28eca0eadc86c37f2a6f48aaa977"
+  },
+  {
+   "path": "voice/floorplan.mp3",
+   "bytes": 27285,
+   "sha256": "5b6f1287bb7d2387c53e15ffa7d6e63e14e16aed3c4070fd1b77a460e842d7d7"
+  },
+  {
+   "path": "voice/laser.mp3",
+   "bytes": 25437,
+   "sha256": "b04b6680db04fc1ac213532e3f4e3715a7daaeb2511d5877eb13775d46f09293"
+  },
+  {
+   "path": "voice/moss_drill.mp3",
+   "bytes": 22823,
+   "sha256": "fd2926b73a787088687f377e83b1b32abf1825bb6a3b1014461888a4641b35e0"
+  },
+  {
+   "path": "voice/moss_laser.mp3",
+   "bytes": 19819,
+   "sha256": "de6ed4a0031c07ee259f81ebc41d8ef37bf76430a2744caa13487ad171a27e23"
+  },
+  {
+   "path": "voice/moss_lift.mp3",
+   "bytes": 21517,
+   "sha256": "4247b1aaf6973d40ff50f0fbb880a05c28a06b6f9a08601712d515d8c5fd9b5d"
+  },
+  {
+   "path": "voice/moss_matriarchdown.mp3",
+   "bytes": 24129,
+   "sha256": "cd56b4356409dc96251352c9cde7573ee3e1a3c0635c094f6b1b94afc13ea82c"
+  },
+  {
+   "path": "voice/moss_mine.mp3",
+   "bytes": 27002,
+   "sha256": "5b38ffb78f7a95e07e460ea8d395790d60b9d7be70fb21c341b6e8ea2cdef384"
+  },
+  {
+   "path": "voice/payoff_matriarch.mp3",
+   "bytes": 6957,
+   "sha256": "9701a74507d5a72f53526b9a86d747e28eee8076982fb9438004f9ba4acc348a"
+  },
+  {
+   "path": "voice/start.mp3",
+   "bytes": 26781,
+   "sha256": "f33e2d9ab2da0b29b5ef78cb2b857c2c3f2d1bb5b3d046e1d37a1de75307e2f5"
+  },
+  {
+   "path": "voice/yellow.mp3",
+   "bytes": 15357,
+   "sha256": "956cf7d7a0740bcdce234bcbe328e72de957fe98fb83c0250fc0483fa2543f55"
+  }
+ ]
+}

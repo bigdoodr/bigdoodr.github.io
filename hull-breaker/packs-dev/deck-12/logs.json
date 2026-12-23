@@ -1,0 +1,76 @@
+{
+ "logs": [
+  {
+   "id": "varga_threshold",
+   "order": 1,
+   "header": "LOG 01",
+   "speaker": "CAPT. I. VARGA",
+   "text": "I'm at the threshold. I can hear every one of them. Shaw. Okafor. Ibarra. Pruitt. They're all in there, and they're all singing, and they all sound happy. I'm going in. I'm the captain. It's my crew.",
+   "file": "logs/varga_threshold.mp3",
+   "zone": "threshold"
+  },
+  {
+   "id": "okafor_nave",
+   "order": 2,
+   "header": "LOG 02",
+   "speaker": "DR. N. OKAFOR",
+   "text": "The Choir isn't a creature. It's a ledger. Every life it takes in, it keeps, and it keeps the account open. Gorgon didn't sell us to it. Gorgon took out a loan against us.",
+   "file": "logs/okafor_nave.mp3",
+   "zone": "nave"
+  },
+  {
+   "id": "sable_ledger",
+   "order": 3,
+   "header": "LOG 03",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "Final statement. Collateral delivered in full. Lienholder satisfied. The Maiden and her crew are hereby assigned. I signed it myself. I'm in the ledger too, now. Page one.",
+   "file": "logs/sable_ledger.mp3",
+   "zone": "hall"
+  },
+  {
+   "id": "kowalczyk_echo",
+   "order": 4,
+   "header": "LOG 04",
+   "speaker": "CRYO TECH A. KOWALCZYK",
+   "text": "(An echo of the vaults. Cold air.) I kept them cold. Twenty-eight hundred. I kept every one of them cold. Tell me I kept them cold.",
+   "file": "logs/kowalczyk_echo.mp3",
+   "zone": "vaults"
+  },
+  {
+   "id": "ibarra_pews",
+   "order": 5,
+   "header": "LOG 05",
+   "speaker": "LOADER M. IBARRA",
+   "text": "I opened the door. I'm sorry, Rhee. It's warm in here, and it's kind, and it's a lie. If you're the one who came to collect, collect.",
+   "file": "logs/ibarra_pews.mp3",
+   "zone": "pews"
+  },
+  {
+   "id": "varga_bridge",
+   "order": 6,
+   "header": "LOG 06",
+   "speaker": "CAPT. I. VARGA",
+   "text": "(An echo of the bridge.) This is Captain Varga of the Brimstone Maiden. If anyone hears this, the ship isn't lost. The ship was sold. Somebody come and take it back.",
+   "file": "logs/varga_bridge.mp3",
+   "zone": "bridge"
+  },
+  {
+   "id": "pruitt_chancel",
+   "order": 7,
+   "header": "LOG 07",
+   "speaker": "SGT. D. PRUITT",
+   "text": "Three liens hold the seat. Break them and it has to come down to meet you. I'd do it myself, but I'm not myself. Contractor. Finish it.",
+   "file": "logs/pruitt_chancel.mp3",
+   "zone": "chancel"
+  },
+  {
+   "id": "lienholder_terms",
+   "order": 8,
+   "header": "LOG 08",
+   "speaker": "THE LIENHOLDER",
+   "text": "Terms of settlement. The collateral is retained. The borrower is retained. The collector is retained. All accounts remain open. Forever. Please sign below.",
+   "file": "logs/lienholder_terms.mp3",
+   "zone": "seat"
+  }
+ ]
+}

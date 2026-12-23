@@ -1,0 +1,1381 @@
+{
+ "format": 1,
+ "id": "deck-12",
+ "deck": 12,
+ "title": "Final Notice",
+ "place": "The Choir",
+ "ship": "BRIMSTONE MAIDEN",
+ "blurb": "Every account comes due.",
+ "intro": {
+  "objective": "Find the Lienholder.\nClose the account.",
+  "tips": [
+   "Everything here is an echo of something you already beat.",
+   "Everything here is an echo of something you already beat.",
+   "Everything here is an echo of something you already beat. Echoes still bite.",
+   "Save your heavy ammo for the Lienholder. Saves only happen at save stations.",
+   "Save your heavy ammo for the Lienholder. No saves on this deck: dying starts it over."
+  ],
+  "music": "braam_6"
+ },
+ "outro": {
+  "heading": "ACCOUNT CLOSED",
+  "body": "The Choir is silent. The Brimstone Maiden is still out there, mostly. Buck goes home to file the paperwork.",
+  "tease": "Thanks for playing.",
+  "music": "braam_4",
+  "line": "core:deck_clear",
+  "movie": "ending"
+ },
+ "legend": {
+  "floor": ".",
+  "walls": {
+   "#": {
+    "tex": "hull"
+   },
+   "=": {
+    "tex": "hull2"
+   },
+   "h": {
+    "tex": "haz"
+   },
+   "b": {
+    "tex": "blood"
+   },
+   "s": {
+    "tex": "scrawl"
+   },
+   "v": {
+    "tex": "vent",
+    "role": "vent"
+   },
+   "p": {
+    "tex": "pipe"
+   },
+   "T": {
+    "tex": "tram"
+   },
+   "w": {
+    "tex": "win",
+    "map": "#3a5a7a"
+   },
+   "W": {
+    "tex": "winmoon",
+    "map": "#3a5a7a"
+   },
+   "F": {
+    "tex": "floorplan",
+    "use": "floorplan",
+    "light": [
+     0.35,
+     0.95,
+     1
+    ],
+    "map": "#5ff6ff"
+   },
+   "Q": {
+    "tex": "save",
+    "role": "save",
+    "light": [
+     1,
+     0.3,
+     0.85
+    ],
+    "map": "#ff4fd8"
+   },
+   "L": {
+    "tex": "lever",
+    "use": "breakGlass",
+    "light": [
+     1,
+     0.6,
+     0.2
+    ],
+    "map": "#ffb627",
+    "after": {
+     "tex": "leveron",
+     "map": "#ffb627",
+     "use": "lever"
+    }
+   },
+   "x": {
+    "tex": "cavitystone"
+   },
+   "z": {
+    "tex": "choirwall"
+   },
+   "j": {
+    "tex": "shelf"
+   },
+   "k": {
+    "tex": "locker"
+   },
+   "u": {
+    "tex": "bridge"
+   },
+   "J": {
+    "tex": "gorgonseal",
+    "use": "lien",
+    "light": [
+     1,
+     0.5,
+     0.9
+    ],
+    "map": "#ff6ad8",
+    "after": {
+     "tex": "crack_chapel",
+     "map": "#40ff80"
+    }
+   },
+   "A": {
+    "tex": "choirsing"
+   },
+   "B": {
+    "tex": "hymnpillar"
+   }
+  },
+  "doors": {
+   "D": "none",
+   "X": "secret",
+   "1": "B",
+   "2": "Y",
+   "3": "R",
+   "4": "liens",
+   "5": "lienDown"
+  },
+  "objects": {
+   "@": {
+    "start": true
+   },
+   "h": {
+    "enemy": "husk",
+    "min": 0
+   },
+   "H": {
+    "enemy": "husk",
+    "min": 2
+   },
+   "6": {
+    "enemy": "husk",
+    "min": 3
+   },
+   "c": {
+    "enemy": "crawler",
+    "min": 0
+   },
+   "C": {
+    "enemy": "crawler",
+    "min": 2
+   },
+   "7": {
+    "enemy": "crawler",
+    "min": 3
+   },
+   "s": {
+    "enemy": "spitter",
+    "min": 0
+   },
+   "S": {
+    "enemy": "spitter",
+    "min": 2
+   },
+   "8": {
+    "enemy": "spitter",
+    "min": 3
+   },
+   "x": {
+    "enemy": "bloater",
+    "min": 0
+   },
+   "X": {
+    "enemy": "bloater",
+    "min": 2
+   },
+   "9": {
+    "enemy": "bloater",
+    "min": 3
+   },
+   "z": {
+    "enemy": "brute",
+    "min": 0
+   },
+   "Z": {
+    "enemy": "brute",
+    "min": 2
+   },
+   "5": {
+    "enemy": "brute",
+    "min": 3
+   },
+   "r": {
+    "enemy": "lurker",
+    "min": 0
+   },
+   "R": {
+    "enemy": "lurker",
+    "min": 2
+   },
+   "4": {
+    "enemy": "lurker",
+    "min": 3
+   },
+   "y": {
+    "enemy": "sleeper",
+    "min": 0
+   },
+   "Y": {
+    "enemy": "sleeper",
+    "min": 2
+   },
+   "3": {
+    "enemy": "sleeper",
+    "min": 3
+   },
+   "n": {
+    "enemy": "stitcher",
+    "min": 0
+   },
+   "N": {
+    "enemy": "stitcher",
+    "min": 2
+   },
+   "1": {
+    "enemy": "stitcher",
+    "min": 3
+   },
+   "d": {
+    "enemy": "husk",
+    "min": 0,
+    "dormant": true
+   },
+   "D": {
+    "enemy": "husk",
+    "min": 2,
+    "dormant": true
+   },
+   "+": {
+    "item": "med"
+   },
+   "*": {
+    "item": "medbig"
+   },
+   "u": {
+    "item": "medmax"
+   },
+   "%": {
+    "item": "stim"
+   },
+   "a": {
+    "item": "cells"
+   },
+   "e": {
+    "item": "shells"
+   },
+   "i": {
+    "item": "rivets"
+   },
+   "o": {
+    "item": "bombs"
+   },
+   "f": {
+    "item": "fuel"
+   },
+   "m": {
+    "item": "mix"
+   },
+   "&": {
+    "item": "armor"
+   },
+   "l": {
+    "item": "log"
+   },
+   "$": {
+    "item": "asset"
+   },
+   "<": {
+    "item": "keyB"
+   },
+   ">": {
+    "item": "keyY"
+   },
+   "^": {
+    "item": "keyR"
+   },
+   "K": {
+    "decor": "choirpillar",
+    "solid": true,
+    "r": 0.38
+   },
+   "t": {
+    "decor": "choirpillar",
+    "solid": true,
+    "r": 0.42
+   },
+   "k": {
+    "decor": "corpse"
+   },
+   "p": {
+    "decor": "pile"
+   },
+   "b": {
+    "decor": "bunk",
+    "solid": true,
+    "r": 0.42
+   },
+   "g": {
+    "decor": "gurney",
+    "solid": true,
+    "r": 0.4
+   },
+   "M": {
+    "decor": "scanner",
+    "solid": true,
+    "r": 0.5
+   },
+   "A": {
+    "decor": "autopsytable",
+    "solid": true,
+    "r": 0.45
+   },
+   "O": {
+    "barrel": true
+   },
+   "q": {
+    "enemy": "angel",
+    "min": 0
+   },
+   "Q": {
+    "enemy": "thaw",
+    "min": 2
+   },
+   "2": {
+    "enemy": "riot",
+    "min": 3
+   },
+   "!": {
+    "enemy": "lienholder",
+    "min": 0
+   }
+  }
+ },
+ "locks": {
+  "none": {
+   "tex": "door"
+  },
+  "secret": {
+   "secret": true
+  },
+  "B": {
+   "tex": "blue",
+   "needs": {
+    "key": "B"
+   },
+   "denied": "LOCKED. NEEDS THE BLUE KEYCARD.",
+   "map": "#3c78ff"
+  },
+  "Y": {
+   "tex": "yel",
+   "needs": {
+    "key": "Y"
+   },
+   "denied": "LOCKED. NEEDS THE YELLOW KEYCARD.",
+   "map": "#ffd200"
+  },
+  "R": {
+   "tex": "lock",
+   "needs": {
+    "key": "R"
+   },
+   "denied": "LOCKED. NEEDS THE RED KEYCARD.",
+   "map": "#ff3030"
+  },
+  "liens": {
+   "tex": "masterdoor",
+   "needs": {
+    "flag": "liensBroken"
+   },
+   "denied": "THE LAST DOOR. HELD BY THREE LIENS.",
+   "map": "#ff6ad8"
+  },
+  "lienDown": {
+   "tex": "bulkhead",
+   "needs": {
+    "flag": "lienholderDown"
+   },
+   "denied": "THE WAY OUT. NOT WHILE THE ACCOUNT IS OPEN.",
+   "map": "#ff8c1a"
+  }
+ },
+ "keys": {
+  "B": {
+   "color": "#3c78ff"
+  },
+  "Y": {
+   "color": "#ffd200"
+  },
+  "R": {
+   "color": "#ff3030"
+  }
+ },
+ "state": {
+  "flags": {
+   "liensBroken": false,
+   "lienholderSeen": false,
+   "lienholderDown": false,
+   "rheeRescued": false,
+   "arenaRed": false
+  },
+  "counters": {
+   "liens": 0
+  }
+ },
+ "carryIn": [
+  "rheeRescued"
+ ],
+ "carry": [],
+ "carryCounts": false,
+ "rules": [
+  {
+   "on": {
+    "event": "start"
+   },
+   "do": [
+    {
+     "say": "start",
+     "sub": 3
+    },
+    {
+     "after": 3.4,
+     "do": [
+      {
+       "msg": "THE RADIO HISSES. NOBODY IS ON IT."
+      }
+     ]
+    },
+    {
+     "objective": "Go into the Choir.",
+     "show": 7
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "nave"
+   },
+   "once": true,
+   "do": [
+    {
+     "after": 0.8,
+     "do": [
+      {
+       "say": "nave",
+       "sub": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyB"
+   },
+   "do": [
+    {
+     "say": "blue",
+     "sub": 2
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "pickup",
+    "item": "keyY"
+   },
+   "do": [
+    {
+     "say": "yellow",
+     "sub": 2
+    },
+    {
+     "objective": "Break the three liens. The Chancel is below the Pews."
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "vaults"
+   },
+   "do": [
+    {
+     "ambush": "vaults",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "bridge"
+   },
+   "do": [
+    {
+     "ambush": "bridge",
+     "delay": 2.5
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "chancel"
+   },
+   "do": [
+    {
+     "ambush": "chancel",
+     "delay": 3
+    }
+   ],
+   "once": true
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lien"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "add": "liens",
+     "value": 1
+    },
+    {
+     "sfx": "breaker"
+    },
+    {
+     "if": {
+      "counter": "liens",
+      "gte": 3
+     },
+     "then": [
+      {
+       "set": "liensBroken",
+       "value": true
+      },
+      {
+       "msg": "ALL LIENS RELEASED. THE LAST DOOR IS OPEN."
+      },
+      {
+       "sfx": "stamp"
+      },
+      {
+       "shake": 0.6
+      },
+      {
+       "say": "liens",
+       "sub": 2.4
+      },
+      {
+       "objective": "The last door is off the Chancel."
+      },
+      {
+       "ambush": "liens",
+       "delay": 3
+      },
+      {
+       "autosave": "events"
+      }
+     ],
+     "else": [
+      {
+       "msg": "LIEN BROKEN: {liens} OF 3"
+      },
+      {
+       "sfx": "stamp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "seat"
+   },
+   "once": true,
+   "do": [
+    {
+     "set": "arenaRed",
+     "value": true
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "bossSight"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "lienholder"
+   },
+   "do": [
+    {
+     "if": {
+      "not": {
+       "flag": "lienholderSeen"
+      }
+     },
+     "then": [
+      {
+       "set": "lienholderSeen",
+       "value": true
+      },
+      {
+       "music": 1
+      },
+      {
+       "say": "lienholder_due",
+       "sub": 3
+      },
+      {
+       "after": 2.5,
+       "do": [
+        {
+         "say": "boss_lienholder",
+         "sub": 2.6
+        }
+       ]
+      },
+      {
+       "objective": "Close the account."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "kill"
+   },
+   "if": {
+    "field": "enemy",
+    "eq": "lienholder"
+   },
+   "do": [
+    {
+     "set": "lienholderDown",
+     "value": true
+    },
+    {
+     "music": 0.3
+    },
+    {
+     "set": "arenaRed",
+     "value": false
+    },
+    {
+     "scene": "lienholder_payoff"
+    },
+    {
+     "shake": 1.0
+    },
+    {
+     "after": 2.6,
+     "do": [
+      {
+       "msg": "THE CHOIR GOES QUIET. FOR THE FIRST TIME IN WEEKS, NOTHING IS SINGING."
+      }
+     ]
+    },
+    {
+     "objective": "Take the way out."
+    },
+    {
+     "autosave": "events"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "enterZone",
+    "zone": "wayout"
+   },
+   "once": true,
+   "do": [
+    {
+     "objective": "Pull the lever. Go home."
+    },
+    {
+     "if": {
+      "flag": "rheeRescued"
+     },
+     "then": [
+      {
+       "after": 0.5,
+       "do": [
+        {
+         "say": "rhee_tram",
+         "sub": 4
+        }
+       ]
+      },
+      {
+       "after": 4.6,
+       "do": [
+        {
+         "say": "rhee_reply",
+         "sub": 3
+        }
+       ]
+      }
+     ],
+     "else": [
+      {
+       "after": 0.5,
+       "do": [
+        {
+         "say": "alone_end",
+         "sub": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "breakGlass"
+   },
+   "do": [
+    {
+     "setTile": "after"
+    },
+    {
+     "sfx": "glass"
+    },
+    {
+     "shake": 0.25
+    },
+    {
+     "msg": "GLASS BROKEN"
+    }
+   ]
+  },
+  {
+   "on": {
+    "event": "use",
+    "target": "lever"
+   },
+   "do": [
+    {
+     "sfx": "breaker"
+    },
+    {
+     "depart": true
+    }
+   ]
+  }
+ ],
+ "ambushes": {
+  "vaults": {
+   "zones": [
+    "vaults"
+   ],
+   "spawns": [
+    "thaw",
+    "thaw",
+    "angel"
+   ]
+  },
+  "bridge": {
+   "zones": [
+    "bridge"
+   ],
+   "spawns": [
+    "manager",
+    "riot",
+    "angel"
+   ]
+  },
+  "chancel": {
+   "zones": [
+    "chancel"
+   ],
+   "spawns": [
+    "angel",
+    "welder",
+    "angel"
+   ]
+  },
+  "liens": {
+   "zones": [
+    "chancel",
+    "pews"
+   ],
+   "spawns": [
+    "angel",
+    "burrower",
+    "swarmer",
+    "angel",
+    "brute"
+   ]
+  }
+ },
+ "guide": [
+  {
+   "until": {
+    "key": "B"
+   },
+   "to": {
+    "item": "keyB"
+   }
+  },
+  {
+   "until": {
+    "key": "Y"
+   },
+   "to": {
+    "item": "keyY"
+   }
+  },
+  {
+   "until": {
+    "flag": "liensBroken"
+   },
+   "to": {
+    "nearestUse": "lien"
+   }
+  },
+  {
+   "until": {
+    "flag": "lienholderDown"
+   },
+   "to": {
+    "enemy": "lienholder"
+   }
+  },
+  {
+   "to": {
+    "use": "breakGlass"
+   }
+  }
+ ],
+ "cutscenes": {
+  "lienholder_payoff": {
+   "anchor": "lastBoss",
+   "duration": 10.6,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 5.25,
+     "y": 1.2,
+     "ang": 2.921592653589793
+    },
+    {
+     "t": 2.8,
+     "x": 4.45,
+     "y": 0.9,
+     "ang": 2.981592653589793
+    },
+    {
+     "t": 2.9,
+     "x": 1.65,
+     "y": 1.9,
+     "ang": -1.5707963267948966,
+     "cut": true
+    },
+    {
+     "t": 6.6,
+     "x": 1.65,
+     "y": 1.8,
+     "ang": -1.5707963267948966
+    },
+    {
+     "t": 6.7,
+     "x": 2.85,
+     "y": 0.2,
+     "ang": 3.141592653589793,
+     "cut": true
+    },
+    {
+     "t": 10.5,
+     "x": 2.75,
+     "y": 0.2,
+     "ang": 3.141592653589793
+    },
+    {
+     "t": 10.6,
+     "x": 2.45,
+     "y": 0.6,
+     "ang": 0.0,
+     "cut": true
+    }
+   ],
+   "buck": [
+    {
+     "t": 0.0,
+     "x": 4.05,
+     "y": -0.3,
+     "view": "back",
+     "pose": "walk"
+    },
+    {
+     "t": 2.8,
+     "x": 1.55,
+     "y": -0.1,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 2.9,
+     "x": 1.45,
+     "y": 0.0,
+     "view": "side",
+     "pose": "reach",
+     "flip": true
+    },
+    {
+     "t": 4.4,
+     "x": 1.45,
+     "y": 0.0,
+     "view": "side",
+     "pose": "sign",
+     "flip": true
+    },
+    {
+     "t": 6.7,
+     "x": 1.55,
+     "y": 0.0,
+     "view": "front",
+     "pose": "sign"
+    },
+    {
+     "t": 9.4,
+     "x": 1.55,
+     "y": 0.0,
+     "view": "front",
+     "pose": "idle"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "sfx": "groan",
+     "shake": 0.4
+    },
+    {
+     "t": 3.4,
+     "sfx": "clank"
+    },
+    {
+     "t": 5.0,
+     "sfx": "pen"
+    },
+    {
+     "t": 7.4,
+     "stamp": "SATISFIED"
+    },
+    {
+     "t": 7.6,
+     "sfx": "stamp",
+     "shake": 0.25
+    },
+    {
+     "t": 8.0,
+     "say": "payoff_lienholder",
+     "sub": 2
+    }
+   ],
+   "handoff": {
+    "x": 2.45,
+    "y": 0.6,
+    "ang": 0.0
+   }
+  },
+  "ending": {
+   "duration": 76.0,
+   "blackUntil": 0.8,
+   "cam": [
+    {
+     "t": 0,
+     "x": 46.7,
+     "y": 56.1,
+     "ang": -1.871,
+     "cut": true
+    },
+    {
+     "t": 4.8,
+     "x": 47.1,
+     "y": 55.5,
+     "ang": -1.791
+    },
+    {
+     "t": 4.9,
+     "x": 50.0,
+     "y": 53.1,
+     "ang": 2.942,
+     "cut": true
+    },
+    {
+     "t": 12.0,
+     "x": 49.5,
+     "y": 52.95,
+     "ang": 2.962
+    }
+   ],
+   "buck": [
+    {
+     "t": 0,
+     "x": 48.1,
+     "y": 54.7,
+     "view": "front",
+     "pose": "walk"
+    },
+    {
+     "t": 3.4,
+     "x": 47.7,
+     "y": 52.7,
+     "view": "front",
+     "pose": "hold"
+    },
+    {
+     "t": 4.9,
+     "x": 47.7,
+     "y": 52.5,
+     "view": "side",
+     "pose": "idle",
+     "flip": true
+    },
+    {
+     "t": 5.4,
+     "x": 47.7,
+     "y": 52.5,
+     "view": "side",
+     "pose": "reach",
+     "flip": true
+    },
+    {
+     "t": 8.6,
+     "x": 47.7,
+     "y": 52.5,
+     "view": "side",
+     "pose": "idle",
+     "flip": true
+    }
+   ],
+   "shots": [
+    {
+     "t": 12.0,
+     "end": 24.0,
+     "kind": "drillfall"
+    },
+    {
+     "t": 24.0,
+     "end": 52.0,
+     "kind": "flyaway"
+    },
+    {
+     "t": 52.0,
+     "end": 66.0,
+     "kind": "endcard"
+    },
+    {
+     "t": 66.0,
+     "end": 76.0,
+     "kind": "endcard"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.8,
+     "sfx": "heart"
+    },
+    {
+     "t": 5.8,
+     "sfx": "hit",
+     "shake": 0.4
+    },
+    {
+     "t": 6.4,
+     "sfx": "heart"
+    },
+    {
+     "t": 7.0,
+     "sfx": "roar",
+     "shake": 0.9
+    },
+    {
+     "t": 8.0,
+     "sfx": "choir_faint"
+    },
+    {
+     "t": 9.0,
+     "say": "buck_inject",
+     "sub": 1.6
+    },
+    {
+     "t": 10.6,
+     "sfx": "explode",
+     "shake": 1.0
+    },
+    {
+     "t": 12.2,
+     "sfx": "gantry"
+    },
+    {
+     "t": 16.4,
+     "sfx": "groan"
+    },
+    {
+     "t": 19.4,
+     "sfx": "explode",
+     "shake": 1.0
+    },
+    {
+     "t": 20.0,
+     "sfx": "thud"
+    },
+    {
+     "t": 24.6,
+     "sfx": "tram_depart"
+    },
+    {
+     "t": 27.0,
+     "say": "rhee_end",
+     "sub": 5.2,
+     "if": {
+      "flag": "rheeRescued"
+     }
+    },
+    {
+     "t": 32.6,
+     "say": "moss_last",
+     "sub": 6.1
+    },
+    {
+     "t": 39.0,
+     "say": "moss_reply",
+     "sub": 2.4
+    },
+    {
+     "t": 41.8,
+     "say": "dispatch_final",
+     "sub": 4.0
+    },
+    {
+     "t": 46.3,
+     "say": "mostly",
+     "sub": 2.5
+    },
+    {
+     "t": 52.4,
+     "card": "HULL BREAKER"
+    },
+    {
+     "t": 55.2,
+     "card": "THE END"
+    },
+    {
+     "t": 58.0,
+     "card": "2,800 RELIEF MINERS: ALIVE",
+     "if": {
+      "flag": "rheeRescued"
+     }
+    },
+    {
+     "t": 58.0,
+     "card": "2,800 RELIEF MINERS: STATUS UNKNOWN",
+     "if": {
+      "not": {
+       "flag": "rheeRescued"
+      }
+     }
+    },
+    {
+     "t": 61.4,
+     "stamp": "ACCOUNT CLOSED"
+    },
+    {
+     "t": 61.6,
+     "sfx": "stamp",
+     "shake": 0.2
+    },
+    {
+     "t": 65.6,
+     "cardOff": true
+    },
+    {
+     "t": 65.8,
+     "stamp": ""
+    },
+    {
+     "t": 70.0,
+     "sfx": "whisper"
+    },
+    {
+     "t": 70.8,
+     "say": "nine_received",
+     "sub": 4.1
+    }
+   ]
+  }
+ },
+ "par": 1800,
+ "achievements": [
+  {
+   "id": "hb.paid_in_full.12",
+   "name": "Paid in Full: Deck 12",
+   "points": 10,
+   "desc": "Reach 100% on Deck 12.",
+   "earned": "Deck 12 settled in full.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 12
+     },
+     {
+      "field": "percent",
+      "gte": 100
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.ships_repossessed_mostly",
+   "name": "Ship's Repossessed. Mostly.",
+   "points": 25,
+   "desc": "Finish the campaign.",
+   "earned": "Mostly.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "field": "deck",
+    "eq": 12
+   }
+  },
+  {
+   "id": "hb.hard_collections",
+   "name": "Hard Collections",
+   "points": 25,
+   "desc": "Clear Deck 12 on Hard or Nightmare.",
+   "earned": "Collected the hard way.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 12
+     },
+     {
+      "field": "difficulty",
+      "gte": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "hb.no_payment_plans",
+   "name": "No Payment Plans",
+   "points": 50,
+   "desc": "Clear Deck 12 on Nightmare.",
+   "earned": "Paid up front.",
+   "on": {
+    "event": "deckClear"
+   },
+   "if": {
+    "all": [
+     {
+      "field": "deck",
+      "eq": 12
+     },
+     {
+      "field": "difficulty",
+      "eq": 4
+     }
+    ]
+   }
+  }
+ ],
+ "mapLegend": [
+  [
+   "SAVE",
+   "#ff4fd8"
+  ],
+  [
+   "LIEN",
+   "#ff6ad8"
+  ]
+ ],
+ "music": {
+  "track": "deck-12",
+  "cutscenes": {
+   "ending": "cut-ending",
+   "lienholder_payoff": "cut-pay-dev"
+  }
+ },
+ "schematic": {
+  "hide": [
+   [
+    7,
+    20,
+    14,
+    26
+   ],
+   [
+    79,
+    20,
+    86,
+    26
+   ],
+   [
+    25,
+    34,
+    32,
+    40
+   ],
+   [
+    61,
+    34,
+    68,
+    40
+   ],
+   [
+    14,
+    22,
+    21,
+    24
+   ],
+   [
+    72,
+    22,
+    79,
+    24
+   ],
+   [
+    32,
+    36,
+    39,
+    38
+   ],
+   [
+    54,
+    36,
+    61,
+    38
+   ]
+  ]
+ }
+}
