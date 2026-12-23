@@ -1,4 +1,4 @@
-# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.11 are marked)
+# Hull Breaker deck pack format, version 1 (engine 1.2; additions up to engine 1.12 are marked)
 
 A deck pack is everything one deck needs, as data and media files, with no code. The native apps download packs from GitHub Pages and the web game will read the same files. App Review guideline 2.5.2 forbids downloading code that changes features, so packs only describe a deck in a fixed vocabulary that the engine already understands. New mechanics (an enemy behavior, a weapon, a boss, a new rule verb) need an engine update, and a pack that uses them raises its `minEngine`.
 
@@ -368,6 +368,51 @@ packs-1.8 carries them with `minEngine` unchanged. `actors` changes what a scene
   play once per campaign, not once per deck. No pack change.
 - **Say queue**: a line queued by a `doorDenied` rule is dropped if the lock is open by the time it would play (Deck 03's
   "not until the air's vented" no longer plays after the vent). No pack change.
+
+## Engine 1.12 additions (Decks 05 to 12: packs-dev)
+
+Core can carry all of the tuning below and keep its own `minEngine`: an older engine ignores it. A deck that relies on a
+new weapon, the visor's `hidden` messages or a new speaker's voice should set `minEngine` 1.12.
+
+- **Weapons**: four more, by index: `cryolance` 7 (the Cryo Lance), `arcwelder` 8 (the Arc Welder), `mininglaser` 9 (the
+  Mining Laser), `foreclosure` 10 (the Foreclosure cannon). Keys 8, 9, 0 and `-` pick them. Save codes already hold 12
+  weapons. A flag item whose `flag` is one of those ids (packs-dev's stand-in gear) also gives the weapon, with the message
+  core string `got.<id>` (default `PICKED UP THE CRYO LANCE  [8]`); an item may still name `weapon` itself. Each takes a
+  `weapons` entry with that `id`; every number in it is read, with these defaults:
+  - `cryolance`: `range` 10, `damage` 1.5, `freeze` .4 (cold added per bolt; at 1 the enemy freezes), `freezeTime` 4,
+    `cooldown` .55. A frozen enemy shatters on the next hit of anything (kill cause `shatter`). Bosses and stalkers never
+    freeze; cold slows a boss. An enemy's `cryo` object can set `mul` (how fast it chills; thaws default to 2.5, so one bolt).
+  - `arcwelder`: held fire, `range` 3.2, `damage` 1.1 a tick, `cooldown` .09, `chain` 2.2 (the arc jumps to the nearest
+    other enemy that close), `chainDamage` .6.
+  - `mininglaser`: `range` 14, `limbDamage` 6, `torsoDamage` 4, `pierce` 6 (enemies one beam goes through), `cooldown` .9.
+  - `foreclosure`: a plasma bolt, `speed` 9, `damage` 40 on a direct hit, then a blast of `radius` 3.2 that hurts Buck too
+    (`selfDamage` 40 at its center), `cooldown` 2.2.
+  - `ammo` (any of them): the ammo type it spends, `perShot` at a time (default 1), with an item and `ammo` max like the
+    others. With no `ammo` the weapon fires on its cooldown and the HUD shows no count.
+- **The Repo Hook's alt fire** (`hook`'s `alt`, id `repossess`): `range` 6, `cooldown` 1.4, `stun` 1, `limb` 1, `bossLimb`
+  .25. A riot husk's shield, a welder's torch or the Sergeant's baton is torn away and that enemy fights bare-handed (its
+  hits times `bareMul`, default .5). Anything else loses `limb` limbs; a boss loses `bossLimb` of one limb's strength
+  instead; a parts boss takes a yank of 18 on its current part. A stalker is stunned for `stun` seconds (and loses his baton).
+- **Enemies** (tuning): `holds` names what an enemy holds (`shield`, `torch`, `baton`, or `none`); `riot`, `welder` and
+  `sergeant` hold their shield, torch and baton by default. A shield takes all but `shieldBlock` (.15) of shots from in
+  front at its body and arms; blasts, kicks, the hook and the Groovy go past it. What's torn away stays gone in a save.
+- **Looks**: the engine draws `thaw`, `nine`, `welder`, `foreman`, `riot`, `sergeant`, `manager`, `liaison`, `burrower`,
+  `matriarch`, `swarmer`, `wallmouth`, `heart`, `angel` and `lienholder` as themselves (burrowers and swarmers on the
+  crawler's body). Their behavior is still the husk's, crawler's or brute's.
+- **Sable's visor filter**: Buck wears it once the deck flag `visorFlag` (default `visor`) is set, for example by picking
+  up an item with that flag (the pickup shows core string `got.visor`). While he does:
+  - a wall in the legend with `"visor": {"tex": "poster_obey"}` shows that texture instead;
+  - deck.json `hidden`: `[{"id": "obey1", "x": 40, "y": 12, "text": "OBEY", "range": 3}]` are messages he reads when he is
+    within `range` cells of that cell, can see it and faces it. Each one shows once (`VISOR: OBEY`, core string `visorRead`),
+    adds to the counter `hiddenFound` (and `hiddenTotal` is set to how many the deck has), and fires the signal `reveal`
+    (fields `id`, `found`, `total`).
+- **Signals**: `freeze` (field `enemy`), `shatter` (`enemy`, `by`: what broke it), `repossess` (`enemy`, `gear`), `reveal`.
+  Stat `repossessed` counts torn-away gear.
+- **Speakers**: a line's `speaker` may be any id. `rhee` (on the radio, with static), `nine` (CONTAINER NINE), `pruitt`,
+  `sable` and `lienholder` (THE LIENHOLDER) have names; core string `speaker.<id>` names any other or renames one, and an
+  unknown id shows in capitals. They play like Moss: one at a time, after a log, with their name on the subtitle.
+- **Save codes**: the `rheeRescued` bit now also comes from the loadout's story flags, and a code gives the flag back.
+- **Console**: `warp NN` starts any deck the app or the web build has downloaded, for playtesting.
 
 ## Tools
 
