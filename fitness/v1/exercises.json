@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-19",
+ "revision": "2026-12-23",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -388,6 +388,9 @@
   {
    "id": "1-arm-high-cable-row",
    "name": "1 Arm High Cable Row",
+   "aliases": [
+    "Single Arm High Cable Rows"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "lats",
@@ -415,7 +418,7 @@
     "Finish all reps on one side before switching."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/OneArmHighCableRow.mp4",
    "source": "casey",
    "credit": {
     "name": "Fit Life Regime",
@@ -1624,7 +1627,7 @@
     "At the top, walk or reach one hand across the other, then return and repeat the other way."
    ],
    "variationOf": "push-ups",
-   "video": null,
+   "video": "/resources/BandCrossoverPushups.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -1957,11 +1960,11 @@
    "variationOf": "barbell-curls",
    "swaps": [
     {
-     "to": "db-45-incline-drag-curls",
+     "to": "db-drag-curls",
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellDragCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -2041,7 +2044,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellOverheadPress.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -2412,7 +2415,7 @@
     "Do all reps on one side, then switch."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/BodyweightSideLateralRaises.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -2984,7 +2987,7 @@
     "Straighten your elbows with your triceps to push back up."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/BWTricepsExtensions.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -3049,7 +3052,7 @@
     "Squeeze your shoulder blades together, then return slowly."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/CableFacePulls.mp4",
    "source": "casey",
    "alternatives": [
     [
@@ -3257,7 +3260,7 @@
     "Return to the starting position and repeat."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/CavaliereCrossover.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -3418,7 +3421,7 @@
     "Lower slowly to a full hang."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/ChinUps.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -4066,7 +4069,7 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
+   "video": "/resources/DB30InclineBenchPress.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4168,6 +4171,9 @@
   {
    "id": "db-alt-step-back-curls",
    "name": "DB Alt. Step Back Curls",
+   "aliases": [
+    "DB Alternating Reverse Lunge Curls"
+   ],
    "pattern": "curl",
    "primary": [
     "biceps",
@@ -4192,7 +4198,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/DBAltStepBackCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4461,6 +4467,34 @@
    ],
    "variationOf": null,
    "video": "/resources/DBDeadlifts.mp4",
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "db-drag-curls",
+   "name": "DB Drag Curls",
+   "pattern": "curl",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "brachialis"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Stand holding a dumbbell in each hand, palms facing forward.",
+    "Pull your elbows back as you curl, keeping the dumbbells close to your sides.",
+    "Bring them up to your lower chest, elbows behind you, and squeeze your biceps.",
+    "Lower slowly along the same path."
+   ],
+   "variationOf": "db-curls",
+   "video": "/resources/DBDragCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4898,7 +4932,7 @@
     "Slowly lower DBs back to the starting position"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBLyingTricepsExtensions.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4924,7 +4958,7 @@
     "Lower slowly"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBNoMoCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -5169,7 +5203,7 @@
     "Row the left dumbbell the same way; one row on each side is one rep."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBRenegadeRow.mp4",
    "source": "casey",
    "credit": {
     "name": "Men's Health",
@@ -5734,7 +5768,7 @@
     "Slowly lower the weights back down to the starting position slowly and in sync"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBTs.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -5821,7 +5855,7 @@
     "Return to starting position"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBWideArcShoulderPress.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6602,7 +6636,7 @@
     "Jump them back up onto the wall at the same height, pause, and repeat."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/FloorToWallPlankHops.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -6999,7 +7033,7 @@
      "when": "no pull-up bar"
     }
    ],
-   "video": null,
+   "video": "/resources/HangingLegRaises.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -8096,7 +8130,7 @@
     "Lower slowly. Bend your knees to make it easier."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/InvertedRows.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -10038,6 +10072,9 @@
   {
    "id": "plank-jax",
    "name": "Plank Jax",
+   "aliases": [
+    "Plank Jacks"
+   ],
    "pattern": "core-stability",
    "primary": [
     "core"
@@ -10056,7 +10093,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/PlankJax.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -10187,6 +10224,9 @@
   {
    "id": "plate-squeezes",
    "name": "Plate Squeezes",
+   "aliases": [
+    "DB Press Outs"
+   ],
    "pattern": "push-horizontal",
    "primary": [
     "chest"
@@ -10198,14 +10238,19 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Stand or lie holding a weight plate between your palms at chest height.",
-    "Squeeze the plate hard with both hands.",
+    "Stand or lie holding a weight plate or a single dumbbell between your palms at chest height.",
+    "Squeeze it hard with both hands.",
     "Press it straight out in front of you, still squeezing.",
     "Bring it back to your chest."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBPressOuts.mp4",
    "source": "casey",
+   "alternatives": [
+    [
+     "dumbbells"
+    ]
+   ],
    "apps": [
     "eet"
    ]
@@ -10422,7 +10467,7 @@
      "when": "no pull-up bar"
     }
    ],
-   "video": null,
+   "video": "/resources/Pullups.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -10973,7 +11018,7 @@
     "Hold this top position for a brief pause at the top before lowering yourself back down"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/ReverseIronCross.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -13286,6 +13331,9 @@
   {
    "id": "taps",
    "name": "Taps",
+   "aliases": [
+    "Burpee Box Taps"
+   ],
    "pattern": "push-horizontal",
    "primary": [
     "chest",
@@ -13311,7 +13359,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/Taps.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -13630,6 +13678,9 @@
   {
    "id": "trx-reach-row-to-perfect-row",
    "name": "TRX Reach Row to Perfect Row",
+   "aliases": [
+    "Banded Reach Row to Perfect Row"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "lats",
@@ -13654,8 +13705,13 @@
    "tags": [
     "Rotation"
    ],
-   "video": null,
+   "video": "/resources/ReachRowToPerfectRow.mp4",
    "source": "casey",
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
    "apps": [
     "eet",
     "bwwr"
@@ -13684,7 +13740,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/TubingBicepCurls.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -13819,7 +13875,7 @@
     "Return slowly to behind your head."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/TubingTricepPushAways.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -13968,7 +14024,7 @@
     "Cable Crunch Pulldowns (Advanced)"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/UpperCrunch.mp4",
    "source": "casey",
    "apps": [
     "eet",
