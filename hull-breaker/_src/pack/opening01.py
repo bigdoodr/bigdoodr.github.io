@@ -9,6 +9,7 @@ PI = math.pi
 N, S = -PI / 2, PI / 2
 
 CARD = ("GORGON CONSOLIDATED\nREPOSSESSION DIVISION\n\nACCOUNT: CSV BRIMSTONE MAIDEN\nSTATUS: DELINQUENT\n"
+        "PAYMENTS: 90 DAYS OVERDUE\n"   # Dec 22 (Casey): what Buck's "Ninety days overdue" points to
         "LAST CONTACT: 9 DAYS AGO\nAGENT: HAMMERSMITH\n\nRECOVER THE VESSEL.\nPAYMENT PLANS ARE NOT AUTHORIZED.")
 O = 40.0   # the dock office begins here; everything before it is a flying shot (cockpit, warp, arrive, dock, tunnel)
 scene = {
