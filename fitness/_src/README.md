@@ -122,3 +122,43 @@ the group repeats), `timeBudget` (seconds for the group) and `timeBudgetScope`
 is newer than it understands. A new step type or mechanic needs an app update first (App
 Review guideline 2.5.2: the files are data only).
 
+
+# Turning a workout page into routines
+
+Two tools share one parser, `fitness/convert/routine-import.js`:
+
+- **The converter page**, [/fitness/convert/](https://bigdoodr.github.io/fitness/convert/), for
+  anyone. Paste a workout (or drop text, a link or a saved page on it), check what it found,
+  and download a file that ExpandableExerciseTimer (Routines → Import) or WorkoutRandomizer
+  (Saved → Import) can open. Everything runs in the visitor's browser; nothing is sent anywhere.
+  Fetching a page by its address only works for the few sites that allow it (most block other
+  sites from reading them), so the page also offers a bookmarklet, which runs on the workout
+  page itself and hands its text to the converter.
+- **The script**, for adding routines to `fitness/v1/routines.json`:
+
+```
+node fitness/_src/page_to_routines.js https://example.com/workout --credit "Athlean-X"
+node fitness/_src/page_to_routines.js saved-page.html --app bwwr --category HIIT
+pbpaste | node fitness/_src/page_to_routines.js - --title "Push Day" --series "Perfect PPL Split"
+```
+
+It prints the entries on stdout and a review on stderr (each exercise, what it read, and which
+exercise in exercises.json it linked, with close-name guesses flagged). Add `--write` to put
+them in routines.json, change the file's revision and run check_routines.py, or `--files DIR`
+to also write the importable files. `--help` lists the rest. Node 18 or later, no packages.
+A site that refuses the script's fetch can be saved from the browser and passed as a file.
+
+What it reads: numbered or lettered lists (`1.`, `1A`/`1B` and `A1`/`A2` for supersets),
+headings with the prescription in them (`W-RAISE (5 REPS)`), tables with Exercise / Sets /
+Reps / Rest columns, `Circuit (3 rounds)` and `Repeat 3 times`, `Day 1` / `Workout A`
+headings that start a new routine, and sets and reps written most of the usual ways
+(`3x8-12`, `3 sets of 10`, `Sets: 3, Reps: 10`, `45 seconds`, `to failure`, `each side`,
+`rest 60 seconds`). Prose that describes a workout without numbers needs editing by hand.
+
+How it maps: EET routines keep sets, reps, rest and supersets (`style: sets`). Anything for
+WorkoutRandomizer is `style: timed`: every set and round becomes its own step, reps become
+seconds (3 seconds a rep by default, at least 20), and only exercises marked for `bwwr` are
+linked, under WorkoutRandomizer's own name so its videos are found. Names are matched to
+exercises.json by name and alias, then by a close-name score; check the flagged ones.
+
+Tests: `node fitness/_src/test_routine_import.js` (also runs check_routines.py on the output).
