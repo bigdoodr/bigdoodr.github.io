@@ -201,7 +201,8 @@
     "Single-Leg L-Sit": "core-stability",
     "Alternating DB Hammer Curls": "curl",
     "DB Bent-Over Rows": "pull-horizontal",
-    "Double Elbow Strike Sit-Ups": "core-flexion"
+    "Double Elbow Strike Sit-Ups": "core-flexion",
+    "DB Drag Curls": "curl"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -3000,7 +3001,8 @@
     "Bodyweight Squats": "Squats",
     "Long Leg Marches": "Walking Marches",
     "Split Squat Jumps": "Alternating Split Squats",
-    "Russian Twist": "Russian V-Twists"
+    "Russian Twist": "Russian V-Twists",
+    "Ab Wheel Rollout": "Ab-Roller"
   },
   "variationOf": {
     "Alpine Climbers": "Mountain Climbers",
@@ -3052,7 +3054,8 @@
     "L-Sit Crunch": "L-Sit",
     "Single-Leg L-Sit": "L-Sit",
     "Alternating DB Hammer Curls": "DB Hammer Curls",
-    "Double Elbow Strike Sit-Ups": "Elbow Strike Sit-Ups"
+    "Double Elbow Strike Sit-Ups": "Elbow Strike Sit-Ups",
+    "DB Drag Curls": "DB Curls"
   },
   "swaps": [
     [
@@ -3121,7 +3124,7 @@
       "no bands"
     ],
     [
-      "Ab Wheel Rollout",
+      "Ab-Roller",
       "Planks",
       "no ab wheel"
     ],
@@ -3197,7 +3200,7 @@
     ],
     [
       "Barbell Drag Curls",
-      "DB 45° Incline Drag Curls",
+      "DB Drag Curls",
       "no barbell"
     ],
     [
@@ -3319,7 +3322,11 @@
       "credit": {
         "name": "Fit Life Regime",
         "url": "https://fitliferegime.com/one-arm-cable-row/"
-      }
+      },
+      "video": "/resources/OneArmHighCableRow.mp4",
+      "aliases": [
+        "Single Arm High Cable Rows"
+      ]
     },
     "DB Renegade Row": {
       "replace": [
@@ -3343,7 +3350,8 @@
       "credit": {
         "name": "Men's Health",
         "url": "https://www.menshealth.com/uk/how-tos/a735469/renegade-row/"
-      }
+      },
+      "video": "/resources/DBRenegadeRow.mp4"
     },
     "Ice Skaters": {
       "replace": [
@@ -3477,7 +3485,8 @@
       ],
       "aliases": [
         "Bodyweight Triceps Extensions"
-      ]
+      ],
+      "video": "/resources/BWTricepsExtensions.mp4"
     },
     "Cable Crunch": {
       "cues": [
@@ -3509,7 +3518,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/DB30InclineBenchPress.mp4"
     },
     "DB Alt. Step Back Curls": {
       "cues": [
@@ -3520,6 +3530,10 @@
       ],
       "replace": [
         "cues"
+      ],
+      "video": "/resources/DBAltStepBackCurls.mp4",
+      "aliases": [
+        "DB Alternating Reverse Lunge Curls"
       ]
     },
     "DB Floor Flys": {
@@ -3619,7 +3633,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/FloorToWallPlankHops.mp4"
     },
     "Half-Kneeling Kettlebell Windmill": {
       "cues": [
@@ -3742,6 +3757,15 @@
       ],
       "replace": [
         "cues"
+      ],
+      "video": "/resources/ReachRowToPerfectRow.mp4",
+      "aliases": [
+        "Banded Reach Row to Perfect Row"
+      ],
+      "alternatives": [
+        [
+          "resistance-band"
+        ]
       ]
     },
     "Tubing Tricep Push Aways": {
@@ -3753,7 +3777,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/TubingTricepPushAways.mp4"
     },
     "DB Romanian Deadlift": {
       "primary": [
@@ -3987,7 +4012,8 @@
         "Brace your core and squeeze your glutes.",
         "Press the bar straight up, moving your head back slightly to let it pass.",
         "Lock out overhead with the bar over your mid foot, then lower to your collarbones."
-      ]
+      ],
+      "video": "/resources/BarbellOverheadPress.mp4"
     },
     "Barbell Rows": {
       "primary": [
@@ -4113,7 +4139,8 @@
         "Pull your elbows back as you curl, dragging the bar up along your body.",
         "Bring it up to your lower chest, elbows behind you.",
         "Lower it back down the same path."
-      ]
+      ],
+      "video": "/resources/BarbellDragCurls.mp4"
     },
     "Barbell Shrugs": {
       "primary": [
@@ -4177,7 +4204,8 @@
         "Pull your shoulder blades down, then pull your chest toward the bar.",
         "Get your chin over the bar without swinging.",
         "Lower slowly to a full hang."
-      ]
+      ],
+      "video": "/resources/ChinUps.mp4"
     },
     "Chin Curls": {
       "primary": [
@@ -4365,7 +4393,8 @@
         "Set up in a push-up position with hands slightly wider than your shoulders.",
         "Do a push-up, pressing against the band's resistance.",
         "At the top, walk or reach one hand across the other, then return and repeat the other way."
-      ]
+      ],
+      "video": "/resources/BandCrossoverPushups.mp4"
     },
     "Inverted Rows": {
       "primary": [
@@ -4385,7 +4414,8 @@
         "Keep your body straight from head to heels.",
         "Pull your chest to the bar, squeezing your shoulder blades.",
         "Lower slowly. Bend your knees to make it easier."
-      ]
+      ],
+      "video": "/resources/InvertedRows.mp4"
     },
     "Seated Pullups": {
       "primary": [
@@ -4683,7 +4713,8 @@
         "Press through your forearm to lift your hips and body up.",
         "Lower with control.",
         "Do all reps on one side, then switch."
-      ]
+      ],
+      "video": "/resources/BodyweightSideLateralRaises.mp4"
     },
     "Split Squat Jumps": {
       "primary": [
@@ -4844,7 +4875,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/CableFacePulls.mp4"
     },
     "Abduction Rows": {
       "aliases": [
@@ -5007,10 +5039,19 @@
     },
     "Plate Squeezes": {
       "cues": [
-        "Stand or lie holding a weight plate between your palms at chest height.",
-        "Squeeze the plate hard with both hands.",
+        "Stand or lie holding a weight plate or a single dumbbell between your palms at chest height.",
+        "Squeeze it hard with both hands.",
         "Press it straight out in front of you, still squeezing.",
         "Bring it back to your chest."
+      ],
+      "video": "/resources/DBPressOuts.mp4",
+      "aliases": [
+        "DB Press Outs"
+      ],
+      "alternatives": [
+        [
+          "dumbbells"
+        ]
       ]
     },
     "Pullups": {
@@ -5019,7 +5060,8 @@
         "Pull your shoulder blades down and back.",
         "Pull your chest toward the bar until your chin clears it.",
         "Lower slowly to a full hang."
-      ]
+      ],
+      "video": "/resources/Pullups.mp4"
     },
     "Jump Squats": {
       "cues": [
@@ -5043,7 +5085,8 @@
         "Keep your elbows pinned to your sides.",
         "Curl the handles up to your shoulders.",
         "Lower slowly."
-      ]
+      ],
+      "video": "/resources/TubingBicepCurls.mp4"
     },
     "Tubing External Rotation": {
       "cues": [
@@ -5467,6 +5510,60 @@
     },
     "DB Bulgarian Split Squats": {
       "video": "/resources/DBBulgarianSplitSquats.mp4"
+    },
+    "DB Wide Arc Shoulder Press": {
+      "video": "/resources/DBWideArcShoulderPress.mp4"
+    },
+    "Taps": {
+      "video": "/resources/Taps.mp4",
+      "aliases": [
+        "Burpee Box Taps"
+      ]
+    },
+    "Cavaliere Crossover": {
+      "video": "/resources/CavaliereCrossover.mp4"
+    },
+    "DB Lying Triceps Extensions": {
+      "video": "/resources/DBLyingTricepsExtensions.mp4"
+    },
+    "Plank Jax": {
+      "video": "/resources/PlankJax.mp4",
+      "aliases": [
+        "Plank Jacks"
+      ]
+    },
+    "Upper Crunch": {
+      "video": "/resources/UpperCrunch.mp4"
+    },
+    "DB T's": {
+      "video": "/resources/DBTs.mp4"
+    },
+    "Reverse Iron Cross": {
+      "video": "/resources/ReverseIronCross.mp4"
+    },
+    "DB No Mo Curls": {
+      "video": "/resources/DBNoMoCurls.mp4"
+    },
+    "Hanging Leg Raises": {
+      "video": "/resources/HangingLegRaises.mp4"
+    },
+    "DB Drag Curls": {
+      "primary": [
+        "biceps"
+      ],
+      "secondary": [
+        "brachialis"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "cues": [
+        "Stand holding a dumbbell in each hand, palms facing forward.",
+        "Pull your elbows back as you curl, keeping the dumbbells close to your sides.",
+        "Bring them up to your lower chest, elbows behind you, and squeeze your biceps.",
+        "Lower slowly along the same path."
+      ],
+      "video": "/resources/DBDragCurls.mp4"
     }
   },
   "cueFixes": {
@@ -5543,6 +5640,7 @@
     "Single-Leg L-Sit",
     "Alternating DB Hammer Curls",
     "DB Bent-Over Rows",
-    "Double Elbow Strike Sit-Ups"
+    "Double Elbow Strike Sit-Ups",
+    "DB Drag Curls"
   ]
 }
