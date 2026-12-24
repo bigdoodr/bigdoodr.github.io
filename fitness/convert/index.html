@@ -1,0 +1,126 @@
+---
+layout: default
+title: Workout to Routine Converter
+description: Turn a page that lists a workout into a routine file for ExpandableExerciseTimer or Bodyweight WorkoutRandomizer.
+permalink: /fitness/convert/
+hide_search: true
+---
+<style>
+  .rc { --rc-gap: 14px; }
+  .rc h1 { margin-bottom: 4px; }
+  .rc .lede { color: var(--muted); margin-top: 0; }
+  .rc section { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 18px 0; }
+  .rc section > h2 { margin-top: 0; font-size: 1.15em; }
+  .rc label { font-weight: 600; }
+  .rc .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 8px 0; }
+  .rc input[type=text], .rc input[type=url], .rc input[type=number], .rc select, .rc textarea {
+    font: inherit; color: var(--text); background: var(--bg-solid); border: 1px solid var(--border);
+    border-radius: 8px; padding: 6px 8px; box-sizing: border-box; }
+  .rc input[type=url] { flex: 1 1 320px; }
+  .rc textarea { width: 100%; min-height: 180px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; }
+  .rc .drop { border: 2px dashed var(--border); border-radius: 12px; padding: 10px; transition: border-color .15s, background .15s; }
+  .rc .drop.over { border-color: var(--accent); background: var(--stripe); }
+  .rc button, .rc .btn { font: inherit; font-weight: 600; border: 1px solid var(--accent); background: var(--accent); color: #fff;
+    border-radius: 8px; padding: 7px 14px; cursor: pointer; text-decoration: none; display: inline-block; }
+  .rc button.quiet { background: transparent; color: var(--accent); }
+  .rc button:disabled { opacity: .5; cursor: default; }
+  .rc .note { color: var(--muted); font-size: 0.9em; }
+  .rc .msg { margin: 8px 0; padding: 8px 12px; border-radius: 8px; background: var(--stripe); }
+  .rc .msg.bad { border-left: 4px solid #d93025; }
+  .rc .msg.good { border-left: 4px solid #1e8e3e; }
+  .rc .bookmarklet { border: 1px dashed var(--accent); background: transparent; color: var(--accent); cursor: grab; }
+  .rc table.steps { width: 100%; border-collapse: collapse; font-size: 0.9em; margin: 8px 0; }
+  .rc table.steps th { text-align: left; font-weight: 600; color: var(--muted); padding: 4px; white-space: nowrap; }
+  .rc table.steps td { padding: 3px 4px; vertical-align: middle; border-top: 1px solid var(--border); }
+  .rc table.steps input[type=text] { width: 100%; min-width: 9em; }
+  .rc table.steps input[type=number] { width: 4.6em; }
+  .rc table.steps tr.linked td:first-child { border-left: 3px solid var(--accent); }
+  .rc .match { font-size: 0.8em; color: var(--muted); }
+  .rc .match.likely { color: #b06000; }
+  .rc .routine { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin: 12px 0; background: var(--bg-solid); }
+  .rc .routine .name { font-weight: 700; font-size: 1.05em; flex: 1 1 260px; }
+  .rc .warn { color: #b06000; font-size: 0.9em; margin: 4px 0; }
+  .rc details pre { max-height: 320px; overflow: auto; font-size: 0.8em; }
+  .rc .scroll { overflow-x: auto; }
+</style>
+
+<div class="rc">
+  <h1>Workout to Routine Converter</h1>
+  <p class="lede">Give it a page that lists a workout. It finds the exercises, sets, reps, times and rests, lets you fix anything it got wrong, and makes a file you can import into
+    <a href="/apps/">ExpandableExerciseTimer</a> or Bodyweight WorkoutRandomizer.</p>
+  <p class="note">Everything happens in your browser. What you paste or drop isn't sent anywhere, and a page address is only fetched from your own browser.</p>
+
+  <section>
+    <h2>1. Bring in the workout</h2>
+    <div class="row">
+      <input type="url" id="url" placeholder="https://… (a page with a workout on it)" aria-label="Page address">
+      <button id="fetch">Fetch page</button>
+    </div>
+    <p class="note" id="fetchNote">Most sites don't let other sites read their pages, so fetching often fails. When it does, use one of the ways below.</p>
+
+    <div class="drop" id="drop">
+      <textarea id="input" placeholder="Paste the workout here: select it on the page (or the whole page), copy, and paste. You can also drop selected text, a link or a saved page (.html or .txt) onto this box."></textarea>
+    </div>
+    <div class="row">
+      <button id="read">Find the workout</button>
+      <button class="quiet" id="clear">Clear</button>
+      <input type="file" id="file" accept=".html,.htm,.txt,.md,text/html,text/plain" aria-label="Open a saved page">
+    </div>
+
+    <details>
+      <summary>Send a page here with one click (bookmarklet)</summary>
+      <p>Drag this button to your browser's bookmarks bar. On a page with a workout, click the bookmark: it opens this converter with that page already in it.</p>
+      <p><a class="btn bookmarklet" id="bookmarklet" href="#">Send to Routine Converter</a></p>
+      <p class="note">The bookmark runs on the page you're reading, so it works on sites that block fetching. It sends that page's text only to this converter, in your own browser. A few sites block bookmarks like this one; paste instead there.</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>2. Choose the app</h2>
+    <div class="row">
+      <label for="app">For</label>
+      <select id="app">
+        <option value="eet">ExpandableExerciseTimer (keeps sets and reps)</option>
+        <option value="bwwr">Bodyweight WorkoutRandomizer (timed)</option>
+      </select>
+    </div>
+    <div class="row" id="timedOpts">
+      <label for="spr">Seconds per rep</label>
+      <input type="number" id="spr" min="1" max="10" step="0.5">
+      <label for="failSec">"To failure" lasts</label>
+      <input type="number" id="failSec" min="5" max="300"> <span class="note">seconds</span>
+    </div>
+    <div class="row">
+      <label for="rest">Rest when the page gives none</label>
+      <input type="number" id="rest" min="0" max="600"> <span class="note">seconds</span>
+    </div>
+    <p class="note" id="appNote"></p>
+  </section>
+
+  <section id="reviewSection" hidden>
+    <h2>3. Check it over</h2>
+    <p class="note">Change anything that's off. The Exercise column links each move to the app's exercise list (for its video and cues); clear it to leave a move unlinked. A coloured edge marks exercises done as a superset or circuit with the one above.</p>
+    <div id="messages"></div>
+    <div id="routines"></div>
+  </section>
+
+  <section id="saveSection" hidden>
+    <h2>4. Save</h2>
+    <div class="row">
+      <label for="credit">Credit</label>
+      <input type="text" id="credit" placeholder="Who made the workout">
+      <input type="url" id="creditUrl" placeholder="https:// link to the original">
+    </div>
+    <div id="downloads"></div>
+    <p class="note" id="importHow"></p>
+    <details>
+      <summary>For the site's routine file (routines.json)</summary>
+      <p class="note">These are entries in the format of <code>fitness/v1/routines.json</code>. To add them, paste them into the file's <code>routines</code> list and run <code>python3 fitness/_src/check_routines.py</code>, or use <code>node fitness/_src/page_to_routines.js</code>, which does both.</p>
+      <div class="row"><button class="quiet" id="copyFeed">Copy entries</button></div>
+      <pre id="feed"></pre>
+    </details>
+  </section>
+</div>
+
+<script src="/fitness/convert/routine-import.js"></script>
+<script src="/fitness/convert/convert.js"></script>

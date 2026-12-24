@@ -29,6 +29,9 @@ Build a custom workout routine by naming exercises, choosing time-based or rep-b
 
 ## 🌐 Web Tools
 
+### [Workout to Routine Converter](/fitness/convert/)
+Paste a workout from any page and get a routine file you can import into ExpandableExerciseTimer or Bodyweight WorkoutRandomizer.
+
 ### [Zone 2 Exercises](/exercises/Zone2Exercises.html)
 A visual catalog of bodyweight exercises, organized by muscle group and difficulty level. The foundation the WorkoutRandomizer app was built on.
 
