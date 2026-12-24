@@ -83,16 +83,26 @@
     h = h.replace(/<(script|style|noscript|svg|iframe|template|nav|footer|aside|form|button|select|head)\b[\s\S]*?<\/\1\s*>/gi, " ");
     // Prefer the article or main content when the page marks it.
     const article = h.match(/<article\b[^>]*>([\s\S]*)<\/article>/i) || h.match(/<main\b[^>]*>([\s\S]*)<\/main>/i);
-    if (article && article[1].replace(/<[^>]+>/g, "").trim().length > 200) h = article[1];
+    if (article && stripTags(article[1]).trim().length > 200) h = article[1];
     h = h.replace(/<br\s*\/?>/gi, "\n");
     h = h.replace(/<h([1-6])\b[^>]*>/gi, "\n## ");
     h = h.replace(/<li\b[^>]*>/gi, "\n- ");
     h = h.replace(/<\/(td|th)\s*>/gi, "\t");
     h = h.replace(/<\/(p|div|li|h[1-6]|tr|section|table|thead|tbody|ul|ol|dt|dd|blockquote|figcaption|header|pre)\s*>/gi, "\n");
     h = h.replace(/<(p|div|tr|table|section|dt|dd|blockquote|figcaption|pre)\b[^>]*>/gi, "\n");
-    h = h.replace(/<[^>]+>/g, "");
+    h = stripTags(h);
     h = decodeEntities(h);
     return tidyText(h);
+  }
+
+  /**
+   * Removes every tag, repeating until none is left, and drops a stray "<" that would start one.
+   * The result is only ever used as plain text (a textarea's value, text nodes, JSON), never as HTML.
+   */
+  function stripTags(s) {
+    let out = String(s), prev;
+    do { prev = out; out = out.replace(/<[^<>]*>/g, ""); } while (out !== prev);
+    return out.replace(/<(?=[a-z!\/?])/gi, "");
   }
 
   function tidyText(t) {
