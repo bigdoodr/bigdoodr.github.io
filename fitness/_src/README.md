@@ -85,6 +85,16 @@ number), raise the edited routine's own `revision`, and run:
 python3 fitness/_src/check_routines.py
 ```
 
+The "Every Exercise Plan" series is the one part that isn't hand-edited: it takes
+ExpandableExerciseTimer through every exercise in exercises.json once (bodyweight moves timed,
+the rest 12 reps), so rebuild it whenever exercises are added or removed:
+
+```
+python3 fitness/_src/build_every_exercise_plan.py
+```
+
+It rewrites only that series and raises a day's revision only when its steps changed.
+
 ## Routine fields
 
 - `id`: lower-case words joined by hyphens. Never change it once the file is live: the apps
