@@ -396,6 +396,9 @@ def main():
         "muscles": vocab["muscles"], "equipment": vocab["equipment"], "patterns": vocab["patterns"],
         "exercises": sorted(by_name.values(), key=lambda e: e["name"].lower()),
     }
+    sys.path.insert(0, str(HERE))
+    import bwwr_listings
+    b.problems += bwwr_listings.apply(out, data)
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -411,7 +414,6 @@ def main():
             print("\n%s (%d):" % (title, len(rows)))
             for r in rows:
                 print("  - " + r)
-    sys.path.insert(0, str(HERE))
     import check_exercises
     errors = check_exercises.check(out)
     for e in errors:

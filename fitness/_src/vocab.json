@@ -186,8 +186,8 @@
     },
     {
       "id": "medicine-ball",
-      "name": "Medicine Ball",
-      "kind": "weight"
+      "name": "Medicine or Slam Ball",
+      "kind": "gear"
     },
     {
       "id": "ab-wheel",

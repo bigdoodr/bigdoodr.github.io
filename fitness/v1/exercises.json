@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-23.1",
+ "revision": "2026-12-25.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -20,9 +20,11 @@
  "workoutRandomizer": {
   "focusAreas": [
    "Chest",
+   "Back",
    "Legs",
    "Legs: Strength",
    "Shoulders",
+   "Biceps",
    "Triceps",
    "Glutes",
    "Core",
@@ -221,8 +223,8 @@
   },
   {
    "id": "medicine-ball",
-   "name": "Medicine Ball",
-   "kind": "weight"
+   "name": "Medicine or Slam Ball",
+   "kind": "gear"
   },
   {
    "id": "ab-wheel",
@@ -555,7 +557,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Legs: Strength"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "3-d-curls",
@@ -1357,7 +1373,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "ankle-circles",
@@ -1575,8 +1605,26 @@
    "video": null,
    "source": "casey",
    "apps": [
-    "eet"
-   ]
+    "eet",
+    "bwwr"
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Cardio"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Slam Ball"
+    ]
+   }
   },
   {
    "id": "band-crossover-pushups",
@@ -1606,7 +1654,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "band-overhead-press",
@@ -1639,7 +1704,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Shoulders"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "banded-overhead-tricep-extensions",
@@ -2394,7 +2476,22 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Shoulders"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Medium"
+     ]
+    ],
+    "singleSided": true
+   }
   },
   {
    "id": "bodyweight-sliding-pulldowns",
@@ -2422,7 +2519,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "box-jumps",
@@ -2966,7 +3077,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Triceps"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Triceps",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "cable-crunch",
@@ -3400,7 +3528,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "clamshells",
@@ -3600,7 +3745,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Hard"
+     ]
+    ]
+   }
   },
   {
    "id": "copenhagen-plank",
@@ -3745,7 +3904,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core",
+     "Cardio"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
+   }
   },
   {
    "id": "crescent-tucks",
@@ -6204,7 +6381,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ]
+   }
   },
   {
    "id": "dragon-flag",
@@ -6235,7 +6426,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "expert"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Expert/Advanced"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "dragon-thrusts",
@@ -6324,7 +6532,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "elevated-push-ups",
@@ -6615,7 +6837,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core",
+     "Cardio"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
+   }
   },
   {
    "id": "forearm-plank-cross-body-knee-slides",
@@ -6644,7 +6884,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "forward-fold",
@@ -6974,7 +7228,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "expert"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Expert/Advanced"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "hanging-leg-raises",
@@ -7012,7 +7283,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "hanging-scissors",
@@ -7274,7 +7562,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "cable-crossover",
@@ -8076,7 +8378,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Biceps"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Biceps",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "inverted-rows",
@@ -8109,7 +8428,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "jackknives",
@@ -8251,7 +8587,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Cardio"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Jump Rope"
+    ]
+   }
   },
   {
    "id": "jump-air-rope",
@@ -8562,7 +8915,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "expert"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Expert/Advanced"
+     ]
+    ]
+   }
   },
   {
    "id": "l-sit-crunch",
@@ -8590,7 +8957,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "expert"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Expert/Advanced"
+     ]
+    ]
+   }
   },
   {
    "id": "landmine-row",
@@ -9030,7 +9411,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Biceps"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Biceps",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "london-bridge",
@@ -9829,7 +10227,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Glutes"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Glutes",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Exercise Ball",
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "physioball-hamstring-circle-curls",
@@ -9860,7 +10276,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Glutes"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Glutes",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Exercise Ball"
+    ]
+   }
   },
   {
    "id": "pigeon-pose",
@@ -10072,7 +10505,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core",
+     "Cardio"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
+   }
   },
   {
    "id": "plank-pull",
@@ -10398,7 +10849,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "pullups",
@@ -10446,7 +10914,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "punching-skaters-4-corners",
@@ -10997,7 +11482,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "reverse-lunge-to-high-knee",
@@ -11072,7 +11571,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Hard"
+     ]
+    ]
+   }
   },
   {
    "id": "rotator-cuff-external-rotations",
@@ -11623,7 +12136,22 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Beginner"
+     ]
+    ],
+    "singleSided": true
+   }
   },
   {
    "id": "side-plank-to-side-crunch",
@@ -11734,7 +12262,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "single-leg-box-squats",
@@ -11768,7 +12310,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Legs: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "single-leg-cable-rdls",
@@ -11835,7 +12395,22 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Legs: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true
+   }
   },
   {
    "id": "single-leg-hip-bucks",
@@ -11904,7 +12479,22 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true
+   }
   },
   {
    "id": "skier-hops",
@@ -13200,7 +13790,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "supine-spinal-twist",
@@ -13338,7 +13942,28 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest",
+     "Cardio"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Hard"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "thoracic-spine-extension",
@@ -13504,7 +14129,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Triceps"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Triceps",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "triple-bicycle-crunches",
@@ -13689,7 +14331,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Hard"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "tubing-bicep-curls",
@@ -13719,7 +14379,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Biceps"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Biceps",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "tubing-external-rotation",
@@ -13746,7 +14423,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Shoulders"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Beginner"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "tubing-rotational-chest-press",
@@ -13800,7 +14495,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "tubing-tricep-kickbacks",
@@ -13827,7 +14539,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Triceps"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Triceps",
+      "Beginner"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "tubing-tricep-push-aways",
@@ -13854,7 +14584,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Triceps"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Triceps",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "tubing-woodchopper-pushdowns",
@@ -14003,7 +14750,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "v-sit-rope-climbs",
@@ -14031,7 +14792,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "v-sit-cross-punches",

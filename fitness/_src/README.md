@@ -43,8 +43,14 @@ injury are left out of the file. They stay in the notes and in each app's histor
 Each equipment item has a `kind`: `weight`, `cable` or `gear`. An exercise that needs a
 weight or a cable machine, or whose name says cable, gets `"apps": ["eet"]`
 (ExpandableExerciseTimer only). Everything else gets `["eet", "bwwr"]`, so Bodyweight
-WorkoutRandomizer never offers weights or cables. Resistance bands are `gear`, so band
-exercises can appear in BWWR once it has a band filter.
+WorkoutRandomizer never offers weights or cables. Bands, a pull-up bar, an exercise ball, a
+slam ball and a jump rope are `gear`: BWWR has an equipment button for each.
+
+Being marked for `bwwr` isn't enough for BWWR to show an exercise: it also needs a
+`workoutRandomizer` block. Exercises that aren't in the old `/exercises.json` get one from
+`bwwrListings` in data.json (area, level, equipment labels). After adding one there, run
+`python3 fitness/_src/bwwr_listings.py`, which needs no vault, and change the file's `revision`.
+An equipment label BWWR has no button for yet gets a plain one, so it can still be picked.
 
 A cable exercise (cable machine in its equipment, or a name that says cable) lists
 `"equipment": ["cable-machine"]` and `"alternatives": [["resistance-band"]]`: a band can
