@@ -202,7 +202,9 @@
     "Alternating DB Hammer Curls": "curl",
     "DB Bent-Over Rows": "pull-horizontal",
     "Double Elbow Strike Sit-Ups": "core-flexion",
-    "DB Drag Curls": "curl"
+    "DB Drag Curls": "curl",
+    "Alternating DB Step Ups": "lunge",
+    "Side Plank with Leg Lift": "core-lateral"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -3055,7 +3057,9 @@
     "Single-Leg L-Sit": "L-Sit",
     "Alternating DB Hammer Curls": "DB Hammer Curls",
     "Double Elbow Strike Sit-Ups": "Elbow Strike Sit-Ups",
-    "DB Drag Curls": "DB Curls"
+    "DB Drag Curls": "DB Curls",
+    "Alternating DB Step Ups": "DB Step Ups",
+    "Side Plank with Leg Lift": "Side Plank"
   },
   "swaps": [
     [
@@ -3207,6 +3211,11 @@
       "Barbell Shrugs",
       "DB Shrugs",
       "no barbell"
+    ],
+    [
+      "Alternating DB Step Ups",
+      "Box Step-Ups",
+      "no dumbbells"
     ]
   ],
   "freeExerciseDb": {
@@ -3461,7 +3470,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/BallSlam.mp4"
     },
     "Bird Dog": {
       "cues": [
@@ -3595,13 +3605,14 @@
     "DB Step Ups": {
       "cues": [
         "Stand holding a dumbbell at each side, facing a bench or box.",
-        "Put your right foot on it and push through that heel to step up, bringing the left foot up too.",
-        "Step down with the left foot first, then the right.",
+        "Put one foot on it and push through that heel to stand up tall, driving your other knee up in front of you.",
+        "Step back down with control, the raised leg first.",
         "Finish your reps on that side, then switch legs."
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/DBStepUps.mp4"
     },
     "Dips": {
       "cues": [
@@ -3708,13 +3719,18 @@
     },
     "Pallof Press": {
       "cues": [
-        "Set a cable or band at chest height and kneel tall beside it, holding the handle at your chest with both hands.",
+        "Set a cable or band at chest height and stand or kneel tall beside it, holding the handle at your chest with both hands.",
         "Move far enough away that there's tension, and squeeze your glutes and abs.",
         "Press your hands straight out in front of you without letting the cable twist you.",
-        "Hold for a count, then bring your hands back in."
+        "Hold for a count, then bring your hands back in. Work both sides, all reps on one side or turning around each rep."
       ],
       "replace": [
         "cues"
+      ],
+      "video": "/resources/PallofPress.mp4",
+      "aliases": [
+        "Alternating Pallof Press",
+        "Alt Pallof Press"
       ]
     },
     "Plank Pull": {
@@ -3801,7 +3817,8 @@
       "credit": {
         "name": "BarBend",
         "url": "https://barbend.com/romanian-deadlift/"
-      }
+      },
+      "video": "/resources/DBRomanianDeadlift.mp4"
     },
     "Cable Pull Through": {
       "primary": [
@@ -3893,7 +3910,8 @@
         "Unrack, step back and set your feet about shoulder width, toes slightly out.",
         "Brace your core and sit down and back until your thighs reach parallel or a little below.",
         "Drive up through your whole foot, keeping your chest up and knees tracking over your toes."
-      ]
+      ],
+      "video": "/resources/BarbellBackSquats.mp4"
     },
     "Barbell Bench Press": {
       "primary": [
@@ -3988,7 +4006,8 @@
         "Hinge down with a flat back and your hips lower than in a regular deadlift.",
         "Brace and stand up tall, keeping the bar close.",
         "Lower slowly."
-      ]
+      ],
+      "video": "/resources/SnatchGripDeadlifts.mp4"
     },
     "Barbell Overhead Press": {
       "primary": [
@@ -4294,7 +4313,11 @@
       "credit": {
         "name": "Muscle & Strength",
         "url": "https://www.muscleandstrength.com/exercises/curtsy-lunge"
-      }
+      },
+      "video": "/resources/DBDropLunges.mp4",
+      "aliases": [
+        "DB Curtsy Lunges"
+      ]
     },
     "DB Adductor Goblet Squats": {
       "primary": [
@@ -4839,7 +4862,8 @@
       "credit": {
         "name": "Maniac Muscle",
         "url": "https://maniacmuscle.com/single-leg-heel-touch-squat/"
-      }
+      },
+      "video": "/resources/SingleLegHeelTouchSquats.mp4"
     },
     "Kickstand Heel Touch Squats": {
       "primary": [
@@ -4926,7 +4950,7 @@
         "Seated DB Calf Raises"
       ],
       "cues": [
-        "Sit on a bench with the balls of your feet on a step or block and your heels hanging off its edge.",
+        "Sit on a bench with the balls of your feet on a step or block and your heels hanging off its edge. No step? Use the floor.",
         "Rest a dumbbell on each thigh, just above your knees.",
         "Let your heels drop as low as is comfortable.",
         "Raise your heels as high as you can, squeeze your calves and pause.",
@@ -4943,7 +4967,8 @@
       "credit": {
         "name": "Muscle & Strength",
         "url": "https://www.muscleandstrength.com/exercises/seated-dumbbell-calf-raise.html"
-      }
+      },
+      "video": "/resources/DBSeatedCalfRaises.mp4"
     },
     "DB 60° Incline Curls": {
       "aliases": [
@@ -5027,7 +5052,8 @@
         "Lift your hips into a bridge.",
         "Roll the ball in a circle with your feet, curling it in and pushing it out.",
         "Keep your hips up. Reverse the direction halfway."
-      ]
+      ],
+      "video": "/resources/PhysioballHamstringCircleCurls.mp4"
     },
     "Plank Walkouts": {
       "cues": [
@@ -5564,6 +5590,61 @@
         "Lower slowly along the same path."
       ],
       "video": "/resources/DBDragCurls.mp4"
+    },
+    "DB Spanish Goblet Squats": {
+      "video": "/resources/DBSpanishGobletSquats.mp4",
+      "aliases": [
+        "Banded DB Spanish Squats"
+      ]
+    },
+    "Dragon Flag": {
+      "video": "/resources/DragonFlag.mp4"
+    },
+    "Jump Rope - Squats": {
+      "video": "/resources/JumpRopeSquats.mp4"
+    },
+    "Side Plank": {
+      "video": "/resources/SidePlank.mp4"
+    },
+    "Alternating DB Step Ups": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves"
+      ],
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "cues": [
+        "Stand holding a dumbbell at each side, facing a bench or box.",
+        "Put one foot on it and push through that heel to stand up tall, driving your other knee up in front of you.",
+        "Step back down with control until both feet are on the floor.",
+        "Lead with the other foot on the next rep, and keep switching sides."
+      ],
+      "video": "/resources/AlternatingDBStepUps.mp4"
+    },
+    "Side Plank with Leg Lift": {
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "glutes"
+      ],
+      "cues": [
+        "Lie on one side with your legs straight and prop up your upper body on your forearm.",
+        "Raise your hips so your body forms a straight line from your head to your heels.",
+        "Lift your top leg away from the bottom one and hold it there, keeping it straight.",
+        "Brace your abs and don't let your hips drop. Hold, then switch sides."
+      ],
+      "aliases": [
+        "Lifted Side Planks"
+      ],
+      "video": "/resources/SidePlankWithLegLift.mp4"
     }
   },
   "cueFixes": {
@@ -5641,7 +5722,9 @@
     "Alternating DB Hammer Curls",
     "DB Bent-Over Rows",
     "Double Elbow Strike Sit-Ups",
-    "DB Drag Curls"
+    "DB Drag Curls",
+    "Alternating DB Step Ups",
+    "Side Plank with Leg Lift"
   ],
   "bwwrFocusAreas": [
     "Chest",
@@ -5805,6 +5888,15 @@
         [
           "Core: Strength",
           "Beginner"
+        ]
+      ],
+      "singleSided": true
+    },
+    "Side Plank with Leg Lift": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Medium"
         ]
       ],
       "singleSided": true

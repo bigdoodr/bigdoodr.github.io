@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-25.1",
+ "revision": "2026-12-26.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -1117,6 +1117,43 @@
    ]
   },
   {
+   "id": "alternating-db-step-ups",
+   "name": "Alternating DB Step Ups",
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "calves"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Stand holding a dumbbell at each side, facing a bench or box.",
+    "Put one foot on it and push through that heel to stand up tall, driving your other knee up in front of you.",
+    "Step back down with control until both feet are on the floor.",
+    "Lead with the other foot on the next rep, and keep switching sides."
+   ],
+   "variationOf": "db-step-ups",
+   "swaps": [
+    {
+     "to": "box-step-ups",
+     "when": "no dumbbells"
+    }
+   ],
+   "video": "/resources/AlternatingDBStepUps.mp4",
+   "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "alternating-lunge-slams-to-center-pop",
    "name": "Alternating Lunge Slams to Center Pop",
    "pattern": "jump",
@@ -1602,7 +1639,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/BallSlam.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -1791,7 +1828,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellBackSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4654,6 +4691,9 @@
   {
    "id": "db-drop-lunges",
    "name": "DB Drop Lunges",
+   "aliases": [
+    "DB Curtsy Lunges"
+   ],
    "pattern": "lunge",
    "primary": [
     "quads",
@@ -4675,7 +4715,7 @@
     "Drive back to standing. Do both sides."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBDropLunges.mp4",
    "source": "casey",
    "credit": {
     "name": "Muscle & Strength",
@@ -5394,7 +5434,7 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
+   "video": "/resources/DBRomanianDeadlift.mp4",
    "source": "casey",
    "credit": {
     "name": "BarBend",
@@ -5462,14 +5502,14 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Sit on a bench with the balls of your feet on a step or block and your heels hanging off its edge.",
+    "Sit on a bench with the balls of your feet on a step or block and your heels hanging off its edge. No step? Use the floor.",
     "Rest a dumbbell on each thigh, just above your knees.",
     "Let your heels drop as low as is comfortable.",
     "Raise your heels as high as you can, squeeze your calves and pause.",
     "Lower slowly. Keep your heels off the floor for the whole set."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSeatedCalfRaises.mp4",
    "source": "casey",
    "credit": {
     "name": "Muscle & Strength",
@@ -5639,6 +5679,9 @@
   {
    "id": "db-spanish-goblet-squats",
    "name": "DB Spanish Goblet Squats",
+   "aliases": [
+    "Banded DB Spanish Squats"
+   ],
    "pattern": "squat",
    "primary": [
     "quads"
@@ -5659,7 +5702,7 @@
     "Squeeze knees back against band"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSpanishGobletSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -5816,8 +5859,8 @@
    "unilateral": true,
    "cues": [
     "Stand holding a dumbbell at each side, facing a bench or box.",
-    "Put your right foot on it and push through that heel to step up, bringing the left foot up too.",
-    "Step down with the left foot first, then the right.",
+    "Put one foot on it and push through that heel to stand up tall, driving your other knee up in front of you.",
+    "Step back down with control, the raised leg first.",
     "Finish your reps on that side, then switch legs."
    ],
    "variations": [
@@ -5833,7 +5876,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/DBStepUps.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6421,7 +6464,7 @@
     "Dragon Flag Runner Extensions"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DragonFlag.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -8582,7 +8625,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/JumpRopeSquats.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -10071,6 +10114,10 @@
   {
    "id": "pallof-press",
    "name": "Pallof Press",
+   "aliases": [
+    "Alternating Pallof Press",
+    "Alt Pallof Press"
+   ],
    "pattern": "core-rotation",
    "primary": [
     "core"
@@ -10082,16 +10129,16 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Set a cable or band at chest height and kneel tall beside it, holding the handle at your chest with both hands.",
+    "Set a cable or band at chest height and stand or kneel tall beside it, holding the handle at your chest with both hands.",
     "Move far enough away that there's tension, and squeeze your glutes and abs.",
     "Press your hands straight out in front of you without letting the cable twist you.",
-    "Hold for a count, then bring your hands back in."
+    "Hold for a count, then bring your hands back in. Work both sides, all reps on one side or turning around each rep."
    ],
    "variationOf": null,
    "tags": [
     "Anti-Rotation"
    ],
-   "video": null,
+   "video": "/resources/PallofPress.mp4",
    "source": "casey",
    "alternatives": [
     [
@@ -10271,7 +10318,7 @@
     "Keep your hips up. Reverse the direction halfway."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/PhysioballHamstringCircleCurls.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -12131,7 +12178,7 @@
     "Copenhagen Plank"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SidePlank.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -12194,6 +12241,52 @@
     "eet",
     "bwwr"
    ]
+  },
+  {
+   "id": "side-plank-with-leg-lift",
+   "name": "Side Plank with Leg Lift",
+   "aliases": [
+    "Lifted Side Planks"
+   ],
+   "pattern": "core-lateral",
+   "primary": [
+    "core",
+    "obliques"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Lie on one side with your legs straight and prop up your upper body on your forearm.",
+    "Raise your hips so your body forms a straight line from your head to your heels.",
+    "Lift your top leg away from the bottom one and hold it there, keeping it straight.",
+    "Brace your abs and don't let your hips drop. Hold, then switch sides."
+   ],
+   "variationOf": "side-plank",
+   "video": "/resources/SidePlankWithLegLift.mp4",
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Medium"
+     ]
+    ],
+    "singleSided": true
+   }
   },
   {
    "id": "side-scissor-crunches",
@@ -12386,7 +12479,7 @@
     "Press through the standing foot to rise. Finish one side, then switch."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SingleLegHeelTouchSquats.mp4",
    "source": "casey",
    "credit": {
     "name": "Maniac Muscle",
@@ -12655,7 +12748,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/SnatchGripDeadlifts.mp4",
    "source": "casey",
    "apps": [
     "eet"
