@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-25.1",
+  "revision": "2026-12-24.3",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "routines": [
     {
@@ -19159,7 +19159,7 @@
     },
     {
       "id": "every-exercise-day-3",
-      "revision": 2,
+      "revision": 1,
       "name": "Every Exercise Day 3: Legs",
       "apps": [
         "eet"
@@ -19167,7 +19167,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 3 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (11 of 15 today), the rest are 12 reps. About 20 minutes.",
+      "description": "Day 3 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (10 of 15 today), the rest are 12 reps. About 21 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -19208,70 +19208,70 @@
           "rest": 20
         },
         {
-          "exercise": "alternating-reverse-lunge-to-high-knee-pop",
-          "name": "Alternating Reverse Lunge to High Knee Pop",
+          "exercise": "alternating-split-squats",
+          "name": "Alternating Split Squats",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "db-bulgarian-split-squats",
-          "name": "DB Bulgarian Split Squats",
+          "exercise": "db-drop-lunges",
+          "name": "DB Drop Lunges",
           "sets": 1,
           "reps": 12,
           "rest": 60,
           "notes": "Each side."
         },
         {
-          "exercise": "db-step-ups",
-          "name": "DB Step Ups",
+          "exercise": "high-alternating-reverse-lunges",
+          "name": "High Alternating Reverse Lunges",
           "sets": 1,
-          "reps": 12,
-          "rest": 60,
-          "notes": "Each side."
-        },
-        {
-          "exercise": "sprinter-lunges",
-          "name": "Sprinter Lunges",
-          "sets": 2,
           "seconds": 40,
-          "rest": 20,
-          "notes": "One set per side."
+          "rest": 20
         },
         {
-          "exercise": "db-deadlifts",
-          "name": "DB Deadlifts",
+          "exercise": "squat-to-curtsy-lunge",
+          "name": "Squat to Curtsy Lunge",
+          "sets": 1,
+          "seconds": 40,
+          "rest": 20
+        },
+        {
+          "exercise": "db-romanian-deadlift",
+          "name": "DB Romanian Deadlift",
           "sets": 1,
           "reps": 12,
           "rest": 60
         },
         {
-          "exercise": "good-mornings",
-          "name": "Good Mornings",
+          "exercise": "single-leg-cable-rdls",
+          "name": "Single Leg Cable RDLs",
+          "sets": 1,
+          "reps": 12,
+          "rest": 60,
+          "notes": "Each side. A band works if there is no cable machine."
+        },
+        {
+          "exercise": "db-hip-thrusts",
+          "name": "DB Hip Thrusts",
+          "sets": 1,
+          "reps": 12,
+          "rest": 60
+        },
+        {
+          "exercise": "walking-marches",
+          "name": "Walking Marches",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "bridges",
-          "name": "Bridges",
-          "sets": 1,
+          "exercise": "clamshells",
+          "name": "Clamshells",
+          "sets": 2,
           "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "single-leg-hip-bucks",
-          "name": "Single Leg Hip Bucks",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "slick-floor-bridge-hamstring-curls",
-          "name": "Slick Floor Bridge Hamstring Curls",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
+          "rest": 20,
+          "notes": "One set per side."
         },
         {
           "exercise": "childs-pose",
@@ -19761,7 +19761,7 @@
     },
     {
       "id": "every-exercise-day-8",
-      "revision": 2,
+      "revision": 1,
       "name": "Every Exercise Day 8: Legs",
       "apps": [
         "eet"
@@ -19769,7 +19769,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 8 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (8 of 15 today), the rest are 12 reps. About 22 minutes.",
+      "description": "Day 8 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (9 of 15 today), the rest are 12 reps. About 21 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -19810,66 +19810,66 @@
           "notes": "Each side."
         },
         {
-          "exercise": "alternating-split-squats",
-          "name": "Alternating Split Squats",
+          "exercise": "box-step-ups",
+          "name": "Box Step-Ups",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "db-drop-lunges",
-          "name": "DB Drop Lunges",
+          "exercise": "db-overhead-lunges",
+          "name": "DB Overhead Lunges",
           "sets": 1,
           "reps": 12,
           "rest": 60,
           "notes": "Each side."
         },
         {
-          "exercise": "high-alternating-reverse-lunges",
-          "name": "High Alternating Reverse Lunges",
+          "exercise": "lateral-squats",
+          "name": "Lateral Squats",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "squat-to-curtsy-lunge",
-          "name": "Squat to Curtsy Lunge",
+          "exercise": "standing-alternating-reverse-lunges",
+          "name": "Standing Alternating Reverse Lunges",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "db-romanian-deadlift",
-          "name": "DB Romanian Deadlift",
-          "sets": 1,
-          "reps": 12,
-          "rest": 60
-        },
-        {
-          "exercise": "single-leg-cable-rdls",
-          "name": "Single Leg Cable RDLs",
+          "exercise": "db-single-leg-rdls",
+          "name": "DB Single Leg RDLs",
           "sets": 1,
           "reps": 12,
           "rest": 60,
-          "notes": "Each side. A band works if there is no cable machine."
+          "notes": "Each side."
         },
         {
-          "exercise": "db-hip-thrusts",
-          "name": "DB Hip Thrusts",
+          "exercise": "snatch-grip-deadlifts",
+          "name": "Snatch Grip Deadlifts",
           "sets": 1,
           "reps": 12,
           "rest": 60
         },
         {
-          "exercise": "walking-marches",
-          "name": "Walking Marches",
+          "exercise": "high-hip-bucks",
+          "name": "High Hip Bucks",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "clamshells",
-          "name": "Clamshells",
+          "exercise": "physioball-around-the-worlds",
+          "name": "Physioball Around the Worlds",
+          "sets": 1,
+          "seconds": 40,
+          "rest": 20
+        },
+        {
+          "exercise": "fire-hydrants",
+          "name": "Fire Hydrants",
           "sets": 2,
           "seconds": 40,
           "rest": 20,
@@ -20361,7 +20361,7 @@
     },
     {
       "id": "every-exercise-day-13",
-      "revision": 2,
+      "revision": 1,
       "name": "Every Exercise Day 13: Legs",
       "apps": [
         "eet"
@@ -20369,7 +20369,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 13 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (10 of 15 today), the rest are 12 reps. About 22 minutes.",
+      "description": "Day 13 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (9 of 15 today), the rest are 12 reps. About 21 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -20403,78 +20403,76 @@
           "rest": 15
         },
         {
-          "exercise": "alternating-db-step-ups",
-          "name": "Alternating DB Step Ups",
+          "exercise": "alternating-rainbow-lunges",
+          "name": "Alternating Rainbow Lunges",
+          "sets": 1,
+          "seconds": 40,
+          "rest": 20
+        },
+        {
+          "exercise": "bulgarian-split-squats",
+          "name": "Bulgarian Split Squats",
+          "sets": 2,
+          "seconds": 40,
+          "rest": 20,
+          "notes": "One set per side."
+        },
+        {
+          "exercise": "db-split-hang-clean-to-split-squats",
+          "name": "DB Split Hang Clean > Split Squats",
           "sets": 1,
           "reps": 12,
           "rest": 60,
           "notes": "Each side."
         },
         {
-          "exercise": "box-step-ups",
-          "name": "Box Step-Ups",
+          "exercise": "low-alternating-reverse-lunges",
+          "name": "Low Alternating Reverse Lunges",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "db-overhead-lunges",
-          "name": "DB Overhead Lunges",
-          "sets": 1,
-          "reps": 12,
-          "rest": 60,
-          "notes": "Each side."
-        },
-        {
-          "exercise": "lateral-squats",
-          "name": "Lateral Squats",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "standing-alternating-reverse-lunges",
-          "name": "Standing Alternating Reverse Lunges",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "db-single-leg-rdls",
-          "name": "DB Single Leg RDLs",
-          "sets": 1,
-          "reps": 12,
-          "rest": 60,
-          "notes": "Each side."
-        },
-        {
-          "exercise": "snatch-grip-deadlifts",
-          "name": "Snatch Grip Deadlifts",
+          "exercise": "barbell-deadlifts",
+          "name": "Barbell Deadlifts",
           "sets": 1,
           "reps": 12,
           "rest": 60
         },
         {
-          "exercise": "high-hip-bucks",
-          "name": "High Hip Bucks",
+          "exercise": "db-swings",
+          "name": "DB Swings",
+          "sets": 1,
+          "reps": 12,
+          "rest": 60
+        },
+        {
+          "exercise": "barbell-hip-thrusts",
+          "name": "Barbell Hip Thrusts",
+          "sets": 1,
+          "reps": 12,
+          "rest": 60
+        },
+        {
+          "exercise": "hip-bucks",
+          "name": "Hip Bucks",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "physioball-around-the-worlds",
-          "name": "Physioball Around the Worlds",
+          "exercise": "physioball-glute-and-ham-raises",
+          "name": "Physioball Glute and Ham Raises",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "fire-hydrants",
-          "name": "Fire Hydrants",
-          "sets": 2,
-          "seconds": 40,
-          "rest": 20,
-          "notes": "One set per side."
+          "exercise": "db-calf-raises-toes-out",
+          "name": "DB Calf Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 60
         },
         {
           "exercise": "lateral-lunge-stretch",
@@ -20956,7 +20954,7 @@
     },
     {
       "id": "every-exercise-day-18",
-      "revision": 2,
+      "revision": 1,
       "name": "Every Exercise Day 18: Legs",
       "apps": [
         "eet"
@@ -20964,7 +20962,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 18 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (9 of 15 today), the rest are 12 reps. About 22 minutes.",
+      "description": "Day 18 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (11 of 15 today), the rest are 12 reps. About 22 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -20998,73 +20996,75 @@
           "rest": 20
         },
         {
-          "exercise": "alternating-rainbow-lunges",
-          "name": "Alternating Rainbow Lunges",
+          "exercise": "alternating-reverse-lunge-to-chest-opener",
+          "name": "Alternating Reverse Lunge to Chest Opener",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "bulgarian-split-squats",
-          "name": "Bulgarian Split Squats",
+          "exercise": "crossover-step-ups",
+          "name": "Crossover Step Ups",
           "sets": 2,
           "seconds": 40,
           "rest": 20,
           "notes": "One set per side."
         },
         {
-          "exercise": "db-split-hang-clean-to-split-squats",
-          "name": "DB Split Hang Clean > Split Squats",
+          "exercise": "db-sprinter-lunges",
+          "name": "DB Sprinter Lunges",
           "sets": 1,
           "reps": 12,
           "rest": 60,
           "notes": "Each side."
         },
         {
-          "exercise": "low-alternating-reverse-lunges",
-          "name": "Low Alternating Reverse Lunges",
+          "exercise": "reverse-lunge-to-high-knee",
+          "name": "Reverse Lunge to High Knee",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "barbell-deadlifts",
-          "name": "Barbell Deadlifts",
+          "exercise": "cable-pull-through",
+          "name": "Cable Pull Through",
           "sets": 1,
           "reps": 12,
           "rest": 60
         },
         {
-          "exercise": "db-swings",
-          "name": "DB Swings",
-          "sets": 1,
-          "reps": 12,
-          "rest": 60
-        },
-        {
-          "exercise": "barbell-hip-thrusts",
-          "name": "Barbell Hip Thrusts",
-          "sets": 1,
-          "reps": 12,
-          "rest": 60
-        },
-        {
-          "exercise": "hip-bucks",
-          "name": "Hip Bucks",
+          "exercise": "diagonal-hip-hinge-to-tip-toe-reach",
+          "name": "Diagonal Hip Hinge to Tip Toe Reach",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "physioball-glute-and-ham-raises",
-          "name": "Physioball Glute and Ham Raises",
+          "exercise": "bridge-and-reach-over",
+          "name": "Bridge and Reach Over",
+          "sets": 2,
+          "seconds": 40,
+          "rest": 20,
+          "notes": "One set per side."
+        },
+        {
+          "exercise": "london-bridge",
+          "name": "London Bridge",
+          "sets": 2,
+          "seconds": 40,
+          "rest": 20,
+          "notes": "One set per side."
+        },
+        {
+          "exercise": "physioball-hamstring-circle-curls",
+          "name": "Physioball Hamstring Circle Curls",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "db-calf-raises-toes-out",
-          "name": "DB Calf Raises",
+          "exercise": "db-seated-calf-raises",
+          "name": "DB Seated Calf Raises",
           "sets": 1,
           "reps": 12,
           "rest": 60
@@ -21081,7 +21081,7 @@
     },
     {
       "id": "every-exercise-day-19",
-      "revision": 2,
+      "revision": 1,
       "name": "Every Exercise Day 19: Core",
       "apps": [
         "eet"
@@ -21089,7 +21089,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 19 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (14 of 15 today), the rest are 12 reps. About 18 minutes.",
+      "description": "Day 19 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (13 of 14 today), the rest are 12 reps. About 16 minutes.",
       "accent": "orange",
       "icon": "checklist",
       "steps": [
@@ -21183,14 +21183,6 @@
           "sets": 2,
           "seconds": 30,
           "rest": 15,
-          "notes": "One set per side."
-        },
-        {
-          "exercise": "side-plank-with-leg-lift",
-          "name": "Side Plank with Leg Lift",
-          "sets": 2,
-          "seconds": 40,
-          "rest": 20,
           "notes": "One set per side."
         },
         {
@@ -21427,7 +21419,7 @@
     },
     {
       "id": "every-exercise-day-22",
-      "revision": 2,
+      "revision": 1,
       "name": "Every Exercise Day 22: Legs",
       "apps": [
         "eet"
@@ -21435,7 +21427,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 22 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (11 of 15 today), the rest are 12 reps. About 23 minutes.",
+      "description": "Day 22 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (10 of 14 today), the rest are 12 reps. About 21 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -21470,78 +21462,70 @@
           "rest": 20
         },
         {
-          "exercise": "alternating-reverse-lunge-to-chest-opener",
-          "name": "Alternating Reverse Lunge to Chest Opener",
+          "exercise": "alternating-reverse-lunge-to-high-knee-pop",
+          "name": "Alternating Reverse Lunge to High Knee Pop",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "crossover-step-ups",
-          "name": "Crossover Step Ups",
-          "sets": 2,
-          "seconds": 40,
-          "rest": 20,
-          "notes": "One set per side."
-        },
-        {
-          "exercise": "db-sprinter-lunges",
-          "name": "DB Sprinter Lunges",
+          "exercise": "db-bulgarian-split-squats",
+          "name": "DB Bulgarian Split Squats",
           "sets": 1,
           "reps": 12,
           "rest": 60,
           "notes": "Each side."
         },
         {
-          "exercise": "reverse-lunge-to-high-knee",
-          "name": "Reverse Lunge to High Knee",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "cable-pull-through",
-          "name": "Cable Pull Through",
+          "exercise": "db-step-ups",
+          "name": "DB Step Ups",
           "sets": 1,
           "reps": 12,
-          "rest": 60
+          "rest": 60,
+          "notes": "Each side."
         },
         {
-          "exercise": "diagonal-hip-hinge-to-tip-toe-reach",
-          "name": "Diagonal Hip Hinge to Tip Toe Reach",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "bridge-and-reach-over",
-          "name": "Bridge and Reach Over",
+          "exercise": "sprinter-lunges",
+          "name": "Sprinter Lunges",
           "sets": 2,
           "seconds": 40,
           "rest": 20,
           "notes": "One set per side."
         },
         {
-          "exercise": "london-bridge",
-          "name": "London Bridge",
-          "sets": 2,
-          "seconds": 40,
-          "rest": 20,
-          "notes": "One set per side."
+          "exercise": "db-deadlifts",
+          "name": "DB Deadlifts",
+          "sets": 1,
+          "reps": 12,
+          "rest": 60
         },
         {
-          "exercise": "physioball-hamstring-circle-curls",
-          "name": "Physioball Hamstring Circle Curls",
+          "exercise": "good-mornings",
+          "name": "Good Mornings",
           "sets": 1,
           "seconds": 40,
           "rest": 20
         },
         {
-          "exercise": "db-seated-calf-raises",
-          "name": "DB Seated Calf Raises",
+          "exercise": "bridges",
+          "name": "Bridges",
           "sets": 1,
-          "reps": 12,
-          "rest": 60
+          "seconds": 40,
+          "rest": 20
+        },
+        {
+          "exercise": "single-leg-hip-bucks",
+          "name": "Single Leg Hip Bucks",
+          "sets": 1,
+          "seconds": 40,
+          "rest": 20
+        },
+        {
+          "exercise": "slick-floor-bridge-hamstring-curls",
+          "name": "Slick Floor Bridge Hamstring Curls",
+          "sets": 1,
+          "seconds": 40,
+          "rest": 20
         },
         {
           "exercise": "standing-calf-stretch",
