@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-24.3",
+  "revision": "2026-12-26.1",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "routines": [
     {
@@ -1261,7 +1261,7 @@
     },
     {
       "id": "home-workout-b-beginner",
-      "revision": 5,
+      "revision": 6,
       "name": "Home Workout B · Beginner",
       "apps": [
         "eet"
@@ -1299,7 +1299,7 @@
           "link": true
         },
         {
-          "exercise": "high-hip-bucks",
+          "exercise": "hip-bucks",
           "name": "High Hip Bucks",
           "sets": 1,
           "seconds": 60,
@@ -1567,7 +1567,7 @@
     },
     {
       "id": "home-workout-b-advanced",
-      "revision": 5,
+      "revision": 6,
       "name": "Home Workout B · Advanced",
       "apps": [
         "eet"
@@ -1605,7 +1605,7 @@
           "link": true
         },
         {
-          "exercise": "high-hip-bucks",
+          "exercise": "hip-bucks",
           "name": "High Hip Bucks",
           "sets": 1,
           "seconds": 60,
@@ -3540,7 +3540,7 @@
     },
     {
       "id": "video-recording-day-6",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 6: Legs",
       "apps": [
         "eet"
@@ -3548,7 +3548,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
-      "description": "Week 2, day 2 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
+      "description": "Week 2, day 2 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 13 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
       "steps": [
@@ -3607,13 +3607,6 @@
           "notes": "Each side."
         },
         {
-          "exercise": "high-hip-bucks",
-          "name": "High Hip Bucks",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
-        },
-        {
           "exercise": "physioball-hamstring-circle-curls",
           "name": "Physioball Hamstring Circle Curls",
           "sets": 1,
@@ -3646,13 +3639,6 @@
         {
           "exercise": "dragon-flag",
           "name": "Dragon Flag",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
-        },
-        {
-          "exercise": "jackknives",
-          "name": "Jackknives",
           "sets": 1,
           "reps": 12,
           "rest": 90
@@ -19761,7 +19747,7 @@
     },
     {
       "id": "every-exercise-day-8",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 8: Legs",
       "apps": [
         "eet"
@@ -19769,7 +19755,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 8 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (9 of 15 today), the rest are 12 reps. About 21 minutes.",
+      "description": "Day 8 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (8 of 14 today), the rest are 12 reps. About 20 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -19854,13 +19840,6 @@
           "rest": 60
         },
         {
-          "exercise": "high-hip-bucks",
-          "name": "High Hip Bucks",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
           "exercise": "physioball-around-the-worlds",
           "name": "Physioball Around the Worlds",
           "sets": 1,
@@ -19886,7 +19865,7 @@
     },
     {
       "id": "every-exercise-day-9",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 9: Core",
       "apps": [
         "eet"
@@ -19894,7 +19873,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 9 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (12 of 15 today), the rest are 12 reps. About 19 minutes.",
+      "description": "Day 9 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (11 of 14 today), the rest are 12 reps. About 18 minutes.",
       "accent": "orange",
       "icon": "checklist",
       "steps": [
@@ -19952,13 +19931,6 @@
         {
           "exercise": "elbow-strike-sit-ups",
           "name": "Elbow Strike Sit-Ups",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "jackknives",
-          "name": "Jackknives",
           "sets": 1,
           "seconds": 40,
           "rest": 20

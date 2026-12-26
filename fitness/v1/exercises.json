@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-25.1",
+ "revision": "2026-12-26.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -7046,7 +7046,7 @@
    "variationOf": null,
    "swaps": [
     {
-     "to": "jackknives",
+     "to": "jackknives-level-1",
      "when": "no pull-up bar"
     }
    ],
@@ -7167,35 +7167,6 @@
      ]
     ]
    },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "high-hip-bucks",
-   "name": "High Hip Bucks",
-   "pattern": "bridge",
-   "primary": [
-    "glutes",
-    "hamstrings"
-   ],
-   "secondary": [
-    "core"
-   ],
-   "equipment": [
-    "box"
-   ],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your heels up on a chair or plyo box and your knees bent.",
-    "Drive through your heels to lift your hips as high as you can, squeezing your glutes at the top.",
-    "Lower with control and repeat."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -7410,25 +7381,30 @@
   {
    "id": "hip-bucks",
    "name": "Hip Bucks",
+   "aliases": [
+    "High Hip Bucks"
+   ],
    "pattern": "bridge",
    "primary": [
-    "glutes"
-   ],
-   "secondary": [
+    "glutes",
     "hamstrings"
    ],
-   "equipment": [],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "box"
+   ],
    "level": "beginner",
    "unilateral": false,
    "cues": [
-    "Lie on your back with your heels up on a box or bench.",
-    "Drive your heels down and lift your hips as high as you can.",
-    "Squeeze your glutes at the top.",
-    "Lower slowly."
+    "Lie on your back with your heels up on a chair or plyo box and your knees bent.",
+    "Drive through your heels to lift your hips as high as you can, squeezing your glutes at the top.",
+    "Lower with control and repeat."
    ],
    "variationOf": null,
    "video": "/resources/hipBucks.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Glutes"
@@ -8155,33 +8131,11 @@
    ]
   },
   {
-   "id": "jackknives",
-   "name": "Jackknives",
-   "pattern": "core-flexion",
-   "primary": [
-    "core",
-    "hip-flexors"
-   ],
-   "secondary": [],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Start with your arms stretched out straight overhead and one leg straight out, 1-2 inches off the floor; the other held at about a 45 degree angle.",
-    "Simultaneously raise your trunk and arms towards the top (into a V position) and reach your hands past your knee.",
-    "Return to the start and repeat, alternating legs."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "jackknives-level-1",
    "name": "Jackknives - Level 1",
+   "aliases": [
+    "Jackknives"
+   ],
    "pattern": "core-flexion",
    "primary": [
     "core",
@@ -8192,14 +8146,13 @@
    "level": "intermediate",
    "unilateral": false,
    "cues": [
-    "Lie on your back with your arms overhead, one leg straight just off the floor and the other bent.",
-    "Sit up into a V and reach your hands past your knee.",
-    "Lower back down with control.",
-    "Alternate which leg is straight."
+    "Start with your arms stretched out straight overhead and one leg straight out, 1-2 inches off the floor; the other held at about a 45 degree angle.",
+    "Simultaneously raise your trunk and arms towards the top (into a V position) and reach your hands past your knee.",
+    "Return to the start and repeat, alternating legs."
    ],
-   "variationOf": "jackknives",
+   "variationOf": null,
    "video": "/resources/jackknivesLevel1.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Core"
@@ -8237,7 +8190,7 @@
     "Reach your hands toward your feet.",
     "Lower slowly without your feet touching down."
    ],
-   "variationOf": "jackknives",
+   "variationOf": "jackknives-level-1",
    "video": "/resources/jackknivesLevel2.mp4",
    "source": "workoutrandomizer",
    "workoutRandomizer": {
