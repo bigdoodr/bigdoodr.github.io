@@ -61,7 +61,15 @@ def main():
     if args.out:
         Path(args.out).write_text(json.dumps(cat, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     if args.check:
-        old = normalized(json.loads((ROOT / "exercises.json").read_text(encoding="utf-8")))
+        # Listings that only the new file has (see bwwr_listings.py) aren't differences.
+        data = json.loads((ROOT / "fitness/_src/data.json").read_text(encoding="utf-8"))
+        old = json.loads((ROOT / "exercises.json").read_text(encoding="utf-8"))
+        cat["focusAreas"] = [a for a in cat["focusAreas"]
+                             if a in old["focusAreas"] or a not in data["bwwrFocusAreas"]]
+        cat["exercises"] = {a: {l: kept for l, items in by.items()
+                                if (kept := [e for e in items if e["name"] not in data["bwwrListings"]])}
+                            for a, by in cat["exercises"].items() if a in cat["focusAreas"]}
+        old = normalized(old)
         new = normalized(cat)
         if old == new:
             n = sum(len(v) for by in new["exercises"].values() for v in by.values())

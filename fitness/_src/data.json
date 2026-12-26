@@ -9300,5 +9300,514 @@
     "DB Overhead Carry",
     "Alternating DB Step Ups",
     "Side Plank with Leg Lift"
-  ]
+  ],
+  "bwwrFocusAreas": [
+    "Chest",
+    "Back",
+    "Legs",
+    "Legs: Strength",
+    "Shoulders",
+    "Biceps",
+    "Triceps",
+    "Glutes",
+    "Core",
+    "Core: Strength",
+    "Cardio",
+    "Morning Stretches",
+    "Evening Recovery",
+    "Cool Down",
+    "Warm-Up: Hips",
+    "Warm-Up: Full Body"
+  ],
+  "bwwrListings": {
+    "1½ Bottomed Out Squats": {
+      "listedUnder": [
+        [
+          "Legs: Strength",
+          "Medium"
+        ]
+      ]
+    },
+    "Angels and Devils": {
+      "listedUnder": [
+        [
+          "Back",
+          "Beginner"
+        ]
+      ]
+    },
+    "Bodyweight Side Lateral Raises": {
+      "listedUnder": [
+        [
+          "Shoulders",
+          "Medium"
+        ]
+      ],
+      "singleSided": true
+    },
+    "Bodyweight Sliding Pulldowns": {
+      "listedUnder": [
+        [
+          "Back",
+          "Medium"
+        ]
+      ]
+    },
+    "Cobra Pushups": {
+      "listedUnder": [
+        [
+          "Chest",
+          "Hard"
+        ]
+      ]
+    },
+    "Crab Swipers": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ],
+      "extraCategories": [
+        "Cardio"
+      ]
+    },
+    "Double Elbow Strike Sit-Ups": {
+      "listedUnder": [
+        [
+          "Core",
+          "Hard"
+        ]
+      ]
+    },
+    "Sit Up Elbow Thrusts": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "Floor to Wall Plank Hops": {
+      "listedUnder": [
+        [
+          "Core",
+          "Hard"
+        ]
+      ],
+      "extraCategories": [
+        "Cardio"
+      ]
+    },
+    "Forearm Plank Cross-Body Knee Slides": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "Black Widow Knee Slides": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "L-Sit": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Expert/Advanced"
+        ]
+      ]
+    },
+    "L-Sit Crunch": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Expert/Advanced"
+        ]
+      ]
+    },
+    "Plank Jax": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ],
+      "extraCategories": [
+        "Cardio"
+      ]
+    },
+    "Reverse Iron Cross": {
+      "listedUnder": [
+        [
+          "Back",
+          "Beginner"
+        ]
+      ]
+    },
+    "Rotational Pushups": {
+      "listedUnder": [
+        [
+          "Chest",
+          "Hard"
+        ]
+      ]
+    },
+    "Side Plank": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Beginner"
+        ]
+      ],
+      "singleSided": true
+    },
+    "Side Plank with Leg Lift": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Medium"
+        ]
+      ],
+      "singleSided": true
+    },
+    "Sidewalk Planks": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "Single Leg Heel Touch Squats": {
+      "listedUnder": [
+        [
+          "Legs: Strength",
+          "Hard"
+        ]
+      ],
+      "singleSided": true
+    },
+    "Single-Leg L-Sit": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Hard"
+        ]
+      ],
+      "singleSided": true
+    },
+    "Back Widows": {
+      "listedUnder": [
+        [
+          "Back",
+          "Beginner"
+        ]
+      ]
+    },
+    "Upper Crunch": {
+      "listedUnder": [
+        [
+          "Core",
+          "Beginner"
+        ]
+      ]
+    },
+    "V Sit Rope Climbs": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "BW Triceps Extensions": {
+      "listedUnder": [
+        [
+          "Triceps",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Dragon Flag": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Expert/Advanced"
+        ]
+      ],
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Single Leg Box Squats": {
+      "listedUnder": [
+        [
+          "Legs: Strength",
+          "Hard"
+        ]
+      ],
+      "singleSided": true,
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Taps": {
+      "listedUnder": [
+        [
+          "Chest",
+          "Hard"
+        ]
+      ],
+      "extraCategories": [
+        "Cardio"
+      ],
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Chin-Ups": {
+      "listedUnder": [
+        [
+          "Back",
+          "Hard"
+        ]
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ]
+    },
+    "Hanging Clocks": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Expert/Advanced"
+        ]
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ]
+    },
+    "Hanging Leg Raises": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Hard"
+        ]
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ]
+    },
+    "Inverted Chin Curls": {
+      "listedUnder": [
+        [
+          "Biceps",
+          "Hard"
+        ]
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ]
+    },
+    "Inverted Rows": {
+      "listedUnder": [
+        [
+          "Back",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ]
+    },
+    "Pullups": {
+      "listedUnder": [
+        [
+          "Back",
+          "Hard"
+        ]
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ]
+    },
+    "Band Crossover Pushups": {
+      "listedUnder": [
+        [
+          "Chest",
+          "Hard"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Band Overhead Press": {
+      "listedUnder": [
+        [
+          "Shoulders",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Lip Busters": {
+      "listedUnder": [
+        [
+          "Biceps",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Pulldowns": {
+      "listedUnder": [
+        [
+          "Back",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Triceps Pushdowns": {
+      "listedUnder": [
+        [
+          "Triceps",
+          "Beginner"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "TRX Reach Row to Perfect Row": {
+      "listedUnder": [
+        [
+          "Back",
+          "Hard"
+        ]
+      ],
+      "singleSided": true,
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Tubing Bicep Curls": {
+      "listedUnder": [
+        [
+          "Biceps",
+          "Beginner"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Tubing External Rotation": {
+      "listedUnder": [
+        [
+          "Shoulders",
+          "Beginner"
+        ]
+      ],
+      "singleSided": true,
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Tubing Sunrise-Sunset": {
+      "listedUnder": [
+        [
+          "Chest",
+          "Beginner"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Tubing Tricep Kickbacks": {
+      "listedUnder": [
+        [
+          "Triceps",
+          "Beginner"
+        ]
+      ],
+      "singleSided": true,
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Tubing Tricep Push Aways": {
+      "listedUnder": [
+        [
+          "Triceps",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Physioball Glute and Ham Raises": {
+      "listedUnder": [
+        [
+          "Glutes",
+          "Hard"
+        ]
+      ],
+      "equipment": [
+        "Exercise Ball",
+        "Chair/Box/Bench"
+      ]
+    },
+    "Physioball Hamstring Circle Curls": {
+      "listedUnder": [
+        [
+          "Glutes",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Exercise Ball"
+      ]
+    },
+    "Ball Slam": {
+      "listedUnder": [
+        [
+          "Cardio",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Slam Ball"
+      ]
+    },
+    "Jump Rope - Squats": {
+      "listedUnder": [
+        [
+          "Cardio",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Jump Rope"
+      ]
+    }
+  }
 }
