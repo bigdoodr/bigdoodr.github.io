@@ -4770,6 +4770,8 @@
       "video": "/resources/DBUnderhandBenchPress.mp4"
     },
     "DB Drop Lunges": {
+      "name": "DB TKE Drop Lunges",
+      "id": "db-drop-lunges",
       "primary": [
         "quads",
         "glutes"
@@ -4983,6 +4985,8 @@
       }
     },
     "Supine Elbow Press": {
+      "name": "Back Widows",
+      "id": "supine-elbow-press",
       "primary": [
         "mid-back",
         "rear-delts"
@@ -4999,6 +5003,8 @@
       "video": "/resources/SupineElbowPress.mp4"
     },
     "Plank Cross-Body Knee Slides": {
+      "name": "Black Widow Knee Slides",
+      "id": "plank-cross-body-knee-slides",
       "primary": [
         "core",
         "obliques"
@@ -5013,11 +5019,14 @@
         "Keep your hips low and your shoulders over your hands.",
         "Return to the plank. Alternate sides."
       ],
-      "name": "High Plank Cross-Body Knee Slides",
-      "id": "plank-cross-body-knee-slides",
-      "video": "/resources/HighPlankKneeSlides.mp4"
+      "video": "/resources/HighPlankKneeSlides.mp4",
+      "aliases": [
+        "High Plank Cross-Body Knee Slides"
+      ]
     },
     "Hovering Crunches": {
+      "name": "Levitation Crunches",
+      "id": "hovering-crunches",
       "primary": [
         "core"
       ],
@@ -5046,6 +5055,8 @@
       ]
     },
     "Elbow Strike Sit-Ups": {
+      "name": "Sit Up Elbow Thrusts",
+      "id": "elbow-strike-sit-ups",
       "primary": [
         "core"
       ],

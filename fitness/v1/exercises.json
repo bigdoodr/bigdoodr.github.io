@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-26.2",
+ "revision": "2026-12-26.3",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -1746,6 +1746,37 @@
    ]
   },
   {
+   "id": "supine-elbow-press",
+   "name": "Back Widows",
+   "aliases": [
+    "Supine Elbow Press"
+   ],
+   "pattern": "pull-horizontal",
+   "primary": [
+    "mid-back",
+    "rear-delts"
+   ],
+   "secondary": [
+    "traps"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent and your elbows bent at your sides.",
+    "Drive your elbows into the floor to lift your upper back and chest.",
+    "Squeeze your shoulder blades together at the top.",
+    "Lower slowly."
+   ],
+   "variationOf": null,
+   "video": "/resources/SupineElbowPress.mp4",
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "backward-7s",
    "name": "Backward 7s",
    "pattern": "core-stability",
@@ -2863,6 +2894,39 @@
      ]
     ]
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "plank-cross-body-knee-slides",
+   "name": "Black Widow Knee Slides",
+   "aliases": [
+    "Plank Cross-Body Knee Slides",
+    "High Plank Cross-Body Knee Slides"
+   ],
+   "pattern": "core-stability",
+   "primary": [
+    "core",
+    "obliques"
+   ],
+   "secondary": [
+    "hip-flexors",
+    "shoulders"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Start in a high plank, on your hands, with your body in a straight line.",
+    "Drive one knee across your body toward the opposite elbow, sliding the foot along the floor.",
+    "Keep your hips low and your shoulders over your hands.",
+    "Return to the plank. Alternate sides."
+   ],
+   "variationOf": null,
+   "video": "/resources/HighPlankKneeSlides.mp4",
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -5606,40 +5670,6 @@
    ]
   },
   {
-   "id": "db-drop-lunges",
-   "name": "DB Drop Lunges",
-   "pattern": "lunge",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "adductors",
-    "core"
-   ],
-   "equipment": [
-    "dumbbells"
-   ],
-   "level": null,
-   "unilateral": true,
-   "cues": [
-    "Hold dumbbells at your sides.",
-    "Step one leg back and behind the other, crossing into a curtsy-style lunge.",
-    "Lower until your front thigh is about parallel.",
-    "Drive back to standing. Do both sides."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "Muscle & Strength",
-    "url": "https://www.muscleandstrength.com/exercises/curtsy-lunge"
-   },
-   "apps": [
-    "eet"
-   ]
-  },
-  {
    "id": "db-drop-squats",
    "name": "DB Drop Squats",
    "pattern": "squat",
@@ -7145,6 +7175,43 @@
    ]
   },
   {
+   "id": "db-drop-lunges",
+   "name": "DB TKE Drop Lunges",
+   "aliases": [
+    "DB Drop Lunges"
+   ],
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "core"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Hold dumbbells at your sides.",
+    "Step one leg back and behind the other, crossing into a curtsy-style lunge.",
+    "Lower until your front thigh is about parallel.",
+    "Drive back to standing. Do both sides."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "Muscle & Strength",
+    "url": "https://www.muscleandstrength.com/exercises/curtsy-lunge"
+   },
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "db-trap-raises",
    "name": "DB Trap Raises",
    "aliases": [
@@ -7869,38 +7936,6 @@
    "source": "casey",
    "apps": [
     "eet"
-   ]
-  },
-  {
-   "id": "elbow-strike-sit-ups",
-   "name": "Elbow Strike Sit-Ups",
-   "pattern": "core-flexion",
-   "primary": [
-    "core"
-   ],
-   "secondary": [
-    "obliques",
-    "front-delts"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your knees bent, feet flat, and your hands up in a guard by your head.",
-    "Sit up quickly.",
-    "At the top, rotate your torso and drive one elbow across your body in a strike.",
-    "Lower slowly, then sit up and strike with the other elbow."
-   ],
-   "variationOf": null,
-   "video": "/resources/ElbowStrikeSitUps.mp4",
-   "source": "casey",
-   "credit": {
-    "name": "DAREBEE",
-    "url": "https://darebee.com/exercises/elbow-strike-sit-ups.html"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
    ]
   },
   {
@@ -9148,38 +9183,6 @@
    ]
   },
   {
-   "id": "plank-cross-body-knee-slides",
-   "name": "High Plank Cross-Body Knee Slides",
-   "aliases": [
-    "Plank Cross-Body Knee Slides"
-   ],
-   "pattern": "core-stability",
-   "primary": [
-    "core",
-    "obliques"
-   ],
-   "secondary": [
-    "hip-flexors",
-    "shoulders"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Start in a high plank, on your hands, with your body in a straight line.",
-    "Drive one knee across your body toward the opposite elbow, sliding the foot along the floor.",
-    "Keep your hips low and your shoulders over your hands.",
-    "Return to the plank. Alternate sides."
-   ],
-   "variationOf": null,
-   "video": "/resources/HighPlankKneeSlides.mp4",
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "cable-crossover",
    "name": "High-to-Low Cable Crossover",
    "aliases": [
@@ -9783,33 +9786,6 @@
     "name": "ATHLEAN-X",
     "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
    },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "hovering-crunches",
-   "name": "Hovering Crunches",
-   "pattern": "core-flexion",
-   "primary": [
-    "core"
-   ],
-   "secondary": [
-    "hip-flexors"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your legs lifted and your knees bent.",
-    "Crunch up and hold your shoulders off the floor.",
-    "Pulse in small crunches without letting your shoulders touch down.",
-    "Keep your lower back pressed down."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -11389,6 +11365,36 @@
     "mode": "move",
     "singleSided": true
    },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "hovering-crunches",
+   "name": "Levitation Crunches",
+   "aliases": [
+    "Hovering Crunches"
+   ],
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "hip-flexors"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your legs lifted and your knees bent.",
+    "Crunch up and hold your shoulders off the floor.",
+    "Pulse in small crunches without letting your shoulders touch down.",
+    "Keep your lower back pressed down."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
    "apps": [
     "eet",
     "bwwr"
@@ -15831,6 +15837,41 @@
    ]
   },
   {
+   "id": "elbow-strike-sit-ups",
+   "name": "Sit Up Elbow Thrusts",
+   "aliases": [
+    "Elbow Strike Sit-Ups"
+   ],
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "obliques",
+    "front-delts"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent, feet flat, and your hands up in a guard by your head.",
+    "Sit up quickly.",
+    "At the top, rotate your torso and drive one elbow across your body in a strike.",
+    "Lower slowly, then sit up and strike with the other elbow."
+   ],
+   "variationOf": null,
+   "video": "/resources/ElbowStrikeSitUps.mp4",
+   "source": "casey",
+   "credit": {
+    "name": "DAREBEE",
+    "url": "https://darebee.com/exercises/elbow-strike-sit-ups.html"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "skier-hops",
    "name": "Skier Hops",
    "pattern": "jump",
@@ -17532,34 +17573,6 @@
    ],
    "variationOf": null,
    "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "supine-elbow-press",
-   "name": "Supine Elbow Press",
-   "pattern": "pull-horizontal",
-   "primary": [
-    "mid-back",
-    "rear-delts"
-   ],
-   "secondary": [
-    "traps"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your knees bent and your elbows bent at your sides.",
-    "Drive your elbows into the floor to lift your upper back and chest.",
-    "Squeeze your shoulder blades together at the top.",
-    "Lower slowly."
-   ],
-   "variationOf": null,
-   "video": "/resources/SupineElbowPress.mp4",
    "source": "casey",
    "apps": [
     "eet",

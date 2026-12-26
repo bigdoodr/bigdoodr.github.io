@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-26.2",
+  "revision": "2026-12-26.3",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "routines": [
     {
@@ -5053,7 +5053,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -5172,7 +5172,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5268,7 +5268,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5387,7 +5387,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5483,7 +5483,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5579,7 +5579,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -6686,7 +6686,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "sets": 3,
           "seconds": 45,
           "rest": 10,
@@ -6718,7 +6718,7 @@
         },
         {
           "exercise": "elbow-strike-sit-ups",
-          "name": "Elbow Strike Sit-Ups",
+          "name": "Sit Up Elbow Thrusts",
           "sets": 3,
           "reps": 5,
           "rest": 10,
@@ -19599,7 +19599,7 @@
     },
     {
       "id": "every-exercise-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 3: Legs",
       "apps": [
         "eet"
@@ -19656,7 +19656,7 @@
         },
         {
           "exercise": "db-drop-lunges",
-          "name": "DB Drop Lunges",
+          "name": "DB TKE Drop Lunges",
           "sets": 1,
           "reps": 12,
           "rest": 60,
@@ -19724,7 +19724,7 @@
     },
     {
       "id": "every-exercise-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 4: Core",
       "apps": [
         "eet"
@@ -19794,7 +19794,7 @@
         },
         {
           "exercise": "hovering-crunches",
-          "name": "Hovering Crunches",
+          "name": "Levitation Crunches",
           "sets": 1,
           "seconds": 40,
           "rest": 20
@@ -20076,7 +20076,7 @@
     },
     {
       "id": "every-exercise-day-7",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 7: Pull",
       "apps": [
         "eet"
@@ -20142,7 +20142,7 @@
         },
         {
           "exercise": "supine-elbow-press",
-          "name": "Supine Elbow Press",
+          "name": "Back Widows",
           "sets": 1,
           "seconds": 40,
           "rest": 20
@@ -20326,7 +20326,7 @@
     },
     {
       "id": "every-exercise-day-9",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 9: Core",
       "apps": [
         "eet"
@@ -20391,7 +20391,7 @@
         },
         {
           "exercise": "elbow-strike-sit-ups",
-          "name": "Elbow Strike Sit-Ups",
+          "name": "Sit Up Elbow Thrusts",
           "sets": 1,
           "seconds": 40,
           "rest": 20
@@ -22202,7 +22202,7 @@
     },
     {
       "id": "every-exercise-day-25",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 25: Core",
       "apps": [
         "eet"
@@ -22223,7 +22223,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "sets": 1,
           "seconds": 40,
           "rest": 20
