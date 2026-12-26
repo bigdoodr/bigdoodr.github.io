@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-25.2",
+ "revision": "2026-12-26.2",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -595,10 +595,10 @@
    ]
   },
   {
-   "id": "1-rep-side-lying-leg-raises",
-   "name": "1½ Rep Side-Lying Leg Raises",
+   "id": "1-rep-jane-fondas",
+   "name": "1½ Rep Jane Fondas",
    "aliases": [
-    "1½ Rep Jane Fondas"
+    "1½ Rep Side-Lying Leg Raises"
    ],
    "pattern": "hip-abduction",
    "primary": [
@@ -614,7 +614,7 @@
     "Lift it back to the top, then lower all the way. That's one rep.",
     "Finish your reps, then switch sides."
    ],
-   "variationOf": "side-lying-leg-raises",
+   "variationOf": "jane-fondas",
    "video": null,
    "source": "casey",
    "credit": {
@@ -1668,37 +1668,6 @@
      "Triceps"
     ],
     "mode": "move"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "arm-swing-sit-ups",
-   "name": "Arm Swing Sit-Ups",
-   "pattern": "core-flexion",
-   "primary": [
-    "core"
-   ],
-   "secondary": [
-    "hip-flexors"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your knees bent, feet flat and arms crossed over your chest.",
-    "Sit up as you swing your arms open and overhead.",
-    "Sit tall at the top.",
-    "Cross your arms again and lower slowly."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/abs-for-men/best-ab-workout-at-home"
    },
    "apps": [
     "eet",
@@ -2900,10 +2869,10 @@
    ]
   },
   {
-   "id": "bodyweight-rdls",
-   "name": "Bodyweight RDLs",
+   "id": "bodyweight-hamstring-rdls",
+   "name": "Bodyweight Hamstring RDLs",
    "aliases": [
-    "Bodyweight Hamstring RDLs",
+    "Bodyweight RDLs",
     "Bodyweight Romanian Deadlifts"
    ],
    "pattern": "hinge",
@@ -3307,6 +3276,43 @@
    ]
   },
   {
+   "id": "brock-shuffle",
+   "name": "Brock Shuffle",
+   "aliases": [
+    "Explosive Kick-Through Push-Ups"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "core",
+    "obliques",
+    "front-delts"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lower into a push-up.",
+    "Push up hard and twist, kicking your bottom leg through and out to the side.",
+    "Balance on one straight arm for a moment.",
+    "Twist back down into the next push-up and go the other way."
+   ],
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/the-perfect-push-up-workout-3-levels"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "bulgarian-split-squats",
    "name": "Bulgarian Split Squats",
    "pattern": "lunge",
@@ -3530,6 +3536,40 @@
    ]
   },
   {
+   "id": "butterfly-sit-ups",
+   "name": "Butterfly Sit-Ups",
+   "aliases": [
+    "Arm Swing Sit-Ups"
+   ],
+   "pattern": "core-flexion",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "hip-flexors"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your knees bent, feet flat and arms crossed over your chest.",
+    "Sit up as you swing your arms open and overhead.",
+    "Sit tall at the top.",
+    "Cross your arms again and lower slowly."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/best-ab-workout-at-home"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "butterfly-stretch",
    "name": "Butterfly Stretch",
    "pattern": "stretch",
@@ -3706,45 +3746,6 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
-   "alternatives": [
-    [
-     "resistance-band"
-    ]
-   ],
-   "apps": [
-    "eet"
-   ]
-  },
-  {
-   "id": "cable-delt-raise-tri-set",
-   "name": "Cable Delt Raise Tri-Set",
-   "pattern": "shoulder-raise",
-   "primary": [
-    "front-delts",
-    "side-delts",
-    "rear-delts"
-   ],
-   "secondary": [
-    "rotator-cuff"
-   ],
-   "equipment": [
-    "cable-machine"
-   ],
-   "level": null,
-   "unilateral": true,
-   "cues": [
-    "Set a cable low and work one arm at a time, 7 reps each way.",
-    "Rear: reach across your body, then pull your arm out and back.",
-    "Middle: start with your hand behind your back, then raise your arm out to the side.",
-    "Front: stand in a split stance facing away, let your arm go behind you, then raise it forward. Switch arms."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/shoulders-for-men/the-perfect-shoulder-workout"
-   },
    "alternatives": [
     [
      "resistance-band"
@@ -4587,38 +4588,6 @@
    ]
   },
   {
-   "id": "constant-tension-squats",
-   "name": "Constant Tension Squats",
-   "pattern": "squat",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "hamstrings"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Stand with your feet shoulder width apart.",
-    "Lower slowly until your thighs are parallel to the floor.",
-    "Rise slowly, but stop before you stand all the way up.",
-    "Go straight into the next rep so your legs never rest."
-   ],
-   "variationOf": "squats",
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "copenhagen-plank",
    "name": "Copenhagen Plank",
    "pattern": "core-lateral",
@@ -4757,43 +4726,6 @@
    "credit": {
     "name": "Sworkit",
     "url": "https://sworkit.com/exercise/swipers"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "crab-toe-touches",
-   "name": "Crab Toe Touches",
-   "aliases": [
-    "Crab Toe Taps"
-   ],
-   "pattern": "core-stability",
-   "primary": [
-    "core",
-    "triceps"
-   ],
-   "secondary": [
-    "glutes",
-    "hip-flexors",
-    "obliques"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Sit with your hands behind you and your feet flat, then lift your hips off the floor.",
-    "Kick one foot up and reach the opposite hand to touch your toes.",
-    "Put them down without dropping your hips.",
-    "Switch sides and keep alternating."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
    },
    "apps": [
     "eet",
@@ -5031,39 +4963,6 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
-  },
-  {
-   "id": "db-3-position-curls",
-   "name": "DB 3-Position Curls",
-   "pattern": "curl",
-   "primary": [
-    "biceps",
-    "brachialis"
-   ],
-   "secondary": [
-    "forearms"
-   ],
-   "equipment": [
-    "dumbbells"
-   ],
-   "level": null,
-   "unilateral": true,
-   "cues": [
-    "Use one arm at a time and rotate through three curls, 8 reps of each.",
-    "First: curl across your body with your palm up.",
-    "Second: curl across your body with your palm down.",
-    "Third: curl with your forearm turned out to the side, palm up. Switch arms."
-   ],
-   "variationOf": "db-curls",
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/the-perfect-biceps-workout"
-   },
-   "apps": [
-    "eet"
    ]
   },
   {
@@ -5491,6 +5390,42 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "apps": [
+    "eet"
+   ]
+  },
+  {
+   "id": "db-curl-trifecta",
+   "name": "DB Curl Trifecta",
+   "aliases": [
+    "DB 3-Position Curls"
+   ],
+   "pattern": "curl",
+   "primary": [
+    "biceps",
+    "brachialis"
+   ],
+   "secondary": [
+    "forearms"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Use one arm at a time and rotate through three curls, 8 reps of each.",
+    "First: curl across your body with your palm up.",
+    "Second: curl across your body with your palm down.",
+    "Third: curl with your forearm turned out to the side, palm up. Switch arms."
+   ],
+   "variationOf": "db-curls",
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/the-perfect-biceps-workout"
+   },
    "apps": [
     "eet"
    ]
@@ -7576,6 +7511,48 @@
    ]
   },
   {
+   "id": "delt-stretch-tri-set-21s",
+   "name": "Delt Stretch Tri-Set (21s)",
+   "aliases": [
+    "Cable Delt Raise Tri-Set"
+   ],
+   "pattern": "shoulder-raise",
+   "primary": [
+    "front-delts",
+    "side-delts",
+    "rear-delts"
+   ],
+   "secondary": [
+    "rotator-cuff"
+   ],
+   "equipment": [
+    "cable-machine"
+   ],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Set a cable low and work one arm at a time, 7 reps each way.",
+    "Rear: reach across your body, then pull your arm out and back.",
+    "Middle: start with your hand behind your back, then raise your arm out to the side.",
+    "Front: stand in a split stance facing away, let your arm go behind you, then raise it forward. Switch arms."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/shoulders-for-men/the-perfect-shoulder-workout"
+   },
+   "alternatives": [
+    [
+     "resistance-band"
+    ]
+   ],
+   "apps": [
+    "eet"
+   ]
+  },
+  {
    "id": "diagonal-hip-hinge-to-tip-toe-reach",
    "name": "Diagonal Hip Hinge to Tip Toe Reach",
    "pattern": "hinge",
@@ -7974,72 +7951,6 @@
    ]
   },
   {
-   "id": "explosive-bodyweight-rdls",
-   "name": "Explosive Bodyweight RDLs",
-   "pattern": "hinge",
-   "primary": [
-    "glutes"
-   ],
-   "secondary": [
-    "hamstrings",
-    "lower-back"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Stand with your feet hip width apart and your knees soft.",
-    "Push your hips back quickly into a hinge, keeping your back flat.",
-    "Snap your hips forward to stand, squeezing your glutes hard.",
-    "Go straight into the next rep."
-   ],
-   "variationOf": "bodyweight-rdls",
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "explosive-kick-through-push-ups",
-   "name": "Explosive Kick-Through Push-Ups",
-   "pattern": "push-horizontal",
-   "primary": [
-    "chest",
-    "triceps"
-   ],
-   "secondary": [
-    "core",
-    "obliques",
-    "front-delts"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lower into a push-up.",
-    "Push up hard and twist, kicking your bottom leg through and out to the side.",
-    "Balance on one straight arm for a moment.",
-    "Twist back down into the next push-up and go the other way."
-   ],
-   "variationOf": "push-ups",
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/the-perfect-push-up-workout-3-levels"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "fast-feet",
    "name": "Fast Feet",
    "pattern": "cardio",
@@ -8278,6 +8189,41 @@
    "variationOf": null,
    "video": "/resources/FloorToWallPlankHops.mp4",
    "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "floor-w-raises",
+   "name": "Floor W-Raises",
+   "aliases": [
+    "W Leg Raises"
+   ],
+   "pattern": "core-flexion",
+   "primary": [
+    "core",
+    "hip-flexors"
+   ],
+   "secondary": [
+    "obliques"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your legs straight and your lower back pressed down.",
+    "Lower your legs toward one side, lift them, lower them to the middle and lift again.",
+    "Lower them toward the other side, tracing a W with your feet.",
+    "Trace it back the other way for one rep."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/abs-for-men/best-ab-workout-at-home"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -8610,6 +8556,41 @@
    ],
    "apps": [
     "eet"
+   ]
+  },
+  {
+   "id": "glute-power-rdls",
+   "name": "Glute Power RDLs",
+   "aliases": [
+    "Explosive Bodyweight RDLs"
+   ],
+   "pattern": "hinge",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "lower-back"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Stand with your feet hip width apart and your knees soft.",
+    "Push your hips back quickly into a hinge, keeping your back flat.",
+    "Snap your hips forward to stand, squeezing your glutes hard.",
+    "Go straight into the next rep."
+   ],
+   "variationOf": "bodyweight-hamstring-rdls",
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
    ]
   },
   {
@@ -9736,6 +9717,78 @@
    ]
   },
   {
+   "id": "hover-hops",
+   "name": "Hover Hops",
+   "aliases": [
+    "Plank Tuck Hops"
+   ],
+   "pattern": "cardio",
+   "primary": [
+    "core",
+    "quads"
+   ],
+   "secondary": [
+    "hip-flexors",
+    "front-delts"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Start in a high plank with your hands and feet about hip width apart.",
+    "Hop both feet in toward your hands, landing with your knees bent and hips low.",
+    "Hop back out to the plank.",
+    "Keep your abs tight and your knees off the floor."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "hover-pulses",
+   "name": "Hover Pulses",
+   "aliases": [
+    "Low Push-Up Pulses"
+   ],
+   "pattern": "push-horizontal",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front-delts",
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lower into the bottom of a push-up, just off the floor.",
+    "Hold your body in a straight line.",
+    "Pulse up and down an inch or two.",
+    "Keep your elbows angled back and don't touch down."
+   ],
+   "variationOf": "push-ups",
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "hovering-crunches",
    "name": "Hovering Crunches",
    "pattern": "core-flexion",
@@ -10278,6 +10331,38 @@
    ]
   },
   {
+   "id": "jane-fondas",
+   "name": "Jane Fondas",
+   "aliases": [
+    "Side-Lying Leg Raises"
+   ],
+   "pattern": "hip-abduction",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [],
+   "equipment": [],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Lie on your side with your legs straight and your hips stacked.",
+    "Lift your top leg, leading with your heel and keeping your toes level or slightly down.",
+    "Pause at the top without rolling your hips back.",
+    "Lower slowly, finish your reps, then switch sides."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "jump-rope-squats",
    "name": "Jump Rope - Squats",
    "pattern": "cardio",
@@ -10761,8 +10846,9 @@
    "id": "lateral-band-walks",
    "name": "Lateral Band Walks",
    "aliases": [
+    "Lateral Band Walk",
     "Band Side Steps",
-    "Lateral Band Walk"
+    "Hip Band Ladder Finisher"
    ],
    "pattern": "hip-abduction",
    "primary": [
@@ -11388,6 +11474,9 @@
   {
    "id": "low-alternating-reverse-lunges",
    "name": "Low Alternating Reverse Lunges",
+   "aliases": [
+    "Reverse Creeping Lunges"
+   ],
    "pattern": "lunge",
    "primary": [
     "quads",
@@ -11421,39 +11510,6 @@
       "Medium"
      ]
     ]
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "low-push-up-pulses",
-   "name": "Low Push-Up Pulses",
-   "pattern": "push-horizontal",
-   "primary": [
-    "chest",
-    "triceps"
-   ],
-   "secondary": [
-    "front-delts",
-    "core"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lower into the bottom of a push-up, just off the floor.",
-    "Hold your body in a straight line.",
-    "Pulse up and down an inch or two.",
-    "Keep your elbows angled back and don't touch down."
-   ],
-   "variationOf": "push-ups",
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
    },
    "apps": [
     "eet",
@@ -12386,6 +12442,41 @@
    ]
   },
   {
+   "id": "never-ending-squats",
+   "name": "Never-Ending Squats",
+   "aliases": [
+    "Constant Tension Squats"
+   ],
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Stand with your feet shoulder width apart.",
+    "Lower slowly until your thighs are parallel to the floor.",
+    "Rise slowly, but stop before you stand all the way up.",
+    "Go straight into the next rep so your legs never rest."
+   ],
+   "variationOf": "squats",
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "ninja-tuck-jumps",
    "name": "Ninja Tuck Jumps",
    "pattern": "jump",
@@ -12476,38 +12567,6 @@
       "Expert/Advanced"
      ]
     ]
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "overhead-reach-sit-ups",
-   "name": "Overhead Reach Sit-Ups",
-   "pattern": "core-flexion",
-   "primary": [
-    "core"
-   ],
-   "secondary": [
-    "hip-flexors",
-    "front-delts"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your knees slightly bent and your hands clasped in front of you.",
-    "Sit up and drive your hands up overhead.",
-    "Sit tall at the top.",
-    "Lower slowly, keeping your abs tight."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
    },
    "apps": [
     "eet",
@@ -13061,39 +13120,6 @@
    ]
   },
   {
-   "id": "plank-tuck-hops",
-   "name": "Plank Tuck Hops",
-   "pattern": "cardio",
-   "primary": [
-    "core",
-    "quads"
-   ],
-   "secondary": [
-    "hip-flexors",
-    "front-delts"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Start in a high plank with your hands and feet about hip width apart.",
-    "Hop both feet in toward your hands, landing with your knees bent and hips low.",
-    "Hop back out to the plank.",
-    "Keep your abs tight and your knees off the floor."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "plank-walkouts",
    "name": "Plank Walkouts",
    "pattern": "core-stability",
@@ -13221,6 +13247,41 @@
    ]
   },
   {
+   "id": "pounding-trunk-lifts",
+   "name": "Pounding Trunk Lifts",
+   "aliases": [
+    "Supine Triceps Trunk Lifts"
+   ],
+   "pattern": "elbow-extension",
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [
+    "rear-delts",
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Lie on your back with your upper arms on the floor by your sides and your elbows bent.",
+    "Drive the heels of your hands into the floor as you straighten your arms.",
+    "Let the push lift your upper body off the floor.",
+    "Lower with control and go again."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
    "id": "power-lunge",
    "name": "Power Lunge",
    "aliases": [
@@ -13282,31 +13343,34 @@
    ]
   },
   {
-   "id": "prisoner-get-ups",
-   "name": "Prisoner Get-Ups",
-   "pattern": "lunge",
+   "id": "power-ups",
+   "name": "Power Ups",
+   "aliases": [
+    "Overhead Reach Sit-Ups"
+   ],
+   "pattern": "core-flexion",
    "primary": [
-    "quads",
-    "glutes"
+    "core"
    ],
    "secondary": [
-    "core"
+    "hip-flexors",
+    "front-delts"
    ],
    "equipment": [],
    "level": null,
    "unilateral": false,
    "cues": [
-    "Kneel with your hands behind your head and your elbows wide.",
-    "Step up one foot at a time into a low squat.",
-    "Go back down to your knees one at a time.",
-    "Stay low, keep your chest up and switch the lead leg."
+    "Lie on your back with your knees slightly bent and your hands clasped in front of you.",
+    "Sit up and drive your hands up overhead.",
+    "Sit tall at the top.",
+    "Lower slowly, keeping your abs tight."
    ],
    "variationOf": null,
    "video": null,
    "source": "casey",
    "credit": {
     "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
+    "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
    },
    "apps": [
     "eet",
@@ -13408,6 +13472,41 @@
     "extraCategories": [
      "Cardio"
     ]
+   },
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "prisoner-walk-ups",
+   "name": "Prisoner Walk-Ups",
+   "aliases": [
+    "Prisoner Get-Ups"
+   ],
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Kneel with your hands behind your head and your elbows wide.",
+    "Step up one foot at a time into a low squat.",
+    "Go back down to your knees one at a time.",
+    "Stay low, keep your chest up and switch the lead leg."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
    },
    "apps": [
     "eet",
@@ -15216,38 +15315,6 @@
    ]
   },
   {
-   "id": "side-lying-leg-raises",
-   "name": "Side-Lying Leg Raises",
-   "aliases": [
-    "Jane Fondas"
-   ],
-   "pattern": "hip-abduction",
-   "primary": [
-    "glutes"
-   ],
-   "secondary": [],
-   "equipment": [],
-   "level": null,
-   "unilateral": true,
-   "cues": [
-    "Lie on your side with your legs straight and your hips stacked.",
-    "Lift your top leg, leading with your heel and keeping your toes level or slightly down.",
-    "Pause at the top without rolling your hips back.",
-    "Lower slowly, finish your reps, then switch sides."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "sidewalk-planks",
    "name": "Sidewalk Planks",
    "pattern": "core-stability",
@@ -15266,6 +15333,42 @@
    "variationOf": null,
    "video": "/resources/SidewalkPlanks.mp4",
    "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "sidewinders",
+   "name": "Sidewinders",
+   "aliases": [
+    "Squat Twist Knee Drops"
+   ],
+   "pattern": "squat",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors",
+    "obliques"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Hold a wide squat with your arms straight out in front and your hands clasped.",
+    "Turn your arms and chest to one side and drop the opposite-side knee toward the floor.",
+    "Come back to the wide squat without standing up.",
+    "Turn to the other side and keep alternating."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -16714,39 +16817,6 @@
    ]
   },
   {
-   "id": "squat-twist-knee-drops",
-   "name": "Squat Twist Knee Drops",
-   "pattern": "squat",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "adductors",
-    "obliques"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Hold a wide squat with your arms straight out in front and your hands clasped.",
-    "Turn your arms and chest to one side and drop the opposite-side knee toward the floor.",
-    "Come back to the wide squat without standing up.",
-    "Turn to the other side and keep alternating."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "squats",
    "name": "Squats",
    "aliases": [
@@ -17555,38 +17625,6 @@
    ]
   },
   {
-   "id": "supine-triceps-trunk-lifts",
-   "name": "Supine Triceps Trunk Lifts",
-   "pattern": "elbow-extension",
-   "primary": [
-    "triceps"
-   ],
-   "secondary": [
-    "rear-delts",
-    "core"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your upper arms on the floor by your sides and your elbows bent.",
-    "Drive the heels of your hands into the floor as you straighten your arms.",
-    "Let the push lift your upper body off the floor.",
-    "Lower with control and go again."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "swipers",
    "name": "Swipers",
    "pattern": "core-flexion",
@@ -17895,6 +17933,44 @@
    "variationOf": null,
    "video": "/resources/TricepsPushdowns.mp4",
    "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ]
+  },
+  {
+   "id": "triceps-toe-taps",
+   "name": "Triceps Toe Taps",
+   "aliases": [
+    "Crab Toe Touches",
+    "Crab Toe Taps"
+   ],
+   "pattern": "core-stability",
+   "primary": [
+    "core",
+    "triceps"
+   ],
+   "secondary": [
+    "glutes",
+    "hip-flexors",
+    "obliques"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": false,
+   "cues": [
+    "Sit with your hands behind you and your feet flat, then lift your hips off the floor.",
+    "Kick one foot up and reach the opposite hand to touch your toes.",
+    "Put them down without dropping your hips.",
+    "Switch sides and keep alternating."
+   ],
+   "variationOf": null,
+   "video": null,
+   "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -18359,8 +18435,11 @@
    ]
   },
   {
-   "id": "twisting-plank-hops",
-   "name": "Twisting Plank Hops",
+   "id": "twisting-pistons",
+   "name": "Twisting Pistons",
+   "aliases": [
+    "Twisting Plank Hops"
+   ],
    "pattern": "core-rotation",
    "primary": [
     "core",
@@ -18744,38 +18823,6 @@
    "variationOf": "push-ups",
    "video": null,
    "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "w-leg-raises",
-   "name": "W Leg Raises",
-   "pattern": "core-flexion",
-   "primary": [
-    "core",
-    "hip-flexors"
-   ],
-   "secondary": [
-    "obliques"
-   ],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Lie on your back with your legs straight and your lower back pressed down.",
-    "Lower your legs toward one side, lift them, lower them to the middle and lift again.",
-    "Lower them toward the other side, tracing a W with your feet.",
-    "Trace it back the other way for one rep."
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "credit": {
-    "name": "ATHLEAN-X",
-    "url": "https://learn.athleanx.com/articles/abs-for-men/best-ab-workout-at-home"
-   },
    "apps": [
     "eet",
     "bwwr"

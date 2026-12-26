@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-25.2",
+  "revision": "2026-12-26.2",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "routines": [
     {
@@ -922,7 +922,7 @@
           "notes": "10, 8, 6, 6RM. Finish with 1 set of banded overhead DB press × 15."
         },
         {
-          "exercise": "cable-delt-raise-tri-set",
+          "exercise": "delt-stretch-tri-set-21s",
           "name": "Delt Stretch Tri-Set (21s)",
           "sets": 3,
           "reps": 21,
@@ -1100,7 +1100,7 @@
           "notes": "To failure, using the stretch reflex."
         },
         {
-          "exercise": "db-3-position-curls",
+          "exercise": "db-curl-trifecta",
           "name": "DB Curl Trifecta",
           "sets": 2,
           "reps": 24,
@@ -4447,16 +4447,16 @@
           "move": "move"
         },
         {
-          "exercise": "overhead-reach-sit-ups",
-          "name": "Overhead Reach Sit-Ups",
+          "exercise": "power-ups",
+          "name": "Power Ups",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "supine-triceps-trunk-lifts",
-          "name": "Supine Triceps Trunk Lifts",
+          "exercise": "pounding-trunk-lifts",
+          "name": "Pounding Trunk Lifts",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -4471,8 +4471,8 @@
           "move": "move"
         },
         {
-          "exercise": "crab-toe-touches",
-          "name": "Crab Toe Touches",
+          "exercise": "triceps-toe-taps",
+          "name": "Triceps Toe Taps",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -4550,16 +4550,16 @@
           "move": "move"
         },
         {
-          "exercise": "overhead-reach-sit-ups",
-          "name": "Overhead Reach Sit-Ups",
+          "exercise": "power-ups",
+          "name": "Power Ups",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "supine-triceps-trunk-lifts",
-          "name": "Supine Triceps Trunk Lifts",
+          "exercise": "pounding-trunk-lifts",
+          "name": "Pounding Trunk Lifts",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -4574,8 +4574,8 @@
           "move": "move"
         },
         {
-          "exercise": "crab-toe-touches",
-          "name": "Crab Toe Touches",
+          "exercise": "triceps-toe-taps",
+          "name": "Triceps Toe Taps",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -4630,16 +4630,16 @@
           "move": "move"
         },
         {
-          "exercise": "overhead-reach-sit-ups",
-          "name": "Overhead Reach Sit-Ups",
+          "exercise": "power-ups",
+          "name": "Power Ups",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "supine-triceps-trunk-lifts",
-          "name": "Supine Triceps Trunk Lifts",
+          "exercise": "pounding-trunk-lifts",
+          "name": "Pounding Trunk Lifts",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -4654,8 +4654,8 @@
           "move": "move"
         },
         {
-          "exercise": "crab-toe-touches",
-          "name": "Crab Toe Touches",
+          "exercise": "triceps-toe-taps",
+          "name": "Triceps Toe Taps",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -4733,16 +4733,16 @@
           "move": "move"
         },
         {
-          "exercise": "overhead-reach-sit-ups",
-          "name": "Overhead Reach Sit-Ups",
+          "exercise": "power-ups",
+          "name": "Power Ups",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "supine-triceps-trunk-lifts",
-          "name": "Supine Triceps Trunk Lifts",
+          "exercise": "pounding-trunk-lifts",
+          "name": "Pounding Trunk Lifts",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -4757,8 +4757,8 @@
           "move": "move"
         },
         {
-          "exercise": "crab-toe-touches",
-          "name": "Crab Toe Touches",
+          "exercise": "triceps-toe-taps",
+          "name": "Triceps Toe Taps",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -4813,16 +4813,16 @@
           "move": "move"
         },
         {
-          "exercise": "overhead-reach-sit-ups",
-          "name": "Overhead Reach Sit-Ups",
+          "exercise": "power-ups",
+          "name": "Power Ups",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "supine-triceps-trunk-lifts",
-          "name": "Supine Triceps Trunk Lifts",
+          "exercise": "pounding-trunk-lifts",
+          "name": "Pounding Trunk Lifts",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -4837,8 +4837,8 @@
           "move": "move"
         },
         {
-          "exercise": "crab-toe-touches",
-          "name": "Crab Toe Touches",
+          "exercise": "triceps-toe-taps",
+          "name": "Triceps Toe Taps",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -4893,16 +4893,16 @@
           "move": "move"
         },
         {
-          "exercise": "overhead-reach-sit-ups",
-          "name": "Overhead Reach Sit-Ups",
+          "exercise": "power-ups",
+          "name": "Power Ups",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "supine-triceps-trunk-lifts",
-          "name": "Supine Triceps Trunk Lifts",
+          "exercise": "pounding-trunk-lifts",
+          "name": "Pounding Trunk Lifts",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -4917,8 +4917,8 @@
           "move": "move"
         },
         {
-          "exercise": "crab-toe-touches",
-          "name": "Crab Toe Touches",
+          "exercise": "triceps-toe-taps",
+          "name": "Triceps Toe Taps",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -4996,24 +4996,24 @@
           "move": "move"
         },
         {
-          "exercise": "prisoner-get-ups",
-          "name": "Prisoner Get-Ups",
+          "exercise": "prisoner-walk-ups",
+          "name": "Prisoner Walk-Ups",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "squat-twist-knee-drops",
-          "name": "Squat Twist Knee Drops",
+          "exercise": "sidewinders",
+          "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "plank-tuck-hops",
-          "name": "Plank Tuck Hops",
+          "exercise": "hover-hops",
+          "name": "Hover Hops",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -5036,16 +5036,16 @@
           "move": "move"
         },
         {
-          "exercise": "low-push-up-pulses",
-          "name": "Low Push-Up Pulses",
+          "exercise": "hover-pulses",
+          "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "twisting-plank-hops",
-          "name": "Twisting Plank Hops",
+          "exercise": "twisting-pistons",
+          "name": "Twisting Pistons",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -5115,24 +5115,24 @@
           "move": "move"
         },
         {
-          "exercise": "prisoner-get-ups",
-          "name": "Prisoner Get-Ups",
+          "exercise": "prisoner-walk-ups",
+          "name": "Prisoner Walk-Ups",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "squat-twist-knee-drops",
-          "name": "Squat Twist Knee Drops",
+          "exercise": "sidewinders",
+          "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "plank-tuck-hops",
-          "name": "Plank Tuck Hops",
+          "exercise": "hover-hops",
+          "name": "Hover Hops",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5155,16 +5155,16 @@
           "move": "move"
         },
         {
-          "exercise": "low-push-up-pulses",
-          "name": "Low Push-Up Pulses",
+          "exercise": "hover-pulses",
+          "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "twisting-plank-hops",
-          "name": "Twisting Plank Hops",
+          "exercise": "twisting-pistons",
+          "name": "Twisting Pistons",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5211,24 +5211,24 @@
           "move": "move"
         },
         {
-          "exercise": "prisoner-get-ups",
-          "name": "Prisoner Get-Ups",
+          "exercise": "prisoner-walk-ups",
+          "name": "Prisoner Walk-Ups",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "squat-twist-knee-drops",
-          "name": "Squat Twist Knee Drops",
+          "exercise": "sidewinders",
+          "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "plank-tuck-hops",
-          "name": "Plank Tuck Hops",
+          "exercise": "hover-hops",
+          "name": "Hover Hops",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5251,16 +5251,16 @@
           "move": "move"
         },
         {
-          "exercise": "low-push-up-pulses",
-          "name": "Low Push-Up Pulses",
+          "exercise": "hover-pulses",
+          "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "twisting-plank-hops",
-          "name": "Twisting Plank Hops",
+          "exercise": "twisting-pistons",
+          "name": "Twisting Pistons",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5330,24 +5330,24 @@
           "move": "move"
         },
         {
-          "exercise": "prisoner-get-ups",
-          "name": "Prisoner Get-Ups",
+          "exercise": "prisoner-walk-ups",
+          "name": "Prisoner Walk-Ups",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "squat-twist-knee-drops",
-          "name": "Squat Twist Knee Drops",
+          "exercise": "sidewinders",
+          "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "plank-tuck-hops",
-          "name": "Plank Tuck Hops",
+          "exercise": "hover-hops",
+          "name": "Hover Hops",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5370,16 +5370,16 @@
           "move": "move"
         },
         {
-          "exercise": "low-push-up-pulses",
-          "name": "Low Push-Up Pulses",
+          "exercise": "hover-pulses",
+          "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "twisting-plank-hops",
-          "name": "Twisting Plank Hops",
+          "exercise": "twisting-pistons",
+          "name": "Twisting Pistons",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5426,24 +5426,24 @@
           "move": "move"
         },
         {
-          "exercise": "prisoner-get-ups",
-          "name": "Prisoner Get-Ups",
+          "exercise": "prisoner-walk-ups",
+          "name": "Prisoner Walk-Ups",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "squat-twist-knee-drops",
-          "name": "Squat Twist Knee Drops",
+          "exercise": "sidewinders",
+          "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "plank-tuck-hops",
-          "name": "Plank Tuck Hops",
+          "exercise": "hover-hops",
+          "name": "Hover Hops",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5466,16 +5466,16 @@
           "move": "move"
         },
         {
-          "exercise": "low-push-up-pulses",
-          "name": "Low Push-Up Pulses",
+          "exercise": "hover-pulses",
+          "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "twisting-plank-hops",
-          "name": "Twisting Plank Hops",
+          "exercise": "twisting-pistons",
+          "name": "Twisting Pistons",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5522,24 +5522,24 @@
           "move": "move"
         },
         {
-          "exercise": "prisoner-get-ups",
-          "name": "Prisoner Get-Ups",
+          "exercise": "prisoner-walk-ups",
+          "name": "Prisoner Walk-Ups",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "squat-twist-knee-drops",
-          "name": "Squat Twist Knee Drops",
+          "exercise": "sidewinders",
+          "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "plank-tuck-hops",
-          "name": "Plank Tuck Hops",
+          "exercise": "hover-hops",
+          "name": "Hover Hops",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5562,16 +5562,16 @@
           "move": "move"
         },
         {
-          "exercise": "low-push-up-pulses",
-          "name": "Low Push-Up Pulses",
+          "exercise": "hover-pulses",
+          "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "twisting-plank-hops",
-          "name": "Twisting Plank Hops",
+          "exercise": "twisting-pistons",
+          "name": "Twisting Pistons",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5649,8 +5649,8 @@
           "move": "move"
         },
         {
-          "exercise": "side-lying-leg-raises",
-          "name": "Side-Lying Leg Raises",
+          "exercise": "jane-fondas",
+          "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -5689,8 +5689,8 @@
           "move": "move"
         },
         {
-          "exercise": "1-rep-side-lying-leg-raises",
-          "name": "1½ Rep Side-Lying Leg Raises",
+          "exercise": "1-rep-jane-fondas",
+          "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -5705,32 +5705,32 @@
           "move": "move"
         },
         {
-          "exercise": "constant-tension-squats",
-          "name": "Constant Tension Squats",
+          "exercise": "never-ending-squats",
+          "name": "Never-Ending Squats",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "bodyweight-rdls",
-          "name": "Bodyweight RDLs",
+          "exercise": "bodyweight-hamstring-rdls",
+          "name": "Bodyweight Hamstring RDLs",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "explosive-bodyweight-rdls",
-          "name": "Explosive Bodyweight RDLs",
+          "exercise": "glute-power-rdls",
+          "name": "Glute Power RDLs",
           "seconds": 15,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "side-lying-leg-raises",
-          "name": "Side-Lying Leg Raises",
+          "exercise": "jane-fondas",
+          "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -5769,8 +5769,8 @@
           "move": "move"
         },
         {
-          "exercise": "1-rep-side-lying-leg-raises",
-          "name": "1½ Rep Side-Lying Leg Raises",
+          "exercise": "1-rep-jane-fondas",
+          "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -5832,8 +5832,8 @@
           "move": "move"
         },
         {
-          "exercise": "side-lying-leg-raises",
-          "name": "Side-Lying Leg Raises",
+          "exercise": "jane-fondas",
+          "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -5872,8 +5872,8 @@
           "move": "move"
         },
         {
-          "exercise": "1-rep-side-lying-leg-raises",
-          "name": "1½ Rep Side-Lying Leg Raises",
+          "exercise": "1-rep-jane-fondas",
+          "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -5888,32 +5888,32 @@
           "move": "move"
         },
         {
-          "exercise": "constant-tension-squats",
-          "name": "Constant Tension Squats",
+          "exercise": "never-ending-squats",
+          "name": "Never-Ending Squats",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "bodyweight-rdls",
-          "name": "Bodyweight RDLs",
+          "exercise": "bodyweight-hamstring-rdls",
+          "name": "Bodyweight Hamstring RDLs",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "explosive-bodyweight-rdls",
-          "name": "Explosive Bodyweight RDLs",
+          "exercise": "glute-power-rdls",
+          "name": "Glute Power RDLs",
           "seconds": 20,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "side-lying-leg-raises",
-          "name": "Side-Lying Leg Raises",
+          "exercise": "jane-fondas",
+          "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -5952,8 +5952,8 @@
           "move": "move"
         },
         {
-          "exercise": "1-rep-side-lying-leg-raises",
-          "name": "1½ Rep Side-Lying Leg Raises",
+          "exercise": "1-rep-jane-fondas",
+          "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -6015,8 +6015,8 @@
           "move": "move"
         },
         {
-          "exercise": "side-lying-leg-raises",
-          "name": "Side-Lying Leg Raises",
+          "exercise": "jane-fondas",
+          "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -6055,8 +6055,8 @@
           "move": "move"
         },
         {
-          "exercise": "1-rep-side-lying-leg-raises",
-          "name": "1½ Rep Side-Lying Leg Raises",
+          "exercise": "1-rep-jane-fondas",
+          "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -6071,32 +6071,32 @@
           "move": "move"
         },
         {
-          "exercise": "constant-tension-squats",
-          "name": "Constant Tension Squats",
+          "exercise": "never-ending-squats",
+          "name": "Never-Ending Squats",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "bodyweight-rdls",
-          "name": "Bodyweight RDLs",
+          "exercise": "bodyweight-hamstring-rdls",
+          "name": "Bodyweight Hamstring RDLs",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "explosive-bodyweight-rdls",
-          "name": "Explosive Bodyweight RDLs",
+          "exercise": "glute-power-rdls",
+          "name": "Glute Power RDLs",
           "seconds": 25,
           "rest": 30,
           "sides": 1,
           "move": "move"
         },
         {
-          "exercise": "side-lying-leg-raises",
-          "name": "Side-Lying Leg Raises",
+          "exercise": "jane-fondas",
+          "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -6135,8 +6135,8 @@
           "move": "move"
         },
         {
-          "exercise": "1-rep-side-lying-leg-raises",
-          "name": "1½ Rep Side-Lying Leg Raises",
+          "exercise": "1-rep-jane-fondas",
+          "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
           "sides": 2,
@@ -6677,7 +6677,7 @@
       "icon": "figure.core.training",
       "steps": [
         {
-          "exercise": "w-leg-raises",
+          "exercise": "floor-w-raises",
           "name": "Floor W-Raises",
           "sets": 3,
           "reps": 5,
@@ -6693,7 +6693,7 @@
           "notes": "Repeat with 10 seconds' rest until you can't hit the target, then move on."
         },
         {
-          "exercise": "arm-swing-sit-ups",
+          "exercise": "butterfly-sit-ups",
           "name": "Butterfly Sit-Ups",
           "sets": 3,
           "reps": 10,
@@ -7014,7 +7014,7 @@
           "link": true
         },
         {
-          "exercise": "explosive-kick-through-push-ups",
+          "exercise": "brock-shuffle",
           "name": "Brock Shuffle",
           "sets": 1,
           "rest": 0,

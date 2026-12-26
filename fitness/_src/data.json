@@ -229,8 +229,8 @@
     "Landmine Deadlifts": "hinge",
     "Snatch-Grip Rack Pulls": "hinge",
     "Single-Leg RDLs": "hinge",
-    "Bodyweight RDLs": "hinge",
-    "Explosive Bodyweight RDLs": "hinge",
+    "Bodyweight Hamstring RDLs": "hinge",
+    "Glute Power RDLs": "hinge",
     "Bodyweight Swings": "hinge",
     "Walking Lunges": "lunge",
     "DB Walking Lunges": "lunge",
@@ -238,11 +238,11 @@
     "Split Squat Lateral Hops": "jump",
     "Power Lunge": "jump",
     "Shuffle to Reverse Lunge": "cardio",
-    "Constant Tension Squats": "squat",
-    "Prisoner Get-Ups": "lunge",
-    "Squat Twist Knee Drops": "squat",
-    "Side-Lying Leg Raises": "hip-abduction",
-    "1½ Rep Side-Lying Leg Raises": "hip-abduction",
+    "Never-Ending Squats": "squat",
+    "Prisoner Walk-Ups": "lunge",
+    "Sidewinders": "squat",
+    "Jane Fondas": "hip-abduction",
+    "1½ Rep Jane Fondas": "hip-abduction",
     "Adductor Slides": "lunge",
     "1½ Rep Adductor Slides": "lunge",
     "Lateral Band Walks": "hip-abduction",
@@ -265,7 +265,7 @@
     "Barbell Upright Rows": "shoulder-raise",
     "Cable High Pulls": "shoulder-raise",
     "Cable Y-Raises": "shoulder-raise",
-    "Cable Delt Raise Tri-Set": "shoulder-raise",
+    "Delt Stretch Tri-Set (21s)": "shoulder-raise",
     "Machine Rear Delt Flys": "shoulder-raise",
     "DB Trap Raises": "shoulder-raise",
     "Machine Shrugs": "shoulder-raise",
@@ -284,7 +284,7 @@
     "Cable Preacher Curls": "curl",
     "Machine Preacher Curls": "curl",
     "DB Concentration Curls": "curl",
-    "DB 3-Position Curls": "curl",
+    "DB Curl Trifecta": "curl",
     "Cable Curls": "curl",
     "Cable Hammer Curls": "curl",
     "Reverse Barbell Curls": "curl",
@@ -307,29 +307,29 @@
     "V-Sit Scissor Holds": "core-stability",
     "V-Sit Pulses": "core-flexion",
     "Scissor V-Ups": "core-flexion",
-    "W Leg Raises": "core-flexion",
-    "Arm Swing Sit-Ups": "core-flexion",
-    "Overhead Reach Sit-Ups": "core-flexion",
+    "Floor W-Raises": "core-flexion",
+    "Butterfly Sit-Ups": "core-flexion",
+    "Power Ups": "core-flexion",
     "Seated Corkscrews": "core-rotation",
     "Standing Ab Twists": "core-rotation",
-    "Plank Tuck Hops": "cardio",
-    "Twisting Plank Hops": "core-rotation",
-    "Crab Toe Touches": "core-stability",
-    "Supine Triceps Trunk Lifts": "elbow-extension",
+    "Hover Hops": "cardio",
+    "Twisting Pistons": "core-rotation",
+    "Triceps Toe Taps": "core-stability",
+    "Pounding Trunk Lifts": "elbow-extension",
     "Supermans": "back-extension",
     "IYT Raises": "shoulder-raise",
     "Wall Slides": "mobility",
     "Back and Shoulder Stretch": "stretch",
     "Push-Up Toe Taps": "push-horizontal",
     "Step-Through Push-Ups": "push-horizontal",
-    "Low Push-Up Pulses": "push-horizontal",
+    "Hover Pulses": "push-horizontal",
     "Pseudo Planche Push-Ups": "push-horizontal",
     "Archer Push-Ups": "push-horizontal",
     "Modified Hindu Push-Ups": "push-horizontal",
     "Twisting Push-Ups": "push-horizontal",
     "Twisting Kneeling Push-Ups": "push-horizontal",
     "Lateral Knee Plyo Push-Ups": "push-horizontal",
-    "Explosive Kick-Through Push-Ups": "push-horizontal",
+    "Brock Shuffle": "push-horizontal",
     "Handstand Kick-Ups": "push-vertical",
     "Up Downs": "cardio",
     "Jab, Cross, Shuffle": "cardio",
@@ -1685,6 +1685,9 @@
         "Step one foot back, then bring it forward as the other steps back.",
         "Stay low the whole time.",
         "Keep a steady rhythm."
+      ],
+      "aliases": [
+        "Reverse Creeping Lunges"
       ]
     },
     "Lying Quad Stretch": {
@@ -3211,11 +3214,11 @@
     "Cable Romanian Deadlifts": "DB Romanian Deadlift",
     "Landmine Deadlifts": "Barbell Deadlifts",
     "Snatch-Grip Rack Pulls": "Snatch Grip Deadlifts",
-    "Explosive Bodyweight RDLs": "Bodyweight RDLs",
+    "Glute Power RDLs": "Bodyweight Hamstring RDLs",
     "DB Walking Lunges": "Walking Lunges",
     "Power Lunge": "Reverse Lunge to High Knee",
-    "Constant Tension Squats": "Squats",
-    "1½ Rep Side-Lying Leg Raises": "Side-Lying Leg Raises",
+    "Never-Ending Squats": "Squats",
+    "1½ Rep Jane Fondas": "Jane Fondas",
     "1½ Rep Adductor Slides": "Adductor Slides",
     "Machine Incline Chest Press": "Machine Chest Press",
     "Wide-Grip Smith Machine Bench Press": "Barbell Bench Press",
@@ -3237,7 +3240,7 @@
     "Cable Preacher Curls": "Barbell Preacher Curls",
     "Machine Preacher Curls": "Barbell Preacher Curls",
     "DB Concentration Curls": "DB Curls",
-    "DB 3-Position Curls": "DB Curls",
+    "DB Curl Trifecta": "DB Curls",
     "Cable Hammer Curls": "Cable Curls",
     "Reverse Barbell Curls": "Barbell Curls",
     "Reverse Cable Curls": "Cable Curls",
@@ -3253,14 +3256,14 @@
     "Seated Corkscrews": "Corkscrews",
     "Push-Up Toe Taps": "Push-Ups",
     "Step-Through Push-Ups": "Push-Ups",
-    "Low Push-Up Pulses": "Push-Ups",
+    "Hover Pulses": "Push-Ups",
     "Pseudo Planche Push-Ups": "Push-Ups",
     "Archer Push-Ups": "Push-Ups",
     "Modified Hindu Push-Ups": "Push-Ups",
     "Twisting Push-Ups": "Push-Ups",
     "Twisting Kneeling Push-Ups": "Twisting Push-Ups",
     "Lateral Knee Plyo Push-Ups": "Clapping Plyo Push-Ups",
-    "Explosive Kick-Through Push-Ups": "Push-Ups",
+    "Brock Shuffle": "Push-Ups",
     "Jab, Cross, Shuffle": "Shadow Boxing",
     "Frame Carries": "DB Suitcase Carry",
     "DB Overhead Carry": "DB Suitcase Carry"
@@ -6617,9 +6620,9 @@
         "Squeeze your glute to stand. Finish your reps, then switch legs."
       ]
     },
-    "Bodyweight RDLs": {
+    "Bodyweight Hamstring RDLs": {
       "aliases": [
-        "Bodyweight Hamstring RDLs",
+        "Bodyweight RDLs",
         "Bodyweight Romanian Deadlifts"
       ],
       "primary": [
@@ -6641,7 +6644,10 @@
         "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
       }
     },
-    "Explosive Bodyweight RDLs": {
+    "Glute Power RDLs": {
+      "aliases": [
+        "Explosive Bodyweight RDLs"
+      ],
       "primary": [
         "glutes"
       ],
@@ -6806,7 +6812,10 @@
         "Keep your feet light and your chest up."
       ]
     },
-    "Constant Tension Squats": {
+    "Never-Ending Squats": {
+      "aliases": [
+        "Constant Tension Squats"
+      ],
       "primary": [
         "quads",
         "glutes"
@@ -6826,7 +6835,10 @@
         "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
       }
     },
-    "Prisoner Get-Ups": {
+    "Prisoner Walk-Ups": {
+      "aliases": [
+        "Prisoner Get-Ups"
+      ],
       "primary": [
         "quads",
         "glutes"
@@ -6847,7 +6859,10 @@
         "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
       }
     },
-    "Squat Twist Knee Drops": {
+    "Sidewinders": {
+      "aliases": [
+        "Squat Twist Knee Drops"
+      ],
       "primary": [
         "quads",
         "glutes"
@@ -6868,9 +6883,9 @@
         "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
       }
     },
-    "Side-Lying Leg Raises": {
+    "Jane Fondas": {
       "aliases": [
-        "Jane Fondas"
+        "Side-Lying Leg Raises"
       ],
       "primary": [
         "glutes"
@@ -6889,9 +6904,9 @@
         "url": "https://learn.athleanx.com/articles/bodyweight-leg-workout-no-equipment"
       }
     },
-    "1½ Rep Side-Lying Leg Raises": {
+    "1½ Rep Jane Fondas": {
       "aliases": [
-        "1½ Rep Jane Fondas"
+        "1½ Rep Side-Lying Leg Raises"
       ],
       "primary": [
         "glutes"
@@ -6954,8 +6969,9 @@
     },
     "Lateral Band Walks": {
       "aliases": [
+        "Lateral Band Walk",
         "Band Side Steps",
-        "Lateral Band Walk"
+        "Hip Band Ladder Finisher"
       ],
       "primary": [
         "glutes"
@@ -7379,7 +7395,10 @@
         "Lower slowly."
       ]
     },
-    "Cable Delt Raise Tri-Set": {
+    "Delt Stretch Tri-Set (21s)": {
+      "aliases": [
+        "Cable Delt Raise Tri-Set"
+      ],
       "primary": [
         "front-delts",
         "side-delts",
@@ -7802,7 +7821,10 @@
         "Lower slowly, finish your reps, then switch arms."
       ]
     },
-    "DB 3-Position Curls": {
+    "DB Curl Trifecta": {
+      "aliases": [
+        "DB 3-Position Curls"
+      ],
       "primary": [
         "biceps",
         "brachialis"
@@ -8266,7 +8288,10 @@
         "Lower slowly and cross the other way on the next rep."
       ]
     },
-    "W Leg Raises": {
+    "Floor W-Raises": {
+      "aliases": [
+        "W Leg Raises"
+      ],
       "primary": [
         "core",
         "hip-flexors"
@@ -8286,7 +8311,10 @@
         "url": "https://learn.athleanx.com/articles/abs-for-men/best-ab-workout-at-home"
       }
     },
-    "Arm Swing Sit-Ups": {
+    "Butterfly Sit-Ups": {
+      "aliases": [
+        "Arm Swing Sit-Ups"
+      ],
       "primary": [
         "core"
       ],
@@ -8305,7 +8333,10 @@
         "url": "https://learn.athleanx.com/articles/abs-for-men/best-ab-workout-at-home"
       }
     },
-    "Overhead Reach Sit-Ups": {
+    "Power Ups": {
+      "aliases": [
+        "Overhead Reach Sit-Ups"
+      ],
       "primary": [
         "core"
       ],
@@ -8368,7 +8399,10 @@
         "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
       }
     },
-    "Plank Tuck Hops": {
+    "Hover Hops": {
+      "aliases": [
+        "Plank Tuck Hops"
+      ],
       "primary": [
         "core",
         "quads"
@@ -8389,7 +8423,10 @@
         "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
       }
     },
-    "Twisting Plank Hops": {
+    "Twisting Pistons": {
+      "aliases": [
+        "Twisting Plank Hops"
+      ],
       "primary": [
         "core",
         "obliques"
@@ -8411,8 +8448,9 @@
         "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
       }
     },
-    "Crab Toe Touches": {
+    "Triceps Toe Taps": {
       "aliases": [
+        "Crab Toe Touches",
         "Crab Toe Taps"
       ],
       "primary": [
@@ -8436,7 +8474,10 @@
         "url": "https://learn.athleanx.com/articles/10-minute-full-body-home-workout"
       }
     },
-    "Supine Triceps Trunk Lifts": {
+    "Pounding Trunk Lifts": {
+      "aliases": [
+        "Supine Triceps Trunk Lifts"
+      ],
       "primary": [
         "triceps"
       ],
@@ -8579,7 +8620,10 @@
         "url": "https://learn.athleanx.com/articles/best-fat-burning-workout-no-equipment"
       }
     },
-    "Low Push-Up Pulses": {
+    "Hover Pulses": {
+      "aliases": [
+        "Low Push-Up Pulses"
+      ],
       "primary": [
         "chest",
         "triceps"
@@ -8718,7 +8762,10 @@
         "url": "https://learn.athleanx.com/articles/the-perfect-push-up-workout-3-levels"
       }
     },
-    "Explosive Kick-Through Push-Ups": {
+    "Brock Shuffle": {
+      "aliases": [
+        "Explosive Kick-Through Push-Ups"
+      ],
       "primary": [
         "chest",
         "triceps"
@@ -9042,8 +9089,8 @@
     "Landmine Deadlifts",
     "Snatch-Grip Rack Pulls",
     "Single-Leg RDLs",
-    "Bodyweight RDLs",
-    "Explosive Bodyweight RDLs",
+    "Bodyweight Hamstring RDLs",
+    "Glute Power RDLs",
     "Bodyweight Swings",
     "Walking Lunges",
     "DB Walking Lunges",
@@ -9051,11 +9098,11 @@
     "Split Squat Lateral Hops",
     "Power Lunge",
     "Shuffle to Reverse Lunge",
-    "Constant Tension Squats",
-    "Prisoner Get-Ups",
-    "Squat Twist Knee Drops",
-    "Side-Lying Leg Raises",
-    "1½ Rep Side-Lying Leg Raises",
+    "Never-Ending Squats",
+    "Prisoner Walk-Ups",
+    "Sidewinders",
+    "Jane Fondas",
+    "1½ Rep Jane Fondas",
     "Adductor Slides",
     "1½ Rep Adductor Slides",
     "Lateral Band Walks",
@@ -9078,7 +9125,7 @@
     "Barbell Upright Rows",
     "Cable High Pulls",
     "Cable Y-Raises",
-    "Cable Delt Raise Tri-Set",
+    "Delt Stretch Tri-Set (21s)",
     "Machine Rear Delt Flys",
     "DB Trap Raises",
     "Machine Shrugs",
@@ -9097,7 +9144,7 @@
     "Cable Preacher Curls",
     "Machine Preacher Curls",
     "DB Concentration Curls",
-    "DB 3-Position Curls",
+    "DB Curl Trifecta",
     "Cable Curls",
     "Cable Hammer Curls",
     "Reverse Barbell Curls",
@@ -9120,29 +9167,29 @@
     "V-Sit Scissor Holds",
     "V-Sit Pulses",
     "Scissor V-Ups",
-    "W Leg Raises",
-    "Arm Swing Sit-Ups",
-    "Overhead Reach Sit-Ups",
+    "Floor W-Raises",
+    "Butterfly Sit-Ups",
+    "Power Ups",
     "Seated Corkscrews",
     "Standing Ab Twists",
-    "Plank Tuck Hops",
-    "Twisting Plank Hops",
-    "Crab Toe Touches",
-    "Supine Triceps Trunk Lifts",
+    "Hover Hops",
+    "Twisting Pistons",
+    "Triceps Toe Taps",
+    "Pounding Trunk Lifts",
     "Supermans",
     "IYT Raises",
     "Wall Slides",
     "Back and Shoulder Stretch",
     "Push-Up Toe Taps",
     "Step-Through Push-Ups",
-    "Low Push-Up Pulses",
+    "Hover Pulses",
     "Pseudo Planche Push-Ups",
     "Archer Push-Ups",
     "Modified Hindu Push-Ups",
     "Twisting Push-Ups",
     "Twisting Kneeling Push-Ups",
     "Lateral Knee Plyo Push-Ups",
-    "Explosive Kick-Through Push-Ups",
+    "Brock Shuffle",
     "Handstand Kick-Ups",
     "Up Downs",
     "Jab, Cross, Shuffle",
