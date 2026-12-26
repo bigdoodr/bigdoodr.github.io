@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-26.7",
+  "revision": "2026-12-26.8",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -3703,10 +3703,11 @@
         },
         {
           "exercise": "woodchopper-extensions",
-          "name": "Woodchopper Extensions",
+          "name": "Reverse Cable Wood Chops",
           "sets": 1,
           "reps": 12,
-          "rest": 90
+          "rest": 90,
+          "notes": "Each side. A band works if there is no cable machine."
         },
         {
           "exercise": "crunches",
@@ -22189,7 +22190,7 @@
     },
     {
       "id": "every-exercise-day-24",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 24: Push",
       "apps": [
         "eet"
@@ -22281,10 +22282,11 @@
         },
         {
           "exercise": "woodchopper-extensions",
-          "name": "Woodchopper Extensions",
+          "name": "Reverse Cable Wood Chops",
           "sets": 1,
           "reps": 12,
-          "rest": 60
+          "rest": 60,
+          "notes": "Each side. A band works if there is no cable machine."
         },
         {
           "exercise": "standing-quad-stretch",

@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-26.7",
+ "revision": "2026-12-26.8",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -14730,9 +14730,10 @@
    ]
   },
   {
-   "id": "reverse-cable-wood-chops",
+   "id": "woodchopper-extensions",
    "name": "Reverse Cable Wood Chops",
    "aliases": [
+    "Woodchopper Extensions",
     "Reverse Cable Wood Chop",
     "Low-to-High Wood Chop"
    ],
@@ -19991,41 +19992,6 @@
    "source": "casey",
    "apps": [
     "eet"
-   ]
-  },
-  {
-   "id": "woodchopper-extensions",
-   "name": "Woodchopper Extensions",
-   "pattern": "elbow-extension",
-   "primary": [
-    "triceps",
-    "core",
-    "shoulders"
-   ],
-   "secondary": [],
-   "equipment": [
-    "resistance-band",
-    "squat-rack"
-   ],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Anchor the band low and stand facing away from it with a staggered stance.",
-    "Hold the band behind your head.",
-    "Drive your hands forward and up, straightening your elbows.",
-    "Return slowly."
-   ],
-   "variations": [
-    "Reverse Woodchopper Extensions",
-    "Iso Rev",
-    "Eccentric Rev Woodchopper Extensions"
-   ],
-   "variationOf": null,
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
    ]
   },
   {

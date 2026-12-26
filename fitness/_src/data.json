@@ -41,7 +41,7 @@
     "DB Lying Triceps Extensions": "elbow-extension",
     "DB Inverted Tricep Kickbacks": "elbow-extension",
     "DB Banded Skullcrusher Combo": "elbow-extension",
-    "Woodchopper Extensions": "elbow-extension",
+    "Woodchopper Extensions": "core-rotation",
     "Alt. Rev. DB Lunges": "lunge",
     "3-Way Lunge": "lunge",
     "DB Overhead Lunges": "lunge",
@@ -342,8 +342,7 @@
     "Alternating DB Step Ups": "lunge",
     "Side Plank with Leg Lift": "core-lateral",
     "DB Front Raises": "shoulder-raise",
-    "DB L Raises": "shoulder-raise",
-    "Reverse Cable Wood Chops": "core-rotation"
+    "DB L Raises": "shoulder-raise"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -5700,11 +5699,38 @@
       ]
     },
     "Woodchopper Extensions": {
+      "name": "Reverse Cable Wood Chops",
+      "id": "woodchopper-extensions",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "shoulders"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "unilateral": true,
+      "aliases": [
+        "Reverse Cable Wood Chop",
+        "Low-to-High Wood Chop"
+      ],
       "cues": [
-        "Anchor the band low and stand facing away from it with a staggered stance.",
-        "Hold the band behind your head.",
-        "Drive your hands forward and up, straightening your elbows.",
-        "Return slowly."
+        "Set a cable or band low and stand side-on to it with your feet wide.",
+        "Turn toward the anchor and hold the handle with both hands down by your hip.",
+        "Rotate your hips and torso away as you lift your hands up and across your body, arms nearly straight.",
+        "Finish with your hands above the opposite shoulder, letting your back foot pivot.",
+        "Return slowly. Do all reps on one side, then switch."
+      ],
+      "video": "/resources/ReverseCableWoodChop.mp4",
+      "variations": [],
+      "replace": [
+        "primary",
+        "secondary",
+        "equipment",
+        "cues",
+        "variations"
       ]
     },
     "Cable Crossover": {
@@ -9173,31 +9199,6 @@
         "Lower slowly, then swap which arm goes to the front on the next rep."
       ],
       "video": "/resources/DBLRaises.mp4"
-    },
-    "Reverse Cable Wood Chops": {
-      "primary": [
-        "core",
-        "obliques"
-      ],
-      "secondary": [
-        "shoulders"
-      ],
-      "equipment": [
-        "cable-machine"
-      ],
-      "unilateral": true,
-      "aliases": [
-        "Reverse Cable Wood Chop",
-        "Low-to-High Wood Chop"
-      ],
-      "cues": [
-        "Set a cable or band low and stand side-on to it with your feet wide.",
-        "Turn toward the anchor and hold the handle with both hands down by your hip.",
-        "Rotate your hips and torso away as you lift your hands up and across your body, arms nearly straight.",
-        "Finish with your hands above the opposite shoulder, letting your back foot pivot.",
-        "Return slowly. Do all reps on one side, then switch."
-      ],
-      "video": "/resources/ReverseCableWoodChop.mp4"
     }
   },
   "cueFixes": {
@@ -9415,8 +9416,7 @@
     "Alternating DB Step Ups",
     "Side Plank with Leg Lift",
     "DB Front Raises",
-    "DB L Raises",
-    "Reverse Cable Wood Chops"
+    "DB L Raises"
   ],
   "bwwrFocusAreas": [
     "Chest",
