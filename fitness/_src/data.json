@@ -41,7 +41,7 @@
     "DB Lying Triceps Extensions": "elbow-extension",
     "DB Inverted Tricep Kickbacks": "elbow-extension",
     "DB Banded Skullcrusher Combo": "elbow-extension",
-    "Woodchopper Extensions": "elbow-extension",
+    "Woodchopper Extensions": "core-rotation",
     "Alt. Rev. DB Lunges": "lunge",
     "3-Way Lunge": "lunge",
     "DB Overhead Lunges": "lunge",
@@ -113,7 +113,7 @@
     "Corkscrews": "core-rotation",
     "DB Suitcase Carry": "carry",
     "Physioball Hamstring Circle Curls": "leg-curl",
-    "Plank Walkouts": "core-stability",
+    "Plank Walkouts": "mobility",
     "Starfish Crunches": "core-flexion",
     "3-D Curls": "curl",
     "DB 45° Incline Drag Curls": "curl",
@@ -340,7 +340,9 @@
     "Front-Loaded Carries": "carry",
     "DB Overhead Carry": "carry",
     "Alternating DB Step Ups": "lunge",
-    "Side Plank with Leg Lift": "core-lateral"
+    "Side Plank with Leg Lift": "core-lateral",
+    "DB Front Raises": "shoulder-raise",
+    "DB L Raises": "shoulder-raise"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -3148,7 +3150,8 @@
     "Russian Twist": "Russian V-Twists",
     "Ab Wheel Rollout": "Ab-Roller",
     "High Hip Bucks": "Hip Bucks",
-    "Jackknives": "Jackknives - Level 1"
+    "Jackknives": "Jackknives - Level 1",
+    "Plank Walkouts": "Inchworm Walk-Outs"
   },
   "variationOf": {
     "Alpine Climbers": "Mountain Climbers",
@@ -3271,7 +3274,9 @@
     "Frame Carries": "DB Suitcase Carry",
     "DB Overhead Carry": "DB Suitcase Carry",
     "Alternating DB Step Ups": "DB Step Ups",
-    "Side Plank with Leg Lift": "Side Plank"
+    "Side Plank with Leg Lift": "Side Plank",
+    "DB Front Raises": "DB Raises",
+    "DB L Raises": "DB Raises"
   },
   "swaps": [
     [
@@ -4015,7 +4020,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/Crunches.mp4"
     },
     "DB 30° Incline Bench Press": {
       "cues": [
@@ -4119,7 +4125,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/Dips.mp4"
     },
     "Dragon Thrusts": {
       "cues": [
@@ -4168,7 +4175,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/HollowHold.mp4"
     },
     "Inverted Chin Curls": {
       "cues": [
@@ -4429,14 +4437,16 @@
         "bench"
       ],
       "aliases": [
-        "Bench Press"
+        "Bench Press",
+        "BB Bench Press"
       ],
       "cues": [
         "Lie on the bench with your eyes under the bar and feet flat on the floor.",
         "Grip just wider than your shoulders and squeeze your shoulder blades together.",
         "Lower the bar to your mid chest with elbows about 45° from your sides.",
         "Press back up over your shoulders until your arms are straight."
-      ]
+      ],
+      "video": "/resources/BarbellBenchPress.mp4"
     },
     "Close-Grip Bench Press": {
       "primary": [
@@ -5139,7 +5149,8 @@
         "Press your chest forward and swoop low to the floor, keeping hips and belly off the ground.",
         "When your shoulders are over your hands, reverse the movement.",
         "Return to vertical thighs."
-      ]
+      ],
+      "video": "/resources/PowerPushaways.mp4"
     },
     "Rotational Pushups": {
       "primary": [
@@ -5428,8 +5439,10 @@
     },
     "DB Overhead Press": {
       "aliases": [
-        "DB Shoulder Press"
-      ]
+        "DB Shoulder Press",
+        "DB OHP"
+      ],
+      "video": "/resources/DBOverheadPress.mp4"
     },
     "DB Waiter Curls": {
       "aliases": [
@@ -5571,10 +5584,23 @@
     },
     "Plank Walkouts": {
       "cues": [
-        "Stand tall and bend forward to put your hands on the floor.",
-        "Walk your hands out into a plank.",
-        "Hold for a moment, then walk your hands back.",
+        "Stand tall and hinge forward to put your hands on the floor.",
+        "Walk your hands out to a plank.",
+        "Walk your hands back toward your feet, keeping your legs as straight as you can.",
         "Stand up and repeat."
+      ],
+      "primary": [
+        "hamstrings",
+        "core"
+      ],
+      "secondary": [
+        "front-delts",
+        "chest"
+      ],
+      "replace": [
+        "primary",
+        "secondary",
+        "cues"
       ]
     },
     "Plate Squeezes": {
@@ -5643,7 +5669,8 @@
         "Hold the handle at your chest.",
         "Press it forward and across your body, rotating your hips and torso.",
         "Return slowly. Do both sides."
-      ]
+      ],
+      "video": "/resources/TubingRotationalChestPress.mp4"
     },
     "Tubing Sunrise-Sunset": {
       "cues": [
@@ -5672,11 +5699,38 @@
       ]
     },
     "Woodchopper Extensions": {
+      "name": "Reverse Cable Wood Chops",
+      "id": "woodchopper-extensions",
+      "primary": [
+        "core",
+        "obliques"
+      ],
+      "secondary": [
+        "shoulders"
+      ],
+      "equipment": [
+        "cable-machine"
+      ],
+      "unilateral": true,
+      "aliases": [
+        "Reverse Cable Wood Chop",
+        "Low-to-High Wood Chop"
+      ],
       "cues": [
-        "Anchor the band low and stand facing away from it with a staggered stance.",
-        "Hold the band behind your head.",
-        "Drive your hands forward and up, straightening your elbows.",
-        "Return slowly."
+        "Set a cable or band low and stand side-on to it with your feet wide.",
+        "Turn toward the anchor and hold the handle with both hands down by your hip.",
+        "Rotate your hips and torso away as you lift your hands up and across your body, arms nearly straight.",
+        "Finish with your hands above the opposite shoulder, letting your back foot pivot.",
+        "Return slowly. Do all reps on one side, then switch."
+      ],
+      "video": "/resources/ReverseCableWoodChop.mp4",
+      "variations": [],
+      "replace": [
+        "primary",
+        "secondary",
+        "equipment",
+        "cues",
+        "variations"
       ]
     },
     "Cable Crossover": {
@@ -5721,7 +5775,8 @@
       "variations": [
         "Single-arm, with a single handle",
         "Kneeling"
-      ]
+      ],
+      "video": "/resources/CableOverheadTricepExtensions.mp4"
     },
     "DB Overhead Tricep Extensions": {
       "primary": [
@@ -5748,6 +5803,10 @@
         "Seated",
         "Single-arm",
         "Lying on a bench, lowering until your upper arms are well behind your head"
+      ],
+      "video": "/resources/DBOverheadTricepExtensions.mp4",
+      "aliases": [
+        "DB OH Tricep Extensions"
       ]
     },
     "Banded Overhead Tricep Extensions": {
@@ -5767,7 +5826,8 @@
         "Brace your core and stand tall in a staggered stance.",
         "Straighten your arms overhead and squeeze the triceps.",
         "Lower slowly behind your head, keeping your elbows still."
-      ]
+      ],
+      "video": "/resources/CableOverheadTricepExtensions.mp4"
     },
     "Low-to-High Cable Crossover": {
       "primary": [
@@ -9084,6 +9144,61 @@
         "Lifted Side Planks"
       ],
       "video": "/resources/SidePlankWithLegLift.mp4"
+    },
+    "DB 30° Incline Bench Fly": {
+      "video": "/resources/DB30InclineBenchFly.mp4"
+    },
+    "DB Banded Skullcrusher Combo": {
+      "video": "/resources/DBBandedSkullcrusherCombo.mp4"
+    },
+    "DB Elbows Tucked Bench Press": {
+      "video": "/resources/DBElbowsTuckedBenchPress.mp4"
+    },
+    "DB Front Raises": {
+      "primary": [
+        "front-delts"
+      ],
+      "secondary": [
+        "side-delts"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "aliases": [
+        "Front Raise",
+        "Front Raises",
+        "Dumbbell Front Raise"
+      ],
+      "cues": [
+        "Stand tall holding a dumbbell in each hand in front of your thighs, palms facing you.",
+        "Keep your arms nearly straight and raise both dumbbells in front of you to shoulder height.",
+        "Pause at the top without leaning back or swinging.",
+        "Lower slowly to your thighs."
+      ],
+      "video": "/resources/DBFrontRaises.mp4"
+    },
+    "DB L Raises": {
+      "primary": [
+        "front-delts",
+        "side-delts"
+      ],
+      "secondary": [
+        "traps"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "unilateral": false,
+      "aliases": [
+        "L Raises"
+      ],
+      "cues": [
+        "Stand tall with a dumbbell in each hand at your sides.",
+        "Raise one arm straight out in front of you and the other straight out to the side, making an L.",
+        "Stop at shoulder height and pause without leaning or swinging.",
+        "Lower slowly, then swap which arm goes to the front on the next rep."
+      ],
+      "video": "/resources/DBLRaises.mp4"
     }
   },
   "cueFixes": {
@@ -9299,7 +9414,9 @@
     "Front-Loaded Carries",
     "DB Overhead Carry",
     "Alternating DB Step Ups",
-    "Side Plank with Leg Lift"
+    "Side Plank with Leg Lift",
+    "DB Front Raises",
+    "DB L Raises"
   ],
   "bwwrFocusAreas": [
     "Chest",
