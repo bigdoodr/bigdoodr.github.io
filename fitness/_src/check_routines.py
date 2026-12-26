@@ -19,8 +19,8 @@ KINDS = {"workout", "stretch", "core", "cardio"}
 MOVES = {"hold", "move"}
 SCOPES = {"perRound", "wholeChain"}
 SLUG = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
-TOP = {"format", "minFormat", "revision", "about", "routines"}
-ROUTINE = {"id", "revision", "name", "apps", "style", "kind", "series", "category", "description",
+TOP = {"format", "minFormat", "revision", "about", "groups", "routines"}
+ROUTINE = {"id", "revision", "name", "apps", "style", "kind", "series", "group", "category", "description",
            "credit", "accent", "icon", "builtIn", "steps"}
 TIMED_STEP = {"exercise", "name", "seconds", "rest", "sides", "restEachSide", "move", "notes"}
 SETS_STEP = {"exercise", "name", "sets", "seconds", "reps", "repsMax", "rest", "link", "rounds",
@@ -45,6 +45,12 @@ def main() -> int:
         bad("file", "format and minFormat must be whole numbers, minFormat <= format")
     if not isinstance(feed.get("revision"), str) or not feed["revision"]:
         bad("file", "revision must be a non-empty string; change it whenever the file changes")
+
+    groups = feed.get("groups", [])
+    if not isinstance(groups, list) or len(set(groups)) != len(groups):
+        bad("file", "groups must be a list of different names")
+        groups = []
+    group_of: dict[str, str | None] = {}
 
     seen: set[str] = set()
     for n, r in enumerate(feed.get("routines", [])):
@@ -72,6 +78,13 @@ def main() -> int:
             bad(where, "WorkoutRandomizer (bwwr) plays timed routines only, so style must be timed")
         if r.get("kind", "workout") not in KINDS:
             bad(where, f"kind must be one of {sorted(KINDS)}")
+        # Browse Routines files each program (a series, or a routine in none) under one group.
+        if "group" in r and r["group"] not in groups:
+            bad(where, f"group must be one of {groups}")
+        elif groups and "group" not in r and not r.get("builtIn"):
+            bad(where, f"group is missing; pick one of {groups}")
+        if r.get("series") and group_of.setdefault(r["series"], r.get("group")) != r.get("group"):
+            bad(where, f"every routine in {r['series']!r} needs the same group")
         credit = r.get("credit")
         if credit is not None:
             if not isinstance(credit, dict) or not credit.get("name"):
