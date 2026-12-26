@@ -169,6 +169,7 @@ def main() -> None:
             "style": "sets",
             "kind": "workout",
             "series": SERIES,
+            "group": "Whole Library",
             "description": (
                 f"Day {n} of {len(days)}. One pass through every exercise in the library, "
                 f"a few new ones each day: a mobility warm-up, {area.lower()} work and a stretch "

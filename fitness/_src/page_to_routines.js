@@ -29,6 +29,8 @@ Options
   --app eet|bwwr|both   which app the routines are for (default: eet). EET routines keep
                         sets and reps; anything for BWWR is timed (reps become seconds).
   --series NAME         EET series to list them under in Browse Routines
+  --group NAME          with --write, the filter the program is under in Browse Routines
+                        (default: the series' group, or the file's first one)
   --category NAME       BWWR folder (default: from the kind)
   --kind KIND           workout, stretch, core or cardio (default: guessed)
   --credit NAME         who made the routine (default: the site's name)
@@ -163,6 +165,9 @@ async function main() {
     const feed = JSON.parse(fs.readFileSync(ROUTINES, "utf8"));
     for (const e of entries) {
       const at = feed.routines.findIndex((r) => r.id === e.id);
+      const kin = feed.routines[at] || feed.routines.find((r) => e.series && r.series === e.series);
+      const group = o.group || (kin && kin.group) || (feed.groups || [])[0];
+      if (group) e.group = group;
       if (at >= 0 && !o.replace) throw new Error(`routines.json already has "${e.id}". Use --id-prefix or --replace.`);
       if (at >= 0) { e.revision = (feed.routines[at].revision || 1) + 1; feed.routines[at] = e; }
       else feed.routines.push(e);

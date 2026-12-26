@@ -113,7 +113,9 @@ It rewrites only that series and raises a day's revision only when its steps cha
 - `style`: `timed` (fixed seconds per step, like WorkoutRandomizer's saved routines) or
   `sets` (sets, reps and supersets, like ExpandableExerciseTimer's).
 - `kind`: `workout`, `stretch`, `core` or `cardio` (how WorkoutRandomizer files it in Apple Health).
-- `series` names the section a routine gets in both apps once it's added. `category` is a WorkoutRandomizer folder, used when there's no `series` (and by WorkoutRandomizer versions before series sections).
+- `series` names the program a routine belongs to; Browse Routines and My Programs show one row per series. `category` is a WorkoutRandomizer folder, used when there's no `series` (and by WorkoutRandomizer versions before series sections).
+- `group`: the filter the program is under in Browse Routines, one of the file's top-level `groups` (which also
+  sets the order of the filters). Every routine in a series needs the same one; built-in routines need none.
 - `builtIn`: for routines an app already has compiled in, that app's id for its own copy,
   so the app doesn't add a second copy.
 - `steps`: see below.

@@ -1,8 +1,16 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-24.3",
+  "revision": "2026-12-26.2",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
+  "groups": [
+    "At Home",
+    "Beginner",
+    "Build Muscle",
+    "Weekly Splits",
+    "Famous Lifters",
+    "Whole Library"
+  ],
   "routines": [
     {
       "id": "5-stretches-every-morning",
@@ -1261,7 +1269,7 @@
     },
     {
       "id": "home-workout-b-beginner",
-      "revision": 5,
+      "revision": 6,
       "name": "Home Workout B · Beginner",
       "apps": [
         "eet"
@@ -1299,7 +1307,7 @@
           "link": true
         },
         {
-          "exercise": "high-hip-bucks",
+          "exercise": "hip-bucks",
           "name": "High Hip Bucks",
           "sets": 1,
           "seconds": 60,
@@ -1567,7 +1575,7 @@
     },
     {
       "id": "home-workout-b-advanced",
-      "revision": 5,
+      "revision": 6,
       "name": "Home Workout B · Advanced",
       "apps": [
         "eet"
@@ -1605,7 +1613,7 @@
           "link": true
         },
         {
-          "exercise": "high-hip-bucks",
+          "exercise": "hip-bucks",
           "name": "High Hip Bucks",
           "sets": 1,
           "seconds": 60,
@@ -2075,54 +2083,6 @@
       ]
     },
     {
-      "id": "sample-mobility-break",
-      "revision": 1,
-      "name": "Sample: Mobility Break",
-      "apps": [
-        "bwwr"
-      ],
-      "style": "timed",
-      "kind": "stretch",
-      "category": "Samples",
-      "description": "A sample routine for trying Browse and Add. Take it out of routines.json once you've added your own.",
-      "accent": "teal",
-      "icon": "figure.flexibility",
-      "steps": [
-        {
-          "exercise": "cat-cow-stretch",
-          "name": "Cat-Cow Stretch",
-          "seconds": 45,
-          "rest": 10,
-          "sides": 1,
-          "move": "move"
-        },
-        {
-          "exercise": "worlds-greatest-stretch",
-          "name": "World's Greatest Stretch",
-          "seconds": 30,
-          "rest": 10,
-          "sides": 2,
-          "move": "move"
-        },
-        {
-          "exercise": "pigeon-pose",
-          "name": "Pigeon Pose",
-          "seconds": 45,
-          "rest": 10,
-          "sides": 2,
-          "move": "hold"
-        },
-        {
-          "exercise": "childs-pose",
-          "name": "Child's Pose",
-          "seconds": 60,
-          "rest": 0,
-          "sides": 1,
-          "move": "hold"
-        }
-      ]
-    },
-    {
       "id": "hiit-1-to-1-circuit",
       "revision": 1,
       "name": "HIIT: 1-to-1 Circuit",
@@ -2132,6 +2092,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Set for Set HIIT",
+      "group": "At Home",
       "category": "HIIT",
       "description": "Five moves, 30 seconds on and 30 seconds off, two rounds. About 10 minutes, no equipment.",
       "credit": {
@@ -2236,6 +2197,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Set for Set HIIT",
+      "group": "At Home",
       "category": "HIIT",
       "description": "One move, 20 seconds on and 10 seconds off, eight times. Four minutes. Swap in whichever move is hardest for you.",
       "credit": {
@@ -2322,6 +2284,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Set for Set HIIT",
+      "group": "At Home",
       "category": "HIIT",
       "description": "Five moves, 40 seconds on and 20 seconds off, four rounds. About 20 minutes.",
       "credit": {
@@ -2508,6 +2471,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Set for Set HIIT",
+      "group": "At Home",
       "category": "HIIT",
       "description": "Six moves, 20 seconds on and 10 seconds off, five rounds. About 15 minutes.",
       "credit": {
@@ -2760,6 +2724,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Set for Set HIIT",
+      "group": "At Home",
       "category": "HIIT",
       "description": "Fifteen moves in a row, 40 seconds on and 20 seconds off. About 15 minutes. For an easier day, try 30 on and 30 off.",
       "credit": {
@@ -2890,46 +2855,6 @@
       ]
     },
     {
-      "id": "sample-bodyweight-circuit",
-      "revision": 2,
-      "name": "Sample: Bodyweight Circuit",
-      "apps": [
-        "eet"
-      ],
-      "style": "sets",
-      "kind": "workout",
-      "series": "Samples",
-      "description": "A sample routine for trying Browse and Add. Take it out of routines.json once you've added your own.",
-      "accent": "teal",
-      "icon": "figure.strengthtraining.functional",
-      "steps": [
-        {
-          "exercise": "squats",
-          "name": "Bodyweight Squats",
-          "sets": 1,
-          "reps": 15,
-          "rest": 0,
-          "rounds": 3
-        },
-        {
-          "exercise": "push-ups",
-          "name": "Push-Ups",
-          "sets": 1,
-          "reps": 10,
-          "rest": 0,
-          "link": true
-        },
-        {
-          "exercise": "planks",
-          "name": "Planks",
-          "sets": 1,
-          "seconds": 30,
-          "rest": 60,
-          "link": true
-        }
-      ]
-    },
-    {
       "id": "video-recording-day-1",
       "revision": 2,
       "name": "Recording Day 1: Push",
@@ -2939,6 +2864,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 1, day 1 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
       "accent": "red",
       "icon": "video.fill",
@@ -3063,6 +2989,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 1, day 2 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 16 exercises, about an hour with rest.",
       "accent": "indigo",
       "icon": "video.fill",
@@ -3193,6 +3120,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 1, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 13 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
@@ -3306,6 +3234,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 1, day 4 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 14 exercises, about an hour with rest.",
       "accent": "red",
       "icon": "video.fill",
@@ -3421,6 +3350,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 2, day 1 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
       "accent": "indigo",
       "icon": "video.fill",
@@ -3540,7 +3470,7 @@
     },
     {
       "id": "video-recording-day-6",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 6: Legs",
       "apps": [
         "eet"
@@ -3548,7 +3478,8 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
-      "description": "Week 2, day 2 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
+      "group": "Whole Library",
+      "description": "Week 2, day 2 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 13 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
       "steps": [
@@ -3607,13 +3538,6 @@
           "notes": "Each side."
         },
         {
-          "exercise": "high-hip-bucks",
-          "name": "High Hip Bucks",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
-        },
-        {
           "exercise": "physioball-hamstring-circle-curls",
           "name": "Physioball Hamstring Circle Curls",
           "sets": 1,
@@ -3651,13 +3575,6 @@
           "rest": 90
         },
         {
-          "exercise": "jackknives",
-          "name": "Jackknives",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
-        },
-        {
           "exercise": "side-plank",
           "name": "Side Plank",
           "sets": 1,
@@ -3677,6 +3594,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 2, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 16 exercises, about an hour with rest.",
       "accent": "red",
       "icon": "video.fill",
@@ -3806,6 +3724,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 2, day 4 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
       "accent": "indigo",
       "icon": "video.fill",
@@ -3930,6 +3849,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 3, day 1 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 13 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
@@ -4043,6 +3963,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 3, day 2 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 14 exercises, about an hour with rest.",
       "accent": "red",
       "icon": "video.fill",
@@ -4158,6 +4079,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 3, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
       "accent": "indigo",
       "icon": "video.fill",
@@ -4284,6 +4206,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Video Recording Plan",
+      "group": "Whole Library",
       "description": "Week 3, day 4 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 14 exercises, about an hour with rest.",
       "accent": "green",
       "icon": "video.fill",
@@ -4403,6 +4326,7 @@
       "style": "timed",
       "kind": "workout",
       "series": "Athlean-X 10-Minute Home Workout",
+      "group": "At Home",
       "category": "Home Workouts",
       "description": "Ten no-equipment moves that hit legs, push, abs and back, 15 seconds on and 15 off, 1 round. About 5 minutes.",
       "credit": {
@@ -4501,6 +4425,7 @@
       "style": "timed",
       "kind": "workout",
       "series": "Athlean-X 10-Minute Home Workout",
+      "group": "At Home",
       "category": "Home Workouts",
       "description": "Ten no-equipment moves that hit legs, push, abs and back, 20 seconds on and 10 off, 2 rounds with 30 seconds between rounds. About 10 minutes.",
       "credit": {
@@ -4674,6 +4599,7 @@
       "style": "timed",
       "kind": "workout",
       "series": "Athlean-X 10-Minute Home Workout",
+      "group": "At Home",
       "category": "Home Workouts",
       "description": "Ten no-equipment moves that hit legs, push, abs and back, 25 seconds on and 5 off, 3 rounds with 30 seconds between rounds. About 15 minutes.",
       "credit": {
@@ -4922,6 +4848,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Athlean-X Fat Burning Home Workout",
+      "group": "At Home",
       "category": "Fat Burning",
       "description": "Three blocks of four bodyweight moves (lower body, upper body, core). The first three of each block run 15 on and 15 off, the fourth is a 30-second burnout, then 30 seconds' rest. 1 round, about 7 minutes.",
       "credit": {
@@ -5032,6 +4959,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Athlean-X Fat Burning Home Workout",
+      "group": "At Home",
       "category": "Fat Burning",
       "description": "Three blocks of four bodyweight moves (lower body, upper body, core). The first three of each block run 20 on and 10 off, the fourth is a 30-second burnout, then 30 seconds' rest. 2 rounds, about 14 minutes.",
       "credit": {
@@ -5229,6 +5157,7 @@
       "style": "timed",
       "kind": "cardio",
       "series": "Athlean-X Fat Burning Home Workout",
+      "group": "At Home",
       "category": "Fat Burning",
       "description": "Three blocks of four bodyweight moves (lower body, upper body, core). The first three of each block run 25 on and 5 off, the fourth is a 30-second burnout, then 30 seconds' rest. 3 rounds, about 22 minutes.",
       "credit": {
@@ -5513,6 +5442,7 @@
       "style": "timed",
       "kind": "workout",
       "series": "Athlean-X Bodyweight Leg Workout",
+      "group": "At Home",
       "category": "Legs",
       "description": "Four circuits: three leg moves back to back (15 on, 15 off), 30 seconds' rest, then two 30-second-per-leg hip and adductor fixes. No equipment. About 16 minutes.",
       "credit": {
@@ -5683,6 +5613,7 @@
       "style": "timed",
       "kind": "workout",
       "series": "Athlean-X Bodyweight Leg Workout",
+      "group": "At Home",
       "category": "Legs",
       "description": "Four circuits: three leg moves back to back (20 on, 10 off), 30 seconds' rest, then two 30-second-per-leg hip and adductor fixes. No equipment. About 17 minutes.",
       "credit": {
@@ -5853,6 +5784,7 @@
       "style": "timed",
       "kind": "workout",
       "series": "Athlean-X Bodyweight Leg Workout",
+      "group": "At Home",
       "category": "Legs",
       "description": "Four circuits: three leg moves back to back (25 on, 5 off), 30 seconds' rest, then two 30-second-per-leg hip and adductor fixes. No equipment. About 17 minutes.",
       "credit": {
@@ -6022,6 +5954,7 @@
       ],
       "style": "timed",
       "kind": "stretch",
+      "group": "At Home",
       "category": "Stretches",
       "description": "Four quick morning stretches for hamstrings, groin, hip flexors and the back and shoulders. About three minutes.",
       "credit": {
@@ -6075,6 +6008,7 @@
       ],
       "style": "timed",
       "kind": "workout",
+      "group": "At Home",
       "category": "Upper Body",
       "description": "Five pike, handstand and plank moves for the shoulders, 30 seconds each with 15 seconds' rest, four rounds with 30 seconds between. About 15 minutes.",
       "credit": {
@@ -6253,6 +6187,7 @@
       ],
       "style": "timed",
       "kind": "workout",
+      "group": "At Home",
       "category": "Home Workouts",
       "description": "The no-equipment version: a five-minute warm-up, four full-body supersets of 40 seconds on and 35 off (two rounds each), a three-move finisher and a short cool-down. About 30 minutes.",
       "credit": {
@@ -6514,6 +6449,7 @@
       ],
       "style": "sets",
       "kind": "workout",
+      "group": "At Home",
       "description": "Six floor ab moves done extinction style: repeat each with 10 seconds' rest until you can't hit the target, then move on. Three sets each is a starting point. No equipment.",
       "credit": {
         "name": "Athlean-X",
@@ -6579,6 +6515,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Perfect Pushup Workout",
+      "group": "At Home",
       "description": "Five pushups to failure, one each for the upper, middle and lower chest, adduction and power, with v-sit holds between them in place of rest. Two rounds.",
       "credit": {
         "name": "Athlean-X",
@@ -6674,6 +6611,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Perfect Pushup Workout",
+      "group": "At Home",
       "description": "Five pushups to failure, one each for the upper, middle and lower chest, adduction and power, with v-sit scissor holds between them in place of rest. Two rounds.",
       "credit": {
         "name": "Athlean-X",
@@ -6769,6 +6707,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Perfect Pushup Workout",
+      "group": "At Home",
       "description": "Five pushups to failure, one each for the upper, middle and lower chest, adduction and power, with scissor v-ups between them in place of rest. Two rounds.",
       "credit": {
         "name": "Athlean-X",
@@ -6863,6 +6802,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Beginner Full Body (Month 1)",
+      "group": "Beginner",
       "description": "Month one, Monday, Wednesday or Friday (alternate with B). A squat, a vertical press, a row and a split squat, 3 sets of 12 to 15.",
       "credit": {
         "name": "Athlean-X",
@@ -6917,6 +6857,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Beginner Full Body (Month 1)",
+      "group": "Beginner",
       "description": "Month one, Monday, Wednesday or Friday (alternate with A). A hinge, a lunge, a pushup and a pulldown, 3 sets of 12 to 15.",
       "credit": {
         "name": "Athlean-X",
@@ -6973,6 +6914,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Beginner Full Body (Month 1)",
+      "group": "Beginner",
       "description": "Month one, Tuesday and Thursday. Rollups paired with a light suitcase carry, 3 rounds.",
       "credit": {
         "name": "Athlean-X",
@@ -7011,6 +6953,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Full Body Workout Plan",
+      "group": "Beginner",
       "description": "Three days a week, alternating with B. Heavy squats and bench press for 5s, hip thrusts, weighted chin-ups, a farmer's carry and face pulls.",
       "credit": {
         "name": "Athlean-X",
@@ -7088,6 +7031,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Full Body Workout Plan",
+      "group": "Beginner",
       "description": "Three days a week, alternating with A. Deadlifts and overhead press for 5s, a lighter squat or lunge, barbell rows, an overhead carry and a corrective.",
       "credit": {
         "name": "Athlean-X",
@@ -7163,6 +7107,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 1 to 4, session 1 of 4: upper body. Five sets of each move, finishing all sets before the next. Needs a pull-up bar and dip bars or a sturdy edge.",
       "credit": {
         "name": "Set For Set",
@@ -7222,6 +7167,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 1 to 4, session 2 of 4: lower body. Five sets of each move, finishing all sets before the next. No equipment.",
       "credit": {
         "name": "Set For Set",
@@ -7289,6 +7235,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 1 to 4, session 3 of 4: upper body. Five sets of each move, finishing all sets before the next. Needs a pull-up bar and dip bars or a sturdy edge.",
       "credit": {
         "name": "Set For Set",
@@ -7351,6 +7298,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 1 to 4, session 4 of 4: lower body. Five sets of each move, finishing all sets before the next. No equipment.",
       "credit": {
         "name": "Set For Set",
@@ -7417,6 +7365,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 5 to 8, session 1 of 4: upper body. Five sets of each move, finishing all sets before the next. Needs a pull-up bar and dip bars or a sturdy edge.",
       "credit": {
         "name": "Set For Set",
@@ -7484,6 +7433,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 5 to 8, session 2 of 4: lower body. Five sets of each move, finishing all sets before the next. No equipment; a bench for the Bulgarian split squats.",
       "credit": {
         "name": "Set For Set",
@@ -7543,6 +7493,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 5 to 8, session 3 of 4: upper body. Five sets of each move, finishing all sets before the next. Needs a pull-up bar and dip bars or a sturdy edge.",
       "credit": {
         "name": "Set For Set",
@@ -7610,6 +7561,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "8-Week Bodyweight Plan",
+      "group": "At Home",
       "description": "Weeks 5 to 8, session 4 of 4: lower body. Five sets of each move, finishing all sets before the next. No equipment.",
       "credit": {
         "name": "Set For Set",
@@ -7675,6 +7627,7 @@
       ],
       "style": "sets",
       "kind": "workout",
+      "group": "At Home",
       "description": "Pull-ups and pushups, then two supersets for the back, shoulders and triceps, and slow wall slides. Needs a pull-up bar and a bench or chair.",
       "credit": {
         "name": "Set For Set",
@@ -7754,6 +7707,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Beginner Home Workout (3 Days)",
+      "group": "At Home",
       "description": "Three days a week, no equipment. Pushups, chair dips, planks and mountain climbers. Three sets each with a minute's rest, plus a short warm-up and cool-down.",
       "credit": {
         "name": "Set For Set",
@@ -7859,6 +7813,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Beginner Home Workout (3 Days)",
+      "group": "At Home",
       "description": "Three days a week, no equipment. Squats, walking lunges and glute bridges. Three sets each with a minute's rest, plus a short warm-up and cool-down.",
       "credit": {
         "name": "Set For Set",
@@ -7956,6 +7911,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Beginner Home Workout (3 Days)",
+      "group": "At Home",
       "description": "Three days a week, no equipment. Bicycle crunches, supermans and jumping jacks. Three sets each with a minute's rest, plus a short warm-up and cool-down.",
       "credit": {
         "name": "Set For Set",
@@ -8052,6 +8008,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 1-4, day 1 of 4 (chest and abs). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8128,6 +8085,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 1-4, day 2 of 4 (back and traps). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8198,6 +8156,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 1-4, day 3 of 4 (shoulders and arms). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8276,6 +8235,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 1-4, day 4 of 4 (legs and calves). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8342,6 +8302,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 5-8, day 1 of 4 (chest and abs). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8421,6 +8382,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 5-8, day 2 of 4 (back and traps). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8492,6 +8454,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 5-8, day 3 of 4 (shoulders and arms). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8570,6 +8533,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 5-8, day 4 of 4 (legs and calves). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8637,6 +8601,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 9-12, day 1 of 4 (chest and abs). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8711,6 +8676,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 9-12, day 2 of 4 (back and traps). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8781,6 +8747,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 9-12, day 3 of 4 (shoulders and arms). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8859,6 +8826,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 12-Week Muscle Gain",
+      "group": "Build Muscle",
       "description": "Weeks 9-12, day 4 of 4 (legs and calves). Train close to failure and add weight once you hit the top of the range on every set. Rest 2 to 5 minutes on the big lifts, 1 to 2 on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -8929,6 +8897,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Full Body 3-Day",
+      "group": "Beginner",
       "description": "Monday, Wednesday, Friday; session 1 of 3. Squats, rows, RDLs, dips and shoulder work. Add weight on the main lifts over time, reps first on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -9002,6 +8971,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Full Body 3-Day",
+      "group": "Beginner",
       "description": "Monday, Wednesday, Friday; session 2 of 3. Bench, chin-ups, leg press, presses, lunges and leg isolation. Add weight on the main lifts over time, reps first on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -9082,6 +9052,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Full Body 3-Day",
+      "group": "Beginner",
       "description": "Monday, Wednesday, Friday; session 3 of 3. Deadlifts, presses, rows, hip thrusts and arms. Add weight on the main lifts over time, reps first on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -9163,6 +9134,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Dumbbell",
+      "group": "Beginner",
       "description": "Day 1 of 4 (upper, lower, push, pull), dumbbells and a bench only. Add reps each week, then weight once you hit the top of the range. Rest is your call; about 90 seconds on big moves and 60 on the rest is a start.",
       "credit": {
         "name": "Set For Set",
@@ -9235,6 +9207,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Dumbbell",
+      "group": "Beginner",
       "description": "Day 2 of 4 (upper, lower, push, pull), dumbbells and a bench only. Add reps each week, then weight once you hit the top of the range. Rest is your call; about 90 seconds on big moves and 60 on the rest is a start.",
       "credit": {
         "name": "Set For Set",
@@ -9313,6 +9286,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Dumbbell",
+      "group": "Beginner",
       "description": "Day 3 of 4 (upper, lower, push, pull), dumbbells and a bench only. Add reps each week, then weight once you hit the top of the range. Rest is your call; about 90 seconds on big moves and 60 on the rest is a start.",
       "credit": {
         "name": "Set For Set",
@@ -9386,6 +9360,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Dumbbell",
+      "group": "Beginner",
       "description": "Day 4 of 4 (upper, lower, push, pull), dumbbells and a bench only. Add reps each week, then weight once you hit the top of the range. Rest is your call; about 90 seconds on big moves and 60 on the rest is a start.",
       "credit": {
         "name": "Set For Set",
@@ -9456,6 +9431,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Legends Split",
+      "group": "Weekly Splits",
       "description": "Day 1 of 4 (Mon, Tue, Thu, Fri). A classic bodybuilding split: stop most sets 1 to 2 reps short of failure, 2 to 3 minutes' rest on big lifts, 60 to 90 seconds on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -9528,6 +9504,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Legends Split",
+      "group": "Weekly Splits",
       "description": "Day 2 of 4 (Mon, Tue, Thu, Fri). A classic bodybuilding split: stop most sets 1 to 2 reps short of failure, 2 to 3 minutes' rest on big lifts, 60 to 90 seconds on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -9592,6 +9569,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Legends Split",
+      "group": "Weekly Splits",
       "description": "Day 3 of 4 (Mon, Tue, Thu, Fri). A classic bodybuilding split: stop most sets 1 to 2 reps short of failure, 2 to 3 minutes' rest on big lifts, 60 to 90 seconds on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -9654,6 +9632,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Legends Split",
+      "group": "Weekly Splits",
       "description": "Day 4 of 4 (Mon, Tue, Thu, Fri). A classic bodybuilding split: stop most sets 1 to 2 reps short of failure, 2 to 3 minutes' rest on big lifts, 60 to 90 seconds on the rest.",
       "credit": {
         "name": "Set For Set",
@@ -9730,6 +9709,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Beginner 3-Day",
+      "group": "Beginner",
       "description": "Beginner 3-Day program (Mon pull, Wed push, Fri full body), session 1 of 3. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -9804,6 +9784,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Beginner 3-Day",
+      "group": "Beginner",
       "description": "Beginner 3-Day program (Mon pull, Wed push, Fri full body), session 2 of 3. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -9879,6 +9860,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Beginner 3-Day",
+      "group": "Beginner",
       "description": "Beginner 3-Day program (Mon pull, Wed push, Fri full body), session 3 of 3. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -9952,6 +9934,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Beginner 4-Day",
+      "group": "Beginner",
       "description": "Beginner 4-Day program (Mon pull, Tue push, Thu pull, Fri push), session 1 of 4. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10022,6 +10005,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Beginner 4-Day",
+      "group": "Beginner",
       "description": "Beginner 4-Day program (Mon pull, Tue push, Thu pull, Fri push), session 2 of 4. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10096,6 +10080,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Beginner 4-Day",
+      "group": "Beginner",
       "description": "Beginner 4-Day program (Mon pull, Tue push, Thu pull, Fri push), session 3 of 4. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10165,6 +10150,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Beginner 4-Day",
+      "group": "Beginner",
       "description": "Beginner 4-Day program (Mon pull, Tue push, Thu pull, Fri push), session 4 of 4. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10233,6 +10219,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Intermediate 5-Day",
+      "group": "Build Muscle",
       "description": "Intermediate 5-Day program (Mon, Tue, Thu, Fri, Sat), session 1 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10309,6 +10296,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Intermediate 5-Day",
+      "group": "Build Muscle",
       "description": "Intermediate 5-Day program (Mon, Tue, Thu, Fri, Sat), session 2 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10396,6 +10384,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Intermediate 5-Day",
+      "group": "Build Muscle",
       "description": "Intermediate 5-Day program (Mon, Tue, Thu, Fri, Sat), session 3 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10471,6 +10460,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Intermediate 5-Day",
+      "group": "Build Muscle",
       "description": "Intermediate 5-Day program (Mon, Tue, Thu, Fri, Sat), session 4 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10535,6 +10525,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Intermediate 5-Day",
+      "group": "Build Muscle",
       "description": "Intermediate 5-Day program (Mon, Tue, Thu, Fri, Sat), session 5 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10621,6 +10612,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Advanced 5-Day",
+      "group": "Build Muscle",
       "description": "Advanced 5-Day program (Mon, Tue, Thu, Fri, Sat), session 1 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10693,6 +10685,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Advanced 5-Day",
+      "group": "Build Muscle",
       "description": "Advanced 5-Day program (Mon, Tue, Thu, Fri, Sat), session 2 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10770,6 +10763,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Advanced 5-Day",
+      "group": "Build Muscle",
       "description": "Advanced 5-Day program (Mon, Tue, Thu, Fri, Sat), session 3 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10849,6 +10843,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Advanced 5-Day",
+      "group": "Build Muscle",
       "description": "Advanced 5-Day program (Mon, Tue, Thu, Fri, Sat), session 4 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -10929,6 +10924,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bodybuilding Advanced 5-Day",
+      "group": "Build Muscle",
       "description": "Advanced 5-Day program (Mon, Tue, Thu, Fri, Sat), session 5 of 5. Rest isn't set in the article: about 3 minutes on the heaviest lift, 1 to 2 minutes on the rest. Add core work as you like.",
       "credit": {
         "name": "Set For Set",
@@ -11004,6 +11000,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "Run the A days three times a week, or A and B days for five or six. Keep 1 to 2 reps in reserve on heavy sets; paired moves are supersets.",
       "credit": {
         "name": "Set For Set",
@@ -11084,6 +11081,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "Run the A days three times a week, or A and B days for five or six. Keep 1 to 2 reps in reserve on heavy sets; paired moves are supersets.",
       "credit": {
         "name": "Set For Set",
@@ -11164,6 +11162,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "Run the A days three times a week, or A and B days for five or six. Keep 1 to 2 reps in reserve on heavy sets; paired moves are supersets.",
       "credit": {
         "name": "Set For Set",
@@ -11248,6 +11247,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "Run the A days three times a week, or A and B days for five or six. Keep 1 to 2 reps in reserve on heavy sets; paired moves are supersets.",
       "credit": {
         "name": "Set For Set",
@@ -11328,6 +11328,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "Run the A days three times a week, or A and B days for five or six. Keep 1 to 2 reps in reserve on heavy sets; paired moves are supersets.",
       "credit": {
         "name": "Set For Set",
@@ -11407,6 +11408,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "Run the A days three times a week, or A and B days for five or six. Keep 1 to 2 reps in reserve on heavy sets; paired moves are supersets.",
       "credit": {
         "name": "Set For Set",
@@ -11489,6 +11491,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "The strength version, three days a week. Loads are rough percentages of your 1-rep max; finish heavy sets with 2 or 3 good reps left.",
       "credit": {
         "name": "Set For Set",
@@ -11557,6 +11560,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "The strength version, three days a week. Loads are rough percentages of your 1-rep max; finish heavy sets with 2 or 3 good reps left.",
       "credit": {
         "name": "Set For Set",
@@ -11625,6 +11629,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Push Pull Legs",
+      "group": "Weekly Splits",
       "description": "The strength version, three days a week. Loads are rough percentages of your 1-rep max; finish heavy sets with 2 or 3 good reps left.",
       "credit": {
         "name": "Set For Set",
@@ -11699,6 +11704,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Upper/Lower",
+      "group": "Weekly Splits",
       "description": "Mon Upper A, Tue Lower A, Thu Upper B, Fri Lower B, for 8 to 12 weeks. Do 2 to 4 ramp-up sets before the first lift.",
       "credit": {
         "name": "Set For Set",
@@ -11779,6 +11785,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Upper/Lower",
+      "group": "Weekly Splits",
       "description": "Mon Upper A, Tue Lower A, Thu Upper B, Fri Lower B, for 8 to 12 weeks. Do 2 to 4 ramp-up sets before the first lift.",
       "credit": {
         "name": "Set For Set",
@@ -11848,6 +11855,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Upper/Lower",
+      "group": "Weekly Splits",
       "description": "Mon Upper A, Tue Lower A, Thu Upper B, Fri Lower B, for 8 to 12 weeks. Do 2 to 4 ramp-up sets before the first lift.",
       "credit": {
         "name": "Set For Set",
@@ -11928,6 +11936,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 4-Day Upper/Lower",
+      "group": "Weekly Splits",
       "description": "Mon Upper A, Tue Lower A, Thu Upper B, Fri Lower B, for 8 to 12 weeks. Do 2 to 4 ramp-up sets before the first lift.",
       "credit": {
         "name": "Set For Set",
@@ -11998,6 +12007,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set ULPPL 5-Day",
+      "group": "Weekly Splits",
       "description": "Upper, lower, rest, push, pull, legs, rest. The strength days go heavy; on the push, pull and leg days stop 1 to 3 reps short of failure.",
       "credit": {
         "name": "Set For Set",
@@ -12078,6 +12088,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set ULPPL 5-Day",
+      "group": "Weekly Splits",
       "description": "Upper, lower, rest, push, pull, legs, rest. The strength days go heavy; on the push, pull and leg days stop 1 to 3 reps short of failure.",
       "credit": {
         "name": "Set For Set",
@@ -12145,6 +12156,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set ULPPL 5-Day",
+      "group": "Weekly Splits",
       "description": "Upper, lower, rest, push, pull, legs, rest. The strength days go heavy; on the push, pull and leg days stop 1 to 3 reps short of failure.",
       "credit": {
         "name": "Set For Set",
@@ -12233,6 +12245,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set ULPPL 5-Day",
+      "group": "Weekly Splits",
       "description": "Upper, lower, rest, push, pull, legs, rest. The strength days go heavy; on the push, pull and leg days stop 1 to 3 reps short of failure.",
       "credit": {
         "name": "Set For Set",
@@ -12309,6 +12322,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set ULPPL 5-Day",
+      "group": "Weekly Splits",
       "description": "Upper, lower, rest, push, pull, legs, rest. The strength days go heavy; on the push, pull and leg days stop 1 to 3 reps short of failure.",
       "credit": {
         "name": "Set For Set",
@@ -12388,6 +12402,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Body Part Split",
+      "group": "Weekly Splits",
       "description": "Chest, back, arms, legs, shoulders, then two rest days. Add weight across sets or weeks and run it for 8 to 12 weeks.",
       "credit": {
         "name": "Set For Set",
@@ -12456,6 +12471,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Body Part Split",
+      "group": "Weekly Splits",
       "description": "Chest, back, arms, legs, shoulders, then two rest days. Add weight across sets or weeks and run it for 8 to 12 weeks.",
       "credit": {
         "name": "Set For Set",
@@ -12526,6 +12542,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Body Part Split",
+      "group": "Weekly Splits",
       "description": "Chest, back, arms, legs, shoulders, then two rest days. Add weight across sets or weeks and run it for 8 to 12 weeks.",
       "credit": {
         "name": "Set For Set",
@@ -12595,6 +12612,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Body Part Split",
+      "group": "Weekly Splits",
       "description": "Chest, back, arms, legs, shoulders, then two rest days. Add weight across sets or weeks and run it for 8 to 12 weeks.",
       "credit": {
         "name": "Set For Set",
@@ -12671,6 +12689,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Body Part Split",
+      "group": "Weekly Splits",
       "description": "Chest, back, arms, legs, shoulders, then two rest days. Add weight across sets or weeks and run it for 8 to 12 weeks.",
       "credit": {
         "name": "Set For Set",
@@ -12739,6 +12758,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 6-Day Split",
+      "group": "Weekly Splits",
       "description": "Push, pull, legs twice a week (or with a rest day after each three). Where a range of sets is given, start low. Add one core move after each session.",
       "credit": {
         "name": "Set For Set",
@@ -12810,6 +12830,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 6-Day Split",
+      "group": "Weekly Splits",
       "description": "Push, pull, legs twice a week (or with a rest day after each three). Where a range of sets is given, start low. Add one core move after each session.",
       "credit": {
         "name": "Set For Set",
@@ -12882,6 +12903,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 6-Day Split",
+      "group": "Weekly Splits",
       "description": "Push, pull, legs twice a week (or with a rest day after each three). Where a range of sets is given, start low. Add one core move after each session.",
       "credit": {
         "name": "Set For Set",
@@ -12947,6 +12969,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 6-Day Split",
+      "group": "Weekly Splits",
       "description": "Push, pull, legs twice a week (or with a rest day after each three). Where a range of sets is given, start low. Add one core move after each session.",
       "credit": {
         "name": "Set For Set",
@@ -13028,6 +13051,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 6-Day Split",
+      "group": "Weekly Splits",
       "description": "Push, pull, legs twice a week (or with a rest day after each three). Where a range of sets is given, start low. Add one core move after each session.",
       "credit": {
         "name": "Set For Set",
@@ -13101,6 +13125,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set 6-Day Split",
+      "group": "Weekly Splits",
       "description": "Push, pull, legs twice a week (or with a rest day after each three). Where a range of sets is given, start low. Add one core move after each session.",
       "credit": {
         "name": "Set For Set",
@@ -13181,6 +13206,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Three days a week, the same full-body session, for six weeks. Use a weight you can just manage for 10 and don't train to failure.",
       "credit": {
         "name": "Set For Set",
@@ -13266,6 +13292,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Alternate with Workout Two, three days a week. The first set of each muscle is a lighter warm-up; the rest go to failure. Add weight when the 8th rep stops being a failure rep.",
       "credit": {
         "name": "Set For Set",
@@ -13369,6 +13396,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Alternate with Workout One, three days a week. The first set of each muscle is a lighter warm-up; the rest go to failure.",
       "credit": {
         "name": "Set For Set",
@@ -13444,6 +13472,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Four days a week, rotating three workouts. Two all-out sets per move: the first to failure, the second about 10% lighter, also to failure. On moves with 3 sets, the first is a warm-up.",
       "credit": {
         "name": "Set For Set",
@@ -13539,6 +13568,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Four days a week, rotating three workouts. Two all-out sets per move, the second about 10% lighter. On moves with 3 sets, the first is a warm-up.",
       "credit": {
         "name": "Set For Set",
@@ -13598,6 +13628,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Four days a week, rotating three workouts. Two all-out sets per move, the second about 10% lighter. On moves with 3 sets, the first is a warm-up.",
       "credit": {
         "name": "Set For Set",
@@ -13678,6 +13709,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Day 1 of a 7-day cycle. Warm up, then one set per move taken to failure, plus 2 to 4 forced reps or rest-pause. Controlled reps.",
       "credit": {
         "name": "Set For Set",
@@ -13776,6 +13808,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Day 2 of a 7-day cycle. Warm up, then one set per move to failure, plus forced reps or rest-pause.",
       "credit": {
         "name": "Set For Set",
@@ -13861,6 +13894,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Day 4 of a 7-day cycle. Warm up, then one set per move to failure, plus forced reps or rest-pause.",
       "credit": {
         "name": "Set For Set",
@@ -13954,6 +13988,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Dorian Yates Programs",
+      "group": "Famous Lifters",
       "description": "Day 6 of a 7-day cycle. Warm up, then one set per move to failure, plus forced reps or rest-pause.",
       "credit": {
         "name": "Set For Set",
@@ -14038,6 +14073,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Mentzer's original Heavy Duty, twice a week. Every set goes to failure in 6 to 8 strict reps; paired moves are done back to back.",
       "credit": {
         "name": "Set For Set",
@@ -14150,6 +14186,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Mentzer's original Heavy Duty, twice a week. Every set goes to failure in 6 to 8 strict reps; paired moves are done back to back.",
       "credit": {
         "name": "Set For Set",
@@ -14256,6 +14293,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Run workouts 1, 2, 3, then 2 again, with 4 to 7 days' rest between. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14325,6 +14363,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Run workouts 1, 2, 3, then 2 again, with 4 to 7 days' rest between. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14386,6 +14425,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Run workouts 1, 2, 3, then 2 again, with 4 to 7 days' rest between. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14449,6 +14489,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Three sessions with 4 to 7 days' rest between. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14522,6 +14563,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Three sessions with 4 to 7 days' rest between. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14596,6 +14638,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Three sessions with 4 to 7 days' rest between. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14657,6 +14700,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Alternate with Workout 2 every 5 to 7 days, sometimes longer. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14704,6 +14748,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Alternate with Workout 1 every 5 to 7 days, sometimes longer. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -14750,6 +14795,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "A high-volume split Mentzer used before Heavy Duty, one muscle group a day. Most lifters will want to cut some of the sets.",
       "credit": {
         "name": "Set For Set",
@@ -14811,6 +14857,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "A high-volume split Mentzer used before Heavy Duty, one muscle group a day. Most lifters will want to cut some of the sets.",
       "credit": {
         "name": "Set For Set",
@@ -14872,6 +14919,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "A high-volume split Mentzer used before Heavy Duty, one muscle group a day. Most lifters will want to cut some of the sets.",
       "credit": {
         "name": "Set For Set",
@@ -14935,6 +14983,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "A high-volume split Mentzer used before Heavy Duty, one muscle group a day. Most lifters will want to cut some of the sets.",
       "credit": {
         "name": "Set For Set",
@@ -15002,6 +15051,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "A high-volume split Mentzer used before Heavy Duty, one muscle group a day. Most lifters will want to cut some of the sets.",
       "credit": {
         "name": "Set For Set",
@@ -15076,6 +15126,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Set for Set's own Heavy Duty-style template, four days spread over the week with extra rest. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -15145,6 +15196,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Set for Set's own Heavy Duty-style template, four days spread over the week with extra rest. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -15212,6 +15264,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Set for Set's own Heavy Duty-style template, four days spread over the week with extra rest. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -15283,6 +15336,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Mike Mentzer Programs",
+      "group": "Famous Lifters",
       "description": "Set for Set's own Heavy Duty-style template, four days spread over the week with extra rest. One set to failure, strict and controlled.",
       "credit": {
         "name": "Set For Set",
@@ -15351,6 +15405,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set DoggCrapp",
+      "group": "Famous Lifters",
       "description": "Three days a week: A1, B1, A2, then B2, A3, B3. This one is chest, shoulders, triceps and back, one all-out set each. Swap a move when it stalls. For experienced lifters.",
       "credit": {
         "name": "Set For Set",
@@ -15416,6 +15471,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set DoggCrapp",
+      "group": "Famous Lifters",
       "description": "Three days a week: A1, B1, A2, then B2, A3, B3. This one is biceps, forearms, calves, hamstrings and quads, one all-out set each. Swap a move when it stalls. For experienced lifters.",
       "credit": {
         "name": "Set For Set",
@@ -15480,6 +15536,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set DoggCrapp",
+      "group": "Famous Lifters",
       "description": "Three days a week: A1, B1, A2, then B2, A3, B3. This one is chest, shoulders, triceps and back, one all-out set each. Swap a move when it stalls. For experienced lifters.",
       "credit": {
         "name": "Set For Set",
@@ -15544,6 +15601,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set DoggCrapp",
+      "group": "Famous Lifters",
       "description": "Three days a week: A1, B1, A2, then B2, A3, B3. This one is biceps, forearms, calves, hamstrings and quads, one all-out set each. Swap a move when it stalls. For experienced lifters.",
       "credit": {
         "name": "Set For Set",
@@ -15608,6 +15666,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set DoggCrapp",
+      "group": "Famous Lifters",
       "description": "Three days a week: A1, B1, A2, then B2, A3, B3. This one is chest, shoulders, triceps and back, one all-out set each. Swap a move when it stalls. For experienced lifters.",
       "credit": {
         "name": "Set For Set",
@@ -15671,6 +15730,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set DoggCrapp",
+      "group": "Famous Lifters",
       "description": "Three days a week: A1, B1, A2, then B2, A3, B3. This one is biceps, forearms, calves, hamstrings and quads, one all-out set each. Swap a move when it stalls. For experienced lifters.",
       "credit": {
         "name": "Set For Set",
@@ -15733,6 +15793,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Sam Sulek Style",
+      "group": "Famous Lifters",
       "description": "Four sessions in rotation (chest, back, legs, arms), about 45 minutes each. Take the last set of each move to failure. Beginners: 3 days a week and stop 1 to 2 reps short.",
       "credit": {
         "name": "Set For Set",
@@ -15794,6 +15855,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Sam Sulek Style",
+      "group": "Famous Lifters",
       "description": "Four sessions in rotation (chest, back, legs, arms), about 45 minutes each. Take the last set of each move to failure. Beginners: 3 days a week and stop 1 to 2 reps short.",
       "credit": {
         "name": "Set For Set",
@@ -15868,6 +15930,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Sam Sulek Style",
+      "group": "Famous Lifters",
       "description": "Four sessions in rotation (chest, back, legs, arms), about 45 minutes each. Take the last set of each move to failure. Beginners: 3 days a week and stop 1 to 2 reps short.",
       "credit": {
         "name": "Set For Set",
@@ -15933,6 +15996,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Sam Sulek Style",
+      "group": "Famous Lifters",
       "description": "Four sessions in rotation (chest, back, legs, arms), about 45 minutes each. Take the last set of each move to failure. Beginners: 3 days a week and stop 1 to 2 reps short.",
       "credit": {
         "name": "Set For Set",
@@ -15998,6 +16062,7 @@
       ],
       "style": "timed",
       "kind": "cardio",
+      "group": "Famous Lifters",
       "description": "A strongman-style circuit, timed version: 30 seconds on, 30 off at each of four stations, three rounds. No sled: reverse lunges for the drag, an incline walk for the push, heavy dumbbells for the carry.",
       "credit": {
         "name": "Set For Set",
@@ -16102,6 +16167,7 @@
       ],
       "style": "sets",
       "kind": "workout",
+      "group": "Beginner",
       "description": "Twice a week for eight weeks, the same full-body session. Leave about 4 reps in reserve in weeks 1 and 2, working down to 1 or 2 by weeks 7 and 8.",
       "credit": {
         "name": "Set For Set",
@@ -16192,6 +16258,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Over-40 Muscle Plan",
+      "group": "Build Muscle",
       "description": "Three lifting days a week with HIIT cardio on Saturday and easy cardio on rest days. Add weight gradually.",
       "credit": {
         "name": "Set For Set",
@@ -16262,6 +16329,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Over-40 Muscle Plan",
+      "group": "Build Muscle",
       "description": "Three lifting days a week with HIIT cardio on Saturday and easy cardio on rest days. Add weight gradually.",
       "credit": {
         "name": "Set For Set",
@@ -16333,6 +16401,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Over-40 Muscle Plan",
+      "group": "Build Muscle",
       "description": "Three lifting days a week with HIIT cardio on Saturday and easy cardio on rest days. Add weight gradually.",
       "credit": {
         "name": "Set For Set",
@@ -16403,6 +16472,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Greek God Physique",
+      "group": "Build Muscle",
       "description": "Five days in blocks of two and three, upper and lower alternating. Weeks 1 to 4 learn the lifts, 5 to 8 add reps then weight, 9 to 11 push accessories harder, week 12 deloads.",
       "credit": {
         "name": "Set For Set",
@@ -16480,6 +16550,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Greek God Physique",
+      "group": "Build Muscle",
       "description": "Five days in blocks of two and three, upper and lower alternating. Weeks 1 to 4 learn the lifts, 5 to 8 add reps then weight, 9 to 11 push accessories harder, week 12 deloads.",
       "credit": {
         "name": "Set For Set",
@@ -16555,6 +16626,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Greek God Physique",
+      "group": "Build Muscle",
       "description": "Five days in blocks of two and three, upper and lower alternating. Weeks 1 to 4 learn the lifts, 5 to 8 add reps then weight, 9 to 11 push accessories harder, week 12 deloads.",
       "credit": {
         "name": "Set For Set",
@@ -16630,6 +16702,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Greek God Physique",
+      "group": "Build Muscle",
       "description": "Five days in blocks of two and three, upper and lower alternating. Weeks 1 to 4 learn the lifts, 5 to 8 add reps then weight, 9 to 11 push accessories harder, week 12 deloads.",
       "credit": {
         "name": "Set For Set",
@@ -16704,6 +16777,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Greek God Physique",
+      "group": "Build Muscle",
       "description": "Five days in blocks of two and three, upper and lower alternating. Weeks 1 to 4 learn the lifts, 5 to 8 add reps then weight, 9 to 11 push accessories harder, week 12 deloads.",
       "credit": {
         "name": "Set For Set",
@@ -16785,6 +16859,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set The Rock Style",
+      "group": "Famous Lifters",
       "description": "Six days a week of straight sets that get heavier each week, then giant sets with 30 to 45 seconds between moves and 1 to 1.5 minutes between rounds.",
       "credit": {
         "name": "Set For Set",
@@ -16865,6 +16940,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set The Rock Style",
+      "group": "Famous Lifters",
       "description": "Six days a week of straight sets that get heavier each week, then giant sets with 30 to 45 seconds between moves and 1 to 1.5 minutes between rounds.",
       "credit": {
         "name": "Set For Set",
@@ -16938,6 +17014,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set The Rock Style",
+      "group": "Famous Lifters",
       "description": "Six days a week of straight sets that get heavier each week, then giant sets with 30 to 45 seconds between moves and 1 to 1.5 minutes between rounds.",
       "credit": {
         "name": "Set For Set",
@@ -17013,6 +17090,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set The Rock Style",
+      "group": "Famous Lifters",
       "description": "Six days a week of straight sets that get heavier each week, then giant sets with 30 to 45 seconds between moves and 1 to 1.5 minutes between rounds.",
       "credit": {
         "name": "Set For Set",
@@ -17157,6 +17235,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set The Rock Style",
+      "group": "Famous Lifters",
       "description": "Six days a week of straight sets that get heavier each week, then giant sets with 30 to 45 seconds between moves and 1 to 1.5 minutes between rounds.",
       "credit": {
         "name": "Set For Set",
@@ -17266,6 +17345,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set The Rock Style",
+      "group": "Famous Lifters",
       "description": "Six days a week of straight sets that get heavier each week, then giant sets with 30 to 45 seconds between moves and 1 to 1.5 minutes between rounds.",
       "credit": {
         "name": "Set For Set",
@@ -17338,6 +17418,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Arnold Split",
+      "group": "Famous Lifters",
       "description": "Six days a week, each muscle twice. Mondays and Thursdays. Rest long enough to repeat your reps; after four weeks, deload for a week.",
       "credit": {
         "name": "Set For Set",
@@ -17440,6 +17521,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Arnold Split",
+      "group": "Famous Lifters",
       "description": "Six days a week, each muscle twice. Tuesdays. Rest long enough to repeat your reps; after four weeks, deload for a week.",
       "credit": {
         "name": "Set For Set",
@@ -17585,6 +17667,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Arnold Split",
+      "group": "Famous Lifters",
       "description": "Six days a week, each muscle twice. Fridays. Rest long enough to repeat your reps; after four weeks, deload for a week.",
       "credit": {
         "name": "Set For Set",
@@ -17730,6 +17813,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Arnold Split",
+      "group": "Famous Lifters",
       "description": "Six days a week, each muscle twice. Wednesdays. Rest long enough to repeat your reps; after four weeks, deload for a week.",
       "credit": {
         "name": "Set For Set",
@@ -17827,6 +17911,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Arnold Split",
+      "group": "Famous Lifters",
       "description": "Six days a week, each muscle twice. Saturdays. Rest long enough to repeat your reps; after four weeks, deload for a week.",
       "credit": {
         "name": "Set For Set",
@@ -17914,6 +17999,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "An 8-day cycle: three training days, a rest day, three more, a rest day. Low sets, hard effort, drop sets where marked.",
       "credit": {
         "name": "Set For Set",
@@ -17974,6 +18060,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "An 8-day cycle: three training days, a rest day, three more, a rest day. Low sets, hard effort, drop sets where marked.",
       "credit": {
         "name": "Set For Set",
@@ -18043,6 +18130,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "An 8-day cycle: three training days, a rest day, three more, a rest day. Low sets, hard effort, drop sets where marked.",
       "credit": {
         "name": "Set For Set",
@@ -18111,6 +18199,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "An 8-day cycle: three training days, a rest day, three more, a rest day. Low sets, hard effort, drop sets where marked.",
       "credit": {
         "name": "Set For Set",
@@ -18187,6 +18276,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "An 8-day cycle: three training days, a rest day, three more, a rest day. Low sets, hard effort, drop sets where marked.",
       "credit": {
         "name": "Set For Set",
@@ -18254,6 +18344,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "An 8-day cycle: three training days, a rest day, three more, a rest day. Low sets, hard effort, drop sets where marked.",
       "credit": {
         "name": "Set For Set",
@@ -18324,6 +18415,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "Set for Set's 3-day version of the split: legs, push and pull on non-consecutive days, repeated weekly.",
       "credit": {
         "name": "Set For Set",
@@ -18376,6 +18468,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "Set for Set's 3-day version of the split: legs, push and pull on non-consecutive days, repeated weekly.",
       "credit": {
         "name": "Set For Set",
@@ -18431,6 +18524,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Chris Bumstead Split",
+      "group": "Famous Lifters",
       "description": "Set for Set's 3-day version of the split: legs, push and pull on non-consecutive days, repeated weekly.",
       "credit": {
         "name": "Set For Set",
@@ -18484,6 +18578,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bro Split",
+      "group": "Weekly Splits",
       "description": "Five days, one main lift and body part each. Rest 2 minutes between heavy sets and 90 seconds on the rest; add rest days as you need.",
       "credit": {
         "name": "Set For Set",
@@ -18576,6 +18671,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bro Split",
+      "group": "Weekly Splits",
       "description": "Five days, one main lift and body part each. Rest 2 minutes between heavy sets and 90 seconds on the rest; add rest days as you need.",
       "credit": {
         "name": "Set For Set",
@@ -18655,6 +18751,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bro Split",
+      "group": "Weekly Splits",
       "description": "Five days, one main lift and body part each. Rest 2 minutes between heavy sets and 90 seconds on the rest; add rest days as you need.",
       "credit": {
         "name": "Set For Set",
@@ -18750,6 +18847,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bro Split",
+      "group": "Weekly Splits",
       "description": "Five days, one main lift and body part each. Rest 2 minutes between heavy sets and 90 seconds on the rest; add rest days as you need.",
       "credit": {
         "name": "Set For Set",
@@ -18835,6 +18933,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Set for Set Bro Split",
+      "group": "Weekly Splits",
       "description": "Five days, one main lift and body part each. Rest 2 minutes between heavy sets and 90 seconds on the rest; add rest days as you need.",
       "credit": {
         "name": "Set For Set",
@@ -18929,6 +19028,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 1 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (9 of 14 today), the rest are 12 reps. About 17 minutes.",
       "accent": "red",
       "icon": "checklist",
@@ -19043,6 +19143,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 2 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, pull work and a stretch to finish. Bodyweight moves are timed (5 of 15 today), the rest are 12 reps. About 22 minutes.",
       "accent": "blue",
       "icon": "checklist",
@@ -19167,6 +19268,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 3 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (10 of 15 today), the rest are 12 reps. About 21 minutes.",
       "accent": "green",
       "icon": "checklist",
@@ -19292,6 +19394,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 4 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (14 of 15 today), the rest are 12 reps. About 16 minutes.",
       "accent": "orange",
       "icon": "checklist",
@@ -19414,6 +19517,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 5 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, conditioning work and a stretch to finish. Bodyweight moves are timed (14 of 14 today), the rest are 12 reps. About 15 minutes.",
       "accent": "pink",
       "icon": "checklist",
@@ -19529,6 +19633,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 6 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (6 of 14 today), the rest are 12 reps. About 19 minutes.",
       "accent": "red",
       "icon": "checklist",
@@ -19644,6 +19749,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 7 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, pull work and a stretch to finish. Bodyweight moves are timed (7 of 15 today), the rest are 12 reps. About 22 minutes.",
       "accent": "blue",
       "icon": "checklist",
@@ -19761,7 +19867,7 @@
     },
     {
       "id": "every-exercise-day-8",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 8: Legs",
       "apps": [
         "eet"
@@ -19769,7 +19875,8 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 8 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (9 of 15 today), the rest are 12 reps. About 21 minutes.",
+      "group": "Whole Library",
+      "description": "Day 8 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (8 of 14 today), the rest are 12 reps. About 20 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -19854,13 +19961,6 @@
           "rest": 60
         },
         {
-          "exercise": "high-hip-bucks",
-          "name": "High Hip Bucks",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
           "exercise": "physioball-around-the-worlds",
           "name": "Physioball Around the Worlds",
           "sets": 1,
@@ -19886,7 +19986,7 @@
     },
     {
       "id": "every-exercise-day-9",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 9: Core",
       "apps": [
         "eet"
@@ -19894,7 +19994,8 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
-      "description": "Day 9 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (12 of 15 today), the rest are 12 reps. About 19 minutes.",
+      "group": "Whole Library",
+      "description": "Day 9 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (11 of 14 today), the rest are 12 reps. About 18 minutes.",
       "accent": "orange",
       "icon": "checklist",
       "steps": [
@@ -19957,13 +20058,6 @@
           "rest": 20
         },
         {
-          "exercise": "jackknives",
-          "name": "Jackknives",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
           "exercise": "starfish-crunches",
           "name": "Starfish Crunches",
           "sets": 1,
@@ -20019,6 +20113,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 10 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, conditioning work and a stretch to finish. Bodyweight moves are timed (14 of 14 today), the rest are 12 reps. About 16 minutes.",
       "accent": "pink",
       "icon": "checklist",
@@ -20136,6 +20231,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 11 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (6 of 14 today), the rest are 12 reps. About 19 minutes.",
       "accent": "red",
       "icon": "checklist",
@@ -20253,6 +20349,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 12 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, pull work and a stretch to finish. Bodyweight moves are timed (5 of 14 today), the rest are 12 reps. About 20 minutes.",
       "accent": "blue",
       "icon": "checklist",
@@ -20369,6 +20466,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 13 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (9 of 15 today), the rest are 12 reps. About 21 minutes.",
       "accent": "green",
       "icon": "checklist",
@@ -20493,6 +20591,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 14 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (14 of 15 today), the rest are 12 reps. About 17 minutes.",
       "accent": "orange",
       "icon": "checklist",
@@ -20616,6 +20715,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 15 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, conditioning work and a stretch to finish. Bodyweight moves are timed (14 of 14 today), the rest are 12 reps. About 14 minutes.",
       "accent": "pink",
       "icon": "checklist",
@@ -20731,6 +20831,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 16 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (6 of 14 today), the rest are 12 reps. About 19 minutes.",
       "accent": "red",
       "icon": "checklist",
@@ -20847,6 +20948,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 17 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, pull work and a stretch to finish. Bodyweight moves are timed (6 of 14 today), the rest are 12 reps. About 19 minutes.",
       "accent": "blue",
       "icon": "checklist",
@@ -20962,6 +21064,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 18 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (11 of 15 today), the rest are 12 reps. About 22 minutes.",
       "accent": "green",
       "icon": "checklist",
@@ -21089,6 +21192,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 19 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (13 of 14 today), the rest are 12 reps. About 16 minutes.",
       "accent": "orange",
       "icon": "checklist",
@@ -21205,6 +21309,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 20 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, conditioning work and a stretch to finish. Bodyweight moves are timed (13 of 13 today), the rest are 12 reps. About 13 minutes.",
       "accent": "pink",
       "icon": "checklist",
@@ -21313,6 +21418,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 21 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (7 of 14 today), the rest are 12 reps. About 18 minutes.",
       "accent": "red",
       "icon": "checklist",
@@ -21427,6 +21533,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 22 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (10 of 14 today), the rest are 12 reps. About 21 minutes.",
       "accent": "green",
       "icon": "checklist",
@@ -21547,6 +21654,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 23 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (12 of 14 today), the rest are 12 reps. About 15 minutes.",
       "accent": "orange",
       "icon": "checklist",
@@ -21663,6 +21771,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 24 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (4 of 13 today), the rest are 12 reps. About 18 minutes.",
       "accent": "red",
       "icon": "checklist",
@@ -21770,6 +21879,7 @@
       "style": "sets",
       "kind": "workout",
       "series": "Every Exercise Plan",
+      "group": "Whole Library",
       "description": "Day 25 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (13 of 13 today), the rest are 12 reps. About 16 minutes.",
       "accent": "orange",
       "icon": "checklist",
