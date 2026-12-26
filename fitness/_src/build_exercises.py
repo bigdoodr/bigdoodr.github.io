@@ -204,6 +204,8 @@ class Build:
             ex["name"], ex["id"] = override["name"], override.get("id") or slug(override["name"])
         if override.get("video"):
             ex["video"] = override["video"]
+        if "unilateral" in override:
+            ex["unilateral"] = override["unilateral"]
         if override.get("credit") and (not credit or "cues" in override.get("replace", [])):
             credit = dict(override["credit"])
         fallback = self.data.get("vaultMuscles", {}).get(stem)
