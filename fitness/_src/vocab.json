@@ -233,6 +233,11 @@
       "id": "landmine",
       "name": "Landmine (barbell)",
       "kind": "weight"
+    },
+    {
+      "id": "gym-machine",
+      "name": "Gym Machine",
+      "kind": "weight"
     }
   ],
   "equipmentNames": {
@@ -268,7 +273,10 @@
     "barbells": "barbell",
     "ez bar": "barbell",
     "ez-bar": "barbell",
-    "ez curl bar": "barbell"
+    "ez curl bar": "barbell",
+    "machine": "gym-machine",
+    "gym machine": "gym-machine",
+    "smith machine": "gym-machine"
   },
   "patterns": [
     {

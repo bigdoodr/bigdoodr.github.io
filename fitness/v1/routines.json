@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-26.2",
+  "revision": "2026-12-26.4",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -892,7 +892,7 @@
     },
     {
       "id": "perfect-shoulder-workout",
-      "revision": 2,
+      "revision": 3,
       "name": "Perfect Shoulder Workout",
       "apps": [
         "eet"
@@ -930,6 +930,7 @@
           "notes": "10, 8, 6, 6RM. Finish with 1 set of banded overhead DB press × 15."
         },
         {
+          "exercise": "delt-stretch-tri-set-21s",
           "name": "Delt Stretch Tri-Set (21s)",
           "sets": 3,
           "reps": 21,
@@ -964,7 +965,7 @@
     },
     {
       "id": "perfect-leg-workout",
-      "revision": 3,
+      "revision": 4,
       "name": "Perfect Leg Workout",
       "apps": [
         "eet"
@@ -1030,6 +1031,7 @@
           "notes": "Each leg."
         },
         {
+          "exercise": "lateral-band-walks",
           "name": "Hip Band Ladder Finisher",
           "sets": 2,
           "rest": 10,
@@ -1039,7 +1041,7 @@
     },
     {
       "id": "perfect-biceps-workout",
-      "revision": 3,
+      "revision": 4,
       "name": "Perfect Biceps Workout",
       "apps": [
         "eet"
@@ -1106,6 +1108,7 @@
           "notes": "To failure, using the stretch reflex."
         },
         {
+          "exercise": "db-curl-trifecta",
           "name": "DB Curl Trifecta",
           "sets": 2,
           "reps": 24,
@@ -2463,7 +2466,7 @@
     },
     {
       "id": "hiit-20-10-circuit",
-      "revision": 1,
+      "revision": 2,
       "name": "HIIT: 20/10 Circuit",
       "apps": [
         "bwwr"
@@ -2491,7 +2494,8 @@
           "move": "move"
         },
         {
-          "name": "Shuffle | Reverse Lunge",
+          "exercise": "shuffle-to-reverse-lunge",
+          "name": "Shuffle to Reverse Lunge",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2522,7 +2526,8 @@
           "move": "move"
         },
         {
-          "name": "Jab | Cross | Shuffle",
+          "exercise": "jab-cross-shuffle",
+          "name": "Jab, Cross, Shuffle",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2537,7 +2542,8 @@
           "move": "move"
         },
         {
-          "name": "Shuffle | Reverse Lunge",
+          "exercise": "shuffle-to-reverse-lunge",
+          "name": "Shuffle to Reverse Lunge",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2568,7 +2574,8 @@
           "move": "move"
         },
         {
-          "name": "Jab | Cross | Shuffle",
+          "exercise": "jab-cross-shuffle",
+          "name": "Jab, Cross, Shuffle",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2583,7 +2590,8 @@
           "move": "move"
         },
         {
-          "name": "Shuffle | Reverse Lunge",
+          "exercise": "shuffle-to-reverse-lunge",
+          "name": "Shuffle to Reverse Lunge",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2614,7 +2622,8 @@
           "move": "move"
         },
         {
-          "name": "Jab | Cross | Shuffle",
+          "exercise": "jab-cross-shuffle",
+          "name": "Jab, Cross, Shuffle",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2629,7 +2638,8 @@
           "move": "move"
         },
         {
-          "name": "Shuffle | Reverse Lunge",
+          "exercise": "shuffle-to-reverse-lunge",
+          "name": "Shuffle to Reverse Lunge",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2660,7 +2670,8 @@
           "move": "move"
         },
         {
-          "name": "Jab | Cross | Shuffle",
+          "exercise": "jab-cross-shuffle",
+          "name": "Jab, Cross, Shuffle",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2675,7 +2686,8 @@
           "move": "move"
         },
         {
-          "name": "Shuffle | Reverse Lunge",
+          "exercise": "shuffle-to-reverse-lunge",
+          "name": "Shuffle to Reverse Lunge",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -2706,7 +2718,8 @@
           "move": "move"
         },
         {
-          "name": "Jab | Cross | Shuffle",
+          "exercise": "jab-cross-shuffle",
+          "name": "Jab, Cross, Shuffle",
           "seconds": 20,
           "rest": 0,
           "sides": 1,
@@ -2716,7 +2729,7 @@
     },
     {
       "id": "hiit-run-through",
-      "revision": 1,
+      "revision": 2,
       "name": "HIIT: The Run Through",
       "apps": [
         "bwwr"
@@ -2753,6 +2766,7 @@
           "move": "move"
         },
         {
+          "exercise": "up-downs",
           "name": "Up Downs",
           "seconds": 40,
           "rest": 20,
@@ -2816,13 +2830,15 @@
           "move": "move"
         },
         {
-          "name": "Shuffle | Reverse Lunge",
+          "exercise": "shuffle-to-reverse-lunge",
+          "name": "Shuffle to Reverse Lunge",
           "seconds": 40,
           "rest": 20,
           "sides": 1,
           "move": "move"
         },
         {
+          "exercise": "power-lunge",
           "name": "Power Lunge",
           "seconds": 40,
           "rest": 20,
@@ -2838,7 +2854,8 @@
           "move": "move"
         },
         {
-          "name": "Jab | Cross | Shuffle",
+          "exercise": "jab-cross-shuffle",
+          "name": "Jab, Cross, Shuffle",
           "seconds": 40,
           "rest": 20,
           "sides": 1,
@@ -4317,7 +4334,7 @@
     },
     {
       "id": "10-minute-home-workout-beginner",
-      "revision": 1,
+      "revision": 2,
       "name": "10-Minute Home Workout: Beginner",
       "apps": [
         "bwwr",
@@ -4354,6 +4371,7 @@
           "move": "move"
         },
         {
+          "exercise": "power-ups",
           "name": "Power Ups",
           "seconds": 15,
           "rest": 15,
@@ -4361,6 +4379,7 @@
           "move": "move"
         },
         {
+          "exercise": "pounding-trunk-lifts",
           "name": "Pounding Trunk Lifts",
           "seconds": 15,
           "rest": 15,
@@ -4376,6 +4395,7 @@
           "move": "move"
         },
         {
+          "exercise": "triceps-toe-taps",
           "name": "Triceps Toe Taps",
           "seconds": 15,
           "rest": 15,
@@ -4391,6 +4411,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 15,
           "rest": 15,
@@ -4406,6 +4427,7 @@
           "move": "move"
         },
         {
+          "exercise": "standing-ab-twists",
           "name": "Standing Ab Twists",
           "seconds": 15,
           "rest": 0,
@@ -4416,7 +4438,7 @@
     },
     {
       "id": "10-minute-home-workout-intermediate",
-      "revision": 1,
+      "revision": 2,
       "name": "10-Minute Home Workout: Intermediate",
       "apps": [
         "bwwr",
@@ -4453,6 +4475,7 @@
           "move": "move"
         },
         {
+          "exercise": "power-ups",
           "name": "Power Ups",
           "seconds": 20,
           "rest": 10,
@@ -4460,6 +4483,7 @@
           "move": "move"
         },
         {
+          "exercise": "pounding-trunk-lifts",
           "name": "Pounding Trunk Lifts",
           "seconds": 20,
           "rest": 10,
@@ -4475,6 +4499,7 @@
           "move": "move"
         },
         {
+          "exercise": "triceps-toe-taps",
           "name": "Triceps Toe Taps",
           "seconds": 20,
           "rest": 10,
@@ -4490,6 +4515,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 20,
           "rest": 10,
@@ -4505,6 +4531,7 @@
           "move": "move"
         },
         {
+          "exercise": "standing-ab-twists",
           "name": "Standing Ab Twists",
           "seconds": 20,
           "rest": 30,
@@ -4528,6 +4555,7 @@
           "move": "move"
         },
         {
+          "exercise": "power-ups",
           "name": "Power Ups",
           "seconds": 20,
           "rest": 10,
@@ -4535,6 +4563,7 @@
           "move": "move"
         },
         {
+          "exercise": "pounding-trunk-lifts",
           "name": "Pounding Trunk Lifts",
           "seconds": 20,
           "rest": 10,
@@ -4550,6 +4579,7 @@
           "move": "move"
         },
         {
+          "exercise": "triceps-toe-taps",
           "name": "Triceps Toe Taps",
           "seconds": 20,
           "rest": 10,
@@ -4565,6 +4595,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 20,
           "rest": 10,
@@ -4580,6 +4611,7 @@
           "move": "move"
         },
         {
+          "exercise": "standing-ab-twists",
           "name": "Standing Ab Twists",
           "seconds": 20,
           "rest": 0,
@@ -4590,7 +4622,7 @@
     },
     {
       "id": "10-minute-home-workout-advanced",
-      "revision": 1,
+      "revision": 2,
       "name": "10-Minute Home Workout: Advanced",
       "apps": [
         "bwwr",
@@ -4627,6 +4659,7 @@
           "move": "move"
         },
         {
+          "exercise": "power-ups",
           "name": "Power Ups",
           "seconds": 25,
           "rest": 5,
@@ -4634,6 +4667,7 @@
           "move": "move"
         },
         {
+          "exercise": "pounding-trunk-lifts",
           "name": "Pounding Trunk Lifts",
           "seconds": 25,
           "rest": 5,
@@ -4649,6 +4683,7 @@
           "move": "move"
         },
         {
+          "exercise": "triceps-toe-taps",
           "name": "Triceps Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -4664,6 +4699,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -4679,6 +4715,7 @@
           "move": "move"
         },
         {
+          "exercise": "standing-ab-twists",
           "name": "Standing Ab Twists",
           "seconds": 25,
           "rest": 30,
@@ -4702,6 +4739,7 @@
           "move": "move"
         },
         {
+          "exercise": "power-ups",
           "name": "Power Ups",
           "seconds": 25,
           "rest": 5,
@@ -4709,6 +4747,7 @@
           "move": "move"
         },
         {
+          "exercise": "pounding-trunk-lifts",
           "name": "Pounding Trunk Lifts",
           "seconds": 25,
           "rest": 5,
@@ -4724,6 +4763,7 @@
           "move": "move"
         },
         {
+          "exercise": "triceps-toe-taps",
           "name": "Triceps Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -4739,6 +4779,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -4754,6 +4795,7 @@
           "move": "move"
         },
         {
+          "exercise": "standing-ab-twists",
           "name": "Standing Ab Twists",
           "seconds": 25,
           "rest": 30,
@@ -4777,6 +4819,7 @@
           "move": "move"
         },
         {
+          "exercise": "power-ups",
           "name": "Power Ups",
           "seconds": 25,
           "rest": 5,
@@ -4784,6 +4827,7 @@
           "move": "move"
         },
         {
+          "exercise": "pounding-trunk-lifts",
           "name": "Pounding Trunk Lifts",
           "seconds": 25,
           "rest": 5,
@@ -4799,6 +4843,7 @@
           "move": "move"
         },
         {
+          "exercise": "triceps-toe-taps",
           "name": "Triceps Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -4814,6 +4859,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -4829,6 +4875,7 @@
           "move": "move"
         },
         {
+          "exercise": "standing-ab-twists",
           "name": "Standing Ab Twists",
           "seconds": 25,
           "rest": 0,
@@ -4839,7 +4886,7 @@
     },
     {
       "id": "fat-burning-home-workout-beginner",
-      "revision": 2,
+      "revision": 3,
       "name": "Fat Burning Home Workout: Beginner",
       "apps": [
         "bwwr",
@@ -4860,6 +4907,7 @@
       "icon": "flame.fill",
       "steps": [
         {
+          "exercise": "split-squat-lateral-hops",
           "name": "Split Squat Lateral Hops",
           "seconds": 15,
           "rest": 15,
@@ -4875,6 +4923,7 @@
           "move": "move"
         },
         {
+          "exercise": "prisoner-walk-ups",
           "name": "Prisoner Walk-Ups",
           "seconds": 15,
           "rest": 15,
@@ -4882,6 +4931,7 @@
           "move": "move"
         },
         {
+          "exercise": "sidewinders",
           "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
@@ -4889,6 +4939,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-hops",
           "name": "Hover Hops",
           "seconds": 15,
           "rest": 15,
@@ -4896,6 +4947,7 @@
           "move": "move"
         },
         {
+          "exercise": "step-through-push-ups",
           "name": "Step-Through Push-Ups",
           "seconds": 15,
           "rest": 15,
@@ -4903,6 +4955,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 15,
           "rest": 15,
@@ -4910,6 +4963,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-pulses",
           "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
@@ -4917,6 +4971,7 @@
           "move": "move"
         },
         {
+          "exercise": "twisting-pistons",
           "name": "Twisting Pistons",
           "seconds": 15,
           "rest": 15,
@@ -4925,7 +4980,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -4940,6 +4995,7 @@
           "move": "move"
         },
         {
+          "exercise": "v-sit-pulses",
           "name": "V-Sit Pulses",
           "seconds": 30,
           "rest": 0,
@@ -4950,7 +5006,7 @@
     },
     {
       "id": "fat-burning-home-workout-intermediate",
-      "revision": 2,
+      "revision": 3,
       "name": "Fat Burning Home Workout: Intermediate",
       "apps": [
         "bwwr",
@@ -4971,6 +5027,7 @@
       "icon": "flame.fill",
       "steps": [
         {
+          "exercise": "split-squat-lateral-hops",
           "name": "Split Squat Lateral Hops",
           "seconds": 20,
           "rest": 10,
@@ -4986,6 +5043,7 @@
           "move": "move"
         },
         {
+          "exercise": "prisoner-walk-ups",
           "name": "Prisoner Walk-Ups",
           "seconds": 20,
           "rest": 10,
@@ -4993,6 +5051,7 @@
           "move": "move"
         },
         {
+          "exercise": "sidewinders",
           "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
@@ -5000,6 +5059,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-hops",
           "name": "Hover Hops",
           "seconds": 20,
           "rest": 10,
@@ -5007,6 +5067,7 @@
           "move": "move"
         },
         {
+          "exercise": "step-through-push-ups",
           "name": "Step-Through Push-Ups",
           "seconds": 20,
           "rest": 10,
@@ -5014,6 +5075,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 20,
           "rest": 10,
@@ -5021,6 +5083,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-pulses",
           "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5028,6 +5091,7 @@
           "move": "move"
         },
         {
+          "exercise": "twisting-pistons",
           "name": "Twisting Pistons",
           "seconds": 20,
           "rest": 10,
@@ -5036,7 +5100,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5051,6 +5115,7 @@
           "move": "move"
         },
         {
+          "exercise": "v-sit-pulses",
           "name": "V-Sit Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5058,6 +5123,7 @@
           "move": "move"
         },
         {
+          "exercise": "split-squat-lateral-hops",
           "name": "Split Squat Lateral Hops",
           "seconds": 20,
           "rest": 10,
@@ -5073,6 +5139,7 @@
           "move": "move"
         },
         {
+          "exercise": "prisoner-walk-ups",
           "name": "Prisoner Walk-Ups",
           "seconds": 20,
           "rest": 10,
@@ -5080,6 +5147,7 @@
           "move": "move"
         },
         {
+          "exercise": "sidewinders",
           "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
@@ -5087,6 +5155,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-hops",
           "name": "Hover Hops",
           "seconds": 20,
           "rest": 10,
@@ -5094,6 +5163,7 @@
           "move": "move"
         },
         {
+          "exercise": "step-through-push-ups",
           "name": "Step-Through Push-Ups",
           "seconds": 20,
           "rest": 10,
@@ -5101,6 +5171,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 20,
           "rest": 10,
@@ -5108,6 +5179,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-pulses",
           "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5115,6 +5187,7 @@
           "move": "move"
         },
         {
+          "exercise": "twisting-pistons",
           "name": "Twisting Pistons",
           "seconds": 20,
           "rest": 10,
@@ -5123,7 +5196,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5138,6 +5211,7 @@
           "move": "move"
         },
         {
+          "exercise": "v-sit-pulses",
           "name": "V-Sit Pulses",
           "seconds": 30,
           "rest": 0,
@@ -5148,7 +5222,7 @@
     },
     {
       "id": "fat-burning-home-workout-advanced",
-      "revision": 2,
+      "revision": 3,
       "name": "Fat Burning Home Workout: Advanced",
       "apps": [
         "bwwr",
@@ -5169,6 +5243,7 @@
       "icon": "flame.fill",
       "steps": [
         {
+          "exercise": "split-squat-lateral-hops",
           "name": "Split Squat Lateral Hops",
           "seconds": 25,
           "rest": 5,
@@ -5184,6 +5259,7 @@
           "move": "move"
         },
         {
+          "exercise": "prisoner-walk-ups",
           "name": "Prisoner Walk-Ups",
           "seconds": 25,
           "rest": 5,
@@ -5191,6 +5267,7 @@
           "move": "move"
         },
         {
+          "exercise": "sidewinders",
           "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
@@ -5198,6 +5275,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-hops",
           "name": "Hover Hops",
           "seconds": 25,
           "rest": 5,
@@ -5205,6 +5283,7 @@
           "move": "move"
         },
         {
+          "exercise": "step-through-push-ups",
           "name": "Step-Through Push-Ups",
           "seconds": 25,
           "rest": 5,
@@ -5212,6 +5291,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -5219,6 +5299,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-pulses",
           "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5226,6 +5307,7 @@
           "move": "move"
         },
         {
+          "exercise": "twisting-pistons",
           "name": "Twisting Pistons",
           "seconds": 25,
           "rest": 5,
@@ -5234,7 +5316,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5249,6 +5331,7 @@
           "move": "move"
         },
         {
+          "exercise": "v-sit-pulses",
           "name": "V-Sit Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5256,6 +5339,7 @@
           "move": "move"
         },
         {
+          "exercise": "split-squat-lateral-hops",
           "name": "Split Squat Lateral Hops",
           "seconds": 25,
           "rest": 5,
@@ -5271,6 +5355,7 @@
           "move": "move"
         },
         {
+          "exercise": "prisoner-walk-ups",
           "name": "Prisoner Walk-Ups",
           "seconds": 25,
           "rest": 5,
@@ -5278,6 +5363,7 @@
           "move": "move"
         },
         {
+          "exercise": "sidewinders",
           "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
@@ -5285,6 +5371,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-hops",
           "name": "Hover Hops",
           "seconds": 25,
           "rest": 5,
@@ -5292,6 +5379,7 @@
           "move": "move"
         },
         {
+          "exercise": "step-through-push-ups",
           "name": "Step-Through Push-Ups",
           "seconds": 25,
           "rest": 5,
@@ -5299,6 +5387,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -5306,6 +5395,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-pulses",
           "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5313,6 +5403,7 @@
           "move": "move"
         },
         {
+          "exercise": "twisting-pistons",
           "name": "Twisting Pistons",
           "seconds": 25,
           "rest": 5,
@@ -5321,7 +5412,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5336,6 +5427,7 @@
           "move": "move"
         },
         {
+          "exercise": "v-sit-pulses",
           "name": "V-Sit Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5343,6 +5435,7 @@
           "move": "move"
         },
         {
+          "exercise": "split-squat-lateral-hops",
           "name": "Split Squat Lateral Hops",
           "seconds": 25,
           "rest": 5,
@@ -5358,6 +5451,7 @@
           "move": "move"
         },
         {
+          "exercise": "prisoner-walk-ups",
           "name": "Prisoner Walk-Ups",
           "seconds": 25,
           "rest": 5,
@@ -5365,6 +5459,7 @@
           "move": "move"
         },
         {
+          "exercise": "sidewinders",
           "name": "Sidewinders",
           "seconds": 30,
           "rest": 30,
@@ -5372,6 +5467,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-hops",
           "name": "Hover Hops",
           "seconds": 25,
           "rest": 5,
@@ -5379,6 +5475,7 @@
           "move": "move"
         },
         {
+          "exercise": "step-through-push-ups",
           "name": "Step-Through Push-Ups",
           "seconds": 25,
           "rest": 5,
@@ -5386,6 +5483,7 @@
           "move": "move"
         },
         {
+          "exercise": "push-up-toe-taps",
           "name": "Push-Up Toe Taps",
           "seconds": 25,
           "rest": 5,
@@ -5393,6 +5491,7 @@
           "move": "move"
         },
         {
+          "exercise": "hover-pulses",
           "name": "Hover Pulses",
           "seconds": 30,
           "rest": 30,
@@ -5400,6 +5499,7 @@
           "move": "move"
         },
         {
+          "exercise": "twisting-pistons",
           "name": "Twisting Pistons",
           "seconds": 25,
           "rest": 5,
@@ -5408,7 +5508,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5423,6 +5523,7 @@
           "move": "move"
         },
         {
+          "exercise": "v-sit-pulses",
           "name": "V-Sit Pulses",
           "seconds": 30,
           "rest": 0,
@@ -5433,7 +5534,7 @@
     },
     {
       "id": "bodyweight-leg-workout-beginner",
-      "revision": 2,
+      "revision": 3,
       "name": "Bodyweight Leg Workout: Beginner",
       "apps": [
         "bwwr",
@@ -5470,6 +5571,7 @@
           "move": "move"
         },
         {
+          "exercise": "bodyweight-swings",
           "name": "Bodyweight Swings",
           "seconds": 15,
           "rest": 30,
@@ -5477,6 +5579,7 @@
           "move": "move"
         },
         {
+          "exercise": "jane-fondas",
           "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5484,6 +5587,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-adductor-slides",
           "name": "1½ Rep Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5515,6 +5619,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-jane-fondas",
           "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5522,6 +5627,7 @@
           "move": "move"
         },
         {
+          "exercise": "adductor-slides",
           "name": "Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5529,6 +5635,7 @@
           "move": "move"
         },
         {
+          "exercise": "never-ending-squats",
           "name": "Never-Ending Squats",
           "seconds": 15,
           "rest": 15,
@@ -5536,6 +5643,7 @@
           "move": "move"
         },
         {
+          "exercise": "bodyweight-hamstring-rdls",
           "name": "Bodyweight Hamstring RDLs",
           "seconds": 15,
           "rest": 15,
@@ -5543,6 +5651,7 @@
           "move": "move"
         },
         {
+          "exercise": "glute-power-rdls",
           "name": "Glute Power RDLs",
           "seconds": 15,
           "rest": 30,
@@ -5550,6 +5659,7 @@
           "move": "move"
         },
         {
+          "exercise": "jane-fondas",
           "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5557,6 +5667,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-adductor-slides",
           "name": "1½ Rep Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5564,7 +5675,8 @@
           "move": "move"
         },
         {
-          "name": "Reverse Creeping Lunges",
+          "exercise": "low-alternating-reverse-lunges",
+          "name": "Low Alternating Reverse Lunges",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -5587,6 +5699,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-jane-fondas",
           "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5594,6 +5707,7 @@
           "move": "move"
         },
         {
+          "exercise": "adductor-slides",
           "name": "Adductor Slides",
           "seconds": 30,
           "rest": 0,
@@ -5604,7 +5718,7 @@
     },
     {
       "id": "bodyweight-leg-workout-intermediate",
-      "revision": 2,
+      "revision": 3,
       "name": "Bodyweight Leg Workout: Intermediate",
       "apps": [
         "bwwr",
@@ -5641,6 +5755,7 @@
           "move": "move"
         },
         {
+          "exercise": "bodyweight-swings",
           "name": "Bodyweight Swings",
           "seconds": 20,
           "rest": 30,
@@ -5648,6 +5763,7 @@
           "move": "move"
         },
         {
+          "exercise": "jane-fondas",
           "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5655,6 +5771,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-adductor-slides",
           "name": "1½ Rep Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5686,6 +5803,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-jane-fondas",
           "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5693,6 +5811,7 @@
           "move": "move"
         },
         {
+          "exercise": "adductor-slides",
           "name": "Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5700,6 +5819,7 @@
           "move": "move"
         },
         {
+          "exercise": "never-ending-squats",
           "name": "Never-Ending Squats",
           "seconds": 20,
           "rest": 10,
@@ -5707,6 +5827,7 @@
           "move": "move"
         },
         {
+          "exercise": "bodyweight-hamstring-rdls",
           "name": "Bodyweight Hamstring RDLs",
           "seconds": 20,
           "rest": 10,
@@ -5714,6 +5835,7 @@
           "move": "move"
         },
         {
+          "exercise": "glute-power-rdls",
           "name": "Glute Power RDLs",
           "seconds": 20,
           "rest": 30,
@@ -5721,6 +5843,7 @@
           "move": "move"
         },
         {
+          "exercise": "jane-fondas",
           "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5728,6 +5851,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-adductor-slides",
           "name": "1½ Rep Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5735,7 +5859,8 @@
           "move": "move"
         },
         {
-          "name": "Reverse Creeping Lunges",
+          "exercise": "low-alternating-reverse-lunges",
+          "name": "Low Alternating Reverse Lunges",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5758,6 +5883,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-jane-fondas",
           "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5765,6 +5891,7 @@
           "move": "move"
         },
         {
+          "exercise": "adductor-slides",
           "name": "Adductor Slides",
           "seconds": 30,
           "rest": 0,
@@ -5775,7 +5902,7 @@
     },
     {
       "id": "bodyweight-leg-workout-advanced",
-      "revision": 2,
+      "revision": 3,
       "name": "Bodyweight Leg Workout: Advanced",
       "apps": [
         "bwwr",
@@ -5812,6 +5939,7 @@
           "move": "move"
         },
         {
+          "exercise": "bodyweight-swings",
           "name": "Bodyweight Swings",
           "seconds": 25,
           "rest": 30,
@@ -5819,6 +5947,7 @@
           "move": "move"
         },
         {
+          "exercise": "jane-fondas",
           "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5826,6 +5955,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-adductor-slides",
           "name": "1½ Rep Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5857,6 +5987,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-jane-fondas",
           "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5864,6 +5995,7 @@
           "move": "move"
         },
         {
+          "exercise": "adductor-slides",
           "name": "Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5871,6 +6003,7 @@
           "move": "move"
         },
         {
+          "exercise": "never-ending-squats",
           "name": "Never-Ending Squats",
           "seconds": 25,
           "rest": 5,
@@ -5878,6 +6011,7 @@
           "move": "move"
         },
         {
+          "exercise": "bodyweight-hamstring-rdls",
           "name": "Bodyweight Hamstring RDLs",
           "seconds": 25,
           "rest": 5,
@@ -5885,6 +6019,7 @@
           "move": "move"
         },
         {
+          "exercise": "glute-power-rdls",
           "name": "Glute Power RDLs",
           "seconds": 25,
           "rest": 30,
@@ -5892,6 +6027,7 @@
           "move": "move"
         },
         {
+          "exercise": "jane-fondas",
           "name": "Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5899,6 +6035,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-adductor-slides",
           "name": "1½ Rep Adductor Slides",
           "seconds": 30,
           "rest": 30,
@@ -5906,7 +6043,8 @@
           "move": "move"
         },
         {
-          "name": "Reverse Creeping Lunges",
+          "exercise": "low-alternating-reverse-lunges",
+          "name": "Low Alternating Reverse Lunges",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -5929,6 +6067,7 @@
           "move": "move"
         },
         {
+          "exercise": "1-rep-jane-fondas",
           "name": "1½ Rep Jane Fondas",
           "seconds": 30,
           "rest": 0,
@@ -5936,6 +6075,7 @@
           "move": "move"
         },
         {
+          "exercise": "adductor-slides",
           "name": "Adductor Slides",
           "seconds": 30,
           "rest": 0,
@@ -5946,7 +6086,7 @@
     },
     {
       "id": "daily-stretching-routine",
-      "revision": 1,
+      "revision": 2,
       "name": "Daily Stretching Routine",
       "apps": [
         "bwwr",
@@ -5990,6 +6130,7 @@
           "move": "hold"
         },
         {
+          "exercise": "back-and-shoulder-stretch",
           "name": "Back and Shoulder Stretch",
           "seconds": 30,
           "rest": 0,
@@ -6000,7 +6141,7 @@
     },
     {
       "id": "bodyweight-shoulder-circuit",
-      "revision": 2,
+      "revision": 3,
       "name": "Bodyweight Shoulder Circuit",
       "apps": [
         "bwwr",
@@ -6028,6 +6169,7 @@
           "move": "move"
         },
         {
+          "exercise": "handstand-kick-ups",
           "name": "Handstand Kick-Ups",
           "seconds": 30,
           "rest": 15,
@@ -6067,6 +6209,7 @@
           "move": "move"
         },
         {
+          "exercise": "handstand-kick-ups",
           "name": "Handstand Kick-Ups",
           "seconds": 30,
           "rest": 15,
@@ -6106,6 +6249,7 @@
           "move": "move"
         },
         {
+          "exercise": "handstand-kick-ups",
           "name": "Handstand Kick-Ups",
           "seconds": 30,
           "rest": 15,
@@ -6145,6 +6289,7 @@
           "move": "move"
         },
         {
+          "exercise": "handstand-kick-ups",
           "name": "Handstand Kick-Ups",
           "seconds": 30,
           "rest": 15,
@@ -6179,7 +6324,7 @@
     },
     {
       "id": "30-minute-home-workout",
-      "revision": 2,
+      "revision": 3,
       "name": "30-Minute Home Workout",
       "apps": [
         "bwwr",
@@ -6239,6 +6384,7 @@
           "move": "move"
         },
         {
+          "exercise": "single-leg-rdls",
           "name": "Single-Leg RDLs",
           "seconds": 40,
           "rest": 35,
@@ -6254,6 +6400,7 @@
           "move": "move"
         },
         {
+          "exercise": "single-leg-rdls",
           "name": "Single-Leg RDLs",
           "seconds": 40,
           "rest": 35,
@@ -6277,6 +6424,7 @@
           "move": "move"
         },
         {
+          "exercise": "towel-low-rows",
           "name": "Towel Low Rows",
           "seconds": 40,
           "rest": 35,
@@ -6292,6 +6440,7 @@
           "move": "move"
         },
         {
+          "exercise": "towel-low-rows",
           "name": "Towel Low Rows",
           "seconds": 40,
           "rest": 35,
@@ -6371,13 +6520,15 @@
           "move": "move"
         },
         {
-          "name": "V-Ups",
+          "exercise": "jackknives-level-2",
+          "name": "Jackknives - Level 2",
           "seconds": 30,
           "rest": 0,
           "sides": 1,
           "move": "move"
         },
         {
+          "exercise": "flutter-kicks",
           "name": "Flutter Kicks",
           "seconds": 30,
           "rest": 15,
@@ -6393,13 +6544,15 @@
           "move": "move"
         },
         {
-          "name": "V-Ups",
+          "exercise": "jackknives-level-2",
+          "name": "Jackknives - Level 2",
           "seconds": 30,
           "rest": 0,
           "sides": 1,
           "move": "move"
         },
         {
+          "exercise": "flutter-kicks",
           "name": "Flutter Kicks",
           "seconds": 30,
           "rest": 0,
@@ -6442,7 +6595,7 @@
     },
     {
       "id": "best-ab-workout-at-home",
-      "revision": 1,
+      "revision": 2,
       "name": "Best Ab Workout at Home",
       "apps": [
         "eet"
@@ -6460,6 +6613,7 @@
       "icon": "figure.core.training",
       "steps": [
         {
+          "exercise": "floor-w-raises",
           "name": "Floor W-Raises",
           "sets": 3,
           "reps": 5,
@@ -6468,13 +6622,14 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "sets": 3,
           "seconds": 45,
           "rest": 10,
           "notes": "Repeat with 10 seconds' rest until you can't hit the target, then move on."
         },
         {
+          "exercise": "butterfly-sit-ups",
           "name": "Butterfly Sit-Ups",
           "sets": 3,
           "reps": 10,
@@ -6482,6 +6637,7 @@
           "notes": "Repeat with 10 seconds' rest until you can't hit the target, then move on."
         },
         {
+          "exercise": "seated-corkscrews",
           "name": "Seated Corkscrews",
           "sets": 3,
           "seconds": 45,
@@ -6489,6 +6645,7 @@
           "notes": "Repeat with 10 seconds' rest until you can't hit the target, then move on."
         },
         {
+          "exercise": "hovering-crunches",
           "name": "Levitation Crunches",
           "sets": 3,
           "reps": 10,
@@ -6497,7 +6654,7 @@
         },
         {
           "exercise": "elbow-strike-sit-ups",
-          "name": "Elbow Strike Sit-Ups",
+          "name": "Sit Up Elbow Thrusts",
           "sets": 3,
           "reps": 5,
           "rest": 10,
@@ -6507,7 +6664,7 @@
     },
     {
       "id": "perfect-pushup-workout-beginner",
-      "revision": 1,
+      "revision": 2,
       "name": "Perfect Pushup Workout: Beginner",
       "apps": [
         "eet"
@@ -6534,6 +6691,7 @@
           "notes": "From your knees. To failure with good form."
         },
         {
+          "exercise": "v-sit-hold",
           "name": "V-Sit Holds",
           "sets": 1,
           "seconds": 30,
@@ -6549,6 +6707,7 @@
           "notes": "On your knees. To failure with good form."
         },
         {
+          "exercise": "v-sit-hold",
           "name": "V-Sit Holds",
           "sets": 1,
           "seconds": 30,
@@ -6564,6 +6723,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-hold",
           "name": "V-Sit Holds",
           "sets": 1,
           "seconds": 30,
@@ -6571,6 +6731,7 @@
           "link": true
         },
         {
+          "exercise": "twisting-kneeling-push-ups",
           "name": "Twisting Kneeling Push-Ups",
           "sets": 1,
           "rest": 0,
@@ -6578,6 +6739,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-hold",
           "name": "V-Sit Holds",
           "sets": 1,
           "seconds": 30,
@@ -6585,6 +6747,7 @@
           "link": true
         },
         {
+          "exercise": "lateral-knee-plyo-push-ups",
           "name": "Lateral Knee Plyo Push-Ups",
           "sets": 1,
           "rest": 0,
@@ -6592,6 +6755,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-hold",
           "name": "V-Sit Holds",
           "sets": 1,
           "seconds": 30,
@@ -6603,7 +6767,7 @@
     },
     {
       "id": "perfect-pushup-workout-intermediate",
-      "revision": 2,
+      "revision": 3,
       "name": "Perfect Pushup Workout: Intermediate",
       "apps": [
         "eet"
@@ -6630,6 +6794,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-scissor-holds",
           "name": "V-Sit Scissor Holds",
           "sets": 1,
           "seconds": 30,
@@ -6645,6 +6810,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-scissor-holds",
           "name": "V-Sit Scissor Holds",
           "sets": 1,
           "seconds": 30,
@@ -6652,6 +6818,7 @@
           "link": true
         },
         {
+          "exercise": "pseudo-planche-push-ups",
           "name": "Pseudo Planche Push-Ups",
           "sets": 1,
           "rest": 0,
@@ -6659,6 +6826,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-scissor-holds",
           "name": "V-Sit Scissor Holds",
           "sets": 1,
           "seconds": 30,
@@ -6666,6 +6834,7 @@
           "link": true
         },
         {
+          "exercise": "twisting-push-ups",
           "name": "Twisting Push-Ups",
           "sets": 1,
           "rest": 0,
@@ -6673,6 +6842,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-scissor-holds",
           "name": "V-Sit Scissor Holds",
           "sets": 1,
           "seconds": 30,
@@ -6688,6 +6858,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "v-sit-scissor-holds",
           "name": "V-Sit Scissor Holds",
           "sets": 1,
           "seconds": 30,
@@ -6699,7 +6870,7 @@
     },
     {
       "id": "perfect-pushup-workout-advanced",
-      "revision": 1,
+      "revision": 2,
       "name": "Perfect Pushup Workout: Advanced",
       "apps": [
         "eet"
@@ -6726,6 +6897,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "scissor-v-ups",
           "name": "Scissor V-Ups",
           "sets": 1,
           "seconds": 30,
@@ -6733,6 +6905,7 @@
           "link": true
         },
         {
+          "exercise": "archer-push-ups",
           "name": "Archer Push-Ups",
           "sets": 1,
           "rest": 0,
@@ -6740,6 +6913,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "scissor-v-ups",
           "name": "Scissor V-Ups",
           "sets": 1,
           "seconds": 30,
@@ -6747,6 +6921,7 @@
           "link": true
         },
         {
+          "exercise": "modified-hindu-push-ups",
           "name": "Modified Hindu Push-Ups",
           "sets": 1,
           "rest": 0,
@@ -6754,6 +6929,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "scissor-v-ups",
           "name": "Scissor V-Ups",
           "sets": 1,
           "seconds": 30,
@@ -6769,6 +6945,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "scissor-v-ups",
           "name": "Scissor V-Ups",
           "sets": 1,
           "seconds": 30,
@@ -6776,6 +6953,7 @@
           "link": true
         },
         {
+          "exercise": "brock-shuffle",
           "name": "Brock Shuffle",
           "sets": 1,
           "rest": 0,
@@ -6783,6 +6961,7 @@
           "notes": "To failure with good form."
         },
         {
+          "exercise": "scissor-v-ups",
           "name": "Scissor V-Ups",
           "sets": 1,
           "seconds": 30,
@@ -6794,7 +6973,7 @@
     },
     {
       "id": "beginner-full-body-a",
-      "revision": 2,
+      "revision": 3,
       "name": "Beginner Full Body: Workout A",
       "apps": [
         "eet"
@@ -6813,6 +6992,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "db-drop-squats",
           "name": "DB Drop Squats",
           "sets": 3,
           "reps": 12,
@@ -6906,7 +7086,7 @@
     },
     {
       "id": "beginner-full-body-c",
-      "revision": 1,
+      "revision": 2,
       "name": "Beginner Full Body: Workout C",
       "apps": [
         "eet"
@@ -6925,6 +7105,7 @@
       "icon": "figure.core.training",
       "steps": [
         {
+          "exercise": "roll-ups",
           "name": "Rollups",
           "sets": 1,
           "reps": 12,
@@ -7023,7 +7204,7 @@
     },
     {
       "id": "full-body-plan-b",
-      "revision": 1,
+      "revision": 2,
       "name": "Full Body Plan: Workout B",
       "apps": [
         "eet"
@@ -7081,6 +7262,7 @@
           "rest": 90
         },
         {
+          "exercise": "db-overhead-carry",
           "name": "DB Overhead Carry",
           "sets": 1,
           "reps": 50,
@@ -7159,7 +7341,7 @@
     },
     {
       "id": "bodyweight-plan-weeks-1-4-session-2",
-      "revision": 2,
+      "revision": 3,
       "name": "Bodyweight Plan Wk 1-4: Session 2",
       "apps": [
         "eet"
@@ -7187,6 +7369,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "lateral-jump-lunges",
           "name": "Lateral Jump Lunges",
           "sets": 5,
           "reps": 10,
@@ -7290,7 +7473,7 @@
     },
     {
       "id": "bodyweight-plan-weeks-1-4-session-4",
-      "revision": 2,
+      "revision": 3,
       "name": "Bodyweight Plan Wk 1-4: Session 4",
       "apps": [
         "eet"
@@ -7347,6 +7530,7 @@
           "notes": "As many good reps as you can. Bodyweight is fine; hold dumbbells to add load."
         },
         {
+          "exercise": "lying-leg-raises",
           "name": "Lying Leg Raises",
           "sets": 3,
           "reps": 5,
@@ -7553,7 +7737,7 @@
     },
     {
       "id": "bodyweight-plan-weeks-5-8-session-4",
-      "revision": 2,
+      "revision": 3,
       "name": "Bodyweight Plan Wk 5-8: Session 4",
       "apps": [
         "eet"
@@ -7610,6 +7794,7 @@
           "notes": "As many good reps as you can."
         },
         {
+          "exercise": "lying-leg-raises",
           "name": "Lying Leg Raises",
           "sets": 3,
           "reps": 8,
@@ -7620,7 +7805,7 @@
     },
     {
       "id": "upper-body-bodyweight-workout",
-      "revision": 1,
+      "revision": 2,
       "name": "Upper Body Bodyweight Workout",
       "apps": [
         "eet"
@@ -7654,6 +7839,7 @@
           "rest": 50
         },
         {
+          "exercise": "supermans",
           "name": "Supermans",
           "sets": 1,
           "reps": 8,
@@ -7670,6 +7856,7 @@
           "link": true
         },
         {
+          "exercise": "iyt-raises",
           "name": "IYT Raises",
           "sets": 1,
           "reps": 6,
@@ -7688,6 +7875,7 @@
           "link": true
         },
         {
+          "exercise": "wall-slides",
           "name": "Wall Slides",
           "sets": 3,
           "reps": 10,
@@ -7805,7 +7993,7 @@
     },
     {
       "id": "beginner-home-workout-wednesday",
-      "revision": 1,
+      "revision": 2,
       "name": "Beginner Home Workout: Wednesday, Lower Body",
       "apps": [
         "eet"
@@ -7855,6 +8043,7 @@
           "rest": 60
         },
         {
+          "exercise": "walking-lunges",
           "name": "Walking Lunges",
           "sets": 3,
           "reps": 10,
@@ -7903,7 +8092,7 @@
     },
     {
       "id": "beginner-home-workout-friday",
-      "revision": 1,
+      "revision": 2,
       "name": "Beginner Home Workout: Friday, Core and Full Body",
       "apps": [
         "eet"
@@ -7954,6 +8143,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "supermans",
           "name": "Supermans",
           "sets": 3,
           "reps": 15,
@@ -8000,7 +8190,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-1-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 1-4: Chest and Abs",
       "apps": [
         "eet"
@@ -8035,6 +8225,7 @@
           "notes": "One arm at a time."
         },
         {
+          "exercise": "machine-chest-press",
           "name": "Machine Chest Press",
           "sets": 3,
           "reps": 12,
@@ -8067,6 +8258,7 @@
           "rest": 60
         },
         {
+          "exercise": "db-sit-ups",
           "name": "Weighted Sit-Up",
           "sets": 3,
           "reps": 10,
@@ -8148,7 +8340,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-1-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 1-4: Shoulders and Arms",
       "apps": [
         "eet"
@@ -8183,6 +8375,7 @@
           "notes": "With a cable."
         },
         {
+          "exercise": "machine-rear-delt-flys",
           "name": "Rear Delt Machine Raise",
           "sets": 3,
           "reps": 12,
@@ -8217,6 +8410,7 @@
           "notes": "EZ bar."
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "Preacher Curl",
           "sets": 4,
           "reps": 10,
@@ -8227,7 +8421,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-1-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 1-4: Legs and Calves",
       "apps": [
         "eet"
@@ -8253,6 +8447,7 @@
           "rest": 180
         },
         {
+          "exercise": "back-extensions",
           "name": "Back Extension",
           "sets": 3,
           "reps": 10,
@@ -8260,6 +8455,7 @@
           "rest": 90
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 4,
           "reps": 12,
@@ -8267,6 +8463,7 @@
           "rest": 90
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Lying Leg Curl",
           "sets": 3,
           "reps": 12,
@@ -8294,7 +8491,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-2-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 5-8: Chest and Abs",
       "apps": [
         "eet"
@@ -8320,6 +8517,7 @@
           "rest": 180
         },
         {
+          "exercise": "machine-incline-chest-press",
           "name": "Incline Machine Chest Press",
           "sets": 3,
           "reps": 8,
@@ -8525,7 +8723,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-2-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 5-8: Legs and Calves",
       "apps": [
         "eet"
@@ -8560,6 +8758,7 @@
           "notes": "On a Smith machine."
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 4,
           "reps": 10,
@@ -8567,6 +8766,7 @@
           "rest": 90
         },
         {
+          "exercise": "single-leg-seated-leg-curls",
           "name": "Seated Single-Leg Curl",
           "sets": 3,
           "reps": 10,
@@ -8574,6 +8774,7 @@
           "rest": 90
         },
         {
+          "exercise": "leg-press-calf-raises",
           "name": "Leg Press Calf Raise",
           "sets": 3,
           "reps": 8,
@@ -8593,7 +8794,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-3-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 9-12: Chest and Abs",
       "apps": [
         "eet"
@@ -8628,6 +8829,7 @@
           "notes": "Barbell or dumbbells."
         },
         {
+          "exercise": "db-floor-press",
           "name": "Floor Dumbbell Press",
           "sets": 3,
           "reps": 8,
@@ -8635,6 +8837,7 @@
           "rest": 90
         },
         {
+          "exercise": "incline-cable-flys",
           "name": "Seated Incline Cable Fly",
           "sets": 3,
           "reps": 8,
@@ -8651,6 +8854,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "weighted-decline-sit-ups",
           "name": "Weighted Decline Sit-Up",
           "sets": 3,
           "reps": 10,
@@ -8658,6 +8862,7 @@
           "rest": 60
         },
         {
+          "exercise": "physioball-jackknives",
           "name": "Swiss Ball Jackknife",
           "sets": 3,
           "reps": 10,
@@ -8739,7 +8944,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-3-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 9-12: Shoulders and Arms",
       "apps": [
         "eet"
@@ -8808,6 +9013,7 @@
           "rest": 90
         },
         {
+          "exercise": "cable-curls",
           "name": "Low Pulley Cable Curl",
           "sets": 4,
           "reps": 8,
@@ -8818,7 +9024,7 @@
     },
     {
       "id": "muscle-gain-12-week-phase-3-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "12-Week Muscle Gain Wk 9-12: Legs and Calves",
       "apps": [
         "eet"
@@ -8862,6 +9068,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "single-leg-lying-leg-curls",
           "name": "Lying Single-Leg Curl",
           "sets": 3,
           "reps": 8,
@@ -8889,7 +9096,7 @@
     },
     {
       "id": "full-body-3-day-session-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Full Body 3-Day: Session 1",
       "apps": [
         "eet"
@@ -8953,6 +9160,7 @@
           "rest": 60
         },
         {
+          "exercise": "cable-high-pulls",
           "name": "Rope High Pull",
           "sets": 2,
           "reps": 12,
@@ -8963,7 +9171,7 @@
     },
     {
       "id": "full-body-3-day-session-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Full Body 3-Day: Session 2",
       "apps": [
         "eet"
@@ -8997,6 +9205,7 @@
           "notes": "Add weight if you need it."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 8,
@@ -9012,6 +9221,7 @@
           "notes": "Seated."
         },
         {
+          "exercise": "walking-lunges",
           "name": "Walking Lunges",
           "sets": 2,
           "reps": 100,
@@ -9019,6 +9229,7 @@
           "notes": "100 steps, 50 per leg. 1 to 3 sets."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 2,
           "reps": 12,
@@ -9026,6 +9237,7 @@
           "rest": 60
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 2,
           "reps": 12,
@@ -9044,7 +9256,7 @@
     },
     {
       "id": "full-body-3-day-session-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Full Body 3-Day: Session 3",
       "apps": [
         "eet"
@@ -9116,6 +9328,7 @@
           "notes": "Any triceps extension."
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "Preacher Curl",
           "sets": 2,
           "reps": 12,
@@ -9126,7 +9339,7 @@
     },
     {
       "id": "dumbbell-4-day-upper",
-      "revision": 1,
+      "revision": 2,
       "name": "Dumbbell 4-Day: Upper",
       "apps": [
         "eet"
@@ -9188,6 +9401,7 @@
           "rest": 60
         },
         {
+          "exercise": "db-tricep-kickbacks",
           "name": "One-Arm Dumbbell Kickback",
           "sets": 3,
           "reps": 10,
@@ -9199,7 +9413,7 @@
     },
     {
       "id": "dumbbell-4-day-lower",
-      "revision": 1,
+      "revision": 2,
       "name": "Dumbbell 4-Day: Legs, Calves and Abs",
       "apps": [
         "eet"
@@ -9243,6 +9457,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "db-lying-leg-curls",
           "name": "Lying Dumbbell Leg Curl",
           "sets": 3,
           "reps": 8,
@@ -9259,6 +9474,7 @@
           "notes": "One leg at a time. Each side."
         },
         {
+          "exercise": "db-sit-ups",
           "name": "Dumbbell Sit-Up",
           "sets": 3,
           "reps": 10,
@@ -9352,7 +9568,7 @@
     },
     {
       "id": "dumbbell-4-day-pull",
-      "revision": 1,
+      "revision": 2,
       "name": "Dumbbell 4-Day: Pull",
       "apps": [
         "eet"
@@ -9403,6 +9619,7 @@
           "rest": 60
         },
         {
+          "exercise": "db-preacher-curls",
           "name": "Single-Arm Dumbbell Preacher Curl",
           "sets": 3,
           "reps": 10,
@@ -9423,7 +9640,7 @@
     },
     {
       "id": "legends-split-back-biceps",
-      "revision": 1,
+      "revision": 2,
       "name": "Legends Split: Back and Biceps",
       "apps": [
         "eet"
@@ -9460,6 +9677,7 @@
           "notes": "Underhand grip, torso fairly upright."
         },
         {
+          "exercise": "machine-rows",
           "name": "Iso-Lateral Machine Row",
           "sets": 3,
           "reps": 10,
@@ -9496,7 +9714,7 @@
     },
     {
       "id": "legends-split-chest-triceps",
-      "revision": 1,
+      "revision": 2,
       "name": "Legends Split: Chest and Triceps",
       "apps": [
         "eet"
@@ -9551,6 +9769,7 @@
           "notes": "Rope attachment. After the last set, halve the weight and rep out."
         },
         {
+          "exercise": "physioball-crunches",
           "name": "Stability Ball Crunch",
           "sets": 3,
           "reps": 10,
@@ -9561,7 +9780,7 @@
     },
     {
       "id": "legends-split-legs-calves",
-      "revision": 1,
+      "revision": 2,
       "name": "Legends Split: Legs and Calves",
       "apps": [
         "eet"
@@ -9589,6 +9808,7 @@
           "notes": "Slightly wide stance."
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 3,
           "reps": 6,
@@ -9605,6 +9825,7 @@
           "notes": "Barbell or dumbbells. Pyramid up in weight."
         },
         {
+          "exercise": "seated-leg-curls",
           "name": "Seated Leg Curl",
           "sets": 3,
           "reps": 10,
@@ -9701,7 +9922,7 @@
     },
     {
       "id": "bodybuilding-beginner-3-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Beginner 3-Day: Pull",
       "apps": [
         "eet"
@@ -9766,6 +9987,7 @@
           "rest": 60
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 3,
           "reps": 12,
@@ -9776,7 +9998,7 @@
     },
     {
       "id": "bodybuilding-beginner-3-day-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Beginner 3-Day: Push",
       "apps": [
         "eet"
@@ -9810,6 +10032,7 @@
           "rest": 120
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 3,
           "reps": 8,
@@ -9833,6 +10056,7 @@
           "notes": "As many good reps as you can."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 3,
           "reps": 12,
@@ -9852,7 +10076,7 @@
     },
     {
       "id": "bodybuilding-beginner-3-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Beginner 3-Day: Full Body",
       "apps": [
         "eet"
@@ -9871,6 +10095,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 4,
           "reps": 10,
@@ -9902,6 +10127,7 @@
           "notes": "T-bar or landmine."
         },
         {
+          "exercise": "walking-lunges",
           "name": "Walking Lunges",
           "sets": 1,
           "reps": 50,
@@ -9997,7 +10223,7 @@
     },
     {
       "id": "bodybuilding-beginner-4-day-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Beginner 4-Day: Push 1",
       "apps": [
         "eet"
@@ -10031,6 +10257,7 @@
           "notes": "Seated."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 12,
@@ -10061,6 +10288,7 @@
           "notes": "2 to 3 sets."
         },
         {
+          "exercise": "leg-press-calf-raises",
           "name": "Calf Press",
           "sets": 3,
           "reps": 12,
@@ -10072,7 +10300,7 @@
     },
     {
       "id": "bodybuilding-beginner-4-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Beginner 4-Day: Pull 2",
       "apps": [
         "eet"
@@ -10122,6 +10350,7 @@
           "rest": 90
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 3,
           "reps": 12,
@@ -10142,7 +10371,7 @@
     },
     {
       "id": "bodybuilding-beginner-4-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Beginner 4-Day: Push 2",
       "apps": [
         "eet"
@@ -10191,6 +10420,7 @@
           "notes": "Half-kneeling."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 3,
           "reps": 12,
@@ -10211,7 +10441,7 @@
     },
     {
       "id": "bodybuilding-intermediate-5-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Intermediate 5-Day: Lower A",
       "apps": [
         "eet"
@@ -10238,6 +10468,7 @@
           "notes": "Stand on a low plate or step."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 4,
           "reps": 8,
@@ -10253,6 +10484,7 @@
           "rest": 90
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 3,
           "reps": 8,
@@ -10269,6 +10501,7 @@
           "notes": "Romanian style: hips back, knees soft, stop below the knee."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 10,
@@ -10277,6 +10510,7 @@
           "rounds": 3
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 10,
@@ -10288,7 +10522,7 @@
     },
     {
       "id": "bodybuilding-intermediate-5-day-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Intermediate 5-Day: Back and Chest",
       "apps": [
         "eet"
@@ -10339,6 +10573,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "meadows-rows",
           "name": "Meadows Row",
           "sets": 3,
           "reps": 10,
@@ -10347,6 +10582,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "back-extensions",
           "name": "Back Extension",
           "sets": 3,
           "reps": 12,
@@ -10376,7 +10612,7 @@
     },
     {
       "id": "bodybuilding-intermediate-5-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Intermediate 5-Day: Lower B",
       "apps": [
         "eet"
@@ -10395,6 +10631,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "safety-bar-squats",
           "name": "Safety Squat Bar Squat",
           "sets": 3,
           "reps": 5,
@@ -10428,6 +10665,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 3,
           "reps": 12,
@@ -10435,6 +10673,7 @@
           "rest": 60
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Lying Leg Curl",
           "sets": 3,
           "reps": 12,
@@ -10442,6 +10681,7 @@
           "rest": 60
         },
         {
+          "exercise": "leg-press-calf-raises",
           "name": "Calf Press",
           "sets": 3,
           "reps": 12,
@@ -10452,7 +10692,7 @@
     },
     {
       "id": "bodybuilding-intermediate-5-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Intermediate 5-Day: Chest and Shoulders",
       "apps": [
         "eet"
@@ -10478,6 +10718,7 @@
           "rest": 120
         },
         {
+          "exercise": "db-arnold-press",
           "name": "Arnold Press",
           "sets": 3,
           "reps": 8,
@@ -10493,6 +10734,7 @@
           "notes": "On an incline bench."
         },
         {
+          "exercise": "machine-shoulder-press",
           "name": "Machine Neutral-Grip Shoulder Press",
           "sets": 3,
           "reps": 8,
@@ -10517,7 +10759,7 @@
     },
     {
       "id": "bodybuilding-intermediate-5-day-5",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Intermediate 5-Day: Back, Shoulders and Arms",
       "apps": [
         "eet"
@@ -10570,6 +10812,7 @@
           "rounds": 3
         },
         {
+          "exercise": "cable-high-pulls",
           "name": "Rope High Pull",
           "sets": 1,
           "reps": 8,
@@ -10586,6 +10829,7 @@
           "rest": 60
         },
         {
+          "exercise": "cable-hammer-curls",
           "name": "Rope Biceps Curl",
           "sets": 3,
           "reps": 8,
@@ -10677,7 +10921,7 @@
     },
     {
       "id": "bodybuilding-advanced-5-day-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Advanced 5-Day: Push 1",
       "apps": [
         "eet"
@@ -10696,12 +10940,14 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "sumo-snatch-grip-high-pulls",
           "name": "Sumo Snatch-Grip High Pull",
           "sets": 3,
           "reps": 3,
           "rest": 180
         },
         {
+          "exercise": "safety-bar-squats",
           "name": "Safety Squat Bar Squat",
           "sets": 3,
           "reps": 8,
@@ -10733,12 +10979,14 @@
           "rest": 90
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 3,
           "rest": 60,
           "notes": "2 to 3 sets. As many good reps as you can."
         },
         {
+          "exercise": "leg-press-calf-raises",
           "name": "Calf Press",
           "sets": 3,
           "rest": 60,
@@ -10835,7 +11083,7 @@
     },
     {
       "id": "bodybuilding-advanced-5-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Advanced 5-Day: Push 2",
       "apps": [
         "eet"
@@ -10861,6 +11109,7 @@
           "rest": 120
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 15,
@@ -10868,6 +11117,7 @@
           "rest": 90
         },
         {
+          "exercise": "db-arnold-press",
           "name": "Arnold Press",
           "sets": 3,
           "reps": 8,
@@ -10875,6 +11125,7 @@
           "rest": 90
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 3,
           "reps": 8,
@@ -10890,6 +11141,7 @@
           "notes": "A dumbbell in each hand."
         },
         {
+          "exercise": "db-walking-lunges",
           "name": "Weighted Walking Lunges",
           "sets": 3,
           "reps": 10,
@@ -10916,7 +11168,7 @@
     },
     {
       "id": "bodybuilding-advanced-5-day-5",
-      "revision": 1,
+      "revision": 2,
       "name": "Bodybuilding Advanced 5-Day: Pull",
       "apps": [
         "eet"
@@ -10976,6 +11228,7 @@
           "notes": "Add a bar when bodyweight is easy."
         },
         {
+          "exercise": "back-extensions",
           "name": "Back Extension",
           "sets": 3,
           "reps": 12,
@@ -10983,6 +11236,7 @@
           "rest": 60
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 3,
           "rest": 60,
@@ -11073,7 +11327,7 @@
     },
     {
       "id": "ppl-pull-a",
-      "revision": 1,
+      "revision": 2,
       "name": "Push Pull Legs: Pull A",
       "apps": [
         "eet"
@@ -11144,6 +11398,7 @@
           "notes": "Any curl."
         },
         {
+          "exercise": "back-extensions",
           "name": "Back Extension",
           "sets": 3,
           "reps": 8,
@@ -11154,7 +11409,7 @@
     },
     {
       "id": "ppl-legs-a",
-      "revision": 1,
+      "revision": 2,
       "name": "Push Pull Legs: Legs A",
       "apps": [
         "eet"
@@ -11187,6 +11442,7 @@
           "rest": 120
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 3,
           "reps": 6,
@@ -11212,6 +11468,7 @@
           "notes": "Barbell or dumbbells."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -11220,6 +11477,7 @@
           "rounds": 2
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 8,
@@ -11320,7 +11578,7 @@
     },
     {
       "id": "ppl-pull-b",
-      "revision": 1,
+      "revision": 2,
       "name": "Push Pull Legs: Pull B",
       "apps": [
         "eet"
@@ -11390,6 +11648,7 @@
           "notes": "Any curl."
         },
         {
+          "exercise": "back-extensions",
           "name": "Back Extension",
           "sets": 3,
           "reps": 8,
@@ -11400,7 +11659,7 @@
     },
     {
       "id": "ppl-legs-b",
-      "revision": 1,
+      "revision": 2,
       "name": "Push Pull Legs: Legs B",
       "apps": [
         "eet"
@@ -11419,6 +11678,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "box-squats",
           "name": "Box Squat",
           "sets": 3,
           "reps": 8,
@@ -11432,6 +11692,7 @@
           "rest": 120
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 3,
           "reps": 8,
@@ -11456,6 +11717,7 @@
           "notes": "Barbell or dumbbells."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -11464,6 +11726,7 @@
           "rounds": 2
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 8,
@@ -11483,7 +11746,7 @@
     },
     {
       "id": "ppl-strength-push",
-      "revision": 1,
+      "revision": 2,
       "name": "Push Pull Legs Strength: Push",
       "apps": [
         "eet"
@@ -11534,6 +11797,7 @@
           "notes": "Add weight if needed."
         },
         {
+          "exercise": "barbell-upright-rows",
           "name": "Upright Row",
           "sets": 3,
           "reps": 8,
@@ -11621,7 +11885,7 @@
     },
     {
       "id": "ppl-strength-legs",
-      "revision": 1,
+      "revision": 2,
       "name": "Push Pull Legs Strength: Legs",
       "apps": [
         "eet"
@@ -11656,6 +11920,7 @@
           "notes": "About 75 to 80% of your 1-rep max."
         },
         {
+          "exercise": "front-squats",
           "name": "Front Squat",
           "sets": 4,
           "reps": 6,
@@ -11663,6 +11928,7 @@
           "notes": "About 75% of your 1-rep max."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 8,
@@ -11777,7 +12043,7 @@
     },
     {
       "id": "upper-lower-lower-a",
-      "revision": 1,
+      "revision": 2,
       "name": "Upper/Lower: Lower A",
       "apps": [
         "eet"
@@ -11811,6 +12077,7 @@
           "notes": "With a barbell. Each side."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 4,
           "reps": 6,
@@ -11818,6 +12085,7 @@
           "notes": "Wide stance."
         },
         {
+          "exercise": "landmine-deadlifts",
           "name": "Landmine Deadlift",
           "sets": 3,
           "reps": 8,
@@ -11838,6 +12106,7 @@
           "rest": 90
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 3,
           "reps": 12,
@@ -11928,7 +12197,7 @@
     },
     {
       "id": "upper-lower-lower-b",
-      "revision": 1,
+      "revision": 2,
       "name": "Upper/Lower: Lower B",
       "apps": [
         "eet"
@@ -11969,6 +12238,7 @@
           "notes": "With a barbell."
         },
         {
+          "exercise": "front-squats",
           "name": "Front Squat",
           "sets": 3,
           "reps": 8,
@@ -11983,6 +12253,7 @@
           "notes": "10 steps."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 20,
@@ -11990,6 +12261,7 @@
           "notes": "Close stance."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 3,
           "reps": 12,
@@ -12080,7 +12352,7 @@
     },
     {
       "id": "ulppl-lower",
-      "revision": 1,
+      "revision": 2,
       "name": "ULPPL: Lower Strength",
       "apps": [
         "eet"
@@ -12107,6 +12379,7 @@
           "rest": 150
         },
         {
+          "exercise": "front-squats",
           "name": "Front Squat or Hack Squat",
           "sets": 4,
           "reps": 4,
@@ -12130,6 +12403,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 10,
@@ -12148,7 +12422,7 @@
     },
     {
       "id": "ulppl-push",
-      "revision": 1,
+      "revision": 2,
       "name": "ULPPL: Push",
       "apps": [
         "eet"
@@ -12184,6 +12458,7 @@
           "rest": 75
         },
         {
+          "exercise": "db-arnold-press",
           "name": "Arnold Press",
           "sets": 3,
           "reps": 10,
@@ -12209,6 +12484,7 @@
           "link": true
         },
         {
+          "exercise": "db-tricep-kickbacks",
           "name": "Triceps Kickback",
           "sets": 1,
           "reps": 12,
@@ -12237,7 +12513,7 @@
     },
     {
       "id": "ulppl-pull",
-      "revision": 1,
+      "revision": 2,
       "name": "ULPPL: Pull",
       "apps": [
         "eet"
@@ -12288,6 +12564,7 @@
           "rest": 75
         },
         {
+          "exercise": "db-concentration-curls",
           "name": "Concentration Curl",
           "sets": 1,
           "reps": 10,
@@ -12314,7 +12591,7 @@
     },
     {
       "id": "ulppl-legs",
-      "revision": 1,
+      "revision": 2,
       "name": "ULPPL: Legs",
       "apps": [
         "eet"
@@ -12367,6 +12644,7 @@
           "notes": "Add a bar when bodyweight is easy."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 10,
@@ -12375,6 +12653,7 @@
           "rounds": 3
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 10,
@@ -12463,7 +12742,7 @@
     },
     {
       "id": "body-part-split-back",
-      "revision": 1,
+      "revision": 2,
       "name": "Body Part Split: Back",
       "apps": [
         "eet"
@@ -12516,6 +12795,7 @@
           "notes": "Close grip."
         },
         {
+          "exercise": "machine-high-rows",
           "name": "Machine High Row",
           "sets": 3,
           "reps": 10,
@@ -12523,6 +12803,7 @@
           "rest": 75
         },
         {
+          "exercise": "db-trap-raises",
           "name": "Trap Raise",
           "sets": 3,
           "reps": 10,
@@ -12534,7 +12815,7 @@
     },
     {
       "id": "body-part-split-arms",
-      "revision": 1,
+      "revision": 2,
       "name": "Body Part Split: Arms",
       "apps": [
         "eet"
@@ -12569,6 +12850,7 @@
           "notes": "Each arm."
         },
         {
+          "exercise": "reverse-cable-curls",
           "name": "Reverse Cable Curl",
           "sets": 3,
           "reps": 10,
@@ -12586,6 +12868,7 @@
           "notes": "Rope attachment."
         },
         {
+          "exercise": "db-tricep-kickbacks",
           "name": "Triceps Kickback",
           "sets": 3,
           "reps": 10,
@@ -12604,7 +12887,7 @@
     },
     {
       "id": "body-part-split-legs",
-      "revision": 1,
+      "revision": 2,
       "name": "Body Part Split: Legs",
       "apps": [
         "eet"
@@ -12655,6 +12938,7 @@
           "rest": 90
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 10,
@@ -12663,6 +12947,7 @@
           "rounds": 3
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 10,
@@ -12681,7 +12966,7 @@
     },
     {
       "id": "body-part-split-shoulders",
-      "revision": 1,
+      "revision": 2,
       "name": "Body Part Split: Shoulders",
       "apps": [
         "eet"
@@ -12708,6 +12993,7 @@
           "rest": 90
         },
         {
+          "exercise": "db-arnold-press",
           "name": "Arnold Press",
           "sets": 3,
           "reps": 10,
@@ -12723,6 +13009,7 @@
           "rest": 75
         },
         {
+          "exercise": "cable-y-raises",
           "name": "Cable Y-Raise",
           "sets": 3,
           "reps": 10,
@@ -12961,7 +13248,7 @@
     },
     {
       "id": "six-day-split-push-b",
-      "revision": 1,
+      "revision": 2,
       "name": "6-Day Split: Push B",
       "apps": [
         "eet"
@@ -13006,6 +13293,7 @@
           "rest": 75
         },
         {
+          "exercise": "barbell-upright-rows",
           "name": "Upright Row",
           "sets": 3,
           "reps": 8,
@@ -13117,7 +13405,7 @@
     },
     {
       "id": "six-day-split-legs-b",
-      "revision": 1,
+      "revision": 2,
       "name": "6-Day Split: Legs B",
       "apps": [
         "eet"
@@ -13145,6 +13433,7 @@
           "notes": "4 to 5 sets."
         },
         {
+          "exercise": "front-squats",
           "name": "Front Squat or Leg Press",
           "sets": 3,
           "reps": 8,
@@ -13171,6 +13460,7 @@
           "notes": "Each side."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 10,
@@ -13179,6 +13469,7 @@
           "rounds": 2
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 10,
@@ -13388,7 +13679,7 @@
     },
     {
       "id": "dorian-yates-beginner-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Dorian Yates Beginner: Workout Two",
       "apps": [
         "eet"
@@ -13414,6 +13705,7 @@
           "rest": 180
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squats",
           "sets": 3,
           "reps": 8,
@@ -13441,6 +13733,7 @@
           "rest": 90
         },
         {
+          "exercise": "db-preacher-curls",
           "name": "One-Arm Preacher Curls",
           "sets": 2,
           "reps": 8,
@@ -13464,7 +13757,7 @@
     },
     {
       "id": "dorian-yates-advanced-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Dorian Yates Advanced: Chest, Arms, Abs",
       "apps": [
         "eet"
@@ -13517,6 +13810,7 @@
           "rest": 90
         },
         {
+          "exercise": "db-preacher-curls",
           "name": "One-Arm Preacher Curls",
           "sets": 2,
           "reps": 6,
@@ -13560,7 +13854,7 @@
     },
     {
       "id": "dorian-yates-advanced-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Dorian Yates Advanced: Legs",
       "apps": [
         "eet"
@@ -13579,6 +13873,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extensions",
           "sets": 3,
           "reps": 12,
@@ -13594,6 +13889,7 @@
           "rest": 180
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Presses",
           "sets": 2,
           "reps": 12,
@@ -13701,7 +13997,7 @@
     },
     {
       "id": "dorian-yates-olympia-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Dorian Yates Mr. Olympia: Delts, Traps, Triceps, Abs",
       "apps": [
         "eet"
@@ -13774,6 +14070,7 @@
           "notes": "EZ bar. The first 1 set is a warm-up (12), then one all-out set of 8 to 10."
         },
         {
+          "exercise": "single-arm-cable-pushdowns",
           "name": "One-Arm Pushdowns",
           "sets": 1,
           "reps": 8,
@@ -13790,6 +14087,7 @@
           "rest": 60
         },
         {
+          "exercise": "reverse-crunches",
           "name": "Reverse Crunches",
           "sets": 3,
           "reps": 12,
@@ -13800,7 +14098,7 @@
     },
     {
       "id": "dorian-yates-olympia-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Dorian Yates Mr. Olympia: Back and Rear Delts",
       "apps": [
         "eet"
@@ -13819,6 +14117,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "machine-pulldowns",
           "name": "Machine Pulldowns",
           "sets": 3,
           "reps": 8,
@@ -13836,6 +14135,7 @@
           "notes": "The first 1 set is a warm-up (12), then one all-out set of 8 to 10."
         },
         {
+          "exercise": "machine-rows",
           "name": "One-Arm Machine Rows",
           "sets": 1,
           "reps": 8,
@@ -13852,6 +14152,7 @@
           "notes": "Overhand grip."
         },
         {
+          "exercise": "machine-rear-delt-flys",
           "name": "Rear Delt Machine",
           "sets": 1,
           "reps": 8,
@@ -13886,7 +14187,7 @@
     },
     {
       "id": "dorian-yates-olympia-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Dorian Yates Mr. Olympia: Chest, Biceps, Abs",
       "apps": [
         "eet"
@@ -13913,6 +14214,7 @@
           "notes": "With a barbell. 12, 10, then two all-out sets of 8."
         },
         {
+          "exercise": "machine-chest-press",
           "name": "Machine Bench Press",
           "sets": 2,
           "reps": 6,
@@ -13955,6 +14257,7 @@
           "notes": "EZ bar. The first 1 set is a warm-up (10), then one all-out set of 6 to 8."
         },
         {
+          "exercise": "machine-preacher-curls",
           "name": "Machine Curls",
           "sets": 1,
           "reps": 6,
@@ -13970,6 +14273,7 @@
           "rest": 60
         },
         {
+          "exercise": "reverse-crunches",
           "name": "Reverse Crunches",
           "sets": 3,
           "reps": 12,
@@ -13980,7 +14284,7 @@
     },
     {
       "id": "dorian-yates-olympia-4",
-      "revision": 1,
+      "revision": 2,
       "name": "Dorian Yates Mr. Olympia: Quads, Hamstrings, Calves",
       "apps": [
         "eet"
@@ -13999,6 +14303,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extensions",
           "sets": 3,
           "reps": 10,
@@ -14007,6 +14312,7 @@
           "notes": "Pre-exhaust. The first 2 sets are warm-ups (15, then 12), then one all-out set of 10 to 12."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 10,
@@ -14015,6 +14321,7 @@
           "notes": "The first 2 sets are warm-ups (12, then 12), then one all-out set of 10 to 12."
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squats",
           "sets": 2,
           "reps": 8,
@@ -14023,6 +14330,7 @@
           "notes": "The first 1 set is a warm-up (12), then one all-out set of 8 to 10."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Lying Leg Curls",
           "sets": 2,
           "reps": 8,
@@ -14039,6 +14347,7 @@
           "notes": "Stiff legs, barbell or dumbbells."
         },
         {
+          "exercise": "single-leg-lying-leg-curls",
           "name": "Single-Leg Curls",
           "sets": 1,
           "reps": 8,
@@ -14065,7 +14374,7 @@
     },
     {
       "id": "mentzer-2-day-a",
-      "revision": 1,
+      "revision": 2,
       "name": "Heavy Duty 2-Day: Workout A",
       "apps": [
         "eet"
@@ -14084,6 +14393,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 6,
@@ -14092,6 +14402,7 @@
           "rounds": 1
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 1,
           "reps": 6,
@@ -14108,6 +14419,7 @@
           "rest": 180
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 2,
           "reps": 6,
@@ -14178,7 +14490,7 @@
     },
     {
       "id": "mentzer-2-day-b",
-      "revision": 1,
+      "revision": 2,
       "name": "Heavy Duty 2-Day: Workout B",
       "apps": [
         "eet"
@@ -14225,6 +14537,7 @@
           "rest": 120
         },
         {
+          "exercise": "machine-shrugs",
           "name": "Machine Shrug",
           "sets": 1,
           "reps": 6,
@@ -14233,6 +14546,7 @@
           "rounds": 2
         },
         {
+          "exercise": "barbell-upright-rows",
           "name": "Upright Row",
           "sets": 1,
           "reps": 6,
@@ -14250,6 +14564,7 @@
           "rounds": 2
         },
         {
+          "exercise": "machine-shoulder-press",
           "name": "Machine Shoulder Press",
           "sets": 1,
           "reps": 6,
@@ -14275,6 +14590,7 @@
           "rest": 90
         },
         {
+          "exercise": "db-concentration-curls",
           "name": "Dumbbell Concentration Curl",
           "sets": 2,
           "reps": 6,
@@ -14355,7 +14671,7 @@
     },
     {
       "id": "mentzer-way-2",
-      "revision": 1,
+      "revision": 2,
       "name": "The Mentzer Way: Legs and Abs",
       "apps": [
         "eet"
@@ -14374,6 +14690,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -14392,6 +14709,7 @@
           "notes": "A leg press works too."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 6,
@@ -14407,6 +14725,7 @@
           "rest": 90
         },
         {
+          "exercise": "weighted-decline-sit-ups",
           "name": "Weighted Decline Sit-Up",
           "sets": 1,
           "reps": 12,
@@ -14630,7 +14949,7 @@
     },
     {
       "id": "mentzer-ideal-c",
-      "revision": 1,
+      "revision": 2,
       "name": "Mentzer Ideal Program: Legs and Abs",
       "apps": [
         "eet"
@@ -14649,6 +14968,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -14674,6 +14994,7 @@
           "rest": 90
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 6,
@@ -14849,7 +15170,7 @@
     },
     {
       "id": "mentzer-5-day-back",
-      "revision": 1,
+      "revision": 2,
       "name": "Mentzer 5-Day: Back",
       "apps": [
         "eet"
@@ -14901,6 +15222,7 @@
           "notes": "Barbell or dumbbells."
         },
         {
+          "exercise": "barbell-upright-rows",
           "name": "Barbell Upright Row",
           "sets": 5,
           "reps": 6,
@@ -14911,7 +15233,7 @@
     },
     {
       "id": "mentzer-5-day-shoulders",
-      "revision": 1,
+      "revision": 2,
       "name": "Mentzer 5-Day: Shoulders",
       "apps": [
         "eet"
@@ -14939,6 +15261,7 @@
           "notes": "Bent over, raising to the sides."
         },
         {
+          "exercise": "machine-shoulder-press",
           "name": "Seated Machine Press",
           "sets": 5,
           "reps": 6,
@@ -14975,7 +15298,7 @@
     },
     {
       "id": "mentzer-5-day-legs",
-      "revision": 1,
+      "revision": 2,
       "name": "Mentzer 5-Day: Legs",
       "apps": [
         "eet"
@@ -14994,6 +15317,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "single-leg-extensions",
           "name": "Single-Leg Extension",
           "sets": 5,
           "reps": 8,
@@ -15001,6 +15325,7 @@
           "rest": 90
         },
         {
+          "exercise": "single-leg-lying-leg-curls",
           "name": "Single-Leg Hamstring Curl",
           "sets": 5,
           "reps": 8,
@@ -15016,6 +15341,7 @@
           "rest": 180
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 5,
           "reps": 6,
@@ -15043,7 +15369,7 @@
     },
     {
       "id": "mentzer-5-day-arms",
-      "revision": 1,
+      "revision": 2,
       "name": "Mentzer 5-Day: Arms",
       "apps": [
         "eet"
@@ -15077,6 +15403,7 @@
           "rest": 90
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "Barbell Preacher Curl",
           "sets": 5,
           "reps": 8,
@@ -15108,6 +15435,7 @@
           "rest": 90
         },
         {
+          "exercise": "barbell-reverse-wrist-curls",
           "name": "Barbell Reverse-Grip Forearm Curl",
           "sets": 5,
           "reps": 8,
@@ -15188,7 +15516,7 @@
     },
     {
       "id": "mentzer-upper-lower-lower-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Heavy Duty Upper/Lower: Lower 1",
       "apps": [
         "eet"
@@ -15207,6 +15535,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -15222,6 +15551,7 @@
           "rest": 180
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 8,
@@ -15238,6 +15568,7 @@
           "notes": "Barbell or dumbbells."
         },
         {
+          "exercise": "glute-ham-raises",
           "name": "Glute-Ham Raise",
           "sets": 1,
           "reps": 8,
@@ -15328,7 +15659,7 @@
     },
     {
       "id": "mentzer-upper-lower-lower-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Heavy Duty Upper/Lower: Lower 2",
       "apps": [
         "eet"
@@ -15356,6 +15687,7 @@
           "notes": "No reps past failure."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Lying Leg Curl",
           "sets": 1,
           "reps": 8,
@@ -15372,6 +15704,7 @@
           "notes": "Add a bar when bodyweight is easy."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 1,
           "reps": 6,
@@ -15387,6 +15720,7 @@
           "rest": 60
         },
         {
+          "exercise": "incline-reverse-crunches",
           "name": "Reverse Incline Crunch",
           "sets": 1,
           "reps": 15,
@@ -15397,7 +15731,7 @@
     },
     {
       "id": "doggcrapp-a1",
-      "revision": 1,
+      "revision": 2,
       "name": "DoggCrapp A1",
       "apps": [
         "eet"
@@ -15452,6 +15786,7 @@
           "notes": "Rest-pause: 10 to 12 reps to failure, 15 deep breaths, 2 to 4 more, 15 breaths, then 1 to 3 more with a slow lowering. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "snatch-grip-rack-pulls",
           "name": "Snatch-Grip Rack Pull",
           "sets": 1,
           "reps": 6,
@@ -15463,7 +15798,7 @@
     },
     {
       "id": "doggcrapp-b1",
-      "revision": 1,
+      "revision": 2,
       "name": "DoggCrapp B1",
       "apps": [
         "eet"
@@ -15508,6 +15843,7 @@
           "notes": "One set. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 15,
@@ -15528,7 +15864,7 @@
     },
     {
       "id": "doggcrapp-a2",
-      "revision": 1,
+      "revision": 2,
       "name": "DoggCrapp A2",
       "apps": [
         "eet"
@@ -15547,6 +15883,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "db-decline-bench-press",
           "name": "Decline Dumbbell Press",
           "sets": 1,
           "reps": 11,
@@ -15555,6 +15892,7 @@
           "notes": "Rest-pause: 10 to 12 reps to failure, 15 deep breaths, 2 to 4 more, 15 breaths, then 1 to 3 more with a slow lowering. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "smith-machine-shoulder-press",
           "name": "Seated Smith Machine Press",
           "sets": 1,
           "reps": 11,
@@ -15593,7 +15931,7 @@
     },
     {
       "id": "doggcrapp-b2",
-      "revision": 1,
+      "revision": 2,
       "name": "DoggCrapp B2",
       "apps": [
         "eet"
@@ -15630,6 +15968,7 @@
           "notes": "Rest-pause: 10 to 12 reps to failure, 15 deep breaths, 2 to 4 more, 15 breaths, then 1 to 3 more with a slow lowering. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "donkey-calf-raises",
           "name": "Donkey Calf Raise",
           "sets": 1,
           "reps": 15,
@@ -15647,6 +15986,7 @@
           "notes": "Barbell or dumbbells. One straight set to failure, no rest-pause. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "belt-squats",
           "name": "Belt Squat",
           "sets": 1,
           "reps": 6,
@@ -15658,7 +15998,7 @@
     },
     {
       "id": "doggcrapp-a3",
-      "revision": 1,
+      "revision": 2,
       "name": "DoggCrapp A3",
       "apps": [
         "eet"
@@ -15677,6 +16017,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "wide-grip-smith-machine-bench-press",
           "name": "Wide-Grip Smith Machine Press",
           "sets": 1,
           "reps": 11,
@@ -15694,6 +16035,7 @@
           "notes": "Rest-pause: 10 to 12 reps to failure, 15 deep breaths, 2 to 4 more, 15 breaths, then 1 to 3 more with a slow lowering. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "reverse-grip-smith-machine-bench-press",
           "name": "Reverse-Grip Smith Machine Press",
           "sets": 1,
           "reps": 11,
@@ -15711,6 +16053,7 @@
           "notes": "Rest-pause: 10 to 12 reps to failure, 15 deep breaths, 2 to 4 more, 15 breaths, then 1 to 3 more with a slow lowering. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "barbell-deadlifts",
           "name": "2-Inch Deadlift",
           "sets": 1,
           "reps": 6,
@@ -15722,7 +16065,7 @@
     },
     {
       "id": "doggcrapp-b3",
-      "revision": 1,
+      "revision": 2,
       "name": "DoggCrapp B3",
       "apps": [
         "eet"
@@ -15741,6 +16084,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "cable-curls",
           "name": "Cable Curl",
           "sets": 1,
           "reps": 11,
@@ -15749,6 +16093,7 @@
           "notes": "Rest-pause: 10 to 12 reps to failure, 15 deep breaths, 2 to 4 more, 15 breaths, then 1 to 3 more with a slow lowering. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "reverse-cable-curls",
           "name": "Reverse EZ-Bar Cable Curl",
           "sets": 1,
           "reps": 11,
@@ -15766,6 +16111,7 @@
           "notes": "One set. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "glute-ham-raises",
           "name": "Glute-Ham Raise",
           "sets": 1,
           "reps": 15,
@@ -15774,6 +16120,7 @@
           "notes": "One set. Then hold a loaded stretch for 60 to 90 seconds."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 1,
           "reps": 6,
@@ -15785,7 +16132,7 @@
     },
     {
       "id": "sam-sulek-chest",
-      "revision": 1,
+      "revision": 2,
       "name": "Sam Sulek Style: Chest and Side Delts",
       "apps": [
         "eet"
@@ -15812,6 +16159,7 @@
           "rest": 120
         },
         {
+          "exercise": "machine-chest-press",
           "name": "Machine Neutral-Grip Chest Press",
           "sets": 2,
           "reps": 8,
@@ -15847,7 +16195,7 @@
     },
     {
       "id": "sam-sulek-back",
-      "revision": 1,
+      "revision": 2,
       "name": "Sam Sulek Style: Back and Rear Delts",
       "apps": [
         "eet"
@@ -15893,6 +16241,7 @@
           "notes": "V-bar."
         },
         {
+          "exercise": "single-arm-cable-rows",
           "name": "Single-Arm Bent-Over Cable Row",
           "sets": 1,
           "reps": 8,
@@ -15911,6 +16260,7 @@
           "rounds": 1
         },
         {
+          "exercise": "straight-arm-pushdowns",
           "name": "Cable Pullover",
           "sets": 1,
           "reps": 8,
@@ -15922,7 +16272,7 @@
     },
     {
       "id": "sam-sulek-legs",
-      "revision": 1,
+      "revision": 2,
       "name": "Sam Sulek Style: Legs",
       "apps": [
         "eet"
@@ -15941,6 +16291,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "lying-leg-curls",
           "name": "Lying Hamstring Curl",
           "sets": 2,
           "reps": 8,
@@ -15948,6 +16299,7 @@
           "rest": 90
         },
         {
+          "exercise": "cable-romanian-deadlifts",
           "name": "Cable Romanian Deadlift",
           "sets": 2,
           "reps": 8,
@@ -15955,6 +16307,7 @@
           "rest": 90
         },
         {
+          "exercise": "smith-machine-front-squats",
           "name": "Smith Machine Front Squat",
           "sets": 2,
           "reps": 8,
@@ -15963,6 +16316,7 @@
           "notes": "Or a hack squat."
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 1,
           "reps": 15,
@@ -15970,6 +16324,7 @@
           "rest": 120
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -15988,7 +16343,7 @@
     },
     {
       "id": "sam-sulek-arms",
-      "revision": 1,
+      "revision": 2,
       "name": "Sam Sulek Style: Arms",
       "apps": [
         "eet"
@@ -16015,6 +16370,7 @@
           "rest": 60
         },
         {
+          "exercise": "cable-preacher-curls",
           "name": "Cable Preacher Curl",
           "sets": 2,
           "reps": 8,
@@ -16030,6 +16386,7 @@
           "rest": 60
         },
         {
+          "exercise": "cable-hammer-curls",
           "name": "Cable Hammer Curl",
           "sets": 2,
           "reps": 8,
@@ -16037,6 +16394,7 @@
           "rest": 60
         },
         {
+          "exercise": "cable-cross-body-triceps-extensions",
           "name": "Cross-Cable Triceps Extension",
           "sets": 1,
           "reps": 8,
@@ -16044,6 +16402,7 @@
           "rest": 60
         },
         {
+          "exercise": "db-preacher-curls",
           "name": "Single-Arm Preacher Curl",
           "sets": 1,
           "reps": 8,
@@ -16055,7 +16414,7 @@
     },
     {
       "id": "steve-kuclo-hiit",
-      "revision": 1,
+      "revision": 2,
       "name": "Steve Kuclo HIIT (Timed)",
       "apps": [
         "eet"
@@ -16073,6 +16432,7 @@
       "icon": "figure.highintensity.intervaltraining",
       "steps": [
         {
+          "exercise": "reverse-sled-drags",
           "name": "Reverse Sled Drag",
           "seconds": 30,
           "rest": 30,
@@ -16080,6 +16440,7 @@
           "move": "move"
         },
         {
+          "exercise": "frame-carries",
           "name": "Frame Carry",
           "seconds": 30,
           "rest": 30,
@@ -16087,6 +16448,7 @@
           "move": "move"
         },
         {
+          "exercise": "air-bike",
           "name": "Air Bike",
           "seconds": 30,
           "rest": 30,
@@ -16094,6 +16456,7 @@
           "move": "move"
         },
         {
+          "exercise": "sled-push",
           "name": "Sled Push",
           "seconds": 30,
           "rest": 30,
@@ -16101,6 +16464,7 @@
           "move": "move"
         },
         {
+          "exercise": "reverse-sled-drags",
           "name": "Reverse Sled Drag",
           "seconds": 30,
           "rest": 30,
@@ -16108,6 +16472,7 @@
           "move": "move"
         },
         {
+          "exercise": "frame-carries",
           "name": "Frame Carry",
           "seconds": 30,
           "rest": 30,
@@ -16115,6 +16480,7 @@
           "move": "move"
         },
         {
+          "exercise": "air-bike",
           "name": "Air Bike",
           "seconds": 30,
           "rest": 30,
@@ -16122,6 +16488,7 @@
           "move": "move"
         },
         {
+          "exercise": "sled-push",
           "name": "Sled Push",
           "seconds": 30,
           "rest": 30,
@@ -16129,6 +16496,7 @@
           "move": "move"
         },
         {
+          "exercise": "reverse-sled-drags",
           "name": "Reverse Sled Drag",
           "seconds": 30,
           "rest": 30,
@@ -16136,6 +16504,7 @@
           "move": "move"
         },
         {
+          "exercise": "frame-carries",
           "name": "Frame Carry",
           "seconds": 30,
           "rest": 30,
@@ -16143,6 +16512,7 @@
           "move": "move"
         },
         {
+          "exercise": "air-bike",
           "name": "Air Bike",
           "seconds": 30,
           "rest": 30,
@@ -16150,6 +16520,7 @@
           "move": "move"
         },
         {
+          "exercise": "sled-push",
           "name": "Sled Push",
           "seconds": 30,
           "rest": 0,
@@ -16160,7 +16531,7 @@
     },
     {
       "id": "beginner-dumbbell-plan",
-      "revision": 1,
+      "revision": 2,
       "name": "Beginner Dumbbell Plan (8 Weeks)",
       "apps": [
         "eet"
@@ -16196,6 +16567,7 @@
           "notes": "3 sets: 15, 12, then 10 reps, a little heavier each set."
         },
         {
+          "exercise": "wall-sit",
           "name": "Wall Sit",
           "sets": 3,
           "seconds": 30,
@@ -16221,6 +16593,7 @@
           "notes": "3 sets: 15, 12, then 10 reps, a little heavier each set. Hands on a bench if 15 is too many."
         },
         {
+          "exercise": "db-arnold-press",
           "name": "Arnold Press",
           "sets": 3,
           "reps": 10,
@@ -16321,7 +16694,7 @@
     },
     {
       "id": "over-40-wednesday",
-      "revision": 1,
+      "revision": 2,
       "name": "Over-40 Muscle Plan: Wednesday: Legs, Abs",
       "apps": [
         "eet"
@@ -16340,6 +16713,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 3,
           "reps": 10,
@@ -16347,6 +16721,7 @@
           "rest": 90
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 3,
           "reps": 10,
@@ -16393,7 +16768,7 @@
     },
     {
       "id": "over-40-friday",
-      "revision": 1,
+      "revision": 2,
       "name": "Over-40 Muscle Plan: Friday: Shoulders, Arms, Abs",
       "apps": [
         "eet"
@@ -16445,6 +16820,7 @@
           "rest": 60
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "Preacher Curl",
           "sets": 3,
           "reps": 8,
@@ -16542,7 +16918,7 @@
     },
     {
       "id": "greek-god-lower-a",
-      "revision": 1,
+      "revision": 2,
       "name": "Greek God Physique: Lower A",
       "apps": [
         "eet"
@@ -16601,6 +16977,7 @@
           "notes": "Stiff legs."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 3,
           "reps": 12,
@@ -16608,6 +16985,7 @@
           "rest": 45
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 3,
           "reps": 12,
@@ -16618,7 +16996,7 @@
     },
     {
       "id": "greek-god-upper-b",
-      "revision": 1,
+      "revision": 2,
       "name": "Greek God Physique: Upper B",
       "apps": [
         "eet"
@@ -16637,6 +17015,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "db-snatches",
           "name": "Single Dumbbell Snatch",
           "sets": 3,
           "reps": 5,
@@ -16668,6 +17047,7 @@
           "notes": "Add weight."
         },
         {
+          "exercise": "barbell-upright-rows",
           "name": "Upright Row",
           "sets": 3,
           "reps": 8,
@@ -16694,7 +17074,7 @@
     },
     {
       "id": "greek-god-lower-b",
-      "revision": 1,
+      "revision": 2,
       "name": "Greek God Physique: Lower B",
       "apps": [
         "eet"
@@ -16727,6 +17107,7 @@
           "notes": "Stop at RPE 7 to 8. As many good reps as you can."
         },
         {
+          "exercise": "front-squats",
           "name": "Front Squat",
           "sets": 4,
           "reps": 6,
@@ -16769,7 +17150,7 @@
     },
     {
       "id": "greek-god-arms",
-      "revision": 1,
+      "revision": 2,
       "name": "Greek God Physique: Core, Arms, Accessory",
       "apps": [
         "eet"
@@ -16796,6 +17177,7 @@
           "notes": "A dumbbell in each hand."
         },
         {
+          "exercise": "sled-push",
           "name": "Sled Push",
           "sets": 5,
           "seconds": 20,
@@ -16803,6 +17185,7 @@
           "notes": "10 to 15 meters."
         },
         {
+          "exercise": "front-loaded-carries",
           "name": "Front-Loaded Carry",
           "sets": 3,
           "seconds": 30,
@@ -16810,6 +17193,7 @@
           "notes": "Sandbag, medicine ball or heavy dumbbell."
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "EZ-Bar Preacher Curl",
           "sets": 4,
           "reps": 8,
@@ -16825,6 +17209,7 @@
           "notes": "8 or more."
         },
         {
+          "exercise": "reverse-barbell-curls",
           "name": "Reverse Barbell Curl",
           "sets": 4,
           "reps": 8,
@@ -16932,7 +17317,7 @@
     },
     {
       "id": "the-rock-legs-1",
-      "revision": 1,
+      "revision": 2,
       "name": "The Rock Style: Tuesday: Legs",
       "apps": [
         "eet"
@@ -16951,6 +17336,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "safety-bar-squats",
           "name": "Safety Squat Bar Squat",
           "sets": 4,
           "reps": 12,
@@ -16966,6 +17352,7 @@
           "notes": "Barbell or dumbbells. Week 1: 12 reps. Weeks 2 to 4: 10, 8, then 6, heavier each week. Week 5: lighter, 12 reps."
         },
         {
+          "exercise": "hack-squats",
           "name": "Hack Squat",
           "sets": 4,
           "reps": 12,
@@ -16973,6 +17360,7 @@
           "notes": "Week 1: 12 reps. Weeks 2 to 4: 10, 8, then 6, heavier each week. Week 5: lighter, 12 reps."
         },
         {
+          "exercise": "belt-squats",
           "name": "Belt Squat",
           "sets": 1,
           "reps": 15,
@@ -16980,6 +17368,7 @@
           "rounds": 3
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 15,
@@ -16987,6 +17376,7 @@
           "link": true
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 15,
@@ -17006,7 +17396,7 @@
     },
     {
       "id": "the-rock-chest",
-      "revision": 1,
+      "revision": 2,
       "name": "The Rock Style: Wednesday: Chest",
       "apps": [
         "eet"
@@ -17033,6 +17423,7 @@
           "notes": "Barbell or dumbbells. Week 1: 12 reps. Weeks 2 to 4: 10, 8, then 6, heavier each week. Week 5: lighter, 12 reps."
         },
         {
+          "exercise": "swiss-bar-bench-press",
           "name": "Swiss Bar Bench Press",
           "sets": 4,
           "reps": 12,
@@ -17048,6 +17439,7 @@
           "notes": "Week 1: 12 reps. Weeks 2 to 4: 10, 8, then 6, heavier each week. Week 5: lighter, 12 reps."
         },
         {
+          "exercise": "horizontal-cable-crossover",
           "name": "Dumbbell Cable Fly",
           "sets": 1,
           "reps": 10,
@@ -17082,7 +17474,7 @@
     },
     {
       "id": "the-rock-shoulders-arms",
-      "revision": 1,
+      "revision": 2,
       "name": "The Rock Style: Thursday: Shoulders, Arms, Abs",
       "apps": [
         "eet"
@@ -17128,6 +17520,7 @@
           "link": true
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "Preacher Curl",
           "sets": 1,
           "reps": 8,
@@ -17209,6 +17602,7 @@
           "link": true
         },
         {
+          "exercise": "flutter-kicks",
           "name": "Flutter Kicks",
           "sets": 1,
           "reps": 15,
@@ -17337,7 +17731,7 @@
     },
     {
       "id": "the-rock-legs-2",
-      "revision": 1,
+      "revision": 2,
       "name": "The Rock Style: Saturday: Legs",
       "apps": [
         "eet"
@@ -17363,6 +17757,7 @@
           "rest": 120
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 4,
           "reps": 12,
@@ -17385,6 +17780,7 @@
           "rounds": 3
         },
         {
+          "exercise": "machine-hip-abductions",
           "name": "Thigh Abductor",
           "sets": 1,
           "reps": 25,
@@ -17392,6 +17788,7 @@
           "link": true
         },
         {
+          "exercise": "standing-leg-raises",
           "name": "Standing Leg Raise",
           "sets": 1,
           "reps": 25,
@@ -17399,6 +17796,7 @@
           "link": true
         },
         {
+          "exercise": "belt-squats",
           "name": "Belt Squat",
           "sets": 3,
           "reps": 15,
@@ -17513,7 +17911,7 @@
     },
     {
       "id": "arnold-split-shoulders-arms-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Arnold Split: Shoulders and Arms (Tuesday)",
       "apps": [
         "eet"
@@ -17532,6 +17930,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "barbell-clean-and-press",
           "name": "Clean and Press",
           "sets": 5,
           "reps": 5,
@@ -17567,6 +17966,7 @@
           "rounds": 5
         },
         {
+          "exercise": "barbell-upright-rows",
           "name": "Upright Row",
           "sets": 1,
           "reps": 6,
@@ -17594,6 +17994,7 @@
           "rounds": 5
         },
         {
+          "exercise": "db-concentration-curls",
           "name": "Concentration Curl",
           "sets": 1,
           "reps": 6,
@@ -17631,6 +18032,7 @@
           "notes": "One arm at a time."
         },
         {
+          "exercise": "barbell-wrist-curls",
           "name": "Wrist Curl",
           "sets": 1,
           "reps": 6,
@@ -17640,6 +18042,7 @@
           "rounds": 5
         },
         {
+          "exercise": "barbell-reverse-wrist-curls",
           "name": "Reverse Wrist Curl",
           "sets": 1,
           "reps": 6,
@@ -17659,7 +18062,7 @@
     },
     {
       "id": "arnold-split-shoulders-arms-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Arnold Split: Shoulders and Arms (Friday)",
       "apps": [
         "eet"
@@ -17678,6 +18081,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "db-arnold-press",
           "name": "Arnold Press",
           "sets": 5,
           "reps": 5,
@@ -17713,6 +18117,7 @@
           "rounds": 5
         },
         {
+          "exercise": "barbell-upright-rows",
           "name": "Upright Row",
           "sets": 1,
           "reps": 6,
@@ -17740,6 +18145,7 @@
           "rounds": 5
         },
         {
+          "exercise": "db-concentration-curls",
           "name": "Concentration Curl",
           "sets": 1,
           "reps": 6,
@@ -17777,6 +18183,7 @@
           "notes": "One arm at a time."
         },
         {
+          "exercise": "barbell-wrist-curls",
           "name": "Wrist Curl",
           "sets": 1,
           "reps": 6,
@@ -17786,6 +18193,7 @@
           "rounds": 5
         },
         {
+          "exercise": "barbell-reverse-wrist-curls",
           "name": "Reverse Wrist Curl",
           "sets": 1,
           "reps": 6,
@@ -17805,7 +18213,7 @@
     },
     {
       "id": "arnold-split-legs-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Arnold Split: Legs (Wednesday)",
       "apps": [
         "eet"
@@ -17859,6 +18267,7 @@
           "notes": "Hold dumbbells to add load."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -17867,6 +18276,7 @@
           "rounds": 5
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 8,
@@ -17903,7 +18313,7 @@
     },
     {
       "id": "arnold-split-legs-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Arnold Split: Legs (Saturday)",
       "apps": [
         "eet"
@@ -17922,6 +18332,7 @@
       "icon": "figure.strengthtraining.traditional",
       "steps": [
         {
+          "exercise": "front-squats",
           "name": "Front Squat",
           "sets": 5,
           "reps": 8,
@@ -17947,6 +18358,7 @@
           "notes": "Hold dumbbells to add load."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 8,
@@ -17955,6 +18367,7 @@
           "rounds": 5
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 8,
@@ -17991,7 +18404,7 @@
     },
     {
       "id": "chris-bumstead-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Chris Bumstead Split: Day 1: Quads and Calves",
       "apps": [
         "eet"
@@ -18010,6 +18423,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 2,
           "reps": 20,
@@ -18017,6 +18431,7 @@
           "notes": "Drop set on the last set."
         },
         {
+          "exercise": "smith-machine-squats",
           "name": "Smith Machine Squat",
           "sets": 2,
           "reps": 6,
@@ -18024,6 +18439,7 @@
           "rest": 180
         },
         {
+          "exercise": "single-leg-leg-press",
           "name": "Unilateral Leg Press",
           "sets": 1,
           "reps": 8,
@@ -18032,6 +18448,7 @@
           "rounds": 3
         },
         {
+          "exercise": "sissy-squats",
           "name": "Sissy Squat",
           "sets": 1,
           "reps": 12,
@@ -18052,7 +18469,7 @@
     },
     {
       "id": "chris-bumstead-day-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Chris Bumstead Split: Day 2: Chest and Triceps",
       "apps": [
         "eet"
@@ -18087,6 +18504,7 @@
           "rest": 90
         },
         {
+          "exercise": "machine-incline-chest-press",
           "name": "Machine Incline Press",
           "sets": 2,
           "reps": 6,
@@ -18122,7 +18540,7 @@
     },
     {
       "id": "chris-bumstead-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Chris Bumstead Split: Day 3: Back Thickness and Biceps",
       "apps": [
         "eet"
@@ -18158,6 +18576,7 @@
           "rest": 90
         },
         {
+          "exercise": "chest-supported-t-bar-rows",
           "name": "Chest-Supported T-Bar Row",
           "sets": 2,
           "reps": 8,
@@ -18166,6 +18585,7 @@
           "notes": "Drop set on the last set."
         },
         {
+          "exercise": "machine-rows",
           "name": "Machine Chest-Supported Row",
           "sets": 2,
           "reps": 10,
@@ -18181,6 +18601,7 @@
           "rest": 90
         },
         {
+          "exercise": "machine-preacher-curls",
           "name": "Machine Preacher Curl",
           "sets": 2,
           "reps": 10,
@@ -18191,7 +18612,7 @@
     },
     {
       "id": "chris-bumstead-day-5",
-      "revision": 1,
+      "revision": 2,
       "name": "Chris Bumstead Split: Day 5: Shoulders and Chest",
       "apps": [
         "eet"
@@ -18219,6 +18640,7 @@
           "notes": "Seated."
         },
         {
+          "exercise": "machine-shoulder-press",
           "name": "Machine Shoulder Press",
           "sets": 3,
           "reps": 6,
@@ -18268,7 +18690,7 @@
     },
     {
       "id": "chris-bumstead-day-6",
-      "revision": 1,
+      "revision": 2,
       "name": "Chris Bumstead Split: Day 6: Hamstrings and Back Width",
       "apps": [
         "eet"
@@ -18287,6 +18709,7 @@
       "icon": "dumbbell.fill",
       "steps": [
         {
+          "exercise": "lying-leg-curls",
           "name": "Lying Leg Curl",
           "sets": 2,
           "reps": 8,
@@ -18302,6 +18725,7 @@
           "rest": 180
         },
         {
+          "exercise": "seated-leg-curls",
           "name": "Seated Leg Curl",
           "sets": 2,
           "reps": 8,
@@ -18309,6 +18733,7 @@
           "rest": 90
         },
         {
+          "exercise": "standing-leg-curls",
           "name": "Standing Leg Curl",
           "sets": 2,
           "reps": 8,
@@ -18336,7 +18761,7 @@
     },
     {
       "id": "chris-bumstead-day-7",
-      "revision": 1,
+      "revision": 2,
       "name": "Chris Bumstead Split: Day 7: Arms",
       "apps": [
         "eet"
@@ -18373,6 +18798,7 @@
           "notes": "On an incline bench."
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "EZ Bar Preacher Curl",
           "sets": 3,
           "reps": 8,
@@ -18389,6 +18815,7 @@
           "rest": 60
         },
         {
+          "exercise": "cable-cross-body-triceps-extensions",
           "name": "Cable Cross-Body Triceps Extension",
           "sets": 2,
           "reps": 10,
@@ -18396,6 +18823,7 @@
           "rest": 60
         },
         {
+          "exercise": "cable-curls",
           "name": "Low-Pulley V-Bar Cable Curl",
           "sets": 2,
           "reps": 10,
@@ -18407,7 +18835,7 @@
     },
     {
       "id": "chris-bumstead-3-day-a",
-      "revision": 1,
+      "revision": 2,
       "name": "Bumstead 3-Day: Legs",
       "apps": [
         "eet"
@@ -18435,6 +18863,7 @@
           "notes": "A leg press works too."
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Lying or Seated Leg Curl",
           "sets": 3,
           "reps": 10,
@@ -18442,6 +18871,7 @@
           "rest": 90
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 2,
           "reps": 12,
@@ -18570,7 +19000,7 @@
     },
     {
       "id": "bro-split-day-1",
-      "revision": 1,
+      "revision": 2,
       "name": "Bro Split: Day 1: Deadlift and Legs",
       "apps": [
         "eet"
@@ -18604,6 +19034,7 @@
           "rest": 90
         },
         {
+          "exercise": "leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": 8,
@@ -18630,6 +19061,7 @@
           "notes": "Each side, 30 seconds between sides."
         },
         {
+          "exercise": "leg-extensions",
           "name": "Leg Extension",
           "sets": 1,
           "reps": 15,
@@ -18638,6 +19070,7 @@
           "rounds": 3
         },
         {
+          "exercise": "lying-leg-curls",
           "name": "Leg Curl",
           "sets": 1,
           "reps": 15,
@@ -18653,6 +19086,7 @@
           "notes": "Light, for a pump: 30 to 60 seconds' rest."
         },
         {
+          "exercise": "jackknives-level-2",
           "name": "V-Ups",
           "sets": 3,
           "reps": 12,
@@ -18663,7 +19097,7 @@
     },
     {
       "id": "bro-split-day-2",
-      "revision": 1,
+      "revision": 2,
       "name": "Bro Split: Day 2: Overhead Press and Chest",
       "apps": [
         "eet"
@@ -18698,6 +19132,7 @@
           "rest": 90
         },
         {
+          "exercise": "barbell-decline-bench-press",
           "name": "Decline Barbell Press",
           "sets": 2,
           "reps": 8,
@@ -18743,7 +19178,7 @@
     },
     {
       "id": "bro-split-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Bro Split: Day 3: Dips, Chin-Ups and Arms",
       "apps": [
         "eet"
@@ -18804,6 +19239,7 @@
           "notes": "Alternate with cable kickbacks each week."
         },
         {
+          "exercise": "barbell-preacher-curls",
           "name": "Preacher Curl or Reverse Curl",
           "sets": 3,
           "reps": 8,
@@ -18829,6 +19265,7 @@
           "notes": "7 bottom-half reps, 7 top-half, 7 full."
         },
         {
+          "exercise": "reverse-crunches",
           "name": "Reverse Crunches",
           "sets": 3,
           "reps": 15,
@@ -18839,7 +19276,7 @@
     },
     {
       "id": "bro-split-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "Bro Split: Day 4: Squat and Back",
       "apps": [
         "eet"
@@ -18890,6 +19327,7 @@
           "notes": "T-bar or landmine. Neutral grip, one drop set."
         },
         {
+          "exercise": "single-arm-cable-rows",
           "name": "Standing Single-Arm Cable Row",
           "sets": 3,
           "reps": 8,
@@ -18925,7 +19363,7 @@
     },
     {
       "id": "bro-split-day-5",
-      "revision": 1,
+      "revision": 2,
       "name": "Bro Split: Day 5: Bench Press and Shoulders",
       "apps": [
         "eet"
@@ -18968,6 +19406,7 @@
           "rest": 90
         },
         {
+          "exercise": "db-arnold-press",
           "name": "Arnold Press",
           "sets": 3,
           "reps": 8,
@@ -18976,6 +19415,7 @@
           "notes": "One drop set."
         },
         {
+          "exercise": "cable-high-pulls",
           "name": "Cable High Pulls",
           "sets": 3,
           "reps": 8,
@@ -19260,7 +19700,7 @@
     },
     {
       "id": "every-exercise-day-3",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 3: Legs",
       "apps": [
         "eet"
@@ -19318,7 +19758,7 @@
         },
         {
           "exercise": "db-drop-lunges",
-          "name": "DB Drop Lunges",
+          "name": "DB TKE Drop Lunges",
           "sets": 1,
           "reps": 12,
           "rest": 60,
@@ -19386,7 +19826,7 @@
     },
     {
       "id": "every-exercise-day-4",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 4: Core",
       "apps": [
         "eet"
@@ -19457,7 +19897,7 @@
         },
         {
           "exercise": "hovering-crunches",
-          "name": "Hovering Crunches",
+          "name": "Levitation Crunches",
           "sets": 1,
           "seconds": 40,
           "rest": 20
@@ -19741,7 +20181,7 @@
     },
     {
       "id": "every-exercise-day-7",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 7: Pull",
       "apps": [
         "eet"
@@ -19808,7 +20248,7 @@
         },
         {
           "exercise": "supine-elbow-press",
-          "name": "Supine Elbow Press",
+          "name": "Back Widows",
           "sets": 1,
           "seconds": 40,
           "rest": 20
@@ -19986,7 +20426,7 @@
     },
     {
       "id": "every-exercise-day-9",
-      "revision": 2,
+      "revision": 3,
       "name": "Every Exercise Day 9: Core",
       "apps": [
         "eet"
@@ -20052,7 +20492,7 @@
         },
         {
           "exercise": "elbow-strike-sit-ups",
-          "name": "Elbow Strike Sit-Ups",
+          "name": "Sit Up Elbow Thrusts",
           "sets": 1,
           "seconds": 40,
           "rest": 20
@@ -21871,7 +22311,7 @@
     },
     {
       "id": "every-exercise-day-25",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 25: Core",
       "apps": [
         "eet"
@@ -21893,7 +22333,7 @@
         },
         {
           "exercise": "plank-cross-body-knee-slides",
-          "name": "High Plank Cross-Body Knee Slides",
+          "name": "Black Widow Knee Slides",
           "sets": 1,
           "seconds": 40,
           "rest": 20

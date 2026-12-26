@@ -25,7 +25,8 @@ muscle, equipment item, pattern, swap or variation points at something that isn'
   not placed yet. `sameExercise`, `variationOf` and `swaps` link exercises by name.
   `exclude` lists notes left out on purpose, with the reason. `noteOverrides` fills
   fields a note leaves empty (muscles, equipment, cues with their credit, aliases), or
-  replaces the fields named in its `replace` list. Its `alternatives` lists stand-in
+  replaces the fields named in its `replace` list. `unilateral` there overrides the guess from
+  the name. Its `alternatives` lists stand-in
   equipment sets for a note. `cueFixes` maps typos in the notes' form cues (exact text) to their fix; the builder
   applies them and starts every cue with a capital letter. A `name` in `noteOverrides` renames the
   note; when a catalog entry has the note's old name and they are different moves (like
