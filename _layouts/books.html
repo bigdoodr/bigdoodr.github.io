@@ -1,0 +1,227 @@
+---
+layout: default
+---
+{%- comment -%}
+  Layout for /books. books.md stays plain Markdown tables, exactly as the reading-list
+  script writes them; this file only rearranges the finished tables at build time:
+
+    • this year's books as a list by month (books filed under a series are pulled in too)
+    • the wish list as a short queue
+    • each series folded to one line with its progress
+    • earlier years folded
+
+  It finds its way by the <a id="…"> anchors in books.md: wish-list-YYYY, reading-YYYY and
+  series-NAME. The newest reading-YYYY is the open one, so a new year needs no change here.
+  The Table of Contents in books.md isn't shown, because the jump links replace it.
+{%- endcomment -%}
+{%- assign chunks = content | split: '<p><a id="' -%}
+{%- assign months = "December,November,October,September,August,July,June,May,April,March,February,January" | split: "," -%}
+{%- assign RS = "§§" -%}
+{%- assign FS = "¦¦" -%}
+
+{%- comment -%} Pass 1: every series, and the series books that have been read {%- endcomment -%}
+{%- assign series_total = 0 -%}
+{%- assign series_reads = "" -%}
+{%- capture series_html -%}
+{%- for chunk in chunks offset: 1 -%}
+  {%- assign id = chunk | split: '"' | first -%}
+  {%- assign prefix = id | slice: 0, 7 -%}
+  {%- if prefix != "series-" or id == "series-progress" -%}{%- continue -%}{%- endif -%}
+  {%- assign series_total = series_total | plus: 1 -%}
+  {%- assign head = chunk | split: "<h3" | last | split: "</h3>" | first -%}
+  {%- assign head_id = head | split: 'id="' | last | split: '"' | first -%}
+  {%- assign name = head | prepend: "<h3" | strip_html | strip -%}
+  {%- assign link = "" -%}
+  {%- if head contains 'href="' -%}{%- assign link = head | split: 'href="' | last | split: '"' | first -%}{%- endif -%}
+  {%- assign table = chunk | split: "<table>" | last | split: "</table>" | first -%}
+  {%- assign rows = table | split: "<tbody>" | last | split: "<tr>" -%}
+  {%- assign read = 0 -%}
+  {%- assign total = 0 -%}
+  {%- for row in rows offset: 1 -%}
+    {%- assign total = total | plus: 1 -%}
+    {%- if row contains "✅" -%}
+      {%- assign read = read | plus: 1 -%}
+      {%- assign cells = row | split: "<td>" -%}
+      {%- assign c_title = cells[2] | split: "</td>" | first -%}
+      {%- assign c_author = cells[3] | split: "</td>" | first -%}
+      {%- assign c_when = cells[5] | split: "</td>" | first | remove: "✅" | strip -%}
+      {%- assign series_reads = series_reads | append: c_when | append: FS | append: c_title | append: FS | append: c_author | append: FS | append: id | append: FS | append: name | append: RS -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign percent = 0 -%}
+  {%- if total > 0 -%}{%- assign percent = read | times: 100 | divided_by: total -%}{%- endif %}
+  <details class="book-fold" id="{{ id }}">
+    <summary>
+      <h3 id="{{ head_id }}">{{ name }}</h3>
+      <span class="book-progress">{{ read }} of {{ total }} read</span>
+      <span class="book-bar" aria-hidden="true"><span style="width: {{ percent }}%"></span></span>
+    </summary>
+    <div class="book-fold-body">
+      {%- if link != "" %}
+      <p class="book-note"><a href="{{ link }}">{{ name }} on LibraryThing</a></p>
+      {%- endif %}
+      <div class="book-table"><table>{{ table }}</table></div>
+    </div>
+  </details>
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign series_reads = series_reads | split: RS -%}
+
+{%- comment -%} Pass 2: the wish list and the years {%- endcomment -%}
+{%- assign queue_total = 0 -%}
+{%- assign year_index = 0 -%}
+{%- assign year_links = "" -%}
+{%- assign current_year = "" -%}
+{%- assign queue_html = "" -%}
+{%- assign this_year_html = "" -%}
+{%- assign past_html = "" -%}
+{%- for chunk in chunks offset: 1 -%}
+  {%- assign id = chunk | split: '"' | first -%}
+  {%- assign head = chunk | split: "<h2" | last | split: "</h2>" | first -%}
+  {%- assign head_id = head | split: 'id="' | last | split: '"' | first -%}
+  {%- assign queue_prefix = id | slice: 0, 10 -%}
+  {%- assign year_prefix = id | slice: 0, 8 -%}
+
+  {%- if queue_prefix == "wish-list-" -%}
+    {%- assign queue_id = id -%}
+    {%- capture queue_html %}
+    <section class="book-section" id="{{ id }}" data-books="In the queue">
+      <h2 id="{{ head_id }}">Queue</h2>
+      <ul class="book-list">
+      {%- if chunk contains "<tbody>" -%}
+        {%- assign rows = chunk | split: "<tbody>" | last | split: "<tr>" -%}
+        {%- for row in rows offset: 1 -%}
+          {%- assign cells = row | split: "<td>" -%}
+          {%- assign queue_total = queue_total | plus: 1 %}
+        <li><span class="book-title">{{ cells[1] | split: "</td>" | first }}</span> <span class="book-author">{{ cells[2] | split: "</td>" | first }}</span> <span class="book-links">{{ cells[3] | split: "</td>" | first }}</span></li>
+        {%- endfor -%}
+      {%- else -%}
+        {%- comment -%} Without a blank line under its heading, the Markdown table comes out as plain text with pipes {%- endcomment -%}
+        {%- assign rows = chunk | split: "</h2>" | last | split: "</p>" | first | split: "|
+|" -%}
+        {%- for row in rows offset: 2 -%}
+          {%- assign cells = row | split: " | " -%}
+          {%- assign queue_total = queue_total | plus: 1 %}
+        <li><span class="book-title">{{ cells[0] | strip }}</span> <span class="book-author">{{ cells[1] | strip }}</span> <span class="book-links">{{ cells[2] | remove: "|" | strip }}</span></li>
+        {%- endfor -%}
+      {%- endif %}
+      </ul>
+    </section>
+    {%- endcapture -%}
+
+  {%- elsif year_prefix == "reading-" -%}
+    {%- assign year = id | remove_first: "reading-" -%}
+    {%- assign tally = chunk | split: "<h3" | last | split: "</h3>" | first | split: ": " | last -%}
+    {%- assign rows = chunk | split: "<tbody>" | last | split: "<tr>" -%}
+    {%- assign placed = 0 -%}
+    {%- capture list -%}
+      {%- for month in months -%}
+        {%- assign when = month | append: " " | append: year -%}
+        {%- capture items -%}
+          {%- for row in rows offset: 1 -%}
+            {%- assign cells = row | split: "<td>" -%}
+            {%- assign c_month = cells[3] | split: "</td>" | first | strip -%}
+            {%- if c_month == month -%}
+              {%- assign placed = placed | plus: 1 -%}
+              {%- assign c_title = cells[1] | split: "</td>" | first -%}
+              {%- assign c_link = "" -%}
+              {%- if cells[4] contains 'href="' -%}{%- assign c_link = cells[4] | split: 'href="' | last | split: '"' | first -%}{%- endif %}
+            <li><span class="book-title">{% if c_link != "" %}<a href="{{ c_link }}">{{ c_title }}</a>{% else %}{{ c_title }}{% endif %}</span> <span class="book-author">{{ cells[2] | split: "</td>" | first | replace: "<br />", ", " }}</span></li>
+            {%- endif -%}
+          {%- endfor -%}
+          {%- for entry in series_reads -%}
+            {%- assign f = entry | split: FS -%}
+            {%- if f[0] == when %}
+            <li><span class="book-title">{{ f[1] }}</span> <span class="book-author">{{ f[2] | replace: "<br />", ", " }}</span> <a class="book-series" href="#{{ f[3] }}">{{ f[4] }}</a></li>
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
+        {%- assign has_items = items | strip -%}
+        {%- if has_items != "" %}
+        <div class="book-month">
+          <h3>{{ month }}</h3>
+          <ul class="book-list">{{ items }}
+          </ul>
+        </div>
+        {%- endif -%}
+      {%- endfor -%}
+      {%- comment -%} Any row whose month isn't spelled out still shows, under "Other" {%- endcomment -%}
+      {%- assign row_total = rows.size | minus: 1 -%}
+      {%- if placed < row_total %}
+        <div class="book-month">
+          <h3>Other</h3>
+          <ul class="book-list">
+          {%- for row in rows offset: 1 -%}
+            {%- assign cells = row | split: "<td>" -%}
+            {%- assign c_month = cells[3] | split: "</td>" | first | strip -%}
+            {%- unless months contains c_month %}
+            <li><span class="book-title">{{ cells[1] | split: "</td>" | first }}</span> <span class="book-author">{{ cells[2] | split: "</td>" | first }}</span></li>
+            {%- endunless -%}
+          {%- endfor %}
+          </ul>
+        </div>
+      {%- endif -%}
+    {%- endcapture -%}
+    {%- capture year_link %}<li><a href="#{{ id }}">{{ year }} <span>{{ tally }}</span></a></li>{% endcapture -%}
+    {%- assign year_links = year_links | append: year_link -%}
+    {%- if year_index == 0 -%}
+      {%- assign current_year = year -%}
+      {%- capture this_year_html %}
+    <section class="book-section" id="{{ id }}" data-books="Read in {{ year }}">
+      <h2 id="{{ head_id }}">Read in {{ year }} <span class="book-count">{{ tally }}</span></h2>
+      <div class="book-months">{{ list }}
+      </div>
+    </section>
+      {%- endcapture -%}
+    {%- else -%}
+      {%- capture past_html %}{{ past_html }}
+    <details class="book-fold book-year" id="{{ id }}" data-books="Read in {{ year }}">
+      <summary>
+        <h2 id="{{ head_id }}">Read in {{ year }}</h2>
+        <span class="book-progress">{{ tally }}</span>
+      </summary>
+      <div class="book-fold-body">
+        <div class="book-months">{{ list }}
+        </div>
+      </div>
+    </details>
+      {%- endcapture -%}
+    {%- endif -%}
+    {%- assign year_index = year_index | plus: 1 -%}
+  {%- endif -%}
+{%- endfor %}
+<article class="post books" id="books">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+  </header>
+
+  <div class="post-content">
+    {% include book-filter.html placeholder="Filter by title, author or series…" label="Filter books" %}
+
+    <nav class="book-jump" id="table-of-contents" aria-label="On this page">
+      <ul>
+        {{ year_links }}
+        <li><a href="#{{ queue_id }}">Queue <span>{{ queue_total }} books</span></a></li>
+        <li><a href="#series-progress">Series <span>{{ series_total }}</span></a></li>
+        <li><a href="{{ '/book-clubs/' | relative_url }}">Book club lists <span>Reese, Oprah, NPR</span></a></li>
+      </ul>
+    </nav>
+    {{ this_year_html }}
+    {{ queue_html }}
+
+    <section class="book-section" id="series-progress" data-books="In a series">
+      <h2>Series progress</h2>
+      <div class="book-folds">
+      {{ series_html }}
+      </div>
+    </section>
+
+    <section class="book-section">
+      <h2>Earlier years</h2>
+      {{ past_html }}
+    </section>
+  </div>
+
+</article>
+<script src="{{ '/js/books.js' | relative_url }}" defer></script>

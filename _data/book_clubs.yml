@@ -1,0 +1,280 @@
+# Picks shown on /book-clubs/, oldest first. The page marks what's been read by itself,
+# from the tables in books.md, so nothing here needs changing when a book is finished.
+#
+# To add a pick, put a line at the end of the club's list and move "through" along.
+#   month:  when it was the club's pick, "YYYY-MM"
+#   ya:     true for a young adult pick
+#   season: shown in place of the month, for picks that ran for a season
+
+- id: reese
+  name: "Reese’s Book Club"
+  url: https://reesesbookclub.com/the-complete-list/
+  link: "The club’s own list"
+  through: "December 2026"
+  about: "One pick a month since June 2017, plus a young adult pick now and then."
+  picks:
+    - { month: "2017-06", title: "Eleanor Oliphant Is Completely Fine", author: "Gail Honeyman" }
+    - { month: "2017-07", title: "The Alice Network", author: "Kate Quinn" }
+    - { month: "2017-08", title: "The Lying Game", author: "Ruth Ware" }
+    - { month: "2017-09", title: "Little Fires Everywhere", author: "Celeste Ng" }
+    - { month: "2017-10", title: "The Rules of Magic", author: "Alice Hoffman" }
+    - { month: "2017-11", title: "This Is the Story of a Happy Marriage", author: "Ann Patchett" }
+    - { month: "2017-12", title: "The Last Mrs. Parrish", author: "Liv Constantine" }
+    - { month: "2018-01", title: "Braving the Wilderness", author: "Brené Brown" }
+    - { month: "2018-02", title: "The Light We Lost", author: "Jill Santopolo" }
+    - { month: "2018-03", title: "Erotic Stories for Punjabi Widows", author: "Balli Kaur Jaswal" }
+    - { month: "2018-04", title: "Happiness: A Memoir", author: "Heather Harpham" }
+    - { month: "2018-05", title: "You Think It, I'll Say It", author: "Curtis Sittenfeld" }
+    - { month: "2018-06", title: "Something in the Water", author: "Catherine Steadman" }
+    - { month: "2018-07", title: "Next Year in Havana", author: "Chanel Cleeton" }
+    - { month: "2018-08", title: "Still Lives", author: "Maria Hummel" }
+    - { month: "2018-09", title: "Where the Crawdads Sing", author: "Delia Owens" }
+    - { month: "2018-10", title: "This Is How It Always Is", author: "Laurie Frankel" }
+    - { month: "2018-11", title: "The Other Woman", author: "Sandie Jones" }
+    - { month: "2018-12", title: "One Day in December", author: "Josie Silver" }
+    - { month: "2019-01", title: "The Library Book", author: "Susan Orlean" }
+    - { month: "2019-02", title: "The Proposal", author: "Jasmine Guillory" }
+    - { month: "2019-03", title: "Daisy Jones & The Six", author: "Taylor Jenkins Reid" }
+    - { month: "2019-04", title: "The Night Tiger", author: "Yangsze Choo" }
+    - { month: "2019-05", title: "From Scratch", author: "Tembi Locke" }
+    - { month: "2019-06", title: "The Cactus", author: "Sarah Haywood" }
+    - { month: "2019-07", title: "Whisper Network", author: "Chandler Baker" }
+    - { month: "2019-08", title: "The Last House Guest", author: "Megan Miranda" }
+    - { month: "2019-09", title: "The Secrets We Kept", author: "Lara Prescott" }
+    - { month: "2019-10", title: "Fair Play", author: "Eve Rodsky" }
+    - { month: "2019-11", title: "The Giver of Stars", author: "Jojo Moyes" }
+    - { month: "2019-12", title: "Conviction", author: "Denise Mina" }
+    - { month: "2020-01", title: "Such a Fun Age", author: "Kiley Reid" }
+    - { month: "2020-02", title: "The Scent Keeper", author: "Erica Bauermeister" }
+    - { month: "2020-03", title: "The Jetsetters", author: "Amanda Eyre Ward" }
+    - { month: "2020-04", title: "Untamed", author: "Glennon Doyle" }
+    - { month: "2020-05", title: "The Henna Artist", author: "Alka Joshi" }
+    - { month: "2020-06", title: "The Guest List", author: "Lucy Foley" }
+    - { month: "2020-07", title: "I'm Still Here", author: "Austin Channing Brown" }
+    - { month: "2020-08", title: "Everything Inside", author: "Edwidge Danticat" }
+    - { month: "2020-08", title: "You Should See Me in a Crown", author: "Leah Johnson", ya: true }
+    - { month: "2020-09", title: "The Last Story of Mina Lee", author: "Nancy Jooyoun Kim" }
+    - { month: "2020-09", title: "Furia", author: "Yamile Saied Méndez", ya: true }
+    - { month: "2020-10", title: "His Only Wife", author: "Peace Adzo Medie" }
+    - { month: "2020-10", title: "Fable", author: "Adrienne Young", ya: true }
+    - { month: "2020-11", title: "Group", author: "Christie Tate" }
+    - { month: "2020-11", title: "A Cuban Girl's Guide to Tea and Tomorrow", author: "Laura Taylor Namey", ya: true }
+    - { month: "2020-12", title: "The Chicken Sisters", author: "KJ Dell'Antonia" }
+    - { month: "2020-12", title: "The Light in Hidden Places", author: "Sharon Cameron", ya: true }
+    - { month: "2021-01", title: "Outlawed", author: "Anna North" }
+    - { month: "2021-01", title: "You Have a Match", author: "Emma Lord", ya: true }
+    - { month: "2021-02", title: "The Sanatorium", author: "Sarah Pearse" }
+    - { month: "2021-03", title: "Infinite Country", author: "Patricia Engel" }
+    - { month: "2021-03", title: "Firekeeper's Daughter", author: "Angeline Boulley", ya: true, season: "Spring" }
+    - { month: "2021-04", title: "Northern Spy", author: "Flynn Berry" }
+    - { month: "2021-05", title: "The Last Thing He Told Me", author: "Laura Dave" }
+    - { month: "2021-06", title: "Seven Days in June", author: "Tia Williams" }
+    - { month: "2021-06", title: "Tokyo Ever After", author: "Emiko Jean", ya: true, season: "Summer" }
+    - { month: "2021-07", title: "The Paper Palace", author: "Miranda Cowley Heller" }
+    - { month: "2021-08", title: "We Were Never Here", author: "Andrea Bartz" }
+    - { month: "2021-08", title: "The Downstairs Girl", author: "Stacey Lee", ya: true, season: "Late summer" }
+    - { month: "2021-09", title: "L.A. Weather", author: "María Amparo Escandón" }
+    - { month: "2021-10", title: "Sankofa", author: "Chibundu Onuzo" }
+    - { month: "2021-10", title: "Within These Wicked Walls", author: "Lauren Blackwood", ya: true, season: "Fall" }
+    - { month: "2021-11", title: "The Island of Missing Trees", author: "Elif Shafak" }
+    - { month: "2021-12", title: "Lucky", author: "Marissa Stapley" }
+    - { month: "2022-01", title: "Honor", author: "Thrity Umrigar" }
+    - { month: "2022-01", title: "Anatomy: A Love Story", author: "Dana Schwartz", ya: true, season: "Winter" }
+    - { month: "2022-02", title: "The Christie Affair", author: "Nina de Gramont" }
+    - { month: "2022-03", title: "The Club", author: "Ellery Lloyd" }
+    - { month: "2022-04", title: "True Biz", author: "Sara Nović" }
+    - { month: "2022-05", title: "The Dictionary of Lost Words", author: "Pip Williams" }
+    - { month: "2022-06", title: "Counterfeit", author: "Kirstin Chen" }
+    - { month: "2022-07", title: "Honey & Spice", author: "Bolu Babalola" }
+    - { month: "2022-08", title: "Wrong Place Wrong Time", author: "Gillian McAllister" }
+    - { month: "2022-09", title: "On the Rooftop", author: "Margaret Wilkerson Sexton" }
+    - { month: "2022-10", title: "Our Missing Hearts", author: "Celeste Ng" }
+    - { month: "2022-11", title: "Tiny Beautiful Things", author: "Cheryl Strayed" }
+    - { month: "2022-12", title: "The Marriage Portrait", author: "Maggie O'Farrell" }
+    - { month: "2023-01", title: "The House in the Pines", author: "Ana Reyes" }
+    - { month: "2023-02", title: "The House of Eve", author: "Sadeqa Johnson" }
+    - { month: "2023-03", title: "The Nightingale", author: "Kristin Hannah" }
+    - { month: "2023-04", title: "Romantic Comedy", author: "Curtis Sittenfeld" }
+    - { month: "2023-05", title: "Did You Hear About Kitty Karr?", author: "Crystal Smith Paul" }
+    - { month: "2023-06", title: "Cassandra in Reverse", author: "Holly Smale" }
+    - { month: "2023-07", title: "Yellowface", author: "R.F. Kuang" }
+    - { month: "2023-08", title: "Tom Lake", author: "Ann Patchett" }
+    - { month: "2023-09", title: "Mother-Daughter Murder Night", author: "Nina Simon" }
+    - { month: "2023-10", title: "Starling House", author: "Alix E. Harrow" }
+    - { month: "2023-11", title: "Maybe Next Time", author: "Cesca Major" }
+    - { month: "2023-12", title: "Before We Were Innocent", author: "Ella Berman" }
+    - { month: "2024-01", title: "First Lie Wins", author: "Ashley Elston" }
+    - { month: "2024-02", title: "Redwood Court", author: "DéLana R. A. Dameron" }
+    - { month: "2024-03", title: "Anita de Monte Laughs Last", author: "Xochitl Gonzalez" }
+    - { month: "2024-04", title: "The Most Fun We Ever Had", author: "Claire Lombardo" }
+    - { month: "2024-05", title: "How to End a Love Story", author: "Yulin Kuang" }
+    - { month: "2024-06", title: "The Unwedding", author: "Ally Condie" }
+    - { month: "2024-06", title: "Twelfth Knight", author: "Alexene Farol Follmuth", ya: true, season: "Summer" }
+    - { month: "2024-07", title: "The Cliffs", author: "J. Courtney Sullivan" }
+    - { month: "2024-08", title: "Slow Dance", author: "Rainbow Rowell" }
+    - { month: "2024-09", title: "The Comfort of Crows", author: "Margaret Renkl" }
+    - { month: "2024-10", title: "Society of Lies", author: "Lauren Ling Brown" }
+    - { month: "2024-10", title: "Looking for Smoke", author: "K. A. Cobell", ya: true, season: "Fall" }
+    - { month: "2024-11", title: "We Will Be Jaguars", author: "Nemonte Nenquimo and Mitch Anderson" }
+    - { month: "2024-12", title: "City of Night Birds", author: "Juhea Kim" }
+    - { month: "2024-12", title: "Throwback", author: "Maurene Goo", ya: true, season: "Winter" }
+    - { month: "2025-01", title: "The Three Lives of Cate Kay", author: "Kate Fagan" }
+    - { month: "2025-02", title: "Isola", author: "Allegra Goodman" }
+    - { month: "2025-03", title: "Broken Country", author: "Clare Leslie Hall" }
+    - { month: "2025-03", title: "Heiress Takes All", author: "Emily Wibberley and Austin Siegemund-Broka", ya: true, season: "Spring" }
+    - { month: "2025-04", title: "All That Life Can Afford", author: "Emily Everett" }
+    - { month: "2025-05", title: "Great Big Beautiful Life", author: "Emily Henry" }
+    - { month: "2025-05", title: "Stuck Up and Stupid", author: "Angourie Rice and Kate Rice", ya: true, season: "Summer" }
+    - { month: "2025-06", title: "The Phoenix Pencil Company", author: "Allison King" }
+    - { month: "2025-07", title: "Spectacular Things", author: "Beck Dorey-Stein" }
+    - { month: "2025-08", title: "Once Upon a Time in Dollywood", author: "Ashley Jordan" }
+    - { month: "2025-09", title: "To the Moon and Back", author: "Eliana Ramage" }
+    - { month: "2025-10", title: "Gone Before Goodbye", author: "Reese Witherspoon and Harlan Coben" }
+    - { month: "2025-11", title: "Wild Dark Shore", author: "Charlotte McConaghy" }
+    - { month: "2025-12", title: "The Heir Apparent", author: "Rebecca Armitage" }
+    - { month: "2026-01", title: "The First Time I Saw Him", author: "Laura Dave" }
+    - { month: "2026-02", title: "In Her Defense", author: "Philippa Malicka" }
+    - { month: "2026-03", title: "Lady Tremaine", author: "Rachel Hochhauser" }
+    - { month: "2026-04", title: "Into the Blue", author: "Emma Brodie" }
+    - { month: "2026-05", title: "The Fine Art of Lying", author: "Alexandra Andrews" }
+    - { month: "2026-06", title: "A Pair of Aces", author: "Marie Benedict and Victoria Christopher Murray" }
+    - { month: "2026-07", title: "A Founding Mother", author: "Stephanie Dray and Laura Kamoie" }
+    - { month: "2026-08", title: "The Wild Beneath", author: "Kelly Anderson" }
+    - { month: "2026-09", title: "Big Little Truths", author: "Liane Moriarty" }
+    - { month: "2026-10", title: "Sophie, Standing There", author: "Meg Mason" }
+    - { month: "2026-11", title: "The Great Wherever", author: "Shannon Sanders" }
+    - { month: "2026-12", title: "In Every Future, It's Us", author: "Katie Naymon" }
+
+- id: oprah
+  name: "Oprah’s Book Club"
+  url: https://en.wikipedia.org/wiki/Oprah%27s_Book_Club
+  link: "The club’s history on Wikipedia"
+  through: "December 2026"
+  about: "Picks since September 1996, though not every month."
+  picks:
+    - { month: "1996-09", title: "The Deep End of the Ocean", author: "Jacquelyn Mitchard" }
+    - { month: "1996-10", title: "Song of Solomon", author: "Toni Morrison" }
+    - { month: "1996-11", title: "The Book of Ruth", author: "Jane Hamilton" }
+    - { month: "1996-12", title: "She's Come Undone", author: "Wally Lamb" }
+    - { month: "1997-02", title: "Stones from the River", author: "Ursula Hegi" }
+    - { month: "1997-04", title: "The Rapture of Canaan", author: "Sheri Reynolds" }
+    - { month: "1997-05", title: "The Heart of a Woman", author: "Maya Angelou" }
+    - { month: "1997-06", title: "Songs in Ordinary Time", author: "Mary McGarry Morris" }
+    - { month: "1997-09", title: "A Lesson Before Dying", author: "Ernest J. Gaines" }
+    - { month: "1997-10", title: "A Virtuous Woman", author: "Kaye Gibbons" }
+    - { month: "1997-10", title: "Ellen Foster", author: "Kaye Gibbons" }
+    - { month: "1997-12", title: "The Meanest Thing to Say", author: "Bill Cosby" }
+    - { month: "1997-12", title: "The Treasure Hunt", author: "Bill Cosby" }
+    - { month: "1997-12", title: "The Best Way to Play", author: "Bill Cosby" }
+    - { month: "1998-01", title: "Paradise", author: "Toni Morrison" }
+    - { month: "1998-03", title: "Here on Earth", author: "Alice Hoffman" }
+    - { month: "1998-04", title: "Black and Blue", author: "Anna Quindlen" }
+    - { month: "1998-05", title: "Breath, Eyes, Memory", author: "Edwidge Danticat" }
+    - { month: "1998-06", title: "I Know This Much Is True", author: "Wally Lamb" }
+    - { month: "1998-09", title: "What Looks Like Crazy on an Ordinary Day", author: "Pearl Cleage" }
+    - { month: "1998-10", title: "Midwives", author: "Chris Bohjalian" }
+    - { month: "1998-12", title: "Where the Heart Is", author: "Billie Letts" }
+    - { month: "1999-01", title: "Jewel", author: "Bret Lott" }
+    - { month: "1999-02", title: "The Reader", author: "Bernhard Schlink" }
+    - { month: "1999-03", title: "The Pilot's Wife", author: "Anita Shreve" }
+    - { month: "1999-05", title: "White Oleander", author: "Janet Fitch" }
+    - { month: "1999-06", title: "Mother of Pearl", author: "Melinda Haynes" }
+    - { month: "1999-09", title: "Tara Road", author: "Maeve Binchy" }
+    - { month: "1999-10", title: "River, Cross My Heart", author: "Breena Clarke" }
+    - { month: "1999-11", title: "Vinegar Hill", author: "A. Manette Ansay" }
+    - { month: "1999-12", title: "A Map of the World", author: "Jane Hamilton" }
+    - { month: "2000-01", title: "Gap Creek", author: "Robert Morgan" }
+    - { month: "2000-02", title: "Daughter of Fortune", author: "Isabel Allende" }
+    - { month: "2000-03", title: "Back Roads", author: "Tawni O'Dell" }
+    - { month: "2000-04", title: "The Bluest Eye", author: "Toni Morrison" }
+    - { month: "2000-05", title: "While I Was Gone", author: "Sue Miller" }
+    - { month: "2000-06", title: "The Poisonwood Bible", author: "Barbara Kingsolver" }
+    - { month: "2000-08", title: "Open House", author: "Elizabeth Berg" }
+    - { month: "2000-09", title: "Drowning Ruth", author: "Christina Schwarz" }
+    - { month: "2000-11", title: "House of Sand and Fog", author: "Andre Dubus III" }
+    - { month: "2001-01", title: "We Were the Mulvaneys", author: "Joyce Carol Oates" }
+    - { month: "2001-03", title: "Icy Sparks", author: "Gwyn Hyman Rubio" }
+    - { month: "2001-05", title: "Stolen Lives: Twenty Years in a Desert Jail", author: "Malika Oufkir and Michèle Fitoussi" }
+    - { month: "2001-06", title: "Cane River", author: "Lalita Tademy" }
+    - { month: "2001-09", title: "The Corrections", author: "Jonathan Franzen" }
+    - { month: "2001-11", title: "A Fine Balance", author: "Rohinton Mistry" }
+    - { month: "2002-01", title: "Fall on Your Knees", author: "Ann-Marie MacDonald" }
+    - { month: "2002-04", title: "Sula", author: "Toni Morrison" }
+    - { month: "2003-06", title: "East of Eden", author: "John Steinbeck" }
+    - { month: "2003-09", title: "Cry, the Beloved Country", author: "Alan Paton" }
+    - { month: "2004-01", title: "One Hundred Years of Solitude", author: "Gabriel García Márquez" }
+    - { month: "2004-04", title: "The Heart Is a Lonely Hunter", author: "Carson McCullers" }
+    - { month: "2004-05", title: "Anna Karenina", author: "Leo Tolstoy" }
+    - { month: "2004-09", title: "The Good Earth", author: "Pearl S. Buck" }
+    - { month: "2005-06", title: "As I Lay Dying", author: "William Faulkner" }
+    - { month: "2005-06", title: "The Sound and the Fury", author: "William Faulkner" }
+    - { month: "2005-06", title: "Light in August", author: "William Faulkner" }
+    - { month: "2005-09", title: "A Million Little Pieces", author: "James Frey" }
+    - { month: "2006-01", title: "Night", author: "Elie Wiesel" }
+    - { month: "2007-01", title: "The Measure of a Man", author: "Sidney Poitier" }
+    - { month: "2007-03", title: "The Road", author: "Cormac McCarthy" }
+    - { month: "2007-06", title: "Middlesex", author: "Jeffrey Eugenides" }
+    - { month: "2007-10", title: "Love in the Time of Cholera", author: "Gabriel García Márquez" }
+    - { month: "2007-11", title: "The Pillars of the Earth", author: "Ken Follett" }
+    - { month: "2008-01", title: "A New Earth", author: "Eckhart Tolle" }
+    - { month: "2008-09", title: "The Story of Edgar Sawtelle", author: "David Wroblewski" }
+    - { month: "2009-09", title: "Say You're One of Them", author: "Uwem Akpan" }
+    - { month: "2010-09", title: "Freedom", author: "Jonathan Franzen" }
+    - { month: "2010-12", title: "Great Expectations", author: "Charles Dickens" }
+    - { month: "2010-12", title: "A Tale of Two Cities", author: "Charles Dickens" }
+    - { month: "2012-06", title: "Wild", author: "Cheryl Strayed" }
+    - { month: "2012-12", title: "The Twelve Tribes of Hattie", author: "Ayana Mathis" }
+    - { month: "2014-01", title: "The Invention of Wings", author: "Sue Monk Kidd" }
+    - { month: "2015-02", title: "Ruby", author: "Cynthia Bond" }
+    - { month: "2016-08", title: "The Underground Railroad", author: "Colson Whitehead" }
+    - { month: "2016-09", title: "Love Warrior", author: "Glennon Doyle" }
+    - { month: "2017-06", title: "Behold the Dreamers", author: "Imbolo Mbue" }
+    - { month: "2018-02", title: "An American Marriage", author: "Tayari Jones" }
+    - { month: "2018-06", title: "The Sun Does Shine", author: "Anthony Ray Hinton" }
+    - { month: "2018-11", title: "Becoming", author: "Michelle Obama" }
+    - { month: "2019-09", title: "The Water Dancer", author: "Ta-Nehisi Coates" }
+    - { month: "2019-11", title: "Olive, Again", author: "Elizabeth Strout" }
+    - { month: "2020-01", title: "American Dirt", author: "Jeanine Cummins" }
+    - { month: "2020-04", title: "Hidden Valley Road", author: "Robert Kolker" }
+    - { month: "2020-06", title: "Deacon King Kong", author: "James McBride" }
+    - { month: "2020-08", title: "Caste", author: "Isabel Wilkerson" }
+    - { month: "2021-03", title: "Gilead", author: "Marilynne Robinson" }
+    - { month: "2021-03", title: "Home", author: "Marilynne Robinson" }
+    - { month: "2021-03", title: "Lila", author: "Marilynne Robinson" }
+    - { month: "2021-03", title: "Jack", author: "Marilynne Robinson" }
+    - { month: "2021-06", title: "The Sweetness of Water", author: "Nathan Harris" }
+    - { month: "2021-08", title: "The Love Songs of W.E.B. Du Bois", author: "Honorée Fanonne Jeffers" }
+    - { month: "2021-09", title: "Bewilderment", author: "Richard Powers" }
+    - { month: "2022-02", title: "The Way of Integrity", author: "Martha Beck" }
+    - { month: "2022-04", title: "Finding Me", author: "Viola Davis" }
+    - { month: "2022-06", title: "Nightcrawling", author: "Leila Mottley" }
+    - { month: "2022-09", title: "That Bird Has My Wings", author: "Jarvis Jay Masters" }
+    - { month: "2022-10", title: "Demon Copperhead", author: "Barbara Kingsolver" }
+    - { month: "2023-02", title: "Bittersweet", author: "Susan Cain" }
+    - { month: "2023-03", title: "Hello Beautiful", author: "Ann Napolitano" }
+    - { month: "2023-05", title: "The Covenant of Water", author: "Abraham Verghese" }
+    - { month: "2023-09", title: "Wellness", author: "Nathan Hill" }
+    - { month: "2023-10", title: "Let Us Descend", author: "Jesmyn Ward" }
+    - { month: "2024-02", title: "The Many Lives of Mama Love", author: "Lara Love Hardin" }
+    - { month: "2024-05", title: "Long Island", author: "Colm Tóibín" }
+    - { month: "2024-06", title: "Familiaris", author: "David Wroblewski" }
+    - { month: "2024-09", title: "Tell Me Everything", author: "Elizabeth Strout" }
+    - { month: "2024-10", title: "From Here to the Great Unknown", author: "Lisa Marie Presley and Riley Keough" }
+    - { month: "2024-12", title: "Small Things Like These", author: "Claire Keegan" }
+    - { month: "2025-01", title: "A New Earth", author: "Eckhart Tolle" }
+    - { month: "2025-02", title: "Dream State", author: "Eric Puchner" }
+    - { month: "2025-03", title: "The Tell", author: "Amy Griffin" }
+    - { month: "2025-04", title: "Matriarch", author: "Tina Knowles" }
+    - { month: "2025-05", title: "The Emperor of Gladness", author: "Ocean Vuong" }
+    - { month: "2025-06", title: "The River Is Waiting", author: "Wally Lamb" }
+    - { month: "2025-07", title: "Culpability", author: "Bruce Holsinger" }
+    - { month: "2025-08", title: "Bridge of Sighs", author: "Richard Russo" }
+    - { month: "2025-09", title: "All the Way to the River", author: "Elizabeth Gilbert" }
+    - { month: "2025-10", title: "A Guardian and a Thief", author: "Megha Majumdar" }
+    - { month: "2025-11", title: "Some Bright Nowhere", author: "Ann Packer" }
+    - { month: "2026-02", title: "Kin", author: "Tayari Jones" }
+    - { month: "2026-04", title: "Go Gentle", author: "Maria Semple" }
+    - { month: "2026-05", title: "John of John", author: "Douglas Stuart" }
+    - { month: "2026-06", title: "Little Wonder", author: "Sophie Chen Keller" }
+    - { month: "2026-10", title: "Hungered", author: "Amanda Rizkalla" }
+    - { month: "2026-11", title: "Solace in Winter", author: "Mary Lawson" }

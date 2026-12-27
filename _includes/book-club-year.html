@@ -1,0 +1,11 @@
+{%- comment -%} One folded year on /book-clubs/. Uses the variables set in book-clubs.html. {%- endcomment %}
+        <details class="book-fold" id="{{ club.id }}-{{ year }}">
+          <summary>
+            <h3>{{ year }}</h3>
+            <span class="book-progress">{{ year_total }} pick{% if year_total != 1 %}s{% endif %}{% if year_read > 0 %}, {{ year_read }} read{% endif %}</span>
+          </summary>
+          <div class="book-fold-body">
+            <ul class="book-list">{{ year_items }}
+            </ul>
+          </div>
+        </details>

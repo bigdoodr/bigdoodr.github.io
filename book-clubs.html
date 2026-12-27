@@ -1,0 +1,142 @@
+---
+layout: default
+title: Book Club Lists
+description: Picks from Reese’s and Oprah’s book clubs, and the NPR favorites I’ve read
+blurb: "Book club picks, and which ones I’ve read"
+permalink: /book-clubs/
+image: /resources/books.purple.png
+extra_css:
+  - /css/books.css
+---
+{%- comment -%}
+  The picks are in _data/book_clubs.yml and _data/npr_books.yml. Which ones are read or in the
+  queue comes from the Markdown tables in books.md, matched on the title (up to any colon)
+  and the start of the author's last name. Jekyll builds pages in name order, so books.md is
+  still plain Markdown when this page reads it; keep this file's name ahead of books.md.
+{%- endcomment -%}
+{%- assign tracker = site.pages | where: "path", "books.md" | first -%}
+{%- assign lines = tracker.content | newline_to_br | split: "<br />" -%}
+{%- assign mode = "" -%}
+{%- assign read_keys = "|" -%}
+{%- assign queue_keys = "|" -%}
+{%- for raw in lines -%}
+  {%- assign line = raw | strip -%}
+  {%- if line contains '<a id="' -%}
+    {%- assign mode = line | split: '"' | slice: 1, 1 | first -%}
+    {%- continue -%}
+  {%- endif -%}
+  {%- assign start = line | slice: 0, 2 -%}
+  {%- if start != "| " -%}{%- continue -%}{%- endif -%}
+  {%- assign cells = line | split: "|" -%}
+  {%- assign kind = mode | split: "-" | first -%}
+  {%- assign t = cells[1] -%}
+  {%- assign a = cells[2] -%}
+  {%- assign when = "" -%}
+  {%- if kind == "series" -%}
+    {%- unless line contains "✅" -%}{%- continue -%}{%- endunless -%}
+    {%- assign t = cells[2] | split: "](" | first | remove_first: "[" -%}
+    {%- assign a = cells[3] -%}
+    {%- assign when = line | split: "✅" | last | remove: "|" | strip -%}
+  {%- elsif kind == "reading" -%}
+    {%- assign year = mode | remove: "reading-" -%}
+    {%- assign when = cells[3] | strip | append: " " | append: year -%}
+  {%- endif -%}
+  {%- capture key %}{% include book-key.html title=t author=a %}{% endcapture -%}
+  {%- if kind == "wish" -%}
+    {%- assign queue_keys = queue_keys | append: key | append: "|" -%}
+  {%- else -%}
+    {%- assign read_keys = read_keys | append: key | append: "=" | append: when | append: "|" -%}
+  {%- endif -%}
+{%- endfor -%}
+
+<article class="post books" id="books">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+  </header>
+
+  <div class="post-content">
+    <p>Lists I like to pick from, with the ones I’ve read marked from my <a href="{{ '/books.html' | relative_url }}">reading tracker</a>.</p>
+
+    {% include book-filter.html placeholder="Filter by title or author…" label="Filter book club picks" %}
+
+    <nav class="book-jump" aria-label="On this page">
+      <ul>
+        {%- for club in site.data.book_clubs %}
+        <li><a href="#{{ club.id }}">{{ club.name }} <span>{{ club.picks.size }} picks</span></a></li>
+        {%- endfor %}
+        <li><a href="#npr">NPR <span>{{ site.data.npr_books.size }} I’ve read</span></a></li>
+      </ul>
+    </nav>
+
+    {%- for club in site.data.book_clubs -%}
+      {%- assign picks = club.picks | reverse -%}
+      {%- assign club_read = 0 -%}
+      {%- assign read_html = "" -%}
+      {%- assign folds_html = "" -%}
+      {%- assign year = "" -%}
+      {%- assign year_items = "" -%}
+      {%- assign year_total = 0 -%}
+      {%- assign year_read = 0 -%}
+      {%- for pick in picks -%}
+        {%- assign pick_year = pick.month | slice: 0, 4 -%}
+        {%- if pick_year != year and year != "" -%}
+          {%- capture folds_html %}{{ folds_html }}{% include book-club-year.html %}{% endcapture -%}
+          {%- assign year_items = "" -%}
+          {%- assign year_total = 0 -%}
+          {%- assign year_read = 0 -%}
+        {%- endif -%}
+        {%- assign year = pick_year -%}
+        {%- assign year_total = year_total | plus: 1 -%}
+        {%- capture key %}|{% include book-key.html title=pick.title author=pick.author %}{% endcapture -%}
+        {%- assign key_read = key | append: "=" -%}
+        {%- assign key_queue = key | append: "|" -%}
+        {%- assign month_date = pick.month | append: "-01" -%}
+        {%- assign tag = "" -%}
+        {%- if read_keys contains key_read -%}
+          {%- assign year_read = year_read | plus: 1 -%}
+          {%- assign club_read = club_read | plus: 1 -%}
+          {%- assign when = read_keys | split: key_read | slice: 1, 1 | first | split: "|" | first -%}
+          {%- capture tag %} <span class="book-tag book-tag-read">✓ Read {{ when }}</span>{% endcapture -%}
+          {%- capture read_html %}{{ read_html }}
+          <li><span class="book-title">{{ pick.title }}</span> <span class="book-author">{{ pick.author }}</span> <span class="book-when">· {{ month_date | date: "%B %Y" }} pick, read {{ when }}</span></li>{% endcapture -%}
+        {%- elsif queue_keys contains key_queue -%}
+          {%- capture tag %} <span class="book-tag">In my queue</span>{% endcapture -%}
+        {%- endif -%}
+        {%- capture year_items %}{{ year_items }}
+            <li><span class="book-when">{{ pick.season | default: nil }}{% unless pick.season %}{{ month_date | date: "%B" }}{% endunless %}:</span> <span class="book-title">{{ pick.title }}</span> <span class="book-author">{{ pick.author }}</span>{% if pick.ya %} <span class="book-tag">Young adult</span>{% endif %}{{ tag }}</li>
+        {%- endcapture -%}
+      {%- endfor -%}
+      {%- capture folds_html %}{{ folds_html }}{% include book-club-year.html %}{% endcapture -%}
+      {%- assign percent = club_read | times: 100 | divided_by: club.picks.size %}
+
+    <section class="book-section book-club" id="{{ club.id }}">
+      <h2>{{ club.name }} <span class="book-count">{{ club_read }} of {{ club.picks.size }} read</span></h2>
+      <span class="book-bar" aria-hidden="true"><span style="width: {{ percent }}%"></span></span>
+      <p>{{ club.about }} Listed through {{ club.through }}. <a href="{{ club.url }}">{{ club.link }}</a></p>
+      {%- if club_read > 0 %}
+      <div class="book-month">
+        <h3>Read so far</h3>
+        <ul class="book-list">{{ read_html }}
+        </ul>
+      </div>
+      {%- endif %}
+      <div class="book-folds" data-books="{{ club.name }}">{{ folds_html }}
+      </div>
+    </section>
+    {%- endfor %}
+
+    <section class="book-section book-club" id="npr">
+      <h2>NPR’s Books We Love <span class="book-count">{{ site.data.npr_books.size }} read</span></h2>
+      <p>NPR recommends nearly 400 books a year, so these are only the ones I’ve read. <a href="https://apps.npr.org/best-books/">See all of NPR’s picks since 2013</a></p>
+      <ul class="book-list" data-books="NPR">
+      {%- for book in site.data.npr_books -%}
+        {%- capture key %}|{% include book-key.html title=book.title author=book.author %}={% endcapture %}
+        <li><span class="book-title"><a href="https://apps.npr.org/best-books/#year={{ book.year }}&amp;book={{ book.id }}">{{ book.title }}</a></span> <span class="book-author">{{ book.author }}</span> <span class="book-when">· NPR {{ book.year }}{% if read_keys contains key %}, read {{ read_keys | split: key | slice: 1, 1 | first | split: "|" | first }}{% endif %}</span></li>
+      {%- endfor %}
+      </ul>
+    </section>
+  </div>
+
+</article>
+<script src="{{ '/js/books.js' | relative_url }}" defer></script>

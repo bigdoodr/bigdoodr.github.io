@@ -1,0 +1,11 @@
+{%- comment -%}
+  Filter box for /books and /book-clubs/. Hidden until js/books.js runs, so there is
+  no dead control without JavaScript.
+{%- endcomment -%}
+<div class="book-filter no-print" id="book-filter" hidden>
+  <div class="book-filter-row">
+    <input type="search" id="book-query" placeholder="{{ include.placeholder }}" aria-label="{{ include.label }}" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <button type="button" id="book-clear" hidden>Clear</button>
+  </div>
+  <p class="book-filter-status" id="book-status" role="status"></p>
+</div>

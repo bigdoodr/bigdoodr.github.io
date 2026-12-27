@@ -1,0 +1,16 @@
+# NPR's yearly "Books We Love" picks that are also in books.md, newest first.
+# NPR lists nearly 400 books a year, so only the ones read here are kept.
+#   id: the number after "book=" in the address of the book on apps.npr.org/best-books/
+- { year: 2026, id: 347, title: "Vigil", author: "George Saunders" }
+- { year: 2025, id: 51, title: "Careless People", author: "Sarah Wynn-Williams" }
+- { year: 2025, id: 321, title: "The Tragedy of True Crime", author: "John J. Lennon" }
+- { year: 2024, id: 128, title: "James", author: "Percival Everett" }
+- { year: 2024, id: 252, title: "The God of the Woods", author: "Liz Moore" }
+- { year: 2024, id: 109, title: "Horror Movie", author: "Paul Tremblay" }
+- { year: 2023, id: 373, title: "Yellowface", author: "R.F. Kuang" }
+- { year: 2023, id: 29, title: "All the Sinners Bleed", author: "S.A. Cosby" }
+- { year: 2022, id: 355, title: "Babel", author: "R.F. Kuang" }
+- { year: 2020, id: 344, title: "Network Effect", author: "Martha Wells" }
+- { year: 2017, id: 351, title: "Walkaway", author: "Cory Doctorow" }
+- { year: 2017, id: 159, title: "Meddling Kids", author: "Edgar Cantero" }
+- { year: 2016, id: 34, title: "Born a Crime", author: "Trevor Noah" }

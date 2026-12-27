@@ -1,10 +1,12 @@
 ---
-layout: page
+layout: books
 title: Reading Tracker
 description: Books I've read and enjoyed
 date: 2025-01-20T16:12:30-6:00
 tags: Books
 image: /resources/books.purple.png
+extra_css:
+  - /css/books.css
 ---
 
 ## Table of Contents
@@ -57,6 +59,7 @@ image: /resources/books.purple.png
 
 <a id="wish-list-2026"></a>
 ## 2026 Wish List / Queue
+
 | Title | Author | Audiobook |
 |-------|--------|-----------|
 | Party Discipline | Cory Doctrow | [Hoopla](https://www.hoopladigital.com/search?q=Party%20Discipline%20Cory%20Doctrow&scope=everything&type=direct&kindId=8) |
