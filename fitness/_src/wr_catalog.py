@@ -69,6 +69,12 @@ def main():
         cat["exercises"] = {a: {l: kept for l, items in by.items()
                                 if (kept := [e for e in items if e["name"] not in data["bwwrListings"]])}
                             for a, by in cat["exercises"].items() if a in cat["focusAreas"]}
+        # Neither are old names merged into another entry, which stay listed for installed apps.
+        names = {e["name"] for by in cat["exercises"].values() for items in by.values() for e in items}
+        merged = {o for o, kept in data["sameExercise"].items() if o not in names and kept in names}
+        for by in old["exercises"].values():
+            for level in by:
+                by[level] = [e for e in by[level] if e["name"] not in merged]
         old = normalized(old)
         new = normalized(cat)
         if old == new:

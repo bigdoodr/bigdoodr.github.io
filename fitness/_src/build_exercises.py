@@ -326,6 +326,11 @@ def main():
     for stem in data.get("notesNotCopied", []):
         if stem not in notes and stem not in by_name:
             by_name[stem] = b.from_note(stem, {}, "")
+    # Two catalog entries for one exercise: only the kept one goes in the file. The old name is an
+    # alias in its catalogMuscles entry; /exercises.json lists both until no installed app needs it.
+    for old, kept in data["sameExercise"].items():
+        if old != kept and old in catalog and kept in catalog:
+            del catalog[old]
     same = {v: k for k, v in data["sameExercise"].items()}
     for name, rec in catalog.items():
         cat = b.from_catalog(name, rec["entry"], rec["levels"], rec["areas"], rec["placements"])

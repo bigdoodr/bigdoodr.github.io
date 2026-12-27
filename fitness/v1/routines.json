@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-26.8",
+  "revision": "2026-12-27.1",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -5528,7 +5528,7 @@
     },
     {
       "id": "bodyweight-leg-workout-beginner",
-      "revision": 3,
+      "revision": 4,
       "name": "Bodyweight Leg Workout: Beginner",
       "apps": [
         "bwwr",
@@ -5669,8 +5669,8 @@
           "move": "move"
         },
         {
-          "exercise": "low-alternating-reverse-lunges",
-          "name": "Low Alternating Reverse Lunges",
+          "exercise": "sprinter-plyo-lunges",
+          "name": "Sprinter Plyo Lunges",
           "seconds": 15,
           "rest": 15,
           "sides": 1,
@@ -5712,7 +5712,7 @@
     },
     {
       "id": "bodyweight-leg-workout-intermediate",
-      "revision": 3,
+      "revision": 4,
       "name": "Bodyweight Leg Workout: Intermediate",
       "apps": [
         "bwwr",
@@ -5853,8 +5853,8 @@
           "move": "move"
         },
         {
-          "exercise": "low-alternating-reverse-lunges",
-          "name": "Low Alternating Reverse Lunges",
+          "exercise": "sprinter-plyo-lunges",
+          "name": "Sprinter Plyo Lunges",
           "seconds": 20,
           "rest": 10,
           "sides": 1,
@@ -5896,7 +5896,7 @@
     },
     {
       "id": "bodyweight-leg-workout-advanced",
-      "revision": 3,
+      "revision": 4,
       "name": "Bodyweight Leg Workout: Advanced",
       "apps": [
         "bwwr",
@@ -6037,8 +6037,8 @@
           "move": "move"
         },
         {
-          "exercise": "low-alternating-reverse-lunges",
-          "name": "Low Alternating Reverse Lunges",
+          "exercise": "sprinter-plyo-lunges",
+          "name": "Sprinter Plyo Lunges",
           "seconds": 25,
           "rest": 5,
           "sides": 1,
@@ -20892,7 +20892,7 @@
     },
     {
       "id": "every-exercise-day-13",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 13: Legs",
       "apps": [
         "eet"
@@ -20901,7 +20901,7 @@
       "kind": "workout",
       "series": "Every Exercise Plan",
       "group": "Whole Library",
-      "description": "Day 13 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (9 of 15 today), the rest are 12 reps. About 21 minutes.",
+      "description": "Day 13 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, legs work and a stretch to finish. Bodyweight moves are timed (8 of 14 today), the rest are 12 reps. About 20 minutes.",
       "accent": "green",
       "icon": "checklist",
       "steps": [
@@ -20956,13 +20956,6 @@
           "reps": 12,
           "rest": 60,
           "notes": "Each side."
-        },
-        {
-          "exercise": "low-alternating-reverse-lunges",
-          "name": "Low Alternating Reverse Lunges",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
         },
         {
           "exercise": "barbell-deadlifts",
