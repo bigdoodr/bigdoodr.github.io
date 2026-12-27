@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-27.1",
+ "revision": "2026-12-27.2",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -645,6 +645,9 @@
   {
    "id": "3-d-curls",
    "name": "3-D Curls",
+   "aliases": [
+    "3D Curls"
+   ],
    "pattern": "curl",
    "primary": [
     "biceps"
@@ -668,12 +671,29 @@
     "Fiber Blast:"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/3DCurls.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Biceps"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Biceps",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "3-point-alternating-hops",
@@ -983,7 +1003,7 @@
     "Row DB up and back, out wide"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/AbductionRows.mp4",
    "source": "casey",
    "credit": {
     "name": "ATHLEAN-X",
@@ -2076,7 +2096,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Triceps"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Triceps",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "barbell-back-squats",
@@ -2627,6 +2664,9 @@
   {
    "id": "barbell-shrugs",
    "name": "Barbell Shrugs",
+   "aliases": [
+    "BB Shrugs"
+   ],
    "pattern": "shoulder-raise",
    "primary": [
     "traps"
@@ -2652,7 +2692,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellShrugs.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4472,7 +4512,7 @@
     "Lower slowly. Keep your chest on the pad the whole time."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/ChestSupportedRows.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4602,12 +4642,29 @@
     "Lower slowly to a full hang."
    ],
    "variationOf": "chin-ups",
-   "video": null,
+   "video": "/resources/ChinCurls.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Biceps"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Biceps",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "chin-ups",
@@ -5270,7 +5327,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "db-30-incline-bench-fly",
@@ -5765,7 +5836,7 @@
     "DB Drag Curls"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6741,7 +6812,7 @@
     "Chest Focus"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBPullovers.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6920,7 +6991,7 @@
      "when": "no incline bench"
     }
    ],
-   "video": null,
+   "video": "/resources/DBSealRow.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7253,7 +7324,7 @@
     "Blast and Burn"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSpiderCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7742,12 +7813,29 @@
     "Use a band wrapped on bar or similar to assist grip"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DeadArmHang.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "decline-push-ups",
@@ -9388,12 +9476,29 @@
     "Perform a scissor movement with your legs by alternating the crossing over of 1 leg over the other with your knees straight (or with a slight bend in them)."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/HangingScissors.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "happy-baby",
@@ -10030,7 +10135,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "hollow-rocks",
@@ -10237,12 +10356,26 @@
     "Return to the Y and lower with control."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/HyperYWCombo.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "ice-skaters",
@@ -11233,7 +11366,7 @@
     "Offset Underhand Row"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/LandmineRow.mp4",
    "source": "casey",
    "credit": {
     "name": "REP Fitness",
@@ -13443,6 +13576,59 @@
    ]
   },
   {
+   "id": "plank-band-pull",
+   "name": "Plank Band Pull",
+   "aliases": [
+    "Band Plank Row",
+    "Plank Band Row"
+   ],
+   "pattern": "core-stability",
+   "primary": [
+    "core",
+    "lats"
+   ],
+   "secondary": [
+    "mid-back",
+    "biceps"
+   ],
+   "equipment": [
+    "resistance-band"
+   ],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Anchor a band low and get in a high plank facing it, feet wide, holding the band in one hand.",
+    "Brace your core and keep your hips square to the floor.",
+    "Pull the band back toward your ribs, keeping your elbow close to your body.",
+    "Reach forward again slowly without letting your hips twist. Do all reps on one side, then switch."
+   ],
+   "variationOf": "plank-pull",
+   "video": "/resources/PlankBandPull.mp4",
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Medium"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
+  },
+  {
    "id": "plank-elbow-to-knee-taps",
    "name": "Plank Elbow to Knee Taps",
    "pattern": "core-stability",
@@ -13597,6 +13783,12 @@
     "Keep pulling hand over hand until the sled reaches you, then switch arms."
    ],
    "variationOf": null,
+   "swaps": [
+    {
+     "to": "plank-band-pull",
+     "when": "no sled"
+    }
+   ],
    "video": null,
    "source": "casey",
    "apps": [
@@ -13799,7 +13991,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Hard"
+     ]
+    ]
+   }
   },
   {
    "id": "power-ups",
@@ -15266,7 +15472,9 @@
    "secondary": [
     "mid-back"
    ],
-   "equipment": [],
+   "equipment": [
+    "pullup-bar"
+   ],
    "level": null,
    "unilateral": false,
    "cues": [
@@ -15276,7 +15484,7 @@
     "Lower slowly."
    ],
    "variationOf": "chin-ups",
-   "video": null,
+   "video": "/resources/SeatedChinups.mp4",
    "source": "casey",
    "credit": {
     "name": "ATHLEAN-X",
@@ -15285,7 +15493,24 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "seated-corkscrews",
@@ -19043,7 +19268,25 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Medium"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "tubing-sunrise-sunset",
