@@ -13,6 +13,73 @@ description: "Links worth saving"
   padding: 20px;
 }
 
+.bookmark-filter {
+  margin-bottom: 35px;
+}
+
+.bookmark-filter-row {
+  display: flex;
+  gap: 10px;
+}
+
+.bookmark-filter input {
+  flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 11px 18px;
+  font: inherit;
+  font-size: 16px; /* smaller than this makes iPhones zoom in on focus */
+  color: var(--text);
+  background: var(--surface-hover);
+  border: 1px solid var(--muted);
+  border-radius: 24px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.bookmark-filter input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.bookmark-filter input::-webkit-search-cancel-button {
+  display: none; /* the Clear button does this in every browser */
+}
+
+.bookmark-filter input:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+.bookmark-filter button {
+  flex: none;
+  padding: 11px 18px;
+  font: inherit;
+  font-size: 16px;
+  color: var(--link);
+  background: var(--surface-hover);
+  border: 1px solid var(--muted);
+  border-radius: 24px;
+  cursor: pointer;
+}
+
+.bookmark-filter-status {
+  min-height: 1.6em;
+  margin: 10px 18px 0;
+  font-size: 0.95em;
+  overflow-wrap: anywhere;
+}
+
+/* display:flex and friends would otherwise win over the hidden attribute */
+.bookmarks-container [hidden] {
+  display: none;
+}
+
+/* Keep cards at their normal width when only one or two are left in a row */
+.is-filtering .bookmarks-grid {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
 .category-section {
   margin-bottom: 50px;
 }
@@ -73,6 +140,10 @@ description: "Links worth saving"
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: 15px;
   }
+
+  .is-filtering .bookmarks-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
   
   .bookmark-card {
     padding: 20px 10px;
@@ -85,6 +156,15 @@ description: "Links worth saving"
 </style>
 
 <div class="bookmarks-container">
+
+<!-- Hidden until the script at the bottom runs, so there is no dead control without JavaScript -->
+<div class="bookmark-filter no-print" id="bookmark-filter" hidden>
+<div class="bookmark-filter-row">
+<input type="search" id="bookmark-query" placeholder="Filter bookmarks…" aria-label="Filter bookmarks" autocomplete="off" autocapitalize="none" spellcheck="false">
+<button type="button" id="bookmark-clear" hidden>Clear</button>
+</div>
+<p class="bookmark-filter-status" id="bookmark-status" role="status"></p>
+</div>
 
 <div class="category-section">
 <div class="category-title">Shopping</div>
@@ -368,6 +448,11 @@ description: "Links worth saving"
 <div class="bookmark-label">History of Video Game Consoles</div>
 </a>
 
+<a href="https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda" class="bookmark-card">
+<div class="bookmark-icon"><i class="fas fa-trophy"></i></div>
+<div class="bookmark-label">NPR Best Games of 2026</div>
+</a>
+
 </div>
 </div>
 
@@ -466,3 +551,74 @@ description: "Links worth saving"
 </div>
 
 </div>
+
+<script>
+/* Filters the cards as you type. New cards and categories are picked up on their own.
+   Each word typed has to appear in the card's name, its category or its site's address. */
+(function () {
+  var container = document.querySelector(".bookmarks-container");
+  var input = document.getElementById("bookmark-query");
+  var clear = document.getElementById("bookmark-clear");
+  var status = document.getElementById("bookmark-status");
+
+  // Ignore case, accents and apostrophes (iPhones type a curly one)
+  function simplify(text) {
+    return text.normalize("NFD").replace(/[\u0300-\u036f'\u2018\u2019]/g, "").toLowerCase();
+  }
+
+  // "www.nytimes.com" -> "nytimes", so that "com" doesn't match nearly everything
+  function site(link) {
+    if (link.host === location.host) return "";
+    return link.hostname.replace(/^www\./, "").replace(/\.[^.]+$/, "");
+  }
+
+  var total = 0;
+  var sections = Array.from(container.querySelectorAll(".category-section")).map(function (section) {
+    var category = section.querySelector(".category-title").textContent;
+    var cards = Array.from(section.querySelectorAll(".bookmark-card")).map(function (card) {
+      total++;
+      return { el: card, text: simplify([card.textContent, category, site(card)].join(" ")) };
+    });
+    return { el: section, cards: cards };
+  });
+
+  function apply() {
+    var query = input.value.trim();
+    var words = simplify(query).split(/\s+/).filter(Boolean);
+    var shown = 0;
+
+    sections.forEach(function (section) {
+      var before = shown;
+      section.cards.forEach(function (card) {
+        var match = words.every(function (word) { return card.text.includes(word); });
+        card.el.hidden = !match;
+        if (match) shown++;
+      });
+      section.el.hidden = shown === before;
+    });
+
+    container.classList.toggle("is-filtering", words.length > 0);
+    clear.hidden = !input.value;
+    if (!words.length) status.textContent = "";
+    else if (!shown) status.textContent = "No bookmarks match \u201c" + query + "\u201d.";
+    else status.textContent = "Showing " + shown + " of " + total + " bookmarks";
+  }
+
+  function reset() {
+    input.value = "";
+    apply();
+    input.focus();
+  }
+
+  input.addEventListener("input", apply);
+  input.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && input.value) { e.preventDefault(); reset(); }
+  });
+  clear.addEventListener("click", reset);
+
+  // Browsers can put the old text back when you return to the page
+  window.addEventListener("pageshow", apply);
+
+  document.getElementById("bookmark-filter").hidden = false;
+})();
+</script>
