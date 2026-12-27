@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-27.1",
+ "revision": "2026-12-27.3",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -11513,11 +11513,12 @@
    ]
   },
   {
-   "id": "lateral-shuffles",
-   "name": "Lateral Shuffles",
+   "id": "lateral-shuffles-to-squats",
+   "name": "Lateral Shuffles to Squats",
    "aliases": [
     "Shuffle Shuffle Pickups",
-    "Lateral Shuffle Floor Tap"
+    "Lateral Shuffle Floor Tap",
+    "Lateral Shuffles"
    ],
    "pattern": "cardio",
    "primary": [
@@ -11530,7 +11531,7 @@
     "lower-back"
    ],
    "equipment": [],
-   "level": null,
+   "level": "intermediate",
    "unilateral": false,
    "cues": [
     "Start in an athletic stance with your knees bent, hips back and chest up.",
@@ -11546,37 +11547,8 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
-   "id": "lateral-shuffles-to-squats",
-   "name": "Lateral Shuffles to Squats",
-   "pattern": "cardio",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "adductors",
-    "calves"
-   ],
-   "equipment": [],
-   "level": "intermediate",
-   "unilateral": false,
-   "cues": [
-    "Start in an athletic stance.",
-    "Shuffle quickly a few steps to one side.",
-    "Stop and drop into a squat.",
-    "Shuffle back the other way and squat again."
-   ],
-   "variationOf": null,
    "video": "/resources/LateralShuffles2Squats.mp4",
-   "source": "workoutrandomizer",
+   "source": "casey+workoutrandomizer",
    "workoutRandomizer": {
     "focusAreas": [
      "Cardio",
