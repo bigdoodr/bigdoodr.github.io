@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-26.8",
+ "revision": "2026-12-27.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -11944,51 +11944,6 @@
    ]
   },
   {
-   "id": "low-alternating-reverse-lunges",
-   "name": "Low Alternating Reverse Lunges",
-   "aliases": [
-    "Reverse Creeping Lunges"
-   ],
-   "pattern": "lunge",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "hamstrings"
-   ],
-   "equipment": [],
-   "level": "intermediate",
-   "unilateral": false,
-   "cues": [
-    "Start low in a lunge with your hands near the floor.",
-    "Step one foot back, then bring it forward as the other steps back.",
-    "Stay low the whole time.",
-    "Keep a steady rhythm."
-   ],
-   "variationOf": null,
-   "video": "/resources/AltRevLungesLow.mp4",
-   "source": "workoutrandomizer",
-   "workoutRandomizer": {
-    "focusAreas": [
-     "Legs: Strength"
-    ],
-    "levels": [
-     "intermediate"
-    ],
-    "listedUnder": [
-     [
-      "Legs: Strength",
-      "Medium"
-     ]
-    ]
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "low-to-high-cable-crossover",
    "name": "Low-to-High Cable Crossover",
    "pattern": "fly",
@@ -17125,6 +17080,10 @@
   {
    "id": "sprinter-plyo-lunges",
    "name": "Sprinter Plyo Lunges",
+   "aliases": [
+    "Low Alternating Reverse Lunges",
+    "Reverse Creeping Lunges"
+   ],
    "pattern": "jump",
    "primary": [
     "quads",

@@ -1675,25 +1675,6 @@
         "Switch legs. You can also swing side to side across your body."
       ]
     },
-    "Low Alternating Reverse Lunges": {
-      "pattern": "lunge",
-      "primary": [
-        "quads",
-        "glutes"
-      ],
-      "secondary": [
-        "hamstrings"
-      ],
-      "cues": [
-        "Start low in a lunge with your hands near the floor.",
-        "Step one foot back, then bring it forward as the other steps back.",
-        "Stay low the whole time.",
-        "Keep a steady rhythm."
-      ],
-      "aliases": [
-        "Reverse Creeping Lunges"
-      ]
-    },
     "Lying Quad Stretch": {
       "pattern": "stretch",
       "primary": [
@@ -2415,6 +2396,10 @@
         "Jump up explosively.",
         "Switch your legs in the air.",
         "Land softly back in the low lunge."
+      ],
+      "aliases": [
+        "Low Alternating Reverse Lunges",
+        "Reverse Creeping Lunges"
       ]
     },
     "Sprinter Sit-Ups": {
@@ -3151,7 +3136,8 @@
     "Ab Wheel Rollout": "Ab-Roller",
     "High Hip Bucks": "Hip Bucks",
     "Jackknives": "Jackknives - Level 1",
-    "Plank Walkouts": "Inchworm Walk-Outs"
+    "Plank Walkouts": "Inchworm Walk-Outs",
+    "Low Alternating Reverse Lunges": "Sprinter Plyo Lunges"
   },
   "variationOf": {
     "Alpine Climbers": "Mountain Climbers",
