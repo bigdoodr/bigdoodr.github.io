@@ -1,0 +1,340 @@
+/* /books and /book-clubs/. Colors come from theme.css variables. */
+
+/* The site draws every list item as a card; these lists are plain lines */
+.books li,
+.books li:hover {
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  transform: none;
+  backdrop-filter: none;
+}
+
+.books ul {
+  margin: 0;
+}
+
+.books [hidden] {
+  display: none !important;
+}
+
+.books [id] {
+  scroll-margin-top: 16px;
+}
+
+/* ---------- Filter ---------- */
+.book-filter {
+  margin-bottom: 20px;
+}
+
+.book-filter-row {
+  display: flex;
+  gap: 10px;
+}
+
+.book-filter input {
+  flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 11px 18px;
+  font: inherit;
+  font-size: 16px; /* smaller than this makes iPhones zoom in on focus */
+  color: var(--text);
+  background: var(--surface-hover);
+  border: 1px solid var(--muted);
+  border-radius: 24px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.book-filter input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.book-filter input::-webkit-search-cancel-button {
+  display: none; /* the Clear button does this in every browser */
+}
+
+.book-filter input:focus-visible,
+.book-fold > summary:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+.book-filter button {
+  flex: none;
+  padding: 11px 18px;
+  font: inherit;
+  font-size: 16px;
+  color: var(--link);
+  background: var(--surface-hover);
+  border: 1px solid var(--muted);
+  border-radius: 24px;
+  cursor: pointer;
+}
+
+.book-filter-status {
+  margin: 10px 18px 0;
+  font-size: 0.95em;
+  overflow-wrap: anywhere;
+}
+
+.book-filter-status:empty {
+  display: none;
+}
+
+/* ---------- Jump links ---------- */
+.book-jump ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.book-jump a {
+  display: block;
+  padding: 7px 14px;
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.book-jump a span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+/* ---------- Lists of books ---------- */
+.books h2 {
+  margin: 36px 0 18px;
+}
+
+.book-count {
+  float: right;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.book-months {
+  columns: 2 320px;
+  column-gap: 40px;
+}
+
+.book-month {
+  break-inside: avoid;
+  padding-bottom: 20px;
+}
+
+.book-month h3,
+.book-club h3 {
+  margin: 0 0 6px;
+  font-size: 0.85em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.books .book-list li {
+  padding: 5px 0;
+  line-height: 1.4;
+  border-bottom: 1px solid var(--border);
+}
+
+.books .book-list li:last-child {
+  border-bottom: 0;
+}
+
+.book-section > .book-list {
+  columns: 2 320px;
+  column-gap: 40px;
+}
+
+.book-section > .book-list li {
+  break-inside: avoid;
+}
+
+.book-title {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.book-author,
+.book-links,
+.book-when {
+  color: var(--muted);
+}
+
+.book-title::after {
+  content: " ";
+}
+
+.book-series,
+.book-tag {
+  display: inline-block;
+  padding: 0 9px;
+  font-size: 0.8em;
+  line-height: 1.7;
+  background: var(--stripe);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.book-tag {
+  color: var(--text);
+}
+
+.book-tag-read {
+  color: var(--link);
+  border-color: var(--link);
+  font-weight: 600;
+}
+
+/* ---------- Folded lines: series, earlier years, club years ---------- */
+.book-folds {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+}
+
+.book-fold {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.book-fold[open] {
+  grid-column: 1 / -1;
+}
+
+.book-fold > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.book-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.book-fold > summary::before {
+  content: "▸";
+  color: var(--link);
+}
+
+.book-fold[open] > summary::before {
+  content: "▾";
+}
+
+.book-fold > summary:hover {
+  background: var(--row-hover);
+}
+
+.books .book-fold > summary h2,
+.books .book-fold > summary h3 {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  font-size: 1em;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--text);
+  background: none;
+  border: 0;
+}
+
+.book-progress {
+  color: var(--muted);
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+
+.book-bar {
+  flex-basis: 100%;
+  height: 4px;
+  overflow: hidden;
+  background: var(--border);
+  border-radius: 2px;
+}
+
+.book-bar span {
+  display: block;
+  height: 100%;
+  background: var(--link);
+}
+
+.book-fold-body {
+  padding: 4px 16px 14px;
+}
+
+.book-year {
+  margin-bottom: 10px;
+}
+
+.book-note {
+  margin: 4px 0 12px;
+  font-size: 1em;
+}
+
+.book-table {
+  overflow-x: auto;
+}
+
+.book-table table {
+  margin: 0;
+  font-size: 0.95em;
+  box-shadow: none;
+}
+
+.book-table th,
+.book-table td {
+  padding: 8px 12px;
+}
+
+/* ---------- Book clubs ---------- */
+.book-club > .book-bar {
+  display: block;
+  margin: 0 0 14px;
+  height: 6px;
+}
+
+.book-club > p {
+  margin: 0 0 14px;
+  font-size: 1em;
+}
+
+.book-club > h3 {
+  margin-top: 18px;
+}
+
+.book-club > .book-folds {
+  margin-top: 18px;
+}
+
+@media (min-width: 640px) {
+  .book-folds {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .book-folds {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .book-jump {
+    display: none;
+  }
+}

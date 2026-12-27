@@ -1,0 +1,4 @@
+{%- comment -%} "The Guest List" by Lucy Foley → "guest-list~fol", for matching books between lists {%- endcomment -%}
+{%- assign k = include.title | strip | split: ":" | first | slugify | prepend: "^" | replace_first: "^the-", "^" | replace_first: "^a-", "^" | remove: "^" -%}
+{%- assign w = include.author | split: "<br" | first | split: " and " | first | split: ", " | first | strip | split: " " | last | downcase | slice: 0, 3 -%}
+{{ k }}~{{ w }}
