@@ -343,7 +343,9 @@
     "Side Plank with Leg Lift": "core-lateral",
     "DB Front Raises": "shoulder-raise",
     "DB L Raises": "shoulder-raise",
-    "Plank Band Pull": "core-stability"
+    "Plank Band Pull": "core-stability",
+    "Copenhagen Plank Knee Drives": "core-lateral",
+    "Fast Sprinter Lunges": "lunge"
   },
   "catalogMuscles": {
     "180° Squat Jumps": {
@@ -3265,7 +3267,9 @@
     "Side Plank with Leg Lift": "Side Plank",
     "DB Front Raises": "DB Raises",
     "DB L Raises": "DB Raises",
-    "Plank Band Pull": "Plank Pull"
+    "Plank Band Pull": "Plank Pull",
+    "Copenhagen Plank Knee Drives": "Copenhagen Plank",
+    "Fast Sprinter Lunges": "Sprinter Lunges"
   },
   "swaps": [
     [
@@ -3734,7 +3738,8 @@
     "Slick Floor Bridge Hamstring Curls": {
       "aliases": [
         "Bridge and Hamstring Curls",
-        "Slick Floor Bridge Curls"
+        "Slick Floor Bridge Curls",
+        "SFB Hamstring Curls"
       ],
       "primary": [
         "hamstrings",
@@ -3748,7 +3753,8 @@
         "Keeping your hips up, slide your heels out until your legs are nearly straight.",
         "Pull your heels back in with your hamstrings, still holding the bridge.",
         "Works best in socks on a smooth floor."
-      ]
+      ],
+      "video": "/resources/SlickFloorBridgeHamstringCurls.mp4"
     },
     "Landmine Row": {
       "primary": [
@@ -4063,6 +4069,10 @@
       ],
       "replace": [
         "cues"
+      ],
+      "video": "/resources/DBOverheadLunges.mp4",
+      "aliases": [
+        "DB Overhead Alt Lunges"
       ]
     },
     "DB Pullovers": {
@@ -4133,7 +4143,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/DragonThrusts.mp4"
     },
     "Floor to Wall Plank Hops": {
       "cues": [
@@ -4484,14 +4495,16 @@
       "aliases": [
         "Barbell Deadlift",
         "Deadlifts",
-        "Deadlift"
+        "Deadlift",
+        "BB Deadlifts"
       ],
       "cues": [
         "Stand with the bar over your mid foot, feet about hip width.",
         "Hinge down and grip just outside your legs, shins touching the bar.",
         "Flatten your back, brace your core and pull the slack out of the bar.",
         "Push the floor away and stand up tall, keeping the bar close. Lower it the same way."
-      ]
+      ],
+      "video": "/resources/BarbellDeadlifts.mp4"
     },
     "Snatch Grip Deadlifts": {
       "primary": [
@@ -4782,7 +4795,8 @@
         "Hinge at the hip, lowering the weight while your free leg reaches back.",
         "Keep your back flat and hips square to the floor.",
         "Squeeze your glute to stand back up. Do all reps, then switch."
-      ]
+      ],
+      "video": "/resources/DBSingleLegRDLs.mp4"
     },
     "DB Underhand Bench Press": {
       "primary": [
@@ -4853,7 +4867,8 @@
         "Squat down, pushing your knees out over your toes.",
         "Go as deep as you can while keeping your chest up.",
         "Drive back up, squeezing your inner thighs."
-      ]
+      ],
+      "video": "/resources/DBAdductorGobletSquats.mp4"
     },
     "Hyper Y-W Combo": {
       "primary": [
@@ -5099,7 +5114,8 @@
         "Sit up and pull your knees into your chest.",
         "Balance on your tailbone and hug your knees briefly.",
         "Lower slowly."
-      ]
+      ],
+      "video": "/resources/VUpTucks.mp4"
     },
     "Elbow Strike Sit-Ups": {
       "name": "Sit Up Elbow Thrusts",
@@ -5305,14 +5321,16 @@
         "hip-flexors"
       ],
       "aliases": [
-        "Alt. Sprinter Lunges"
+        "Alt. Sprinter Lunges",
+        "Slow Sprinter Lunges"
       ],
       "cues": [
         "Step back into a lunge.",
         "Lean forward from your hips until your chest is close to your front knee.",
         "Touch the floor beside your front foot.",
         "Drive back to standing. Do both sides."
-      ]
+      ],
+      "video": "/resources/SprinterLunges.mp4"
     },
     "Crossover Step Ups": {
       "primary": [
@@ -9253,6 +9271,70 @@
         "Reach forward again slowly without letting your hips twist. Do all reps on one side, then switch."
       ],
       "video": "/resources/PlankBandPull.mp4"
+    },
+    "Alt. Rev. DB Lunges": {
+      "video": "/resources/AltRevDBLunges.mp4"
+    },
+    "Copenhagen Plank": {
+      "video": "/resources/CopenhagenPlank.mp4",
+      "aliases": [
+        "Copenhagen Planks"
+      ]
+    },
+    "DB Squats": {
+      "video": "/resources/DBSquats.mp4"
+    },
+    "Physioball Ab Alphabet": {
+      "video": "/resources/PhysioballAbAlphabet.mp4",
+      "aliases": [
+        "PBall Ab Alphabet"
+      ]
+    },
+    "Copenhagen Plank Knee Drives": {
+      "primary": [
+        "adductors",
+        "obliques"
+      ],
+      "secondary": [
+        "core",
+        "hip-flexors"
+      ],
+      "equipment": [
+        "bench"
+      ],
+      "unilateral": true,
+      "aliases": [
+        "Copenhagen Planks with Knee Drives"
+      ],
+      "cues": [
+        "Set up in a Copenhagen plank: side plank with your top foot on a bench and your bottom leg off the floor.",
+        "Keep your hips high and your body in a straight line.",
+        "Drive your bottom knee up toward your chest.",
+        "Straighten that leg again with control. Do all reps on one side, then switch."
+      ],
+      "video": "/resources/CopenhagenPlankKneeDrives.mp4"
+    },
+    "Fast Sprinter Lunges": {
+      "primary": [
+        "quads",
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings",
+        "hip-flexors"
+      ],
+      "equipment": [],
+      "unilateral": true,
+      "aliases": [
+        "Sprinter Lunges - Fast"
+      ],
+      "cues": [
+        "Step back into a low lunge, leaning forward until your chest is close to your front knee.",
+        "Touch the floor beside your front foot.",
+        "Drive straight back up to standing and step into the next rep without pausing.",
+        "Move quickly, but keep your back flat and your front heel down. Do both sides."
+      ],
+      "video": "/resources/SprinterLungesFast.mp4"
     }
   },
   "cueFixes": {
@@ -9471,7 +9553,9 @@
     "Side Plank with Leg Lift",
     "DB Front Raises",
     "DB L Raises",
-    "Plank Band Pull"
+    "Plank Band Pull",
+    "Copenhagen Plank Knee Drives",
+    "Fast Sprinter Lunges"
   ],
   "bwwrFocusAreas": [
     "Chest",
@@ -10101,6 +10185,84 @@
       "singleSided": true,
       "equipment": [
         "Resistance Band"
+      ]
+    },
+    "Copenhagen Plank": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Hard"
+        ]
+      ],
+      "singleSided": true,
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Copenhagen Plank Knee Drives": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Hard"
+        ]
+      ],
+      "singleSided": true,
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Dragon Thrusts": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Hard"
+        ]
+      ]
+    },
+    "Physioball Ab Alphabet": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Exercise Ball"
+      ]
+    },
+    "Slick Floor Bridge Hamstring Curls": {
+      "listedUnder": [
+        [
+          "Glutes",
+          "Medium"
+        ]
+      ]
+    },
+    "Sprinter Lunges": {
+      "listedUnder": [
+        [
+          "Legs: Strength",
+          "Medium"
+        ]
+      ]
+    },
+    "Fast Sprinter Lunges": {
+      "listedUnder": [
+        [
+          "Legs",
+          "Medium"
+        ]
+      ],
+      "extraCategories": [
+        "Cardio"
+      ]
+    },
+    "V-Up Tucks": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
       ]
     }
   }
