@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-27.3",
+ "revision": "2026-12-29.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -1239,7 +1239,7 @@
     "Keep back straight and tall, slight tilt forward okay, but minimal"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/AltRevDBLunges.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -2357,7 +2357,8 @@
    "aliases": [
     "Barbell Deadlift",
     "Deadlifts",
-    "Deadlift"
+    "Deadlift",
+    "BB Deadlifts"
    ],
    "pattern": "hinge",
    "primary": [
@@ -2389,7 +2390,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellDeadlifts.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4936,6 +4937,9 @@
   {
    "id": "copenhagen-plank",
    "name": "Copenhagen Plank",
+   "aliases": [
+    "Copenhagen Planks"
+   ],
    "pattern": "core-lateral",
    "primary": [
     "adductors"
@@ -4959,12 +4963,82 @@
     "Side Plank"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/CopenhagenPlank.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
+  },
+  {
+   "id": "copenhagen-plank-knee-drives",
+   "name": "Copenhagen Plank Knee Drives",
+   "aliases": [
+    "Copenhagen Planks with Knee Drives"
+   ],
+   "pattern": "core-lateral",
+   "primary": [
+    "adductors",
+    "obliques"
+   ],
+   "secondary": [
+    "core",
+    "hip-flexors"
+   ],
+   "equipment": [
+    "bench"
+   ],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Set up in a Copenhagen plank: side plank with your top foot on a bench and your bottom leg off the floor.",
+    "Keep your hips high and your body in a straight line.",
+    "Drive your bottom knee up toward your chest.",
+    "Straighten that leg again with control. Do all reps on one side, then switch."
+   ],
+   "variationOf": "copenhagen-plank",
+   "video": "/resources/CopenhagenPlankKneeDrives.mp4",
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "corkscrews",
@@ -6628,6 +6702,9 @@
   {
    "id": "db-overhead-lunges",
    "name": "DB Overhead Lunges",
+   "aliases": [
+    "DB Overhead Alt Lunges"
+   ],
    "pattern": "lunge",
    "primary": [
     "quads",
@@ -6652,7 +6729,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/DBOverheadLunges.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7183,7 +7260,7 @@
     "Squeeze your glute to stand back up. Do all reps, then switch."
    ],
    "variationOf": "db-romanian-deadlift",
-   "video": null,
+   "video": "/resources/DBSingleLegRDLs.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7426,7 +7503,7 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
+   "video": "/resources/DBSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -8340,12 +8417,26 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/DragonThrusts.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Hard"
+     ]
+    ]
+   }
   },
   {
    "id": "dumbbell-situp-to-overhead-reach",
@@ -8503,6 +8594,56 @@
     "eet",
     "bwwr"
    ]
+  },
+  {
+   "id": "fast-sprinter-lunges",
+   "name": "Fast Sprinter Lunges",
+   "aliases": [
+    "Sprinter Lunges - Fast"
+   ],
+   "pattern": "lunge",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "hip-flexors"
+   ],
+   "equipment": [],
+   "level": null,
+   "unilateral": true,
+   "cues": [
+    "Step back into a low lunge, leaning forward until your chest is close to your front knee.",
+    "Touch the floor beside your front foot.",
+    "Drive straight back up to standing and step into the next rep without pausing.",
+    "Move quickly, but keep your back flat and your front heel down. Do both sides."
+   ],
+   "variationOf": "sprinter-lunges",
+   "video": "/resources/SprinterLungesFast.mp4",
+   "source": "casey",
+   "apps": [
+    "eet",
+    "bwwr"
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Legs",
+     "Cardio"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Legs",
+      "Medium"
+     ]
+    ],
+    "extraCategories": [
+     "Cardio"
+    ]
+   }
   },
   {
    "id": "figure-8s",
@@ -13194,6 +13335,9 @@
   {
    "id": "physioball-ab-alphabet",
    "name": "Physioball Ab Alphabet",
+   "aliases": [
+    "PBall Ab Alphabet"
+   ],
    "pattern": "core-stability",
    "primary": [
     "core"
@@ -13215,12 +13359,29 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/PhysioballAbAlphabet.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Exercise Ball"
+    ]
+   }
   },
   {
    "id": "physioball-around-the-worlds",
@@ -16848,7 +17009,8 @@
    "name": "Slick Floor Bridge Hamstring Curls",
    "aliases": [
     "Bridge and Hamstring Curls",
-    "Slick Floor Bridge Curls"
+    "Slick Floor Bridge Curls",
+    "SFB Hamstring Curls"
    ],
    "pattern": "leg-curl",
    "primary": [
@@ -16868,12 +17030,26 @@
     "Works best in socks on a smooth floor."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SlickFloorBridgeHamstringCurls.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Glutes"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Glutes",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "slow-high-knees",
@@ -17246,7 +17422,8 @@
    "id": "sprinter-lunges",
    "name": "Sprinter Lunges",
    "aliases": [
-    "Alt. Sprinter Lunges"
+    "Alt. Sprinter Lunges",
+    "Slow Sprinter Lunges"
    ],
    "pattern": "lunge",
    "primary": [
@@ -17267,12 +17444,26 @@
     "Drive back to standing. Do both sides."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SprinterLunges.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Legs: Strength"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "sprinter-plyo-lunges",
@@ -19888,12 +20079,26 @@
     "Lower slowly."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/VUpTucks.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "variable-wall-pushups",
