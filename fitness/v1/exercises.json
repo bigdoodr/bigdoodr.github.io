@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.1",
+ "revision": "2026-12-29.2",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -9483,8 +9483,7 @@
    "cues": [
     "Kick up into a handstand with your back to a wall, hands just wider than your shoulders.",
     "Lower your head slowly toward the floor.",
-    "Press back up until your arms are straight.",
-    "Pike push-ups are the step before these."
+    "Press back up until your arms are straight."
    ],
    "variationOf": "pike-push-ups",
    "video": null,
@@ -20144,9 +20143,6 @@
    ],
    "level": null,
    "unilateral": false,
-   "cues": [
-    "Also listed as a variation in DB Curls."
-   ],
    "variationOf": null,
    "video": null,
    "source": "casey",

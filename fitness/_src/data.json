@@ -3735,6 +3735,12 @@
     "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)"
   },
   "noteOverrides": {
+    "W Raises": {
+      "cues": [],
+      "replace": [
+        "cues"
+      ]
+    },
     "Slick Floor Bridge Hamstring Curls": {
       "aliases": [
         "Bridge and Hamstring Curls",
@@ -5263,8 +5269,7 @@
       "cues": [
         "Kick up into a handstand with your back to a wall, hands just wider than your shoulders.",
         "Lower your head slowly toward the floor.",
-        "Press back up until your arms are straight.",
-        "Pike push-ups are the step before these."
+        "Press back up until your arms are straight."
       ]
     },
     "Bodyweight Side Lateral Raises": {
