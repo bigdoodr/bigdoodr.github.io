@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.3",
+ "revision": "2026-12-29.4",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -997,9 +997,7 @@
     "Stand with feet shoulder-width apart and flat, one DB in an overhand grip hanging in front of your thigh.",
     "Lean forward about 30°. Prop a hand on an incline bench if you need the balance.",
     "Row and pull the DB out away from your body in one move, up to about shoulder height.",
-    "Lower it under control and keep your core tight the whole time.",
-    "Lean forward, supported by unused hand on wall",
-    "Row DB up and back, out wide"
+    "Lower it under control and keep your core tight the whole time."
    ],
    "variationOf": null,
    "video": "/resources/AbductionRows.mp4",
