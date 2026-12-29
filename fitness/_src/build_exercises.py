@@ -200,6 +200,9 @@ class Build:
             ex["alternatives"] = [list(a) for a in override["alternatives"]]
         if override.get("aliases"):
             ex["aliases"] = list(override["aliases"])
+        if override.get("id"):
+            # A new entry can also take over the id of one that was merged away.
+            ex["id"] = override["id"]
         if override.get("name"):
             ex["aliases"].insert(0, ex["name"])
             # "id" keeps the old id when a rename only makes the name more precise, so

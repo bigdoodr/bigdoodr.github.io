@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.4",
+ "revision": "2026-12-29.5",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -6274,6 +6274,7 @@
    "id": "db-front-raises",
    "name": "DB Front Raises",
    "aliases": [
+    "DB Raises",
     "Front Raise",
     "Front Raises",
     "Dumbbell Front Raise"
@@ -6296,7 +6297,7 @@
     "Pause at the top without leaning back or swinging.",
     "Lower slowly to your thighs."
    ],
-   "variationOf": "db-raises",
+   "variationOf": null,
    "video": "/resources/DBFrontRaises.mp4",
    "source": "casey",
    "apps": [
@@ -6566,7 +6567,7 @@
     "Stop at shoulder height and pause without leaning or swinging.",
     "Lower slowly, then swap which arm goes to the front on the next rep."
    ],
-   "variationOf": "db-raises",
+   "variationOf": "db-front-raises",
    "video": "/resources/DBLRaises.mp4",
    "source": "casey",
    "apps": [
@@ -6930,25 +6931,31 @@
   },
   {
    "id": "db-raises",
-   "name": "DB Raises",
+   "name": "DB Rear Delt Flys",
+   "aliases": [
+    "Rear Delt Fly",
+    "Reverse Fly",
+    "Dumbbell Rear Raise",
+    "Bent-Over Lateral Raise",
+    "Bent-Over Dumbbell Raise"
+   ],
    "pattern": "shoulder-raise",
    "primary": [
-    "shoulders"
+    "rear-delts"
    ],
-   "secondary": [],
+   "secondary": [
+    "mid-back"
+   ],
    "equipment": [
     "dumbbells"
    ],
    "level": null,
    "unilateral": false,
    "cues": [
-    "Extend arms out straight as much as possible to feel true DB weight"
-   ],
-   "variations": [
-    "Side Lateral Raises",
-    "L Raises",
-    "Front Raises",
-    "UCV"
+    "Hold a dumbbell in each hand and hinge at the hips until your torso is close to level with the floor, back flat and knees soft.",
+    "Let your arms hang under your shoulders, palms facing each other, with a slight bend in your elbows.",
+    "Raise both dumbbells out to the sides until they reach shoulder height, without swinging or shrugging.",
+    "Pause, then lower slowly."
    ],
    "variationOf": null,
    "video": null,

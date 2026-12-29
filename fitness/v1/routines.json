@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-27.3",
+  "revision": "2026-12-29.1",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -3603,7 +3603,7 @@
     },
     {
       "id": "video-recording-day-7",
-      "revision": 3,
+      "revision": 4,
       "name": "Recording Day 7: Push",
       "apps": [
         "eet"
@@ -3667,8 +3667,8 @@
           "rest": 90
         },
         {
-          "exercise": "db-raises",
-          "name": "DB Raises",
+          "exercise": "db-front-raises",
+          "name": "DB Front Raises",
           "sets": 1,
           "reps": 12,
           "rest": 90
@@ -15220,7 +15220,7 @@
     },
     {
       "id": "mentzer-5-day-shoulders",
-      "revision": 2,
+      "revision": 3,
       "name": "Mentzer 5-Day: Shoulders",
       "apps": [
         "eet"
@@ -15273,7 +15273,7 @@
           "notes": "Barbell or dumbbells. In front of the neck."
         },
         {
-          "exercise": "db-raises",
+          "exercise": "db-front-raises",
           "name": "Front Barbell Raise",
           "sets": 5,
           "reps": 8,
@@ -20643,7 +20643,7 @@
     },
     {
       "id": "every-exercise-day-11",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 11: Push",
       "apps": [
         "eet"
@@ -20721,8 +20721,8 @@
           "notes": "A band works if there is no cable machine."
         },
         {
-          "exercise": "db-raises",
-          "name": "DB Raises",
+          "exercise": "db-front-raises",
+          "name": "DB Front Raises",
           "sets": 1,
           "reps": 12,
           "rest": 60
