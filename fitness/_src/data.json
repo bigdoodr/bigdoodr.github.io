@@ -4064,7 +4064,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/DBFloorFlys.mp4"
     },
     "DB Overhead Lunges": {
       "cues": [
@@ -4103,6 +4104,10 @@
       ],
       "replace": [
         "cues"
+      ],
+      "video": "/resources/DBSideLaterals.mp4",
+      "aliases": [
+        "DB Lateral Raises"
       ]
     },
     "DB Split Hang Clean > Split Squats": {
@@ -4473,14 +4478,16 @@
         "bench"
       ],
       "aliases": [
-        "Close Grip Bench Press"
+        "Close Grip Bench Press",
+        "Close Grip BB Bench Press"
       ],
       "cues": [
         "Lie on the bench and grip the bar about shoulder width apart.",
         "Keep your elbows tucked close to your sides.",
         "Lower the bar to your lower chest.",
         "Press back up, focusing on your triceps."
-      ]
+      ],
+      "video": "/resources/CloseGripBenchPress.mp4"
     },
     "Barbell Deadlifts": {
       "primary": [
@@ -4872,6 +4879,10 @@
         "Squat down, pushing your knees out over your toes.",
         "Go as deep as you can while keeping your chest up.",
         "Drive back up, squeezing your inner thighs."
+      ],
+      "video": "/resources/DBAdductorGobletSquats.mp4",
+      "aliases": [
+        "DB Adductor Squats"
       ]
     },
     "Hyper Y-W Combo": {
@@ -5104,7 +5115,8 @@
         "Crunch up and hold your shoulders off the floor.",
         "Pulse in small crunches without letting your shoulders touch down.",
         "Keep your lower back pressed down."
-      ]
+      ],
+      "video": "/resources/LevitationCrunches.mp4"
     },
     "V-Up Tucks": {
       "primary": [
@@ -5232,7 +5244,8 @@
         "Walk your feet back.",
         "Do a push-up against the wall.",
         "Change your hand position (wide, narrow, staggered) each set."
-      ]
+      ],
+      "video": "/resources/VariableWallPushups.mp4"
     },
     "Pushup Plus": {
       "primary": [
@@ -5250,7 +5263,8 @@
         "At the top, keep pushing the floor away so your upper back rounds slightly.",
         "Feel your shoulder blades wrap forward around your ribs.",
         "Return to a flat back and repeat."
-      ]
+      ],
+      "video": "/resources/PushupPlus.mp4"
     },
     "Handstand Pushups": {
       "primary": [
@@ -5269,7 +5283,8 @@
         "Kick up into a handstand with your back to a wall, hands just wider than your shoulders.",
         "Lower your head slowly toward the floor.",
         "Press back up until your arms are straight."
-      ]
+      ],
+      "video": "/resources/HandstandPushups.mp4"
     },
     "Bodyweight Side Lateral Raises": {
       "primary": [
@@ -5499,7 +5514,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/RotatorCuffExternalRotations.mp4"
     },
     "DB Seated Calf Raises": {
       "aliases": [
@@ -6114,7 +6130,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/StraightArmPushdowns.mp4"
     },
     "Single Leg Cable RDLs": {
       "cues": [
@@ -9364,6 +9381,30 @@
         "Raise both dumbbells out to the sides until they reach shoulder height, without swinging or shrugging.",
         "Pause, then lower slowly."
       ]
+    },
+    "DB Push Press": {
+      "video": "/resources/DBPushPress.mp4"
+    },
+    "DB Flat Bench Press": {
+      "video": "/resources/DBFlatBenchPress.mp4"
+    },
+    "DB Incline Triceps X-Tensions": {
+      "video": "/resources/DBInclineTricepsExtensions.mp4",
+      "aliases": [
+        "DB Incline Triceps Extensions"
+      ]
+    },
+    "Dumbbell Situp to Overhead Reach": {
+      "video": "/resources/DBSitupToOverheadReach.mp4",
+      "aliases": [
+        "DB Situp to OHP"
+      ]
+    },
+    "Planks": {
+      "video": "/resources/Planks.mp4",
+      "aliases": [
+        "Plank Hold"
+      ]
     }
   },
   "cueFixes": {
@@ -10297,6 +10338,57 @@
         [
           "Core",
           "Medium"
+        ]
+      ]
+    },
+    "Handstand Pushups": {
+      "listedUnder": [
+        [
+          "Shoulders",
+          "Hard"
+        ]
+      ]
+    },
+    "Pushup Plus": {
+      "listedUnder": [
+        [
+          "Chest",
+          "Medium"
+        ]
+      ]
+    },
+    "Variable Wall Pushups": {
+      "listedUnder": [
+        [
+          "Chest",
+          "Beginner"
+        ]
+      ]
+    },
+    "Straight Arm Pushdowns": {
+      "listedUnder": [
+        [
+          "Back",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Resistance Band"
+      ]
+    },
+    "Levitation Crunches": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "Planks": {
+      "listedUnder": [
+        [
+          "Core: Strength",
+          "Beginner"
         ]
       ]
     }

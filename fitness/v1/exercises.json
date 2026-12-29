@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.5",
+ "revision": "2026-12-29.6",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -4808,7 +4808,8 @@
    "id": "close-grip-bench-press",
    "name": "Close-Grip Bench Press",
    "aliases": [
-    "Close Grip Bench Press"
+    "Close Grip Bench Press",
+    "Close Grip BB Bench Press"
    ],
    "pattern": "push-horizontal",
    "primary": [
@@ -4837,7 +4838,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/CloseGripBenchPress.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -5549,6 +5550,9 @@
   {
    "id": "db-adductor-goblet-squats",
    "name": "DB Adductor Goblet Squats",
+   "aliases": [
+    "DB Adductor Squats"
+   ],
    "pattern": "squat",
    "primary": [
     "adductors",
@@ -5570,7 +5574,7 @@
     "Drive back up, squeezing your inner thighs."
    ],
    "variationOf": "db-goblet-squats",
-   "video": null,
+   "video": "/resources/DBAdductorGobletSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6192,7 +6196,7 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
+   "video": "/resources/DBFlatBenchPress.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6226,7 +6230,7 @@
      "when": "no dumbbells"
     }
    ],
-   "video": null,
+   "video": "/resources/DBFloorFlys.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6483,6 +6487,9 @@
   {
    "id": "db-incline-triceps-x-tensions",
    "name": "DB Incline Triceps X-Tensions",
+   "aliases": [
+    "DB Incline Triceps Extensions"
+   ],
    "pattern": "elbow-extension",
    "primary": [
     "triceps"
@@ -6505,7 +6512,7 @@
     "Return DBs to starting position."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBInclineTricepsExtensions.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6923,7 +6930,7 @@
     "Rotational Pivot Press"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBPushPress.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7147,6 +7154,9 @@
   {
    "id": "db-side-laterals",
    "name": "DB Side Laterals",
+   "aliases": [
+    "DB Lateral Raises"
+   ],
    "pattern": "shoulder-raise",
    "primary": [
     "side-delts"
@@ -7169,7 +7179,7 @@
     "Tubing Upper Limit Laterals"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSideLaterals.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -8445,6 +8455,9 @@
   {
    "id": "dumbbell-situp-to-overhead-reach",
    "name": "Dumbbell Situp to Overhead Reach",
+   "aliases": [
+    "DB Situp to OHP"
+   ],
    "pattern": "core-flexion",
    "primary": [
     "core"
@@ -8462,7 +8475,7 @@
     "Reverse the movement slowly under control."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSitupToOverheadReach.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -9490,12 +9503,26 @@
     "Press back up until your arms are straight."
    ],
    "variationOf": "pike-push-ups",
-   "video": null,
+   "video": "/resources/HandstandPushups.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Shoulders"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Shoulders",
+      "Hard"
+     ]
+    ]
+   }
   },
   {
    "id": "hanging-clocks",
@@ -12089,12 +12116,26 @@
     "Keep your lower back pressed down."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/LevitationCrunches.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "lip-busters",
@@ -13932,6 +13973,9 @@
   {
    "id": "planks",
    "name": "Planks",
+   "aliases": [
+    "Plank Hold"
+   ],
    "pattern": "core-stability",
    "primary": [
     "core"
@@ -13960,12 +14004,26 @@
     "Elbow Ups"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/Planks.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core: Strength"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Core: Strength",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "plate-8s",
@@ -14762,12 +14820,26 @@
     "Return to a flat back and repeat."
    ],
    "variationOf": "push-ups",
-   "video": null,
+   "video": "/resources/PushupPlus.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "ql-pull-through",
@@ -15433,7 +15505,7 @@
     "Return slowly. Do all reps, then switch sides."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/RotatorCuffExternalRotations.mp4",
    "source": "casey",
    "apps": [
     "eet",
@@ -18485,12 +18557,29 @@
     "Return slowly to the start."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/StraightArmPushdowns.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "striders-to-alternating-lunges",
@@ -20122,12 +20211,26 @@
     "Change your hand position (wide, narrow, staggered) each set."
    ],
    "variationOf": "push-ups",
-   "video": null,
+   "video": "/resources/VariableWallPushups.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Chest"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Chest",
+      "Beginner"
+     ]
+    ]
+   }
   },
   {
    "id": "w-raises",
