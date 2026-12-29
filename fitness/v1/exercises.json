@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.2",
+ "revision": "2026-12-29.3",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -998,7 +998,6 @@
     "Lean forward about 30°. Prop a hand on an incline bench if you need the balance.",
     "Row and pull the DB out away from your body in one move, up to about shoulder height.",
     "Lower it under control and keep your core tight the whole time.",
-    "This one takes heavy weight well: aim for 6 to 8 reps.",
     "Lean forward, supported by unused hand on wall",
     "Row DB up and back, out wide"
    ],
@@ -6367,7 +6366,7 @@
     "Row one DB toward your hip, elbow leading, while the other DB stays on the floor. Then switch sides.",
     "Pull with your back: draw the shoulder blade down and back, and don't shrug toward your ears.",
     "Keep your hips square and your torso still, so the alternating pull doesn't twist you.",
-    "Lower each rep over about 2 seconds. Start with 8 to 12 reps a side."
+    "Lower each rep over about 2 seconds."
    ],
    "variationOf": null,
    "video": "/resources/DBGorillaRows.mp4",
@@ -10170,8 +10169,7 @@
    "cues": [
     "Sit with one foot crossed over the opposite knee and that knee bent.",
     "Drop both knees to one side, then the other, like a windshield wiper. The top leg helps deepen the stretch in the bottom hip.",
-    "At the end of each switch, rotate your torso toward that side for a deeper hip stretch.",
-    "Do 5 to 6 reps to each side."
+    "At the end of each switch, rotate your torso toward that side for a deeper hip stretch."
    ],
    "variationOf": null,
    "video": "/resources/HipSwitchAndLean.mp4",
@@ -11365,8 +11363,7 @@
    "cues": [
     "Support your body weight on two parallettes, dip bars, or the floor, with arms fully extended.",
     "Lift your legs straight out in front of you, parallel to the ground, forming an \"L\" shape with your body.",
-    "Squeeze your abs, quads, and triceps to hold the position. Keep your legs together and fully extended.",
-    "Work through a progression: tuck L-sit → single-leg extension → full L-sit."
+    "Squeeze your abs, quads, and triceps to hold the position. Keep your legs together and fully extended."
    ],
    "variations": [
     "Tuck L-Sit",
