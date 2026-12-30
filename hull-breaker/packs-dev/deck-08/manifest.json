@@ -10,12 +10,12 @@
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1425464,
+ "bytes": 1425482,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 21791,
-   "sha256": "66ced85663a8b000c9b95a1e02ab85f6ca442712a077f9c3de203e147c66593e"
+   "bytes": 21809,
+   "sha256": "ac76b836924a58a137664ceed26c318a3d02a118a4a77b682c4550216d732ef7"
   },
   {
    "path": "level.json",

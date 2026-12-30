@@ -5,7 +5,7 @@
  "version": "1.7.51",
  "minEngine": "1.8",
  "title": "Hull Breaker shared content",
- "bytes": 7314276,
+ "bytes": 7335674,
  "files": [
   {
    "path": "achievements.json",
@@ -14,8 +14,8 @@
   },
   {
    "path": "art.json",
-   "bytes": 28579,
-   "sha256": "fda7785868b341560b13dfa565f96995b69501f4605163484b0208054fb82bf3"
+   "bytes": 29011,
+   "sha256": "8333914f2d297d47ec5e8e15ec56721cf60995d215f2d0b828a143b49909b17d"
   },
   {
    "path": "floors/boardcarpet.png",
@@ -114,8 +114,8 @@
   },
   {
    "path": "music.json",
-   "bytes": 35943,
-   "sha256": "48c4ee85bce883a7037351ce4620bbb158ecff311806e09cec6a9df7cb166438"
+   "bytes": 37450,
+   "sha256": "a58649057d1086a5ea3c88fa946d03553453fb20a9d7ba713f89aed87ca92798"
   },
   {
    "path": "sfx.json",
@@ -1598,6 +1598,26 @@
    "sha256": "ccc67c6f185cf5d53a9e60052e87938ec17863c2fe35d22d1823d60526211e2a"
   },
   {
+   "path": "textures/crack_idscan.em.png",
+   "bytes": 295,
+   "sha256": "670f941c750340aeec81dd8decce1a6ca754f0d9b93fc93209e40c6d67a464e4"
+  },
+  {
+   "path": "textures/crack_idscan.png",
+   "bytes": 4627,
+   "sha256": "caea130f96b50eb5d08b719d61ab9868f9b5274e921742126e00d8b630c227a5"
+  },
+  {
+   "path": "textures/crack_idscandeny.em.png",
+   "bytes": 295,
+   "sha256": "670f941c750340aeec81dd8decce1a6ca754f0d9b93fc93209e40c6d67a464e4"
+  },
+  {
+   "path": "textures/crack_idscandeny.png",
+   "bytes": 4756,
+   "sha256": "b516479bf1c17a3637535db37785be66674e9ff77fc1d2360252465493360717"
+  },
+  {
    "path": "textures/crack_locker.em.png",
    "bytes": 329,
    "sha256": "01ded4235fec4bfdca6f062f19ddec460b7bf9cef01db6aeb32d26bbf27ffabc"
@@ -2001,6 +2021,26 @@
    "path": "textures/hymnpillar.png",
    "bytes": 4247,
    "sha256": "8ddf295dc93b2fc2c647c6ba3b3f1cc80c0eed83a6a0c976ddf5417e917cfe0f"
+  },
+  {
+   "path": "textures/idscan.em.png",
+   "bytes": 295,
+   "sha256": "670f941c750340aeec81dd8decce1a6ca754f0d9b93fc93209e40c6d67a464e4"
+  },
+  {
+   "path": "textures/idscan.png",
+   "bytes": 4381,
+   "sha256": "0c8895a41210b698af464e926eea3f66b0be0f5283392aa3e1d21025463352f4"
+  },
+  {
+   "path": "textures/idscandeny.em.png",
+   "bytes": 295,
+   "sha256": "670f941c750340aeec81dd8decce1a6ca754f0d9b93fc93209e40c6d67a464e4"
+  },
+  {
+   "path": "textures/idscandeny.png",
+   "bytes": 4515,
+   "sha256": "2ebcbf10dfd50846fcb61945fcc7719f16dc56dbd2095669712ddfb6a9500fc7"
   },
   {
    "path": "textures/intercom.em.png",

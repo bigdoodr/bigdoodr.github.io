@@ -195,9 +195,43 @@ def record_dispatch(n):
 SPEAKER_VOICE = {'rhee': 'af_sarah', 'pruitt': 'am_fenrir', 'sable': 'bm_george', 'nine': 'am_onyx', 'lienholder': 'bm_lewis'}
 
 
+# Rhee just out of her pod (Dec 30, Casey's note): af_sarah with a good part of the breathier af_nicole in it, slowed right
+# down, a sentence at a time with a breath before the frightened ones. Per line: (sentence, speed, fx, pause after).
+RHEE_WAKE = {
+    'rhee_wake1': [("You're...", .8, {'breathy': .2, 'gain': .66}, .4), ("you're not Pruitt.", .86, {'breathy': .15, 'gain': .78}, .4),
+                   ("Good.", .86, {'breathy': .18, 'gain': .74}, .55), ("Pruitt isn't Pruitt anymore.", .88, {'trem': (6, .14), 'breathy': .14, 'gain': .84}, 0)],
+    'rhee_wake2': [("Take my red card.", .88, {'breathy': .15, 'gain': .8}, .35), ("My lockers go straight through to the yard.", .94, {'breathy': .12, 'gain': .84}, .5),
+                   ("Don't open container nine.", .88, {'trem': (6, .16), 'breathy': .13, 'gain': .88}, .45), ("Please.", .8, {'trem': (6.5, .18), 'breathy': .24, 'gain': .7}, 0)],
+}
+
+
+def rhee_live(k):
+    kk = L3.kokoro(); mix = kk.get_voice_style('af_sarah') * .62 + kk.get_voice_style('af_nicole') * .38
+    parts = [L3.breath(SR, .5, .16), np.zeros(int(SR * .08))]
+    for i, (s, speed, fx, gap) in enumerate(RHEE_WAKE[k]):
+        if i and fx.get('trem'): parts += [L3.breath(SR, .35, .14), np.zeros(int(SR * .06))]
+        a, _ = kk.create(kk.tokenizer.phonemize(s, 'en-us'), voice=mix, speed=speed, lang='en-us', is_phonemes=True)
+        a = L3.trimx(a)
+        if 'trem' in fx:
+            f0, dp = fx['trem']; tt = np.arange(len(a)) / SR; a = a * (1 - dp * (.5 + .5 * np.sin(2 * np.pi * f0 * tt)))
+        env = np.convolve(np.abs(a), np.ones(480) / 480, 'same'); env /= env.max() + 1e-9
+        a = a / np.abs(a).max() + fx['breathy'] * L3.whisp(a, SR) * np.sqrt(env)
+        parts += [a / np.abs(a).max() * fx['gain'], np.zeros(int(SR * gap))]
+    return np.concatenate(parts)
+
+
+SCANNER = ('highpass=f=420,lowpass=f=3000,equalizer=f=1500:t=q:w=1.2:g=5,aecho=0.8:0.6:26|61|140:0.3|0.2|0.12,'
+           'acompressor=threshold=-20dB:ratio=4:attack=3:release=90:makeup=4,loudnorm=I=-15:TP=-1.5')   # a wall speaker in an empty hall
+
+
 def record_speakers(n):
     d = deck(n); od = out_dir(n, 'voice')
     for k, (sp, t) in pick(getattr(d, 'VOICED', {})).items():
+        if sp == 'rhee_live':
+            V.to_mp3(rhee_live(k), os.path.join(od, k + '.mp3'), 'loudnorm=I=-18:TP=-1.5', '56k'); print('speaker', n, k, sp); continue
+        if sp == 'scanner':
+            y = np.concatenate([L3.paced(t, 'af_sky', None, gap=.3), np.zeros(int(SR * .5))])
+            V.to_mp3(y, os.path.join(od, k + '.mp3'), SCANNER, '56k'); print('speaker', n, k, sp); continue
         v = SPEAKER_VOICE[sp]
         y = L3.paced(t, v, None, gap=.36)
         if sp == 'rhee':

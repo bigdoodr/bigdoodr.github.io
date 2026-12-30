@@ -4,18 +4,18 @@
  "kind": "deck",
  "deck": 9,
  "version": "0.1.0",
- "minEngine": "1.13",
+ "minEngine": "1.15",
  "title": "Deep Pockets",
  "place": "Mining Operations",
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 803259,
+ "bytes": 803538,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 16456,
-   "sha256": "e369786edb0de9538ddb3f7e76971bf9160a9d8f3a8378aa75a69c839c9abf31"
+   "bytes": 16735,
+   "sha256": "c6a901557e9d55403a100548cbd42902a77dba05b0e5a3c6c4eddb4893cb2a10"
   },
   {
    "path": "level.json",

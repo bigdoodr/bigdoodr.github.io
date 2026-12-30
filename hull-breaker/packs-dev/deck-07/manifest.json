@@ -4,18 +4,18 @@
  "kind": "deck",
  "deck": 7,
  "version": "0.1.0",
- "minEngine": "1.12",
+ "minEngine": "1.15",
  "title": "Lockdown",
  "place": "Security and Brig",
  "requires": {
   "core": "1.7.51"
  },
- "bytes": 1239891,
+ "bytes": 1374287,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 23690,
-   "sha256": "8082b2138562b942f2fdf489e3c5d4b88f85762461b3b680ecddffb6a2ee83d6"
+   "bytes": 28251,
+   "sha256": "ec18633f44f4461ba9a058ffdb3a3e8476f2c606023301ae91c19b05cee3b6bc"
   },
   {
    "path": "level.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "lines.json",
-   "bytes": 4061,
-   "sha256": "08306468cbff7b6b2b8a5ec92fb9dc3f6d8eaa9ba9e318be84011f5d304faaca"
+   "bytes": 4870,
+   "sha256": "fe722f23461f1c0b4afb3f2cf997d516e2452d716fdfbedde1b855a3a211fa01"
   },
   {
    "path": "logs.json",
@@ -108,6 +108,16 @@
    "sha256": "8890c9d95473e5f2d77c375a5d13afe72ba3e8d50034f672b646ae20d3b67a54"
   },
   {
+   "path": "voice/buck_capture1.mp3",
+   "bytes": 20229,
+   "sha256": "df671aba16d679b340acd37949d402021efd6eee643e936e9cb8bcfb942175c7"
+  },
+  {
+   "path": "voice/buck_capture2.mp3",
+   "bytes": 17037,
+   "sha256": "d0998df4b65404cc36fc1ee6bd3cb98fe46760afcb5d5d6df2aa0c43098d4064"
+  },
+  {
    "path": "voice/cameras.mp3",
    "bytes": 20733,
    "sha256": "8c2bbb5e79c544b852854b247c07ee72202afa498e255fb38282880db18f3f39"
@@ -146,6 +156,16 @@
    "path": "voice/lockdown_off.mp3",
    "bytes": 23085,
    "sha256": "644a4ee0a7d75370883ce6e7cdf3caa383248459eac344cb83191dbfd90476eb"
+  },
+  {
+   "path": "voice/moss_capture1.mp3",
+   "bytes": 44635,
+   "sha256": "55021f569eab16c8fc278346ffbcaef2a56c65adb61a21c08a1af88988fd14df"
+  },
+  {
+   "path": "voice/moss_capture2.mp3",
+   "bytes": 23215,
+   "sha256": "2d1b9c4bbc92d5029eba2bd752ad5f6d6be4c1f335ace5cc00c6309b5b5b1569"
   },
   {
    "path": "voice/moss_hook.mp3",
@@ -223,14 +243,19 @@
    "sha256": "3e651dc252017103e68f6e7a606f17357319560bc9ce06b27f28e0f59e0d2105"
   },
   {
+   "path": "voice/scan_detain.mp3",
+   "bytes": 29118,
+   "sha256": "287834f234051bd68e2af1a3466622809fcee251680decdb62ed607a7426bf97"
+  },
+  {
    "path": "voice/spoon.mp3",
    "bytes": 23253,
    "sha256": "712abb613f3b46e28d4c249cb19a374aadcd9296b310c1f097b74aab75edac68"
   },
   {
    "path": "voice/start.mp3",
-   "bytes": 29973,
-   "sha256": "2b851448de0ebaffcafc00950fb684cdfad1662efbe009db51ca7b1469c03f03"
+   "bytes": 24765,
+   "sha256": "c15b1afb693b70e5613f3a15892553021320859e949a62c59e39c59ced15b259"
   },
   {
    "path": "voice/yellow.mp3",

@@ -150,7 +150,7 @@ def build_deck(n):
 
     eng = getattr(mod, 'MIN_ENGINE', ENGINE)   # engine 1.10: a deck that needs a newer engine than the rest (Deck 07)
     if devkit.ENGINE_112 and getattr(mod, 'VOICED', None): eng = '1.12'   # the new speakers' lines are spoken (devkit.voiced)
-    if devkit.ENGINE_113 and getattr(mod, 'SCENES_113', None): eng = '1.13'   # Dec 21: the story scenes and movies (scenes_dev.py)
+    if devkit.ENGINE_113 and getattr(mod, 'SCENES_113', None): eng = devkit.SCENE_ENGINE[n]   # Dec 21: the story scenes and movies (scenes_dev.py)
     m, sha = manifest(pid, dict(kind='deck', deck=n, version=DECK_VERSION, minEngine=eng, title=mod.DECK['title'],
                                 place=mod.DECK['place'], requires={'core': CORE_VERSION}))
     return dict(id=pid, kind='deck', version=DECK_VERSION, minEngine=eng, bytes=m['bytes'], manifest=f'{pid}/manifest.json',

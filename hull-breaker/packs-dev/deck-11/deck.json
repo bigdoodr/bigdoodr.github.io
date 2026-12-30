@@ -876,6 +876,7 @@
  ],
  "cutscenes": {
   "seal_open": {
+   "alone": true,
    "duration": 19.0,
    "cam": [
     {
@@ -899,10 +900,29 @@
      "cut": true
     },
     {
-     "t": 13.7,
+     "t": 5.4,
      "x": 64.5,
-     "y": 45.5,
+     "y": 45.0,
      "ang": 1.571
+    },
+    {
+     "t": 5.5,
+     "x": 64.9,
+     "y": 48.0,
+     "ang": 1.771,
+     "cut": true
+    },
+    {
+     "t": 8.6,
+     "x": 64.88,
+     "y": 48.1,
+     "ang": 1.731
+    },
+    {
+     "t": 13.7,
+     "x": 64.8,
+     "y": 48.4,
+     "ang": 1.651
     },
     {
      "t": 13.8,
@@ -959,32 +979,48 @@
    "actors": [
     {
      "t": 0,
-     "id": "moss",
+     "id": "moss_ship",
      "x": 64.5,
-     "y": 49.6,
-     "pose": "away",
+     "y": 49.2,
+     "pose": "stand",
      "hide": true
     },
     {
-     "t": 4.6,
-     "id": "moss",
+     "t": 3.6,
+     "id": "moss_ship",
      "x": 64.5,
-     "y": 49.4,
-     "pose": "away"
+     "y": 49.2,
+     "pose": "stand"
     },
     {
-     "t": 11.0,
-     "id": "moss",
+     "t": 5.9,
+     "id": "moss_ship",
      "x": 64.5,
-     "y": 52.8,
-     "pose": "away"
+     "y": 49.2,
+     "pose": "stand",
+     "talk": true
     },
     {
-     "t": 11.3,
-     "id": "moss",
+     "t": 8.4,
+     "id": "moss_ship",
      "x": 64.5,
-     "y": 52.8,
-     "pose": "away",
+     "y": 49.2,
+     "pose": "walk",
+     "talk": true
+    },
+    {
+     "t": 13.0,
+     "id": "moss_ship",
+     "x": 64.5,
+     "y": 53.4,
+     "pose": "walk"
+    },
+    {
+     "t": 13.7,
+     "id": "moss_ship",
+     "x": 64.5,
+     "y": 53.4,
+     "pose": "walk",
      "hide": true
     }
    ],

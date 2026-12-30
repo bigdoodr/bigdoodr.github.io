@@ -149,15 +149,15 @@
   },
   {
    "id": "rhee_wake1",
-   "text": "You're not Pruitt. Good. Pruitt's not Pruitt anymore either.",
+   "text": "You're... you're not Pruitt. Good. Pruitt isn't Pruitt anymore.",
    "file": "voice/rhee_wake1.mp3",
-   "speaker": "rhee"
+   "speaker": "rhee_live"
   },
   {
    "id": "rhee_wake2",
-   "text": "Red card. My lockers go straight through to the yard. Don't open nine.",
+   "text": "Take my red card. My lockers go straight through to the yard. Don't open container nine. Please.",
    "file": "voice/rhee_wake2.mp3",
-   "speaker": "rhee"
+   "speaker": "rhee_live"
   },
   {
    "id": "nine_door",

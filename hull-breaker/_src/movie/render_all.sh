@@ -27,6 +27,7 @@ run 05-rhee     deck-05 rhee_wake        "DECK 05  RHEE WAKES" --clear
 run 05-payoff   deck-05 nine_payoff      "DECK 05  NINE: RECLAIMED"       --boss nine
 run 06-moss     deck-06 moss_meet        "DECK 06  MOSS, IN PERSON" --clear
 run 06-payoff   deck-06 foreman_payoff   "DECK 06  THE FOREMAN: LAID OFF" --boss foreman
+run 07-capture deck-07 opening          "DECK 06 TO 07  THE CAPTURE" --clear
 run 07-caught   deck-07 caught           "DECK 07  CAUGHT"
 P=${P07:-$P}
 run 07-payoff   deck-07 sergeant_payoff  "DECK 07  THE SERGEANT: RELIEVED" --boss sergeant

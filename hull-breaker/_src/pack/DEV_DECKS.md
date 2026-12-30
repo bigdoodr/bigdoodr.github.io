@@ -82,8 +82,14 @@ Core in this folder is `1.7.51` (core 1.7.0 from packs-1.8, with the soundtrack,
 
 ## Cut scenes and movies (Dec 21)
 
-Built only with `HB_ENGINE=1.13 python3 _src/pack/build_dev.py` (engine 1.13, Apple branch `claude/engine-1.13-cutscenes`).
-The default build keeps the earlier text-and-radio versions, so the test link still works on the live 1.12 engine.
+Built only with `HB_ENGINE=1.15 python3 _src/pack/build_dev.py`. First written for engine 1.13 (Dec 21) and redone from Casey's
+Dec 30 notes for engine 1.15, so Decks 05, 06, 07, 09, 11 and 12 set `minEngine` 1.15: the site's web engine has to be 1.15
+before a build like this goes on the test link. The default build keeps the earlier text-and-radio versions.
+
+- **Dec 30**: every boss leaves a body for its payoff; Moss and Rhee walk; Rhee's two lines are re-recorded, groggy and
+  frightened (`dev_vo.py`'s `RHEE_WAKE`); Deck 07 opens with a new movie of how Buck is arrested (`scenes_dev.capture`, first
+  start only); the drill breaks through in a shot of its own; Moss is part ship at the Seal; the Lienholder is there for the
+  ending and the Inhibitor puts its core out; cards slide clear of stamps.
 
 - **Story scenes** (`pack/scenes_dev.py`): Rhee waking in her pod (05), meeting Moss in person (06: she comes out,
   limping, and hands Buck the blue card), the contract and its SUPPLEMENTARY BIOMASS stamp (08), the drill going in (09),
@@ -98,7 +104,7 @@ The default build keeps the earlier text-and-radio versions, so the test link st
 - **Previews**: `_src/movie/render_all.sh <wasm> <packs> <outdir>` plays every scene in the engine and writes a
   1280x720 video with the web shell's overlays and the sound (`capture.mjs`, `compose.py`; needs node, Pillow and
   ffmpeg). `_src/movie/walk.mjs` is the bot that plays a deck through.
-- **Not done**: the ending's injection has no visible core to inject; the Payment Received achievement isn't awarded
+- **Not done**: the Payment Received achievement isn't awarded
   (a scene can't award one). Moss is "she" throughout (the bible), fixed on Decks 06, 10 and 11.
 
 ## Stand-ins and engine work
@@ -155,7 +161,7 @@ it plays only on that engine; every other dev deck stays on 1.8:
 - **The stalker**: Pruitt starts hunting from the vents once the cell is open. He hears gunfire, kicks and running,
   can't be hurt by anything but the Repo Hook, never enters a safe room (the checkpoint, the surveillance hub,
   interrogation, the warden's office) and goes back into the vents when he loses Buck. Contact is death. The deck's
-  `caught` rule plays the `caught` cut scene (about 5 seconds: a shake, Pruitt's two lines as cards, a DETAINED
+  `caught` rule plays the `caught` cut scene (about 5 seconds: a shake, Pruitt's two lines, a DETAINED
   stamp), then the death screen. It has no camera keys, so it holds on Buck's own view wherever the catch happens.
   Turning the camera to face Pruitt would need engine support (a cut scene anchored on the catching enemy).
 - **The Repo Hook** (weapon 7): drags enemies toward Buck, stuns Pruitt, throws switches it hits, and a barrel or a
