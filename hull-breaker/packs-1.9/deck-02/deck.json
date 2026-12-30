@@ -2968,6 +2968,141 @@
     "y": 0.6,
     "ang": 0.0
    }
+  },
+  "super_payoff@1.15": {
+   "anchor": "lastBoss",
+   "duration": 14.6,
+   "cam": [
+    {
+     "t": 0.0,
+     "x": 3.9,
+     "y": -0.2,
+     "ang": 3.141592653589793
+    },
+    {
+     "t": 2.6,
+     "x": 3.4,
+     "y": -0.2,
+     "ang": 3.141592653589793
+    },
+    {
+     "t": 9.65,
+     "x": 2.6,
+     "y": 1.2,
+     "ang": -2.62,
+     "cut": true
+    },
+    {
+     "t": 14.5,
+     "x": 2.7,
+     "y": 1.25,
+     "ang": -2.6
+    },
+    {
+     "t": 14.6,
+     "x": 2.2,
+     "y": 0.6,
+     "ang": 0.0,
+     "cut": true
+    }
+   ],
+   "buck": [
+    {
+     "t": 0.0,
+     "x": 2.9,
+     "y": -0.2,
+     "view": "back",
+     "pose": "walk"
+    },
+    {
+     "t": 2.6,
+     "x": 1.15,
+     "y": -0.2,
+     "view": "back",
+     "pose": "idle"
+    },
+    {
+     "t": 9.65,
+     "x": 1.0,
+     "y": 0.1,
+     "view": "side",
+     "pose": "look",
+     "flip": true
+    },
+    {
+     "t": 11.6,
+     "x": 1.0,
+     "y": 0.1,
+     "view": "front",
+     "pose": "idle"
+    },
+    {
+     "t": 12.3,
+     "x": 1.0,
+     "y": 0.1,
+     "view": "front",
+     "pose": "walk"
+    },
+    {
+     "t": 14.4,
+     "x": 2.5,
+     "y": 0.2,
+     "view": "front",
+     "pose": "walk"
+    },
+    {
+     "t": 14.45,
+     "x": 2.5,
+     "y": 0.2,
+     "view": "front",
+     "pose": "walk",
+     "hide": true
+    }
+   ],
+   "shots": [
+    {
+     "t": 2.65,
+     "end": 9.65,
+     "kind": "stomp"
+    }
+   ],
+   "steps": [
+    {
+     "t": 0.0,
+     "sfx": "drain",
+     "shake": 0.35
+    },
+    {
+     "t": 0.3,
+     "sfx": "groan"
+    },
+    {
+     "t": 3.6,
+     "sfx": "whoosh"
+    },
+    {
+     "t": 5.05,
+     "gib": "crush",
+     "sfx": "thud",
+     "shake": 0.6
+    },
+    {
+     "t": 6.5,
+     "gib": "print",
+     "sfx": "stamp",
+     "shake": 0.2
+    },
+    {
+     "t": 9.9,
+     "say": "payoff_super",
+     "sub": 2.6
+    }
+   ],
+   "handoff": {
+    "x": 2.2,
+    "y": 0.6,
+    "ang": 0.0
+   }
   }
  },
  "solutions": [

@@ -240,6 +240,12 @@
    "text": "Four one two zero. That's the drill crew's head count. Somebody upstairs thought that was funny.",
    "file": "voice/moss_crewcount.mp3",
    "speaker": "moss"
+  },
+  {
+   "id": "okafor_hatch",
+   "text": "There's a hatch in the wall, to your left. Go to it. I can't hand you anything through the glass.",
+   "file": "voice/okafor_hatch.mp3",
+   "speaker": "okafor_live"
   }
  ]
 }

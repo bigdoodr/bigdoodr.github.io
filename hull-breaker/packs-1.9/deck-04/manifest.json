@@ -3,19 +3,19 @@
  "id": "deck-04",
  "kind": "deck",
  "deck": 4,
- "version": "1.1.0",
+ "version": "1.1.1",
  "minEngine": "1.11",
  "title": "Bedside Manner",
  "place": "Medical and Research",
  "requires": {
   "core": "1.7.1"
  },
- "bytes": 1928331,
+ "bytes": 1960130,
  "files": [
   {
    "path": "deck.json",
-   "bytes": 33657,
-   "sha256": "aa142123069e9eef589f674b2b9a1a133fbe5f9492cfce5dce44d422ca170463"
+   "bytes": 34455,
+   "sha256": "e0c4cea7b9b31b242f1234dcd3456c3d1d6d1244706d958dc62fa181a8de2003"
   },
   {
    "path": "level.json",
@@ -24,8 +24,8 @@
   },
   {
    "path": "lines.json",
-   "bytes": 6971,
-   "sha256": "5927e663b4638af80bf81ea7fe5dd6f04b791820b7a718ef5af9828110740f6e"
+   "bytes": 7182,
+   "sha256": "82818e5879ba49993246b44d3de64a7d5a53fbb05f09090f96c27da3180d56d0"
   },
   {
    "path": "logs.json",
@@ -246,6 +246,11 @@
    "path": "voice/okafor_gorgon.mp3",
    "bytes": 15378,
    "sha256": "1eecfd77ddb93322a4a3458b2fc0dd0a885a80aa663c814ff71fb9085487bdba"
+  },
+  {
+   "path": "voice/okafor_hatch.mp3",
+   "bytes": 30790,
+   "sha256": "704eae691d7652c3fe0361fd3dc22958680f066a3bf89a9f8e657da1c4f5f4c5"
   },
   {
    "path": "voice/okafor_hello.mp3",

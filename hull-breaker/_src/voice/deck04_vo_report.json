@@ -283,5 +283,10 @@
   "wer": 0.043,
   "text": "Patient four, before sedation, said the singing has a name now. The others say it too, in their sleep, in the same words. They call it the Choir. They say it is glad we came. I've stopped writing down what they say. It's always the same.",
   "heard": "Patient four before sedation said the singing has a name now the others say it too in their sleep in the same word They call it the quiet They say it is glad we came I've stopped writing down what they say It's always the same"
+ },
+ "deck-04/voice/okafor_hatch.mp3": {
+  "wer": 0.0,
+  "text": "There's a hatch in the wall, to your left. Go to it. I can't hand you anything through the glass.",
+  "heard": "There's a hatch in the wall to your left. Go to it. I can't hand you anything through the glass."
  }
 }

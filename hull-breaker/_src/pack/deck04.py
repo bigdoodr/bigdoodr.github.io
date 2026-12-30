@@ -329,6 +329,7 @@ OKAFOR = {  # bf_emma; live through the intercom filter (okafor_live), not the r
                      "restraint points. They knew what we would find, and they built me a room to keep it in."),
     'okafor_choir': ("Every patient said it before they turned. They hear singing. Near the end they stop calling it singing. "
                      "They call it the Choir, and they say it's glad we came."),
+    'okafor_hatch': "There's a hatch in the wall, to your left. Go to it. I can't hand you anything through the glass.",   # Dec 30
     'okafor_samples0': "You didn't bring the case. It doesn't matter now. I worked with what I had.",
     'okafor_samples1': "You brought some of it. It's more than I had. Put the case in the hatch.",
     'okafor_samples3': "All three. The heartwood. That's what the roots were feeding on. It tells me the Inhibitor works the way I hoped.",
