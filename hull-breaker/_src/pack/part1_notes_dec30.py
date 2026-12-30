@@ -1,6 +1,6 @@
 """Casey's Dec 30 notes on Part 1's cut scenes (the scenes review page), applied to a built pack folder. Re-runnable.
 
-    python3 part1_notes_dec30.py ../../packs-1.9          (packs-1.8 serves only engines that play none of this)
+    python3 part1_notes_dec30.py ../../packs-1.9          (what the apps and the web game read; not packs-1.8)
 
 - Deck 02, the Super (`super_payoff@1.15`): as the knee comes up the scene goes to Buck's own eyes (the `stomp` shot): his boot
   comes up, comes down on the Super's face and lifts to show REPOSSESSED pressed into it; then it leaves his eyes and he walks away.
