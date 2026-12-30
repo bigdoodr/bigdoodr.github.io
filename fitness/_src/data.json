@@ -3731,7 +3731,8 @@
     "Jump Rope - Double Unders": "left out for now (Casey, Dec 13)",
     "Jump Rope - High Knees": "left out for now (Casey, Dec 13)",
     "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)",
-    "DB Raises": "the same as DB Front Raises (Casey, Dec 29); its id went to DB Rear Delt Flys, which is what routines used it for"
+    "DB Raises": "the same as DB Front Raises (Casey, Dec 29); its id went to DB Rear Delt Flys, which is what routines used it for",
+    "Rotator Cuff External Rotations": "the same as Tubing External Rotation (Casey, Dec 29), which takes its cues, muscles and video"
   },
   "noteOverrides": {
     "W Raises": {
@@ -5502,21 +5503,6 @@
         "cues"
       ]
     },
-    "Rotator Cuff External Rotations": {
-      "aliases": [
-        "Rotator Cuff External Rotation"
-      ],
-      "cues": [
-        "Anchor a light band at about elbow height and stand side-on to it.",
-        "Hold the band in your outside hand, elbow bent to 90° and tucked against your side, forearm across your stomach.",
-        "Rotate your forearm out away from your body, keeping your elbow pinned to your side.",
-        "Return slowly. Do all reps, then switch sides."
-      ],
-      "replace": [
-        "cues"
-      ],
-      "video": "/resources/RotatorCuffExternalRotations.mp4"
-    },
     "DB Seated Calf Raises": {
       "aliases": [
         "Seated DB Calf Raises"
@@ -5700,13 +5686,28 @@
       "video": "/resources/TubingBicepCurls.mp4"
     },
     "Tubing External Rotation": {
+      "primary": [
+        "rotator-cuff"
+      ],
+      "secondary": [
+        "rear-delts"
+      ],
       "cues": [
-        "Anchor the tubing at elbow height and stand side-on to it.",
-        "Hold the handle in the hand farther from the anchor, elbow bent 90° and tucked to your side.",
-        "Rotate your forearm out away from your body.",
+        "Anchor a light band at about elbow height and stand side-on to it.",
+        "Hold the band in your outside hand, elbow bent to 90° and tucked against your side, forearm across your stomach.",
+        "Rotate your forearm out away from your body, keeping your elbow pinned to your side.",
         "Return slowly. Do all reps, then switch sides."
       ],
-      "video": "/resources/TubingExternalRotation.mp4"
+      "aliases": [
+        "Rotator Cuff External Rotations",
+        "Rotator Cuff External Rotation"
+      ],
+      "replace": [
+        "primary",
+        "secondary",
+        "cues"
+      ],
+      "video": "/resources/RotatorCuffExternalRotations.mp4"
     },
     "Tubing Rotational Chest Press": {
       "cues": [

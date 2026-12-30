@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-29.1",
+  "revision": "2026-12-29.2",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -400,7 +400,7 @@
     },
     {
       "id": "push-1",
-      "revision": 2,
+      "revision": 3,
       "name": "Push 1",
       "apps": [
         "eet"
@@ -473,7 +473,7 @@
           "notes": "Superset with Lying Tricep Extensions."
         },
         {
-          "exercise": "rotator-cuff-external-rotations",
+          "exercise": "tubing-external-rotation",
           "name": "Rotator Cuff External Rotation",
           "sets": 3,
           "reps": 15,
@@ -3959,7 +3959,7 @@
     },
     {
       "id": "video-recording-day-10",
-      "revision": 2,
+      "revision": 3,
       "name": "Recording Day 10: Push",
       "apps": [
         "eet"
@@ -4044,7 +4044,7 @@
           "rest": 90
         },
         {
-          "exercise": "rotator-cuff-external-rotations",
+          "exercise": "tubing-external-rotation",
           "name": "Rotator Cuff External Rotations",
           "sets": 1,
           "reps": 12,
@@ -21236,7 +21236,7 @@
     },
     {
       "id": "every-exercise-day-16",
-      "revision": 1,
+      "revision": 2,
       "name": "Every Exercise Day 16: Push",
       "apps": [
         "eet"
@@ -21245,7 +21245,7 @@
       "kind": "workout",
       "series": "Every Exercise Plan",
       "group": "Whole Library",
-      "description": "Day 16 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (6 of 14 today), the rest are 12 reps. About 19 minutes.",
+      "description": "Day 16 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, push work and a stretch to finish. Bodyweight moves are timed (6 of 13 today), the rest are 12 reps. About 18 minutes.",
       "accent": "red",
       "icon": "checklist",
       "steps": [
@@ -21317,13 +21317,6 @@
         {
           "exercise": "db-shrugs",
           "name": "DB Shrugs",
-          "sets": 1,
-          "reps": 12,
-          "rest": 60
-        },
-        {
-          "exercise": "rotator-cuff-external-rotations",
-          "name": "Rotator Cuff External Rotations",
           "sets": 1,
           "reps": 12,
           "rest": 60

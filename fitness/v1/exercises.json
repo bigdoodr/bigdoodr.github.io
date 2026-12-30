@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.6",
+ "revision": "2026-12-29.7",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -15480,39 +15480,6 @@
    }
   },
   {
-   "id": "rotator-cuff-external-rotations",
-   "name": "Rotator Cuff External Rotations",
-   "aliases": [
-    "Rotator Cuff External Rotation"
-   ],
-   "pattern": "shoulder-rotation",
-   "primary": [
-    "rotator-cuff"
-   ],
-   "secondary": [
-    "rear-delts"
-   ],
-   "equipment": [
-    "squat-rack",
-    "resistance-band"
-   ],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Anchor a light band at about elbow height and stand side-on to it.",
-    "Hold the band in your outside hand, elbow bent to 90° and tucked against your side, forearm across your stomach.",
-    "Rotate your forearm out away from your body, keeping your elbow pinned to your side.",
-    "Return slowly. Do all reps, then switch sides."
-   ],
-   "variationOf": null,
-   "video": "/resources/RotatorCuffExternalRotations.mp4",
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "russian-v-twists",
    "name": "Russian V-Twists",
    "aliases": [
@@ -19454,24 +19421,30 @@
   {
    "id": "tubing-external-rotation",
    "name": "Tubing External Rotation",
+   "aliases": [
+    "Rotator Cuff External Rotations",
+    "Rotator Cuff External Rotation"
+   ],
    "pattern": "shoulder-rotation",
    "primary": [
-    "shoulders"
+    "rotator-cuff"
    ],
-   "secondary": [],
+   "secondary": [
+    "rear-delts"
+   ],
    "equipment": [
     "resistance-band"
    ],
    "level": null,
    "unilateral": false,
    "cues": [
-    "Anchor the tubing at elbow height and stand side-on to it.",
-    "Hold the handle in the hand farther from the anchor, elbow bent 90° and tucked to your side.",
-    "Rotate your forearm out away from your body.",
+    "Anchor a light band at about elbow height and stand side-on to it.",
+    "Hold the band in your outside hand, elbow bent to 90° and tucked against your side, forearm across your stomach.",
+    "Rotate your forearm out away from your body, keeping your elbow pinned to your side.",
     "Return slowly. Do all reps, then switch sides."
    ],
    "variationOf": null,
-   "video": "/resources/TubingExternalRotation.mp4",
+   "video": "/resources/RotatorCuffExternalRotations.mp4",
    "source": "casey",
    "apps": [
     "eet",
