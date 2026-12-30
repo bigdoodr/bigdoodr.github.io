@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.7",
+ "revision": "2026-12-30",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -6431,7 +6431,11 @@
    "level": null,
    "unilateral": false,
    "cues": [
-    "Let your hands lead the way with your elbows trailing, which creates external rotation in the shoulder."
+    "Stand tall with a dumbbell in each hand in front of your thighs, palms facing you.",
+    "Brace your core and pull the dumbbells up and slightly apart, close to your body.",
+    "Let your hands lead the way with your elbows trailing, which creates external rotation in the shoulder.",
+    "Stop when the dumbbells reach shoulder height, with your hands no lower than your elbows.",
+    "Lower slowly."
    ],
    "variations": [
     "Sumo High Pull"
@@ -6439,6 +6443,10 @@
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/shoulders-for-men/12-best-shoulder-exercises"
+   },
    "apps": [
     "eet"
    ]
@@ -20221,9 +20229,19 @@
    ],
    "level": null,
    "unilateral": false,
+   "cues": [
+    "Hold a light dumbbell in each hand and hinge forward at the hips with your back flat and arms hanging.",
+    "Bend your elbows to about 90 degrees.",
+    "Lift your arms out to the sides as you rotate your shoulders outward, so your hands come up and your arms form a W.",
+    "Squeeze your shoulder blades together at the top, then lower slowly."
+   ],
    "variationOf": null,
    "video": null,
    "source": "casey",
+   "credit": {
+    "name": "ATHLEAN-X",
+    "url": "https://learn.athleanx.com/articles/shoulders-for-men/12-best-shoulder-exercises"
+   },
    "apps": [
     "eet"
    ]
