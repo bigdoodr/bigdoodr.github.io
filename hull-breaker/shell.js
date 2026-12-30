@@ -1347,7 +1347,9 @@ function drawCut(hud, w, h) {
     const full = wrap(hud.cutCard, maxW - pad * 2);   // size the card for the whole text so it doesn't grow while typing
     const bw = Math.max(...full.map((l) => hg.measureText(l).width)) + pad * 2;
     const head = hud.cutSpeaker ? h * 0.034 : 0, bh = pad * 2 + head + full.length * lh;
-    const bx = w / 2 - bw / 2, by = h / 2 - bh / 2;
+    // a stamp takes the middle of the picture: the card slides down out from under it (Casey, Dec 30)
+    const down = hud.stamp ? Math.min(1, hud.stampT * 6) : 0;
+    const bx = w / 2 - bw / 2, by = h * (0.5 + 0.24 * down) - bh / 2;
     if (!hud.cutBlack) rect(bx, by, bw, bh, 'rgba(0,0,0,.7)');
     if (hud.cutSpeaker) { hg.font = font(2.2); text(hud.cutSpeaker, bx + pad, by + pad, C.amber); }
     hg.font = font(2.8); ls.forEach((l, i) => text(l, bx + pad, by + pad + head + i * lh, C.ink));
