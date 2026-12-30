@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-30.2",
+ "revision": "2026-12-30.3",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -11239,34 +11239,6 @@
    ]
   },
   {
-   "id": "kick-through",
-   "name": "Kick Through",
-   "pattern": "core-rotation",
-   "primary": [
-    "core"
-   ],
-   "secondary": [],
-   "equipment": [],
-   "level": null,
-   "unilateral": false,
-   "cues": [
-    "Start on hands and knees with your hands under your shoulders and knees under your hips.",
-    "Lift one hand and the opposite knee, rotate your body and kick that leg through under you to the other side.",
-    "Bring it back to the start and repeat to the other side.",
-    "Once you have the rhythm, move quickly for more of a cardio challenge."
-   ],
-   "variationOf": null,
-   "tags": [
-    "Rotation"
-   ],
-   "video": null,
-   "source": "casey",
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
-  },
-  {
    "id": "kickstand-heel-touch-squats",
    "name": "Kickstand Heel Touch Squats",
    "aliases": [
@@ -16125,6 +16097,10 @@
   {
    "id": "side-kickthroughs",
    "name": "Side Kickthroughs",
+   "aliases": [
+    "Kick Through",
+    "Kick Throughs"
+   ],
    "pattern": "core-rotation",
    "primary": [
     "core",
