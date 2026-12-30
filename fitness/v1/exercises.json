@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-29.1",
+ "revision": "2026-12-29.5",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -997,10 +997,7 @@
     "Stand with feet shoulder-width apart and flat, one DB in an overhand grip hanging in front of your thigh.",
     "Lean forward about 30°. Prop a hand on an incline bench if you need the balance.",
     "Row and pull the DB out away from your body in one move, up to about shoulder height.",
-    "Lower it under control and keep your core tight the whole time.",
-    "This one takes heavy weight well: aim for 6 to 8 reps.",
-    "Lean forward, supported by unused hand on wall",
-    "Row DB up and back, out wide"
+    "Lower it under control and keep your core tight the whole time."
    ],
    "variationOf": null,
    "video": "/resources/AbductionRows.mp4",
@@ -6277,6 +6274,7 @@
    "id": "db-front-raises",
    "name": "DB Front Raises",
    "aliases": [
+    "DB Raises",
     "Front Raise",
     "Front Raises",
     "Dumbbell Front Raise"
@@ -6299,7 +6297,7 @@
     "Pause at the top without leaning back or swinging.",
     "Lower slowly to your thighs."
    ],
-   "variationOf": "db-raises",
+   "variationOf": null,
    "video": "/resources/DBFrontRaises.mp4",
    "source": "casey",
    "apps": [
@@ -6367,7 +6365,7 @@
     "Row one DB toward your hip, elbow leading, while the other DB stays on the floor. Then switch sides.",
     "Pull with your back: draw the shoulder blade down and back, and don't shrug toward your ears.",
     "Keep your hips square and your torso still, so the alternating pull doesn't twist you.",
-    "Lower each rep over about 2 seconds. Start with 8 to 12 reps a side."
+    "Lower each rep over about 2 seconds."
    ],
    "variationOf": null,
    "video": "/resources/DBGorillaRows.mp4",
@@ -6569,7 +6567,7 @@
     "Stop at shoulder height and pause without leaning or swinging.",
     "Lower slowly, then swap which arm goes to the front on the next rep."
    ],
-   "variationOf": "db-raises",
+   "variationOf": "db-front-raises",
    "video": "/resources/DBLRaises.mp4",
    "source": "casey",
    "apps": [
@@ -6933,25 +6931,31 @@
   },
   {
    "id": "db-raises",
-   "name": "DB Raises",
+   "name": "DB Rear Delt Flys",
+   "aliases": [
+    "Rear Delt Fly",
+    "Reverse Fly",
+    "Dumbbell Rear Raise",
+    "Bent-Over Lateral Raise",
+    "Bent-Over Dumbbell Raise"
+   ],
    "pattern": "shoulder-raise",
    "primary": [
-    "shoulders"
+    "rear-delts"
    ],
-   "secondary": [],
+   "secondary": [
+    "mid-back"
+   ],
    "equipment": [
     "dumbbells"
    ],
    "level": null,
    "unilateral": false,
    "cues": [
-    "Extend arms out straight as much as possible to feel true DB weight"
-   ],
-   "variations": [
-    "Side Lateral Raises",
-    "L Raises",
-    "Front Raises",
-    "UCV"
+    "Hold a dumbbell in each hand and hinge at the hips until your torso is close to level with the floor, back flat and knees soft.",
+    "Let your arms hang under your shoulders, palms facing each other, with a slight bend in your elbows.",
+    "Raise both dumbbells out to the sides until they reach shoulder height, without swinging or shrugging.",
+    "Pause, then lower slowly."
    ],
    "variationOf": null,
    "video": null,
@@ -9483,8 +9487,7 @@
    "cues": [
     "Kick up into a handstand with your back to a wall, hands just wider than your shoulders.",
     "Lower your head slowly toward the floor.",
-    "Press back up until your arms are straight.",
-    "Pike push-ups are the step before these."
+    "Press back up until your arms are straight."
    ],
    "variationOf": "pike-push-ups",
    "video": null,
@@ -10171,8 +10174,7 @@
    "cues": [
     "Sit with one foot crossed over the opposite knee and that knee bent.",
     "Drop both knees to one side, then the other, like a windshield wiper. The top leg helps deepen the stretch in the bottom hip.",
-    "At the end of each switch, rotate your torso toward that side for a deeper hip stretch.",
-    "Do 5 to 6 reps to each side."
+    "At the end of each switch, rotate your torso toward that side for a deeper hip stretch."
    ],
    "variationOf": null,
    "video": "/resources/HipSwitchAndLean.mp4",
@@ -11366,8 +11368,7 @@
    "cues": [
     "Support your body weight on two parallettes, dip bars, or the floor, with arms fully extended.",
     "Lift your legs straight out in front of you, parallel to the ground, forming an \"L\" shape with your body.",
-    "Squeeze your abs, quads, and triceps to hold the position. Keep your legs together and fully extended.",
-    "Work through a progression: tuck L-sit → single-leg extension → full L-sit."
+    "Squeeze your abs, quads, and triceps to hold the position. Keep your legs together and fully extended."
    ],
    "variations": [
     "Tuck L-Sit",
@@ -20144,9 +20145,6 @@
    ],
    "level": null,
    "unilateral": false,
-   "cues": [
-    "Also listed as a variation in DB Curls."
-   ],
    "variationOf": null,
    "video": null,
    "source": "casey",

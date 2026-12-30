@@ -27,7 +27,7 @@ muscle, equipment item, pattern, swap or variation points at something that isn'
   fields a note leaves empty (muscles, equipment, cues with their credit, aliases), or
   replaces the fields named in its `replace` list. `unilateral` there overrides the guess from
   the name. Its `alternatives` lists stand-in
-  equipment sets for a note. `cueFixes` maps typos in the notes' form cues (exact text) to their fix; the builder
+  equipment sets for a note. `cueFixes` maps typos in the notes' form cues (exact text) to their fix, or to "" to leave that text out (a cue left empty is dropped); the builder
   applies them and starts every cue with a capital letter. A `name` in `noteOverrides` renames the
   note; when a catalog entry has the note's old name and they are different moves (like
   Swipers), both are kept as separate exercises.

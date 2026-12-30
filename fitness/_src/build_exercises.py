@@ -85,6 +85,7 @@ def fix_cue(text, fixes):
     """Typo fixes from data.json's cueFixes (exact text to replacement), then a capital first letter."""
     for wrong, right in fixes.items():
         text = text.replace(wrong, right)
+    text = text.strip()
     return text[:1].upper() + text[1:]
 
 
@@ -168,9 +169,11 @@ class Build:
             elif PERSONAL.search(text) or re.search(r"\d+\s*(lb|lbs|kg)\b|\b\d+rm\b", text, re.I):
                 self.dropped.append("%s: %s" % (stem, text))
             else:
-                cues.append(fix_cue(re.sub(r"\[\[([^\]|]+)(\|([^\]]*))?\]\]",
-                                           lambda m: m.group(3) or m.group(1), text),
-                                    self.data.get("cueFixes", {})))
+                cue = fix_cue(re.sub(r"\[\[([^\]|]+)(\|([^\]]*))?\]\]",
+                                     lambda m: m.group(3) or m.group(1), text),
+                              self.data.get("cueFixes", {}))
+                if cue:
+                    cues.append(cue)
         variations = []
         for h in re.findall(r"(?m)^### (.+)$", section(body, "Variations")):
             h = re.sub(r"\s*\([^)]*\d[^)]*\)\s*$", "", clean(h)).strip()
@@ -197,6 +200,9 @@ class Build:
             ex["alternatives"] = [list(a) for a in override["alternatives"]]
         if override.get("aliases"):
             ex["aliases"] = list(override["aliases"])
+        if override.get("id"):
+            # A new entry can also take over the id of one that was merged away.
+            ex["id"] = override["id"]
         if override.get("name"):
             ex["aliases"].insert(0, ex["name"])
             # "id" keeps the old id when a rename only makes the name more precise, so

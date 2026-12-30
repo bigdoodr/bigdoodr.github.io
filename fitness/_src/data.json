@@ -14,7 +14,7 @@
     "Cable Crossover": "fly",
     "DB T's": "shoulder-raise",
     "DB Side Laterals": "shoulder-raise",
-    "DB Raises": "shoulder-raise",
+    "DB Rear Delt Flys": "shoulder-raise",
     "DB High Pull": "shoulder-raise",
     "W Raises": "shoulder-raise",
     "Plate 8's": "shoulder-raise",
@@ -2977,8 +2977,7 @@
       "cues": [
         "Sit with one foot crossed over the opposite knee and that knee bent.",
         "Drop both knees to one side, then the other, like a windshield wiper. The top leg helps deepen the stretch in the bottom hip.",
-        "At the end of each switch, rotate your torso toward that side for a deeper hip stretch.",
-        "Do 5 to 6 reps to each side."
+        "At the end of each switch, rotate your torso toward that side for a deeper hip stretch."
       ],
       "credit": {
         "name": "ATHLEAN-X",
@@ -3265,8 +3264,7 @@
     "DB Overhead Carry": "DB Suitcase Carry",
     "Alternating DB Step Ups": "DB Step Ups",
     "Side Plank with Leg Lift": "Side Plank",
-    "DB Front Raises": "DB Raises",
-    "DB L Raises": "DB Raises",
+    "DB L Raises": "DB Front Raises",
     "Plank Band Pull": "Plank Pull",
     "Copenhagen Plank Knee Drives": "Copenhagen Plank",
     "Fast Sprinter Lunges": "Sprinter Lunges"
@@ -3604,7 +3602,7 @@
     ],
     [
       "Machine Rear Delt Flys",
-      "DB Raises",
+      "DB Rear Delt Flys",
       "no machine"
     ],
     [
@@ -3732,9 +3730,16 @@
     "Running": "tracked in the Fitness app instead (Casey, Dec 13)",
     "Jump Rope - Double Unders": "left out for now (Casey, Dec 13)",
     "Jump Rope - High Knees": "left out for now (Casey, Dec 13)",
-    "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)"
+    "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)",
+    "DB Raises": "the same as DB Front Raises (Casey, Dec 29); its id went to DB Rear Delt Flys, which is what routines used it for"
   },
   "noteOverrides": {
+    "W Raises": {
+      "cues": [],
+      "replace": [
+        "cues"
+      ]
+    },
     "Slick Floor Bridge Hamstring Curls": {
       "aliases": [
         "Bridge and Hamstring Curls",
@@ -5263,8 +5268,7 @@
       "cues": [
         "Kick up into a handstand with your back to a wall, hands just wider than your shoulders.",
         "Lower your head slowly toward the floor.",
-        "Press back up until your arms are straight.",
-        "Pike push-ups are the step before these."
+        "Press back up until your arms are straight."
       ]
     },
     "Bodyweight Side Lateral Raises": {
@@ -9190,6 +9194,7 @@
         "dumbbells"
       ],
       "aliases": [
+        "DB Raises",
         "Front Raise",
         "Front Raises",
         "Dumbbell Front Raise"
@@ -9334,6 +9339,31 @@
         "Move quickly, but keep your back flat and your front heel down. Do both sides."
       ],
       "video": "/resources/SprinterLungesFast.mp4"
+    },
+    "DB Rear Delt Flys": {
+      "id": "db-raises",
+      "primary": [
+        "rear-delts"
+      ],
+      "secondary": [
+        "mid-back"
+      ],
+      "equipment": [
+        "dumbbells"
+      ],
+      "aliases": [
+        "Rear Delt Fly",
+        "Reverse Fly",
+        "Dumbbell Rear Raise",
+        "Bent-Over Lateral Raise",
+        "Bent-Over Dumbbell Raise"
+      ],
+      "cues": [
+        "Hold a dumbbell in each hand and hinge at the hips until your torso is close to level with the floor, back flat and knees soft.",
+        "Let your arms hang under your shoulders, palms facing each other, with a slight bend in your elbows.",
+        "Raise both dumbbells out to the sides until they reach shoulder height, without swinging or shrugging.",
+        "Pause, then lower slowly."
+      ]
     }
   },
   "cueFixes": {
@@ -9343,7 +9373,12 @@
     "pushup,lightly": "pushup, lightly",
     "90°  and": "90° and",
     "fully extending arms)": "fully extending arms",
-    "lay on your back": "lie on your back"
+    "lay on your back": "lie on your back",
+    "This one takes heavy weight well: aim for 6 to 8 reps.": "",
+    "Lean forward, supported by unused hand on wall": "",
+    "Row DB up and back, out wide": "",
+    " Start with 8 to 12 reps a side.": "",
+    "Work through a progression: tuck L-sit → single-leg extension → full L-sit.": ""
   },
   "noBandAlternative": [],
   "notesNotCopied": [
@@ -9554,7 +9589,8 @@
     "DB L Raises",
     "Plank Band Pull",
     "Copenhagen Plank Knee Drives",
-    "Fast Sprinter Lunges"
+    "Fast Sprinter Lunges",
+    "DB Rear Delt Flys"
   ],
   "bwwrFocusAreas": [
     "Chest",
