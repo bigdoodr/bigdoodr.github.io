@@ -190,14 +190,14 @@
   "wer": 0.333
  },
  "deck-05/voice/rhee_wake1.mp3": {
-  "heard": "You're not prude. Good. Prude's not prude anymore either.",
-  "text": "You're not Pruitt. Good. Pruitt's not Pruitt anymore either.",
+  "heard": "You're, you're not Prude. Good. Prude isn't Prude anymore.",
+  "text": "You're... you're not Pruitt. Good. Pruitt isn't Pruitt anymore.",
   "wer": 0.333
  },
  "deck-05/voice/rhee_wake2.mp3": {
-  "heard": "Red card, my lockers go straight through to the yard. Don't open 9.",
-  "text": "Red card. My lockers go straight through to the yard. Don't open nine.",
-  "wer": 0.077
+  "heard": "Take my red card. My lockers go straight through to the yard. Don't open container nine. Please.",
+  "text": "Take my red card. My lockers go straight through to the yard. Don't open container nine. Please.",
+  "wer": 0.0
  },
  "deck-05/voice/rhee_woken.mp3": {
   "heard": "back to sleep, Rhee. I'll take it from here.",
@@ -454,6 +454,16 @@
   "text": "I'm not on your roster, Sarge.",
   "wer": 0.0
  },
+ "deck-07/voice/buck_capture1.mp3": {
+  "heard": "I'm a professional. Scanners love me.",
+  "text": "I'm a professional. Scanners love me.",
+  "wer": 0.0
+ },
+ "deck-07/voice/buck_capture2.mp3": {
+  "heard": "The tame lady I'm the one with the paperwork",
+  "text": "Detain? Lady, I'm the one with the paperwork.",
+  "wer": 0.25
+ },
  "deck-07/voice/cameras.mp3": {
   "heard": "or what's wearing his uniform.",
   "text": "Pruitt. Or what's wearing his uniform.",
@@ -493,6 +503,16 @@
   "heard": "Lockdowns lifted. Somebody's gonna be mad.",
   "text": "Lockdown's lifted. Somebody's gonna be mad.",
   "wer": 0.167
+ },
+ "deck-07/voice/moss_capture1.mp3": {
+  "heard": "Next stop security. Prute locked it down. Then he stopped answering. The scanner on that platform still works. Keep walking. Don't look at it.",
+  "text": "Next stop's Security. Pruitt locked it down, then he stopped answering. The scanner on that platform still works. Keep walking. Don't look at it.",
+  "wer": 0.083
+ },
+ "deck-07/voice/moss_capture2.mp3": {
+  "heard": "Buck! Your signal's moving. Buck! Why is your signal moving?",
+  "text": "Buck? Your signal's moving, Buck. Why is your signal moving?",
+  "wer": 0.0
  },
  "deck-07/voice/moss_hook.mp3": {
   "heard": "A repo hook. Of course, Gorgon kept one in evidence. Fruits range is sealed till the lockdown's off.",
@@ -569,14 +589,19 @@
   "text": "Hold still. This goes on your record.",
   "wer": 0.0
  },
+ "deck-07/voice/scan_detain.mp3": {
+  "heard": "Contractor not on file. Detain.",
+  "text": "Contractor. Not on file. Detain.",
+  "wer": 0.0
+ },
  "deck-07/voice/spoon.mp3": {
   "heard": "A spoon. I've escaped from wars with less.",
   "text": "A spoon. I've escaped from worse with less.",
   "wer": 0.125
  },
  "deck-07/voice/start.mp3": {
-  "heard": "arrested by a scanner with nobody left to work it.",
-  "text": "Arrested. By a scanner. With nobody left to work it.",
+  "heard": "arrested by dead men and they still took my belt.",
+  "text": "Arrested by dead men. And they still took my belt.",
   "wer": 0.0
  },
  "deck-07/voice/yellow.mp3": {

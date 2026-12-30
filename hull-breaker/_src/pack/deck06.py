@@ -192,7 +192,7 @@ DECK = {
         {'to': {'use': 'breakGlass'}},
     ],
     'cutscenes': {
-        **({'moss_meet': scenes_dev.moss_meet(USES['moss'], lv.rect['workshop'])} if ENGINE_113 else {}),
+        **({'moss_meet': scenes_dev.moss_meet(USES['moss'], (71, 9), lv.rect['workshop'])} if ENGINE_113 else {}),
         'foreman_payoff': payoff(0.8, 'LAID OFF', 'payoff_foreman'),   # Dec 19: Buck signs off on the body (devkit.payoff)
     },
     'par': 1800,

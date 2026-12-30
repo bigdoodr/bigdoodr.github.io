@@ -247,6 +247,23 @@ def evidencecage():
     return im, None
 
 
+def idscan(denied):
+    """The ID scanner by the tram platform (Dec 30: it was the code keypad): a lens to look into over a small screen."""
+    rnd = random.Random(706)
+    im, em, d, e = new()
+    panel(d, rnd, (96, 104, 114, 255), seams=False)
+    d.rounded_rectangle([12, 4, 51, 59], radius=4, fill=(52, 58, 66, 255), outline=(150, 160, 170, 255))
+    col = (255, 60, 44, 255) if denied else (110, 200, 255, 255)
+    d.ellipse([20, 8, 43, 31], fill=(24, 27, 32, 255), outline=(176, 186, 196, 255)); d.ellipse([25, 13, 38, 26], fill=shade(col, -70)); d.ellipse([28, 16, 35, 23], fill=col)
+    e.ellipse([25, 13, 38, 26], fill=WHITE); d.point([(29, 17), (30, 17)], fill=WHITE)
+    d.rectangle([15, 35, 48, 50], fill=(18, 14, 14, 255)); e.rectangle([15, 35, 48, 50], fill=WHITE)
+    if denied: text(d, 'NOT ON', 32, 37, col); text(d, 'FILE', 32, 44, col)
+    else: text(d, 'SCAN', 32, 37, col); text(d, 'ID', 32, 44, col)
+    for i in range(6): d.rectangle([17 + i * 5, 53, 19 + i * 5, 56], fill=(232, 185, 42, 255) if i % 2 else (30, 30, 30, 255))
+    grain(im, rnd, 3)
+    return im, em
+
+
 def brigfloor():
     rnd = random.Random(704)
     im = Image.new('RGBA', (64, 64), (118, 118, 110, 255)); d = ImageDraw.Draw(im)
@@ -638,6 +655,7 @@ TEXTURES = {
     'frostwall': frostwall, 'cryopod': lambda: cryopod(True), 'cryopoddark': lambda: cryopod(False), 'coolant': coolant,
     'turbine': turbine, 'conduit': conduit, 'breakercab': breakercab,
     'cinderblock': cinderblock, 'cellbars': lambda: cellbars(False), 'cellbarsopen': lambda: cellbars(True), 'evidencecage': evidencecage,
+    'idscan': lambda: idscan(False), 'idscandeny': lambda: idscan(True),
     'woodpanel': woodpanel, 'glassoffice': glassoffice, 'boardportrait': boardportrait, 'gorgonmark': gorgonmark,
     'rockface': rockface, 'orevein': orevein, 'shoring': shoring,
     'fleshwall': fleshwall, 'veins': veins, 'biotank': biotank,

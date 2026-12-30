@@ -16,7 +16,8 @@ const putDir = (rel) => { for (const f of fs.readdirSync(path.join(packs, rel)))
   if (fs.statSync(p).isDirectory()) putDir(r); else hb.put(r, fs.readFileSync(p)); } };
 hb.put('catalog.json', fs.readFileSync(path.join(packs, 'catalog.json'))); putDir('core'); putDir(deck);
 hb.open(deck, 2, 5);
-for (let i = 0; i < 30; i++) { hb.tick(1 / 60, ''); hb.state(); }
+let first; for (let i = 0; i < 60; i++) { hb.tick(1 / 60, ''); first = hb.state(); }
+if (first.hud.cutOn && scene !== 'opening') for (let i = 0; i < 34; i++) { hb.tick(1 / 60, '', { flags: i < 4 ? FIRE : 0 }); hb.state(); }   // skip the deck's own opening
 // flags, a place to stand (for scenes played by a rule at a spot), and the boss for payoffs: through a save snapshot
 const j = JSON.parse(new TextDecoder().decode(hb.snapshot()));
 for (const f of flags) j.flags[f] = true;

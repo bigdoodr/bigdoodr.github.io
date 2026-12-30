@@ -71,7 +71,7 @@ def overlay(img, fr):
         full = wrap(d, fr['card'], f, maxw - pad * 2); ls = wrap(d, shown or ' ', f, maxw - pad * 2)
         bw = max(d.textlength(l, font=f) for l in full) + pad * 2
         head = H * 0.034 if fr['spk'] else 0; bh = pad * 2 + head + len(full) * lh
-        bx, by = W / 2 - bw / 2, H / 2 - bh / 2
+        bx, by = W / 2 - bw / 2, H * (.5 + .24 * (min(1, fr['stampT'] * 6) if fr['stamp'] else 0)) - bh / 2   # clear of a stamp (Dec 30)
         if not fr['black']: d.rectangle([bx, by, bx + bw, by + bh], fill=(0, 0, 0, 178))
         if fr['spk']: d.text((bx + pad, by + pad), fr['spk'], font=font(2.2 * H / 100), fill=AMBER)
         for i, l in enumerate(ls): d.text((bx + pad, by + pad + head + i * lh), l, font=f, fill=INK)

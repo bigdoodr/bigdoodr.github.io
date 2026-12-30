@@ -276,8 +276,10 @@ DISPATCH = {
 }
 # Engine 1.12's new speakers (devkit.voiced): spoken with HB_ENGINE=1.12, HUD text otherwise. Recorded by voice/dev_vo.py.
 VOICED = {
-    'rhee_wake1': ('rhee', "You're not Pruitt. Good. Pruitt's not Pruitt anymore either."),
-    'rhee_wake2': ('rhee', "Red card. My lockers go straight through to the yard. Don't open nine."),
+    # Dec 30 (Casey: she sounded cheerful and wide awake for somebody just out of cryo): groggy, slow and frightened, and in
+    # person, not on the radio (voice/dev_vo.py RHEE_WAKE)
+    'rhee_wake1': ('rhee_live', "You're... you're not Pruitt. Good. Pruitt isn't Pruitt anymore."),
+    'rhee_wake2': ('rhee_live', "Take my red card. My lockers go straight through to the yard. Don't open container nine. Please."),
     'nine_door': ('nine', 'Open the door, Ibarra.'),
     'nine_warm': ('nine', 'It is warm. It is kind.'),
 }

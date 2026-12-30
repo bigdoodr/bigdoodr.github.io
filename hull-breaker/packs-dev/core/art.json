@@ -711,6 +711,22 @@
   "crack_evidencecage": {
    "file": "textures/crack_evidencecage.png"
   },
+  "idscan": {
+   "file": "textures/idscan.png",
+   "emissive": "textures/idscan.em.png"
+  },
+  "crack_idscan": {
+   "file": "textures/crack_idscan.png",
+   "emissive": "textures/crack_idscan.em.png"
+  },
+  "idscandeny": {
+   "file": "textures/idscandeny.png",
+   "emissive": "textures/idscandeny.em.png"
+  },
+  "crack_idscandeny": {
+   "file": "textures/crack_idscandeny.png",
+   "emissive": "textures/crack_idscandeny.em.png"
+  },
   "woodpanel": {
    "file": "textures/woodpanel.png"
   },

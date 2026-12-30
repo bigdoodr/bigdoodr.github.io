@@ -21,6 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, '..', 'level'))
 from gridkit import Level  # noqa: E402
 from devkit import *       # noqa: E402,F401,F403
+import scenes_dev          # noqa: E402
 
 N = 7
 MIN_ENGINE = '1.10'   # stashWeapons, returnWeapons, safe zones, the stalker and the Repo Hook
@@ -135,6 +136,8 @@ DECK = {
                      'Riot husks block from the front. Flank them or take the shield arm.',
                      'Riot husks hold doorways. Charge Bombs go over shields.'),
         'music': 'braam_3',
+        # Dec 30: the capture movie, on the first start only: every death starts this deck over (engine 1.15 `openingOnce`)
+        **({'opening': 'opening', 'openingOnce': True} if ENGINE_113 else {}),
     },
     'outro': {'heading': 'DECK 07 OF 12 CLEARED', 'body': "Pruitt's lockdown is lifted. Buck rides up toward the Executive Deck, where Gorgon kept the paperwork.",
               'tease': 'Deck 08: Hostile Takeover. Executive Deck.', 'music': 'braam_4', 'line': 'core:deck_clear'},
@@ -142,7 +145,7 @@ DECK = {
         'floor': '.',
         'walls': walls({
             'n': {'tex': 'console'}, 'k': {'tex': 'locker'}, 'c': {'tex': 'clinic'},
-            'M': usewall('keypad', 'idScan', [1, .4, .4], '#ff5a5a', after='keypadon', after_use='idScanAgain'),
+            'M': usewall('idscan', 'idScan', [1, .4, .4], '#ff5a5a', after='idscandeny', after_use='idScanAgain'),
             'C': usewall('screenM', 'cameras', [.5, .8, 1], '#5ab0ff', after='screenM', after_use='camerasAgain'),
             'E': usewall('labintercom', 'prisoner', [1, .85, .6], '#ffd27a', after='labintercomoff'),
             'J': usewall('brk', 'breaker', [1, .5, .3], '#ff8c4a', after='brkon'),
@@ -183,7 +186,7 @@ DECK = {
         r_floorplan('floorplan'),
         {'on': {'event': 'use', 'target': 'idScan'}, 'do': [
             {'setTile': 'after'}, setf('idScan'), {'sfx': 'denied'}, {'msg': 'ID SCAN: B. HAMMERSMITH. CONTRACTOR. NOT ON FILE. DETAIN.'},
-            later(1.5, {'msg': 'NO GUARDS ON DUTY TO DETAIN. ENTRY LOGGED.'}), later(3, say('moss_scan', 3))]},
+            later(1.5, {'msg': 'SUBJECT ALREADY IN CUSTODY. ENTRY LOGGED.'}), later(3, say('moss_scan', 3))]},
         {'on': {'event': 'use', 'target': 'idScanAgain'}, 'do': [{'msg': 'ENTRY ALREADY LOGGED.'}]},
         {'on': {'event': 'use', 'target': 'cameras'}, 'do': [
             setf('cameras'), {'sfx': 'static'}, {'msg': 'CAMERA 14, VENT JUNCTION: SOMETHING IN UNIFORM, ON ALL FOURS.'},
@@ -247,15 +250,15 @@ DECK = {
     # The catch can happen anywhere, so the scene has no camera or Buck keys: it holds on Buck's own view, Pruitt in his face,
     # and the deck's own coordinates never come into it. It fades out by itself and the death screen comes up after it.
     'cutscenes': {
+        **({'opening': scenes_dev.capture(lv.rect['platform'], (39, 11), (11, 51))} if ENGINE_113 else {}),
         'sergeant_payoff': payoff(0.4, 'RELIEVED', 'payoff_sergeant'),   # Dec 19: Buck signs off on the body (devkit.payoff)
         'caught': {'duration': 5.2, 'steps': [
             {'t': 0.0, 'sfx': 'clang', 'shake': 0.7},
-            {'t': 0.5, 'card': 'CONTRACTOR. YOU ARE DETAINED.', 'speaker': 'SGT. D. PRUITT'},
             {'t': 2.3, 'sfx': 'stamp', 'stamp': 'DETAINED'},
-            {'t': 2.9, 'cardOff': True},
-            {'t': 3.0, 'card': 'HOLD STILL. THIS GOES ON YOUR RECORD.', 'speaker': 'SGT. D. PRUITT'},
             {'t': 4.5, 'sfx': 'thud', 'shake': 0.4},
-        ] + ([{'t': 0.5, 'say': 'pruitt_detained', 'sub': 2.2}, {'t': 3.0, 'say': 'pruitt_record', 'sub': 2.4}] if ENGINE_112 else [])},
+        ] + ([] if ENGINE_112 else [   # Dec 30: with his voice there are no cards, which only repeated the captions over the stamp
+            {'t': 0.5, 'card': 'CONTRACTOR. YOU ARE DETAINED.', 'speaker': 'SGT. D. PRUITT'}, {'t': 2.9, 'cardOff': True},
+            {'t': 3.0, 'card': 'HOLD STILL. THIS GOES ON YOUR RECORD.', 'speaker': 'SGT. D. PRUITT'}]) + ([{'t': 0.5, 'say': 'pruitt_detained', 'sub': 2.2}, {'t': 3.0, 'say': 'pruitt_record', 'sub': 2.4}] if ENGINE_112 else [])},
     },
     'achievements': [
         paid_in_full(N),
@@ -269,7 +272,10 @@ DECK = {
 }
 
 LINES = {
-    'start': "Arrested. By a scanner. With nobody left to work it.",
+    'start': "Arrested by dead men. And they still took my belt.",
+    # Dec 30: the capture movie (the deck's opening, scenes_dev.capture)
+    'buck_capture1': "I'm a professional. Scanners love me.",
+    'buck_capture2': "Lady, I'm the one with the paperwork.",
     'spoon': "A spoon. I've escaped from worse with less.",
     'cell_open': "Nobody bills me for this cell.",
     'property': "Property Room. They tagged my stuff.",
@@ -287,6 +293,8 @@ LINES = {
     'downline': "Up to the executives. Finally, people I can bill.",
 }
 MOSS = {
+    'moss_capture1': "Next stop's Security. Pruitt locked it down, then he stopped answering. The scanner on that platform still works. Keep walking. Don't look at it.",
+    'moss_capture2': "Buck? Your signal's moving, Buck. Why is your signal moving?",
     'moss_lockdown': "Buck? You're in a cell. Pruitt's lockdown takes every contractor's kit. Then he went into the vents. He never came out.",
     'moss_stalker': "You can't fight him, Buck. Not with a spoon. If you hear him in the ducts, get behind a door and wait.",
     'moss_scan': "Contractor. Not on file. That's the funniest thing I've heard in a month.",
@@ -303,9 +311,11 @@ DISPATCH = {
 VOICED = {
     'pruitt_bounds': ('pruitt', 'Contractor. You are out of bounds.'),
     'pruitt_detained': ('pruitt', 'Contractor. You are detained.'),
+    'scan_detain': ('scanner', 'Contractor. Not on file. Detain.'),   # Dec 30: the ID scanner, out loud (engine 1.15)
     'pruitt_record': ('pruitt', 'Hold still. This goes on your record.'),
 }
 SPEAKERS = {**{k: 'moss' for k in MOSS}, **{k: 'dispatch' for k in DISPATCH}, **{k: sp for k, (sp, _) in VOICED.items()}}
+SCENES_113 = ENGINE_113
 ALL_LINES = {**LINES, **MOSS, **DISPATCH, **{k: t for k, (_, t) in VOICED.items()}}
 
 LOGS = [

@@ -1276,6 +1276,7 @@
    }
   },
   "contract": {
+   "alone": true,
    "duration": 14.0,
    "cam": [
     {

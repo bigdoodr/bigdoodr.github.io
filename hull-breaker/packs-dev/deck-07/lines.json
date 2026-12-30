@@ -2,8 +2,18 @@
  "lines": [
   {
    "id": "start",
-   "text": "Arrested. By a scanner. With nobody left to work it.",
+   "text": "Arrested by dead men. And they still took my belt.",
    "file": "voice/start.mp3"
+  },
+  {
+   "id": "buck_capture1",
+   "text": "I'm a professional. Scanners love me.",
+   "file": "voice/buck_capture1.mp3"
+  },
+  {
+   "id": "buck_capture2",
+   "text": "Lady, I'm the one with the paperwork.",
+   "file": "voice/buck_capture2.mp3"
   },
   {
    "id": "spoon",
@@ -81,6 +91,18 @@
    "file": "voice/downline.mp3"
   },
   {
+   "id": "moss_capture1",
+   "text": "Next stop's Security. Pruitt locked it down, then he stopped answering. The scanner on that platform still works. Keep walking. Don't look at it.",
+   "file": "voice/moss_capture1.mp3",
+   "speaker": "moss"
+  },
+  {
+   "id": "moss_capture2",
+   "text": "Buck? Your signal's moving, Buck. Why is your signal moving?",
+   "file": "voice/moss_capture2.mp3",
+   "speaker": "moss"
+  },
+  {
    "id": "moss_lockdown",
    "text": "Buck? You're in a cell. Pruitt's lockdown takes every contractor's kit. Then he went into the vents. He never came out.",
    "file": "voice/moss_lockdown.mp3",
@@ -145,6 +167,12 @@
    "text": "Contractor. You are detained.",
    "file": "voice/pruitt_detained.mp3",
    "speaker": "pruitt"
+  },
+  {
+   "id": "scan_detain",
+   "text": "Contractor. Not on file. Detain.",
+   "file": "voice/scan_detain.mp3",
+   "speaker": "scanner"
   },
   {
    "id": "pruitt_record",

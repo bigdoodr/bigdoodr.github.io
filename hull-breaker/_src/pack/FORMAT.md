@@ -414,6 +414,35 @@ new weapon, the visor's `hidden` messages or a new speaker's voice should set `m
 - **Save codes**: the `rheeRescued` bit now also comes from the loadout's story flags, and a code gives the flag back.
 - **Console**: `warp NN` starts any deck the app or the web build has downloaded, for playtesting.
 
+## Engine 1.15 additions (cut scenes redone from Casey's Dec 30 notes)
+
+- **A scene for newer engines**: a `cutscenes` key may name the engine it needs, `"super_payoff@1.15"`. Engine 1.15 and later
+  play it in place of `super_payoff` (of several, the newest they have); an older engine never looks the longer name up and
+  plays the plain one. So a live pack can redo a scene with new shots or poses and keep its `minEngine`. Always keep the
+  plain key beside it.
+- **Shots from Buck's own eyes**: `stomp` (7 s: his boot comes up, comes down on the Super's face at 2.4 s and lifts from 3.5 s
+  to show REPOSSESSED pressed into it) and `heartwood` (8 s: both hands pull it out of the trunk, set it in the sample case
+  from 4 s, the lid shuts and the seal goes green at 7.25 s). These and `takedown` cut straight in and out, with no dip to black.
+- **Other new shots**: `drillbore` (9.6 s: the nest's wall, cracks of light, the bit through it at 2.6 s, the eyes from 5.9 s),
+  `takedown` (6.6 s: two riot husks close in, a flash at 2.1 s, the cap leaning over, the baton at 5.8 s), `dragged` (9.1 s: on his
+  back down the cell block) and `cellshut` (8.9 s: the door slams at 1.1 s, and whoever shut it folds up into the duct from 3 s).
+- **Buck's poses** `sign` (the clipboard in his hand, the pen moving; side and front) and `inject` (side: the Inhibitor's
+  injector held out). `sign` used to be drawn as `hold`, so payoffs that already say `sign` are fixed with no pack change.
+- **Actor pose `walk`**: Moss (with her limp) and Rhee walk along their path, seen from the front, back or side as the camera
+  has them, their steps following the ground they cover; between two `walk` keys in one place they stand. Rhee also has
+  `groggy` and `worry`. New actor `moss_ship`: Moss as she is by Deck 11, more ship than herself.
+- **Actors `body_<boss>` and `foe_<enemy>`**: a boss's body placed by a scene (`body_lienholder`; pose `dark` once the Inhibitor
+  has put its core out; the one on the floor isn't drawn meanwhile), and an enemy that only acts in the scene (`foe_riot`;
+  `foe_riot.2` for another).
+- **Bosses leave a body**: `nine`, `foreman`, `sergeant`, `liaison`, `matriarch`, `heart` and `lienholder` leave their own body where they
+  fall, in play, in saves and in the payoff, in place of the small remains.
+- **Scene key `alone`**: true leaves the deck's own enemies out of the picture while the scene plays. A scene anchored on
+  `lastBoss` always does.
+- **`intro.openingOnce`**: true plays the deck's opening on the first start only, not on every restart (Deck 07, where every
+  death starts the deck over).
+- **Speakers** `rhee_live` (RHEE, face to face) and `scanner` (ID SCANNER).
+- A typed card slides down out of the way when a stamp lands.
+
 ## Tools
 
 | Script | Use |
