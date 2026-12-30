@@ -1,0 +1,94 @@
+{
+ "logs": [
+  {
+   "id": "foreman_shift",
+   "order": 1,
+   "header": "LOG 01",
+   "speaker": "MINE FOREMAN R. OYELARAN",
+   "text": "Shift change is cancelled. Nobody comes up, nobody goes down. Drill stays parked till the captain says otherwise. Keep the dust down and the radios off. The radios are singing.",
+   "file": "logs/foreman_shift.mp3",
+   "zone": "platform"
+  },
+  {
+   "id": "geologist_ore",
+   "order": 2,
+   "header": "LOG 02",
+   "speaker": "GEOLOGIST H. BRANDT-LEE",
+   "text": "The ore from below six hundred meters is warm when it comes up. Not geothermal warm. Body warm. It cools in an hour, the way a body would.",
+   "file": "logs/geologist_ore.mp3",
+   "zone": "oreproc"
+  },
+  {
+   "id": "smelter_heat",
+   "order": 3,
+   "header": "LOG 03",
+   "speaker": "SMELTER TECH A. NAVARRO",
+   "text": "We melted down a load from the deep seam and the slag moved. I'm not putting that in a report. I'm putting it in the furnace again.",
+   "file": "logs/smelter_heat.mp3",
+   "zone": "smelter"
+  },
+  {
+   "id": "miner_dorms",
+   "order": 4,
+   "header": "LOG 04",
+   "speaker": "MINER J. OKONKWO",
+   "text": "Twelve of us in this bunk room and eight came back from Tunnel 4. The other four are still down there. They call up the shaft at night. They sound happy.",
+   "file": "logs/miner_dorms.mp3",
+   "zone": "dorms"
+  },
+  {
+   "id": "geologist_depth",
+   "order": 5,
+   "header": "LOG 05",
+   "speaker": "GEOLOGIST H. BRANDT-LEE",
+   "text": "Depth eleven hundred. The drill went through the crust into something hollow. Then the something hollow closed around the drill bit, gently, like a hand.",
+   "file": "logs/geologist_depth.mp3",
+   "zone": "drillctl"
+  },
+  {
+   "id": "assay_choir",
+   "order": 6,
+   "header": "LOG 06",
+   "speaker": "ASSAY LAB // SAMPLE 4471",
+   "text": "Composition: iron, nickel, carbon, unknown protein. The protein is the same in every sample. The protein is the same as the samples Dr. Okafor sent up from Medical.",
+   "file": "logs/assay_choir.mp3",
+   "zone": "assay"
+  },
+  {
+   "id": "miner_tunnel",
+   "order": 7,
+   "header": "LOG 07",
+   "speaker": "MINER J. OKONKWO",
+   "text": "There's something under the flats. It hears the drill. When the drill stops, it stops. When the drill starts, it comes up to see.",
+   "file": "logs/miner_tunnel.mp3",
+   "zone": "tunnels"
+  },
+  {
+   "id": "geologist_burrow",
+   "order": 8,
+   "header": "LOG 08",
+   "speaker": "GEOLOGIST H. BRANDT-LEE",
+   "text": "The burrows are too regular. Hexagonal. Something built them. Something is still building them, under the flats, around a larger chamber.",
+   "file": "logs/geologist_burrow.mp3",
+   "zone": "flats"
+  },
+  {
+   "id": "sable_ore",
+   "order": 9,
+   "header": "LOG 09",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "Memo to Mining. Production targets stand. The deep seam is to be worked regardless of personnel losses. Personnel losses are expected and budgeted for.",
+   "file": "logs/sable_ore.mp3",
+   "zone": "haulroad"
+  },
+  {
+   "id": "varga_nest",
+   "order": 10,
+   "header": "LOG 10",
+   "speaker": "CAPT. I. VARGA",
+   "text": "I went past the nest on my way down. It let me pass. It knew where I was going. Everything down here knows where I'm going. Shaw, if you follow me, don't.",
+   "file": "logs/varga_nest.mp3",
+   "zone": "nest"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "logs": [
+  {
+   "id": "tanaka_platform",
+   "order": 1,
+   "header": "LOG 01",
+   "speaker": "CHIEF ENGINEER B. TANAKA",
+   "text": "Engineering, this is Tanaka. Medical says don't let anybody up from the vaults. Fine. Nobody goes down the line either. We hold the core and we wait for the relief team. That's the job.",
+   "file": "logs/tanaka_platform.mp3",
+   "zone": "platform"
+  },
+  {
+   "id": "dunleavy_overtime",
+   "order": 2,
+   "header": "LOG 02",
+   "speaker": "SHIFT FOREMAN G. DUNLEAVY",
+   "text": "Loader crew, listen. Gorgon wants the cargo moved by the end of the shift, and the shift doesn't end until it's moved. I know. I know. Double time, on me. Just keep your hands inside the cage.",
+   "file": "logs/dunleavy_overtime.mp3",
+   "zone": "concourse"
+  },
+  {
+   "id": "volkov_turbine",
+   "order": 3,
+   "header": "LOG 03",
+   "speaker": "TECH S. VOLKOV",
+   "text": "Turbine three cracked a blade at oh-two-hundred. I tagged it out. At oh-three-hundred someone took the tag off and spun it back up. Nobody on the crew did it. I asked all of them. Some of them answered.",
+   "file": "logs/volkov_turbine.mp3",
+   "zone": "turbine"
+  },
+  {
+   "id": "moss_workshop",
+   "order": 4,
+   "header": "LOG 04",
+   "speaker": "MOSS",
+   "text": "Note to self. Keep the door welded. Keep the radio warm. If anybody comes down, talk to them through the glass. Don't let them see. Don't let them see.",
+   "file": "logs/moss_workshop.mp3",
+   "zone": "workshop"
+  },
+  {
+   "id": "dunleavy_break",
+   "order": 5,
+   "header": "LOG 05",
+   "speaker": "SHIFT FOREMAN G. DUNLEAVY",
+   "text": "Happy birthday, Kenji. Sorry about the cake. We'll do a real one when the relief team's here. Hey. Hey, who left the loader running?",
+   "file": "logs/dunleavy_break.mp3",
+   "zone": "breakroom"
+  },
+  {
+   "id": "tanaka_ring",
+   "order": 6,
+   "header": "LOG 06",
+   "speaker": "CHIEF ENGINEER B. TANAKA",
+   "text": "Pulled three rods to cool her down. Put them where I could reach them. If you're reading this and the core's hot, put them back. Control, the store, the heat exchangers. One each.",
+   "file": "logs/tanaka_ring.mp3",
+   "zone": "ring"
+  },
+  {
+   "id": "volkov_rods",
+   "order": 7,
+   "header": "LOG 07",
+   "speaker": "TECH S. VOLKOV",
+   "text": "The rod store's warm. It's never warm. The dosimeter says normal. The walls say otherwise. I can hear the pipes breathing.",
+   "file": "logs/volkov_rods.mp3",
+   "zone": "rodstore"
+  },
+  {
+   "id": "tanaka_heat",
+   "order": 8,
+   "header": "LOG 08",
+   "speaker": "CHIEF ENGINEER B. TANAKA",
+   "text": "Heat exchangers are running backward. Something is pulling heat out of the core and sending it downward. Down is the drill shaft. Down is Ruin.",
+   "file": "logs/tanaka_heat.mp3",
+   "zone": "exchangers"
+  },
+  {
+   "id": "volkov_welder",
+   "order": 9,
+   "header": "LOG 09",
+   "speaker": "TECH S. VOLKOV",
+   "text": "Arc welder, mark two. Fuses steel at ten meters. Fuses other things too. I'm leaving it on the bench. If I come back wrong, use it on me.",
+   "file": "logs/volkov_welder.mp3",
+   "zone": "welding"
+  },
+  {
+   "id": "sable_overtime",
+   "order": 10,
+   "header": "LOG 10",
+   "speaker": "CORWIN SABLE, GORGON LIAISON",
+   "text": "Memo to Engineering. Recovery hours are not billable. Any crew member who stops work without authorization will be considered to have resigned. The loaders will continue.",
+   "file": "logs/sable_overtime.mp3",
+   "zone": "control"
+  },
+  {
+   "id": "tanaka_switch",
+   "order": 11,
+   "header": "LOG 11",
+   "speaker": "CHIEF ENGINEER B. TANAKA",
+   "text": "Yellow card's in the switchgear. I locked myself in the cage with it. Dunleavy's out there in the big loader. He keeps saying the shift's not over. He keeps saying my name.",
+   "file": "logs/tanaka_switch.mp3",
+   "zone": "switchgear"
+  },
+  {
+   "id": "dunleavy_loader",
+   "order": 12,
+   "header": "LOG 12",
+   "speaker": "SHIFT FOREMAN G. DUNLEAVY",
+   "text": "(The loader's speaker crackles.) Load the cargo. Load the cargo. Nobody clocks out. Everybody's inside now, and it's warm, and the shift never has to end.",
+   "file": "logs/dunleavy_loader.mp3",
+   "zone": "loaderbay"
+  }
+ ]
+}
