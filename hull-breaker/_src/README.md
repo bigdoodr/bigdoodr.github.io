@@ -33,6 +33,8 @@ The series bible (story, characters, lore facts, deck outlines, rules for contin
 
 It keeps everything under `hbw-` keys in the browser. On its first run it brings over the JavaScript game's `hb-` progress (achievements, records, the campaign and carry-over, settings, the logs found) and converts a mid-deck save where the deck's level hasn't changed since (Deck 01); the `hb-` keys are left alone. `../wasm/` (the old beta address) redirects here. Downloaded packs are kept in the browser's Cache Storage (`hb-packs`), so the game starts offline once loaded.
 
+Since Dec 31, 2026 `../hullbreaker.wasm` is the engine 1.15 build (app repo main at 4ca3988): bodies for the bosses of Decks 05 to 12, walking crew, the shots `stomp`, `heartwood`, `drillbore`, `takedown`, `dragged` and `cellshut`, scenes by engine (`id@1.15`), and an opening that plays once (`openingOnce`).
+
 ## Pack folders by engine
 
 | Folder | Read by | Notes |
