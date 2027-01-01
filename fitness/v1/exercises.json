@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2026-12-30.3",
+ "revision": "2027-01-01.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -2198,6 +2198,9 @@
   {
    "id": "barbell-cheat-curls",
    "name": "Barbell Cheat Curls",
+   "aliases": [
+    "BB Cheat Curls"
+   ],
    "pattern": "curl",
    "primary": [
     "biceps"
@@ -2225,7 +2228,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellCheatCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -2314,6 +2317,9 @@
   {
    "id": "barbell-dead-rows",
    "name": "Barbell Dead Rows",
+   "aliases": [
+    "BB Dead Row"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "lats",
@@ -2342,7 +2348,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellDeadRows.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4003,7 +4009,7 @@
     "To progress, add a second to the hold at the bottom each set, up to five seconds."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/CableCrunch.mp4",
    "source": "casey",
    "alternatives": [
     [
@@ -5506,7 +5512,7 @@
     "Lower slowly to a full stretch."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DB45InclineDragCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -5920,6 +5926,9 @@
   {
    "id": "db-dead-rows",
    "name": "DB Dead Rows",
+   "aliases": [
+    "DB Dead Row"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "lats",
@@ -5949,7 +5958,7 @@
     "Underhand Dead Rows"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBDeadRows.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6158,7 +6167,7 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/DBFielderCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -6441,7 +6450,7 @@
     "Sumo High Pull"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBHighPull.mp4",
    "source": "casey",
    "credit": {
     "name": "ATHLEAN-X",
@@ -6973,7 +6982,7 @@
     "Pause, then lower slowly."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBRearDeltFlys.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7221,6 +7230,9 @@
   {
    "id": "db-single-arm-row",
    "name": "DB Single Arm Row",
+   "aliases": [
+    "DB Single Arm Tripod Row"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "lats",
@@ -7249,7 +7261,7 @@
     "Alternating Pronated/Supinated Grip"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSingleArmRow.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7822,7 +7834,7 @@
     "Lower slowly without letting your elbows drift forward."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBWaiterCurls.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -10481,6 +10493,9 @@
   {
    "id": "human-pullovers",
    "name": "Human Pullovers",
+   "aliases": [
+    "Human Pullover"
+   ],
    "pattern": "pull-vertical",
    "primary": [
     "lats"
@@ -10499,7 +10514,7 @@
     "Easier: keep your knees bent. Harder: keep your legs straight, like a dragon flag."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/HumanPullovers.mp4",
    "source": "casey",
    "credit": {
     "name": "ATHLEAN-X",
@@ -10508,7 +10523,21 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "advanced"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Hard"
+     ]
+    ]
+   }
   },
   {
    "id": "hyper-y-w-combo",
@@ -15579,6 +15608,9 @@
   {
    "id": "seated-cable-rows",
    "name": "Seated Cable Rows",
+   "aliases": [
+    "Seated Cable Row"
+   ],
    "pattern": "pull-horizontal",
    "primary": [
     "lats",
@@ -15599,7 +15631,7 @@
     "Squeeze between your shoulder blades, then breathe in and return slowly to a full stretch."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/SeatedCableRows.mp4",
    "source": "casey",
    "credit": {
     "name": "Sweat",
@@ -15787,7 +15819,9 @@
     "biceps",
     "mid-back"
    ],
-   "equipment": [],
+   "equipment": [
+    "pullup-bar"
+   ],
    "level": null,
    "unilateral": false,
    "cues": [
@@ -15797,12 +15831,29 @@
     "Lower slowly."
    ],
    "variationOf": "pullups",
-   "video": null,
+   "video": "/resources/SeatedPullups.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Back"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Back",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Pull-Up Bar"
+    ]
+   }
   },
   {
    "id": "shadow-boxing",
@@ -19653,12 +19704,30 @@
     "Return slowly. Do both sides."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/TubingWoodchopperPushdowns.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ],
+    "singleSided": true,
+    "equipment": [
+     "Resistance Band"
+    ]
+   }
   },
   {
    "id": "twisting-kneeling-push-ups",
@@ -20192,6 +20261,9 @@
   {
    "id": "w-raises",
    "name": "W Raises",
+   "aliases": [
+    "DB W Raises"
+   ],
    "pattern": "shoulder-raise",
    "primary": [
     "rear-delts",
@@ -20212,7 +20284,7 @@
     "Squeeze your shoulder blades together at the top, then lower slowly."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/WRaises.mp4",
    "source": "casey",
    "credit": {
     "name": "ATHLEAN-X",
