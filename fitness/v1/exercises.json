@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2027-01-01.1",
+ "revision": "2027-01-01.2",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -15842,12 +15842,12 @@
      "Back"
     ],
     "levels": [
-     "intermediate"
+     "beginner"
     ],
     "listedUnder": [
      [
       "Back",
-      "Medium"
+      "Beginner"
      ]
     ],
     "equipment": [
@@ -19715,12 +19715,12 @@
      "Core"
     ],
     "levels": [
-     "intermediate"
+     "beginner"
     ],
     "listedUnder": [
      [
       "Core",
-      "Medium"
+      "Beginner"
      ]
     ],
     "singleSided": true,
