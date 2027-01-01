@@ -60,7 +60,6 @@
     "DB Calf Raises - Toes Out": "calf",
     "DB Seated Calf Raises": "calf",
     "Box Jumps": "jump",
-    "Ice Skaters": "jump",
     "Jumping Jacks": "cardio",
     "Shuffle Shuffle Pickups": "cardio",
     "Jump Rope - Squats": "cardio",
@@ -2328,14 +2327,17 @@
       ],
       "secondary": [
         "calves",
-        "adductors"
+        "hamstrings",
+        "adductors",
+        "core"
       ],
       "cues": [
-        "Stand on one foot.",
-        "Hop sideways and land on the other foot.",
-        "Swing your arms like a skier.",
-        "Keep hopping side to side with soft landings."
-      ]
+        "Push off one foot and leap sideways, as far as you can while still landing with control.",
+        "Land softly on the other foot and sink into a partial squat.",
+        "Let your free leg swing behind you, and swing your arms for balance.",
+        "Leap straight back the other way, and keep going side to side."
+      ],
+      "name": "Ice Skaters"
     },
     "Slow High Knees": {
       "pattern": "cardio",
@@ -3736,7 +3738,8 @@
     "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)",
     "DB Raises": "the same as DB Front Raises (Casey, Dec 29); its id went to DB Rear Delt Flys, which is what routines used it for",
     "Rotator Cuff External Rotations": "the same as Tubing External Rotation (Casey, Dec 29), which takes its cues, muscles and video",
-    "Kick Through": "the same as Side Kickthroughs (Casey, Dec 30), which already has the video"
+    "Kick Through": "the same as Side Kickthroughs (Casey, Dec 30), which already has the video",
+    "Ice Skaters": "the same as Skier Hops in WorkoutRandomizer's catalog (Casey, Jan 1), which now takes this name"
   },
   "noteOverrides": {
     "W Raises": {
@@ -3891,22 +3894,6 @@
         "url": "https://www.menshealth.com/uk/how-tos/a735469/renegade-row/"
       },
       "video": "/resources/DBRenegadeRow.mp4"
-    },
-    "Ice Skaters": {
-      "replace": [
-        "primary",
-        "secondary"
-      ],
-      "primary": [
-        "quads",
-        "glutes",
-        "hamstrings",
-        "calves"
-      ],
-      "secondary": [
-        "core",
-        "lower-back"
-      ]
     },
     "Shuffle Shuffle Pickups": {
       "name": "Lateral Shuffles",
