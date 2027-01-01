@@ -68,6 +68,8 @@ format it knows. Each exercise has `id`, `name`, `pattern`, `primary`, `secondar
 `equipment` (empty means none), `level`, `unilateral`, `variationOf`, `video`,
 `source` and `apps`. It may also have `alternatives`, `aliases`, `cues`, `cuesSource`, `credit`, `variations`
 (names only), `swaps` (`to` and `when`), `tags` and `workoutRandomizer`.
+`searchOnlyAliases` repeats the aliases that should find the exercise but not be shown as
+"Also called"; an app that doesn't know the field shows them.
 
 ### The `workoutRandomizer` block
 

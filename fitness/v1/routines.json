@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-30.1",
+  "revision": "2027-01-01.1",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -18384,7 +18384,7 @@
     },
     {
       "id": "chris-bumstead-day-1",
-      "revision": 2,
+      "revision": 3,
       "name": "Chris Bumstead Split: Day 1: Quads and Calves",
       "apps": [
         "eet"
@@ -18429,7 +18429,7 @@
         },
         {
           "exercise": "sissy-squats",
-          "name": "Sissy Squat",
+          "name": "Sisyphus Squat",
           "sets": 1,
           "reps": 12,
           "repsMax": 15,

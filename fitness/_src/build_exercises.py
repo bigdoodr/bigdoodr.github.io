@@ -208,6 +208,8 @@ class Build:
             # "id" keeps the old id when a rename only makes the name more precise, so
             # routines and saved links that store the id still find the exercise.
             ex["name"], ex["id"] = override["name"], override.get("id") or slug(override["name"])
+        if override.get("searchOnlyAliases"):
+            ex["searchOnlyAliases"] = list(override["searchOnlyAliases"])
         if override.get("video"):
             ex["video"] = override["video"]
         if "unilateral" in override:

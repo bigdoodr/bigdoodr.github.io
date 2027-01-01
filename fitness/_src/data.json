@@ -6498,7 +6498,14 @@
       ]
     },
     "Sissy Squats": {
+      "id": "sissy-squats",
+      "name": "Sisyphus Squats",
       "aliases": [
+        "Sissy Squat",
+        "Sisyphus Squat"
+      ],
+      "searchOnlyAliases": [
+        "Sissy Squats",
         "Sissy Squat"
       ],
       "primary": [

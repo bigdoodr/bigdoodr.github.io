@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2027-01-01.3",
+ "revision": "2027-01-01.4",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -16918,8 +16918,14 @@
   },
   {
    "id": "sissy-squats",
-   "name": "Sissy Squats",
+   "name": "Sisyphus Squats",
    "aliases": [
+    "Sissy Squats",
+    "Sissy Squat",
+    "Sisyphus Squat"
+   ],
+   "searchOnlyAliases": [
+    "Sissy Squats",
     "Sissy Squat"
    ],
    "pattern": "squat",
