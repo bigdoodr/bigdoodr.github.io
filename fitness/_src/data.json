@@ -4142,6 +4142,10 @@
       ],
       "replace": [
         "cues"
+      ],
+      "video": "/resources/DBSplitHangCleanSplitSquats.mp4",
+      "aliases": [
+        "DB Split Hang Clean Squats"
       ]
     },
     "DB Step Ups": {
@@ -4379,7 +4383,8 @@
       "credit": {
         "name": "BarBend",
         "url": "https://barbend.com/cable-pull-through/"
-      }
+      },
+      "video": "/resources/CablePullThrough.mp4"
     },
     "High Hip Bucks": {
       "primary": [
@@ -4642,14 +4647,16 @@
         "bench"
       ],
       "aliases": [
-        "Hip Thrusts"
+        "Hip Thrusts",
+        "BB Hip Thrusts"
       ],
       "cues": [
         "Sit with your upper back against a bench and a padded bar across your hips.",
         "Plant your feet flat, about hip width, knees bent.",
         "Drive through your heels and lift your hips until your body is flat from shoulders to knees.",
         "Squeeze your glutes at the top, then lower with control."
-      ]
+      ],
+      "video": "/resources/BarbellHipThrusts.mp4"
     },
     "Barbell Curls": {
       "primary": [
@@ -4937,14 +4944,16 @@
         "bench"
       ],
       "aliases": [
-        "Reverse Hypers"
+        "Reverse Hypers",
+        "Rev Hypers"
       ],
       "cues": [
         "Lie face down on a bench with your hips at the edge and legs hanging off.",
         "Hold the bench to keep your upper body still.",
         "Lift your legs until they're in line with your body.",
         "Squeeze your glutes at the top and lower slowly."
-      ]
+      ],
+      "video": "/resources/ReverseHyperextensions.mp4"
     },
     "Band Overhead Press": {
       "primary": [
@@ -5390,14 +5399,16 @@
         "box"
       ],
       "aliases": [
-        "Alt. Crossover Step Ups"
+        "Alt. Crossover Step Ups",
+        "BW Crossover Step Ups"
       ],
       "cues": [
         "Stand to the side of a box.",
         "Step your far foot across your body onto the box.",
         "Drive up through that foot to stand on the box.",
         "Step down and repeat. Do both sides."
-      ]
+      ],
+      "video": "/resources/CrossoverStepUps.mp4"
     },
     "1½ Bottomed Out Squats": {
       "primary": [
@@ -5481,7 +5492,8 @@
       "credit": {
         "name": "Maniac Muscle",
         "url": "https://maniacmuscle.com/single-leg-heel-touch-squat/"
-      }
+      },
+      "video": "/resources/KickstandHeelTouchSquats.mp4"
     },
     "Cable Face Pulls": {
       "aliases": [
@@ -5629,7 +5641,8 @@
         "Pull your knees in toward your chest, angled to one side, lifting your hips off the floor.",
         "Lower back to the start.",
         "Pull them in toward the other side. Harder: keep your legs straight."
-      ]
+      ],
+      "video": "/resources/Corkscrews.mp4"
     },
     "DB 45° Incline Drag Curls": {
       "cues": [
@@ -9472,6 +9485,36 @@
       "aliases": [
         "DB Single Arm Tripod Row"
       ]
+    },
+    "DB Crush Grip Squats": {
+      "video": "/resources/DBCrushGripSquats.mp4"
+    },
+    "DB Swings": {
+      "video": "/resources/DBSwings.mp4"
+    },
+    "Physioball Around the Worlds": {
+      "video": "/resources/PhysioballAroundTheWorlds.mp4",
+      "aliases": [
+        "PBall Around the Worlds"
+      ]
+    },
+    "DB Suitcase Carry": {
+      "video": "/resources/DBSuitcaseCarry.mp4",
+      "aliases": [
+        "DB Suitcase"
+      ]
+    },
+    "Figure 8's": {
+      "video": "/resources/Figure8s.mp4",
+      "aliases": [
+        "Figure 8s"
+      ]
+    },
+    "Physioball Ball Passes": {
+      "video": "/resources/PhysioballBallPasses.mp4",
+      "aliases": [
+        "PBall Ball Passes"
+      ]
     }
   },
   "cueFixes": {
@@ -10488,6 +10531,75 @@
       "singleSided": true,
       "equipment": [
         "Resistance Band"
+      ]
+    },
+    "Kickstand Heel Touch Squats": {
+      "listedUnder": [
+        [
+          "Legs: Strength",
+          "Medium"
+        ]
+      ],
+      "singleSided": true
+    },
+    "Crossover Step Ups": {
+      "listedUnder": [
+        [
+          "Legs",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Physioball Around the Worlds": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Exercise Ball"
+      ]
+    },
+    "Reverse Hyperextensions": {
+      "listedUnder": [
+        [
+          "Glutes",
+          "Beginner"
+        ]
+      ],
+      "equipment": [
+        "Chair/Box/Bench"
+      ]
+    },
+    "Corkscrews": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "Figure 8's": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ]
+    },
+    "Physioball Ball Passes": {
+      "listedUnder": [
+        [
+          "Core",
+          "Medium"
+        ]
+      ],
+      "equipment": [
+        "Exercise Ball"
       ]
     }
   }

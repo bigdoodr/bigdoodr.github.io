@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2027-01-01.4",
+ "revision": "2027-01-02.1",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -2476,7 +2476,8 @@
    "id": "barbell-hip-thrusts",
    "name": "Barbell Hip Thrusts",
    "aliases": [
-    "Hip Thrusts"
+    "Hip Thrusts",
+    "BB Hip Thrusts"
    ],
    "pattern": "bridge",
    "primary": [
@@ -2505,7 +2506,7 @@
      "when": "no barbell"
     }
    ],
-   "video": null,
+   "video": "/resources/BarbellHipThrusts.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -4275,7 +4276,7 @@
     "Squeeze your glutes and drive your hips forward to stand tall, without pulling with your arms."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/CablePullThrough.mp4",
    "source": "casey",
    "alternatives": [
     [
@@ -5066,12 +5067,26 @@
     "Advanced Corckscrew"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/Corkscrews.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "corpse-crunch",
@@ -5265,7 +5280,8 @@
    "id": "crossover-step-ups",
    "name": "Crossover Step Ups",
    "aliases": [
-    "Alt. Crossover Step Ups"
+    "Alt. Crossover Step Ups",
+    "BW Crossover Step Ups"
    ],
    "pattern": "lunge",
    "primary": [
@@ -5287,12 +5303,29 @@
     "Step down and repeat. Do both sides."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/CrossoverStepUps.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Legs"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Legs",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "crunch-and-reach-legs-high",
@@ -5847,7 +5880,7 @@
     "Drop straight down"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBCrushGripSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7444,6 +7477,9 @@
   {
    "id": "db-split-hang-clean-to-split-squats",
    "name": "DB Split Hang Clean > Split Squats",
+   "aliases": [
+    "DB Split Hang Clean Squats"
+   ],
    "pattern": "lunge",
    "primary": [
     "quads",
@@ -7467,7 +7503,7 @@
     "Absorb the catch by sinking into a split squat, then stand and lower the dumbbells to start the next rep."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSplitHangCleanSplitSquats.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7588,6 +7624,9 @@
   {
    "id": "db-suitcase-carry",
    "name": "DB Suitcase Carry",
+   "aliases": [
+    "DB Suitcase"
+   ],
    "pattern": "carry",
    "primary": [
     "core",
@@ -7604,7 +7643,7 @@
     "Stay tall and avoid leaning to either side"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSuitcaseCarry.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -7635,7 +7674,7 @@
     "Avoid swinging bell with arms; allow it to move as momentum dictates"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/DBSwings.mp4",
    "source": "casey",
    "apps": [
     "eet"
@@ -8685,6 +8724,9 @@
   {
    "id": "figure-8s",
    "name": "Figure 8's",
+   "aliases": [
+    "Figure 8s"
+   ],
    "pattern": "core-flexion",
    "primary": [
     "core",
@@ -8706,12 +8748,26 @@
     "V2"
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/Figure8s.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ]
+   }
   },
   {
    "id": "figure-4-hip-stretch",
@@ -11291,7 +11347,7 @@
     "Press through the front foot to rise. Finish one side, then switch."
    ],
    "variationOf": "single-leg-heel-touch-squats",
-   "video": null,
+   "video": "/resources/KickstandHeelTouchSquats.mp4",
    "source": "casey",
    "credit": {
     "name": "Maniac Muscle",
@@ -11300,7 +11356,22 @@
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Legs: Strength"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Legs: Strength",
+      "Medium"
+     ]
+    ],
+    "singleSided": true
+   }
   },
   {
    "id": "kneeling-lunge-and-torso-twist",
@@ -13437,6 +13508,9 @@
   {
    "id": "physioball-around-the-worlds",
    "name": "Physioball Around the Worlds",
+   "aliases": [
+    "PBall Around the Worlds"
+   ],
    "pattern": "leg-curl",
    "primary": [
     "hamstrings",
@@ -13456,16 +13530,36 @@
     "Do half of your reps in one set in the clockwise position and the other half moving your legs counterclockwise."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/PhysioballAroundTheWorlds.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Exercise Ball"
+    ]
+   }
   },
   {
    "id": "physioball-ball-passes",
    "name": "Physioball Ball Passes",
+   "aliases": [
+    "PBall Ball Passes"
+   ],
    "pattern": "core-flexion",
    "primary": [
     "core"
@@ -13487,12 +13581,29 @@
    "tags": [
     "Conditioning"
    ],
-   "video": null,
+   "video": "/resources/PhysioballBallPasses.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Core"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Core",
+      "Medium"
+     ]
+    ],
+    "equipment": [
+     "Exercise Ball"
+    ]
+   }
   },
   {
    "id": "physioball-crunches",
@@ -15224,7 +15335,8 @@
    "id": "reverse-hyperextensions",
    "name": "Reverse Hyperextensions",
    "aliases": [
-    "Reverse Hypers"
+    "Reverse Hypers",
+    "Rev Hypers"
    ],
    "pattern": "back-extension",
    "primary": [
@@ -15246,12 +15358,29 @@
     "Squeeze your glutes at the top and lower slowly."
    ],
    "variationOf": null,
-   "video": null,
+   "video": "/resources/ReverseHyperextensions.mp4",
    "source": "casey",
    "apps": [
     "eet",
     "bwwr"
-   ]
+   ],
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Glutes"
+    ],
+    "levels": [
+     "beginner"
+    ],
+    "listedUnder": [
+     [
+      "Glutes",
+      "Beginner"
+     ]
+    ],
+    "equipment": [
+     "Chair/Box/Bench"
+    ]
+   }
   },
   {
    "id": "reverse-iron-cross",
