@@ -1,7 +1,7 @@
 {
  "format": 1,
  "minFormat": 1,
- "revision": "2027-01-01.4",
+ "revision": "2027-01-01.5",
  "credits": [
   "free-exercise-db (github.com/yuhonas/free-exercise-db), released into the public domain under the Unlicense"
  ],
@@ -10585,34 +10585,49 @@
    }
   },
   {
-   "id": "ice-skaters",
+   "id": "skier-hops",
    "name": "Ice Skaters",
    "pattern": "jump",
    "primary": [
     "quads",
-    "glutes",
-    "hamstrings",
-    "calves"
+    "glutes"
    ],
    "secondary": [
-    "core",
-    "lower-back"
+    "calves",
+    "hamstrings",
+    "adductors",
+    "core"
    ],
    "equipment": [],
-   "level": null,
+   "level": "intermediate",
    "unilateral": false,
    "cues": [
-    "Start from a standing position",
-    "Push off of one foot to the other side, leaping laterally as far as you can while still being able to maintain your balance on landing.",
-    "When you land, absorb the impact by dropping into a squat and allowing your free leg to travel behind you to counterbalance the momentum.",
-    "Immediately transfer that energy into a lateral explosive jump back in the opposite direction"
+    "Push off one foot and leap sideways, as far as you can while still landing with control.",
+    "Land softly on the other foot and sink into a partial squat.",
+    "Let your free leg swing behind you, and swing your arms for balance.",
+    "Leap straight back the other way, and keep going side to side."
    ],
    "variationOf": null,
-   "tags": [
-    "Conditioning"
+   "aliases": [
+    "Skier Hops"
    ],
-   "video": null,
-   "source": "casey",
+   "video": "/resources/skierhops.mp4",
+   "source": "workoutrandomizer",
+   "workoutRandomizer": {
+    "focusAreas": [
+     "Cardio"
+    ],
+    "levels": [
+     "intermediate"
+    ],
+    "listedUnder": [
+     [
+      "Cardio",
+      "Medium"
+     ]
+    ],
+    "name": "Skier Hops"
+   },
    "apps": [
     "eet",
     "bwwr"
@@ -17001,49 +17016,6 @@
      ]
     ]
    }
-  },
-  {
-   "id": "skier-hops",
-   "name": "Skier Hops",
-   "pattern": "jump",
-   "primary": [
-    "quads",
-    "glutes"
-   ],
-   "secondary": [
-    "calves",
-    "adductors"
-   ],
-   "equipment": [],
-   "level": "intermediate",
-   "unilateral": false,
-   "cues": [
-    "Stand on one foot.",
-    "Hop sideways and land on the other foot.",
-    "Swing your arms like a skier.",
-    "Keep hopping side to side with soft landings."
-   ],
-   "variationOf": null,
-   "video": "/resources/skierhops.mp4",
-   "source": "workoutrandomizer",
-   "workoutRandomizer": {
-    "focusAreas": [
-     "Cardio"
-    ],
-    "levels": [
-     "intermediate"
-    ],
-    "listedUnder": [
-     [
-      "Cardio",
-      "Medium"
-     ]
-    ]
-   },
-   "apps": [
-    "eet",
-    "bwwr"
-   ]
   },
   {
    "id": "sled-push",
