@@ -57,6 +57,9 @@ def check(doc):
         overlap = set(ex.get("primary", [])) & set(ex.get("secondary", []))
         if overlap:
             errors.append("%s: %s is both primary and secondary" % (where, ", ".join(sorted(overlap))))
+        for a in ex.get("searchOnlyAliases", []):
+            if a not in ex.get("aliases", []):
+                errors.append("%s: searchOnlyAliases '%s' isn't one of its aliases" % (where, a))
         for q in ex.get("equipment", []):
             if q not in equipment:
                 errors.append("%s: equipment '%s' isn't defined" % (where, q))
