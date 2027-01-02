@@ -91,7 +91,6 @@
     "Physioball Ab Alphabet": "core-stability",
     "3-Step Core Getup": "core-stability",
     "Russian Twist": "core-rotation",
-    "Kick Through": "core-rotation",
     "Pallof Press": "core-rotation",
     "Swipers": "core-rotation",
     "Hanging Clocks": "core-rotation",
@@ -2266,6 +2265,10 @@
         "Lift one hand and swing the opposite leg through under your body.",
         "Rotate your hips and reach that hand up or forward.",
         "Return and switch sides."
+      ],
+      "aliases": [
+        "Kick Through",
+        "Kick Throughs"
       ]
     },
     "Side Plank to Side Crunch": {
@@ -3732,7 +3735,8 @@
     "Jump Rope - High Knees": "left out for now (Casey, Dec 13)",
     "Jump Rope - Two Foot Hops": "already covered by the Jump/Air Rope video in BWWR (Casey, Dec 13)",
     "DB Raises": "the same as DB Front Raises (Casey, Dec 29); its id went to DB Rear Delt Flys, which is what routines used it for",
-    "Rotator Cuff External Rotations": "the same as Tubing External Rotation (Casey, Dec 29), which takes its cues, muscles and video"
+    "Rotator Cuff External Rotations": "the same as Tubing External Rotation (Casey, Dec 29), which takes its cues, muscles and video",
+    "Kick Through": "the same as Side Kickthroughs (Casey, Dec 30), which already has the video"
   },
   "noteOverrides": {
     "W Raises": {
@@ -4222,17 +4226,6 @@
         "Stand with your feet together and arms at your sides.",
         "Jump your feet out wide as you raise your arms overhead.",
         "Jump back to the start, landing softly, and keep a steady rhythm."
-      ],
-      "replace": [
-        "cues"
-      ]
-    },
-    "Kick Through": {
-      "cues": [
-        "Start on hands and knees with your hands under your shoulders and knees under your hips.",
-        "Lift one hand and the opposite knee, rotate your body and kick that leg through under you to the other side.",
-        "Bring it back to the start and repeat to the other side.",
-        "Once you have the rhythm, move quickly for more of a cardio challenge."
       ],
       "replace": [
         "cues"

@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2026-12-29.2",
+  "revision": "2026-12-30.1",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -4075,7 +4075,7 @@
     },
     {
       "id": "video-recording-day-11",
-      "revision": 1,
+      "revision": 2,
       "name": "Recording Day 11: Pull",
       "apps": [
         "eet"
@@ -4084,7 +4084,7 @@
       "kind": "workout",
       "series": "Video Recording Plan",
       "group": "Whole Library",
-      "description": "Week 3, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 15 exercises, about an hour with rest.",
+      "description": "Week 3, day 3 of 4. One set of 12 reps of each exercise in the shared library that has no video yet, filmed as you go. 14 exercises, about an hour with rest.",
       "accent": "indigo",
       "icon": "video.fill",
       "steps": [
@@ -4183,13 +4183,6 @@
           "reps": 12,
           "rest": 90,
           "notes": "A band works if there is no cable machine."
-        },
-        {
-          "exercise": "kick-through",
-          "name": "Kick Through",
-          "sets": 1,
-          "reps": 12,
-          "rest": 90
         },
         {
           "exercise": "tubing-woodchopper-pushdowns",
@@ -22271,7 +22264,7 @@
     },
     {
       "id": "every-exercise-day-25",
-      "revision": 2,
+      "revision": 3,
       "name": "Every Exercise Day 25: Core",
       "apps": [
         "eet"
@@ -22280,7 +22273,7 @@
       "kind": "workout",
       "series": "Every Exercise Plan",
       "group": "Whole Library",
-      "description": "Day 25 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (13 of 13 today), the rest are 12 reps. About 16 minutes.",
+      "description": "Day 25 of 25. One pass through every exercise in the library, a few new ones each day: a mobility warm-up, core work and a stretch to finish. Bodyweight moves are timed (12 of 12 today), the rest are 12 reps. About 14 minutes.",
       "accent": "orange",
       "icon": "checklist",
       "steps": [
@@ -22343,13 +22336,6 @@
         {
           "exercise": "v-up-tucks",
           "name": "V-Up Tucks",
-          "sets": 1,
-          "seconds": 40,
-          "rest": 20
-        },
-        {
-          "exercise": "kick-through",
-          "name": "Kick Through",
           "sets": 1,
           "seconds": 40,
           "rest": 20
