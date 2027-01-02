@@ -3752,7 +3752,11 @@
       "credit": {
         "name": "ATHLEAN-X",
         "url": "https://learn.athleanx.com/articles/shoulders-for-men/12-best-shoulder-exercises"
-      }
+      },
+      "video": "/resources/WRaises.mp4",
+      "aliases": [
+        "DB W Raises"
+      ]
     },
     "Slick Floor Bridge Hamstring Curls": {
       "aliases": [
@@ -3822,7 +3826,11 @@
       "credit": {
         "name": "Sweat",
         "url": "https://sweat.com/exercises/seated-cable-row"
-      }
+      },
+      "video": "/resources/SeatedCableRows.mp4",
+      "aliases": [
+        "Seated Cable Row"
+      ]
     },
     "1 Arm High Cable Row": {
       "replace": [
@@ -4029,7 +4037,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/CableCrunch.mp4"
     },
     "Crunches": {
       "cues": [
@@ -4614,6 +4623,10 @@
         "Grip just outside your knees.",
         "Row the bar to your lower chest, squeezing your shoulder blades together.",
         "Lower it all the way back to the floor and reset before each rep."
+      ],
+      "video": "/resources/BarbellDeadRows.mp4",
+      "aliases": [
+        "BB Dead Row"
       ]
     },
     "Barbell Hip Thrusts": {
@@ -4678,6 +4691,10 @@
         "Use a small hip drive to swing the bar up past the hard part of the curl.",
         "Squeeze your biceps at the top.",
         "Lower slowly with no swing. The slow lowering is the point."
+      ],
+      "video": "/resources/BarbellCheatCurls.mp4",
+      "aliases": [
+        "BB Cheat Curls"
       ]
     },
     "Barbell Drag Curls": {
@@ -5004,6 +5021,10 @@
         "Keep your legs out in front of you.",
         "Pull your chest up toward the bar.",
         "Lower slowly."
+      ],
+      "video": "/resources/SeatedPullups.mp4",
+      "equipment": [
+        "pullup-bar"
       ]
     },
     "Seated Chinups": {
@@ -5062,7 +5083,11 @@
       "credit": {
         "name": "ATHLEAN-X",
         "url": "https://www.youtube.com/watch?v=mIzG-bPG0zA"
-      }
+      },
+      "video": "/resources/HumanPullovers.mp4",
+      "aliases": [
+        "Human Pullover"
+      ]
     },
     "Supine Elbow Press": {
       "name": "Back Widows",
@@ -5496,7 +5521,8 @@
       "credit": {
         "name": "ATHLEAN-X",
         "url": "https://learn.athleanx.com/articles/shoulders-for-men/12-best-shoulder-exercises"
-      }
+      },
+      "video": "/resources/DBHighPull.mp4"
     },
     "DB Overhead Press": {
       "aliases": [
@@ -5517,7 +5543,8 @@
       ],
       "replace": [
         "cues"
-      ]
+      ],
+      "video": "/resources/DBWaiterCurls.mp4"
     },
     "DB Seated Calf Raises": {
       "aliases": [
@@ -5610,7 +5637,8 @@
         "Let your arms hang straight down.",
         "Curl the dumbbells up while pulling your elbows back, keeping the weights close to your body.",
         "Lower slowly to a full stretch."
-      ]
+      ],
+      "video": "/resources/DB45InclineDragCurls.mp4"
     },
     "DB Fielder Curls": {
       "cues": [
@@ -5618,7 +5646,8 @@
         "Bend your knees a little and lean forward at the waist about 45 degrees, like a fielder ready for the ball, with your arms hanging between your legs.",
         "Curl the weights up until your elbows are bent 90 degrees.",
         "Stay in that leaned-forward position as you lower slowly."
-      ]
+      ],
+      "video": "/resources/DBFielderCurls.mp4"
     },
     "Physioball Hamstring Circle Curls": {
       "cues": [
@@ -5758,7 +5787,8 @@
         "Hold the handle with both hands up by the anchor.",
         "Pull it down and across your body, rotating your torso.",
         "Return slowly. Do both sides."
-      ]
+      ],
+      "video": "/resources/TubingWoodchopperPushdowns.mp4"
     },
     "Woodchopper Extensions": {
       "name": "Reverse Cable Wood Chops",
@@ -9397,7 +9427,8 @@
         "Let your arms hang under your shoulders, palms facing each other, with a slight bend in your elbows.",
         "Raise both dumbbells out to the sides until they reach shoulder height, without swinging or shrugging.",
         "Pause, then lower slowly."
-      ]
+      ],
+      "video": "/resources/DBRearDeltFlys.mp4"
     },
     "DB Push Press": {
       "video": "/resources/DBPushPress.mp4"
@@ -9421,6 +9452,18 @@
       "video": "/resources/Planks.mp4",
       "aliases": [
         "Plank Hold"
+      ]
+    },
+    "DB Dead Rows": {
+      "video": "/resources/DBDeadRows.mp4",
+      "aliases": [
+        "DB Dead Row"
+      ]
+    },
+    "DB Single Arm Row": {
+      "video": "/resources/DBSingleArmRow.mp4",
+      "aliases": [
+        "DB Single Arm Tripod Row"
       ]
     }
   },
@@ -10226,7 +10269,7 @@
       "listedUnder": [
         [
           "Back",
-          "Medium"
+          "Beginner"
         ]
       ],
       "equipment": [
@@ -10407,6 +10450,37 @@
           "Core: Strength",
           "Beginner"
         ]
+      ]
+    },
+    "Human Pullovers": {
+      "listedUnder": [
+        [
+          "Back",
+          "Hard"
+        ]
+      ]
+    },
+    "Seated Pullups": {
+      "listedUnder": [
+        [
+          "Back",
+          "Beginner"
+        ]
+      ],
+      "equipment": [
+        "Pull-Up Bar"
+      ]
+    },
+    "Tubing Woodchopper Pushdowns": {
+      "listedUnder": [
+        [
+          "Core",
+          "Beginner"
+        ]
+      ],
+      "singleSided": true,
+      "equipment": [
+        "Resistance Band"
       ]
     }
   }
