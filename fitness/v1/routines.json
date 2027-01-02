@@ -1,7 +1,7 @@
 {
   "format": 1,
   "minFormat": 1,
-  "revision": "2027-01-01.1",
+  "revision": "2027-01-02.1",
   "about": "Routines for Bodyweight WorkoutRandomizer (bwwr) and ExpandableExerciseTimer (eet). Edit by hand, bump the routine's revision when its steps change, then run fitness/_src/check_routines.py.",
   "groups": [
     "At Home",
@@ -4309,6 +4309,848 @@
           "sets": 1,
           "reps": 12,
           "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "video-recording-day-13",
+      "revision": 1,
+      "name": "Recording Day 13: Push",
+      "apps": [
+        "eet"
+      ],
+      "style": "sets",
+      "kind": "workout",
+      "series": "Video Recording Plan",
+      "group": "Whole Library",
+      "description": "Week 4, day 1 of 4. One set of each exercise added to the shared library after the first 12 days were planned, filmed as you go. 14 exercises, about an hour with rest.",
+      "accent": "red",
+      "icon": "video.fill",
+      "steps": [
+        {
+          "exercise": "barbell-clean-and-press",
+          "name": "Barbell Clean and Press",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar. Check your ceiling height first."
+        },
+        {
+          "exercise": "db-arnold-press",
+          "name": "DB Arnold Press",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "db-floor-press",
+          "name": "DB Floor Press",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "archer-push-ups",
+          "name": "Archer Push-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "brock-shuffle",
+          "name": "Brock Shuffle",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "push-up-toe-taps",
+          "name": "Push-Up Toe Taps",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "twisting-push-ups",
+          "name": "Twisting Push-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "twisting-kneeling-push-ups",
+          "name": "Twisting Kneeling Push-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "incline-cable-flys",
+          "name": "Incline Cable Flys",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "cable-y-raises",
+          "name": "Cable Y-Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "single-arm-cable-pushdowns",
+          "name": "Single-Arm Cable Pushdowns",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side. A band works if there is no cable machine."
+        },
+        {
+          "exercise": "pounding-trunk-lifts",
+          "name": "Pounding Trunk Lifts",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "triceps-toe-taps",
+          "name": "Triceps Toe Taps",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "twisting-pistons",
+          "name": "Twisting Pistons",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "video-recording-day-14",
+      "revision": 1,
+      "name": "Recording Day 14: Legs",
+      "apps": [
+        "eet"
+      ],
+      "style": "sets",
+      "kind": "workout",
+      "series": "Video Recording Plan",
+      "group": "Whole Library",
+      "description": "Week 4, day 2 of 4. One set of each exercise added to the shared library after the first 12 days were planned, filmed as you go. 14 exercises, about an hour with rest.",
+      "accent": "green",
+      "icon": "video.fill",
+      "steps": [
+        {
+          "exercise": "front-squats",
+          "name": "Front Squats",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar."
+        },
+        {
+          "exercise": "box-squats",
+          "name": "Box Squats",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar."
+        },
+        {
+          "exercise": "cable-romanian-deadlifts",
+          "name": "Cable Romanian Deadlifts",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "walking-lunges",
+          "name": "Walking Lunges",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "db-walking-lunges",
+          "name": "DB Walking Lunges",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "adductor-slides",
+          "name": "Adductor Slides",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side."
+        },
+        {
+          "exercise": "1-rep-adductor-slides",
+          "name": "1½ Rep Adductor Slides",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side."
+        },
+        {
+          "exercise": "lateral-jump-lunges",
+          "name": "Lateral Jump Lunges",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "donkey-calf-raises",
+          "name": "Donkey Calf Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "up-downs",
+          "name": "Up Downs",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "db-overhead-carry",
+          "name": "DB Overhead Carry",
+          "sets": 1,
+          "seconds": 30,
+          "rest": 90
+        },
+        {
+          "exercise": "lying-leg-raises",
+          "name": "Lying Leg Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "flutter-kicks",
+          "name": "Flutter Kicks",
+          "sets": 1,
+          "seconds": 30,
+          "rest": 90
+        },
+        {
+          "exercise": "floor-w-raises",
+          "name": "Floor W-Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "video-recording-day-15",
+      "revision": 1,
+      "name": "Recording Day 15: Pull",
+      "apps": [
+        "eet"
+      ],
+      "style": "sets",
+      "kind": "workout",
+      "series": "Video Recording Plan",
+      "group": "Whole Library",
+      "description": "Week 4, day 3 of 4. One set of each exercise added to the shared library after the first 12 days were planned, filmed as you go. 14 exercises, about an hour with rest.",
+      "accent": "indigo",
+      "icon": "video.fill",
+      "steps": [
+        {
+          "exercise": "snatch-grip-rack-pulls",
+          "name": "Snatch-Grip Rack Pulls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar, starting from the rack safeties at about knee height."
+        },
+        {
+          "exercise": "single-arm-cable-rows",
+          "name": "Single-Arm Cable Rows",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side. A band works if there is no cable machine."
+        },
+        {
+          "exercise": "cable-high-pulls",
+          "name": "Cable High Pulls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "iyt-raises",
+          "name": "IYT Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "supermans",
+          "name": "Supermans",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "barbell-preacher-curls",
+          "name": "Barbell Preacher Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar. No preacher bench: rest your upper arms on the back of an incline bench."
+        },
+        {
+          "exercise": "db-preacher-curls",
+          "name": "DB Preacher Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side. No preacher bench: rest your upper arms on the back of an incline bench."
+        },
+        {
+          "exercise": "cable-preacher-curls",
+          "name": "Cable Preacher Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine. No preacher bench: rest your upper arms on the back of an incline bench."
+        },
+        {
+          "exercise": "reverse-barbell-curls",
+          "name": "Reverse Barbell Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar."
+        },
+        {
+          "exercise": "barbell-wrist-curls",
+          "name": "Barbell Wrist Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar."
+        },
+        {
+          "exercise": "barbell-reverse-wrist-curls",
+          "name": "Barbell Reverse Wrist Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar."
+        },
+        {
+          "exercise": "physioball-jackknives",
+          "name": "Physioball Jackknives",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "physioball-crunches",
+          "name": "Physioball Crunches",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "reverse-crunches",
+          "name": "Reverse Crunches",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "video-recording-day-16",
+      "revision": 1,
+      "name": "Recording Day 16: Legs",
+      "apps": [
+        "eet"
+      ],
+      "style": "sets",
+      "kind": "workout",
+      "series": "Video Recording Plan",
+      "group": "Whole Library",
+      "description": "Week 4, day 4 of 4. One set of each exercise added to the shared library after the first 12 days were planned, filmed as you go. 14 exercises, about an hour with rest.",
+      "accent": "green",
+      "icon": "video.fill",
+      "steps": [
+        {
+          "exercise": "db-snatches",
+          "name": "DB Snatches",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side. Check your ceiling height first."
+        },
+        {
+          "exercise": "db-drop-squats",
+          "name": "DB Drop Squats",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "never-ending-squats",
+          "name": "Never-Ending Squats",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "single-leg-rdls",
+          "name": "Single-Leg RDLs",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side."
+        },
+        {
+          "exercise": "prisoner-walk-ups",
+          "name": "Prisoner Walk-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "power-lunge",
+          "name": "Power Lunge",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "jane-fondas",
+          "name": "Jane Fondas",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side."
+        },
+        {
+          "exercise": "1-rep-jane-fondas",
+          "name": "1½ Rep Jane Fondas",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side."
+        },
+        {
+          "exercise": "lateral-band-walks",
+          "name": "Lateral Band Walks",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "jab-cross-shuffle",
+          "name": "Jab, Cross, Shuffle",
+          "sets": 1,
+          "seconds": 30,
+          "rest": 90
+        },
+        {
+          "exercise": "front-loaded-carries",
+          "name": "Front-Loaded Carries",
+          "sets": 1,
+          "seconds": 30,
+          "rest": 90,
+          "notes": "Use the slamball or a dumbbell."
+        },
+        {
+          "exercise": "v-sit-hold",
+          "name": "V-Sit Hold",
+          "sets": 1,
+          "seconds": 20,
+          "rest": 90
+        },
+        {
+          "exercise": "v-sit-pulses",
+          "name": "V-Sit Pulses",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "v-sit-scissor-holds",
+          "name": "V-Sit Scissor Holds",
+          "sets": 1,
+          "seconds": 20,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "video-recording-day-17",
+      "revision": 1,
+      "name": "Recording Day 17: Push",
+      "apps": [
+        "eet"
+      ],
+      "style": "sets",
+      "kind": "workout",
+      "series": "Video Recording Plan",
+      "group": "Whole Library",
+      "description": "Week 5, day 1 of 3. One set of each exercise added to the shared library after the first 12 days were planned, filmed as you go. 14 exercises, about an hour with rest.",
+      "accent": "red",
+      "icon": "video.fill",
+      "steps": [
+        {
+          "exercise": "handstand-kick-ups",
+          "name": "Handstand Kick-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "barbell-decline-bench-press",
+          "name": "Barbell Decline Bench Press",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar. No decline bench: lie on the floor and hold a hip bridge while you press."
+        },
+        {
+          "exercise": "db-decline-bench-press",
+          "name": "DB Decline Bench Press",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "No decline bench: lie on the floor and hold a hip bridge while you press."
+        },
+        {
+          "exercise": "pseudo-planche-push-ups",
+          "name": "Pseudo Planche Push-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "modified-hindu-push-ups",
+          "name": "Modified Hindu Push-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "step-through-push-ups",
+          "name": "Step-Through Push-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "hover-pulses",
+          "name": "Hover Pulses",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "lateral-knee-plyo-push-ups",
+          "name": "Lateral Knee Plyo Push-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "barbell-upright-rows",
+          "name": "Barbell Upright Rows",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar."
+        },
+        {
+          "exercise": "delt-stretch-tri-set-21s",
+          "name": "Delt Stretch Tri-Set (21s)",
+          "sets": 1,
+          "reps": 21,
+          "rest": 90,
+          "notes": "Each side. A band works if there is no cable machine. 7 reps each way: rear, side, front."
+        },
+        {
+          "exercise": "cable-cross-body-triceps-extensions",
+          "name": "Cable Cross-Body Triceps Extensions",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "db-tricep-kickbacks",
+          "name": "DB Tricep Kickbacks",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "weighted-decline-sit-ups",
+          "name": "Weighted Decline Sit-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Needs a decline bench. Skip it if yours only inclines."
+        },
+        {
+          "exercise": "incline-reverse-crunches",
+          "name": "Incline Reverse Crunches",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "video-recording-day-18",
+      "revision": 1,
+      "name": "Recording Day 18: Legs",
+      "apps": [
+        "eet"
+      ],
+      "style": "sets",
+      "kind": "workout",
+      "series": "Video Recording Plan",
+      "group": "Whole Library",
+      "description": "Week 5, day 2 of 3. One set of each exercise added to the shared library after the first 12 days were planned, filmed as you go. 14 exercises, about an hour with rest.",
+      "accent": "green",
+      "icon": "video.fill",
+      "steps": [
+        {
+          "exercise": "sissy-squats",
+          "name": "Sisyphus Squats",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "sidewinders",
+          "name": "Sidewinders",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "wall-sit",
+          "name": "Wall Sit",
+          "sets": 1,
+          "seconds": 30,
+          "rest": 90
+        },
+        {
+          "exercise": "bodyweight-hamstring-rdls",
+          "name": "Bodyweight Hamstring RDLs",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "glute-power-rdls",
+          "name": "Glute Power RDLs",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "bodyweight-swings",
+          "name": "Bodyweight Swings",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "db-lying-leg-curls",
+          "name": "DB Lying Leg Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "split-squat-lateral-hops",
+          "name": "Split Squat Lateral Hops",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "standing-leg-raises",
+          "name": "Standing Leg Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side."
+        },
+        {
+          "exercise": "shuffle-to-reverse-lunge",
+          "name": "Shuffle to Reverse Lunge",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "hover-hops",
+          "name": "Hover Hops",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "scissor-v-ups",
+          "name": "Scissor V-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "seated-corkscrews",
+          "name": "Seated Corkscrews",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "standing-ab-twists",
+          "name": "Standing Ab Twists",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        }
+      ]
+    },
+    {
+      "id": "video-recording-day-19",
+      "revision": 1,
+      "name": "Recording Day 19: Pull",
+      "apps": [
+        "eet"
+      ],
+      "style": "sets",
+      "kind": "workout",
+      "series": "Video Recording Plan",
+      "group": "Whole Library",
+      "description": "Week 5, day 3 of 3. One set of each exercise added to the shared library after the first 12 days were planned, filmed as you go. 14 exercises, about an hour with rest.",
+      "accent": "indigo",
+      "icon": "video.fill",
+      "steps": [
+        {
+          "exercise": "sumo-snatch-grip-high-pulls",
+          "name": "Sumo Snatch-Grip High Pulls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Empty bar, starting from the rack safeties at about mid-shin."
+        },
+        {
+          "exercise": "towel-low-rows",
+          "name": "Towel Low Rows",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "db-trap-raises",
+          "name": "DB Trap Raises",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "wall-slides",
+          "name": "Wall Slides",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "cable-curls",
+          "name": "Cable Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "cable-hammer-curls",
+          "name": "Cable Hammer Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "reverse-cable-curls",
+          "name": "Reverse Cable Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "A band works if there is no cable machine."
+        },
+        {
+          "exercise": "db-concentration-curls",
+          "name": "DB Concentration Curls",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90,
+          "notes": "Each side."
+        },
+        {
+          "exercise": "db-curl-trifecta",
+          "name": "DB Curl Trifecta",
+          "sets": 1,
+          "reps": 24,
+          "rest": 90,
+          "notes": "Each side. 8 reps of each curl."
+        },
+        {
+          "exercise": "db-sit-ups",
+          "name": "DB Sit-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "roll-ups",
+          "name": "Roll-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "power-ups",
+          "name": "Power Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "butterfly-sit-ups",
+          "name": "Butterfly Sit-Ups",
+          "sets": 1,
+          "reps": 12,
+          "rest": 90
+        },
+        {
+          "exercise": "back-and-shoulder-stretch",
+          "name": "Back and Shoulder Stretch",
+          "sets": 1,
+          "seconds": 30,
+          "rest": 90,
+          "notes": "Each side. Use a broomstick."
         }
       ]
     },
